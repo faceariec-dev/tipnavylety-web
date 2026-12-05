@@ -93,5 +93,23 @@ def main():
           "chyb:", sum(1 for v in report.values() if v != 200))
 
 
+def extra():
+    """Doplní produkty z auditu starého webu, které nejsou výlety, ubytování
+    ani už stažené recepty (část receptů není v žádném výpisu kategorií)."""
+    rep = json.load(open("data/crawl-report.json", encoding="utf-8"))
+    known = {t["url"] if isinstance(t, dict) else t for t in json.load(open("data/manifest.json", encoding="utf-8"))["trips"]}
+    known |= {x["url"] for x in json.load(open("data/manifest-extra.json", encoding="utf-8"))["stays"]}
+    man = json.load(open(f"{OUT}/manifest.json", encoding="utf-8"))
+    known |= {r["url"] for r in man["recipes"]}
+    todo = [u for u in rep if "/products/" in u and u not in known]
+    print("doplňuji", len(todo), flush=True)
+    for u in todo:
+        get(u, save=True)
+        man["recipes"].append({"url": u, "categories": [], "raw": saved.get(u), "link_text": "", "extra": True})
+    man["report"].update(report)
+    json.dump(man, open(f"{OUT}/manifest.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("hotovo, celkem položek:", len(man["recipes"]))
+
+
 if __name__ == "__main__":
-    main()
+    extra() if os.environ.get("MODE") == "extra" or "extra" in sys.argv else main()
