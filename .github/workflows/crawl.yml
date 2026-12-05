@@ -5,6 +5,9 @@ on:
       delay:
         description: "Pauza mezi požadavky (s)"
         default: "0.7"
+      script:
+        description: "Skript (crawl.py nebo crawl_extra.py)"
+        default: "crawl.py"
 permissions:
   contents: write
 jobs:
@@ -17,7 +20,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4
-      - run: python scripts/crawl.py "${{ github.event.inputs.delay }}"
+      - run: python scripts/${{ github.event.inputs.script }} "${{ github.event.inputs.delay }}"
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"
