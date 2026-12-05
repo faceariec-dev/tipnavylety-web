@@ -49,6 +49,13 @@ def topics_of(t):
     return out
 
 # ---------- příprava dat ----------
+import sys; sys.path.insert(0, os.path.dirname(__file__))
+from fixdata import strip_info, fix_links, load_sources
+SRC = load_sources()
+for _t in C["trips"] + C.get("stays", []):
+    fix_links(_t, SRC.get(_t["slug"]))
+    _t["html_orig"] = _t["html"]
+    _t["html"], _t["season"] = strip_info(_t["html"])
 trips = C["trips"]
 seen = set()
 for t in trips:
@@ -63,7 +70,7 @@ for t in trips:
     t["pics"] = pics
     t["img"] = thumb(pics[0]) if pics else ""
     t["topics"] = topics_of(t)
-    low = (t["title"] + " " + t["html"]).lower()
+    low = (t["title"] + " " + t["html_orig"]).lower()
     flags = []
     if t["cat"] == "atrakce" or "dět" in low[:3000]: flags.append("deti")
     if re.search(INDOOR, t["title"].lower()): flags.append("pocasi")
@@ -301,13 +308,27 @@ def detail(t, d, crumbs, kind="trip"):
     facts = f"""<dl class="facts">
 <div><dt>Kraj</dt><dd>{esc(t.get('region','Česká republika'))}</dd></div>
 <div><dt>Kategorie</dt><dd>{esc(CAT_SHORT.get(t.get('cat'),'Ubytování'))}</dd></div>
-<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#cenik" style="color:var(--green)">{(esc(t["season"].capitalize()) + ", ceny u provozovatele") if t.get("season") else "Aktuálně u provozovatele"} ↓</a></dd></div>
 <div><dt>Vhodné pro</dt><dd>{'děti, rodiny' if 'deti' in t.get('flags',[]) else 'všechny'}{' · za každého počasí' if 'pocasi' in t.get('flags',[]) else ''}</dd></div></dl>""" if kind == "trip" else ""
     vids = "".join(f'<div class="video"><button data-yt="{v}" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/{v}/hqdefault.jpg)">▶ Přehrát video</button></div>' for v in t.get("videos", [])[:3])
     dl = ""
     for lab, key in (("Adresa", "address"), ("Telefon", "phone"), ("E-mail", "email")):
         if c.get(key): dl += f"<div><dt>{lab}</dt><dd>{esc(c[key])}</dd></div>"
     if web: dl += f'<div><dt>Web</dt><dd><a href="{esc(web)}" rel="noopener" target="_blank">{esc(webtxt)}</a></dd></div>'
+    if kind == "trip":
+        ib_h, ib_btn = "Vstupné a otevírací doba", "Aktuální ceník a otevírací doba"
+        ib_p = (f"Podle starších údajů bývá otevřeno v období {esc(t['season'])}. " if t.get("season") else "") + \
+               "Ceny a otevírací doba se každý rok mění, aktuální údaje proto najdete přímo u provozovatele."
+    else:
+        ib_h, ib_btn = "Ceny ubytování", "Aktuální ceník a volné termíny"
+        ib_p = "Ceny se liší podle sezóny a délky pobytu. Aktuální ceník a volné termíny najdete u ubytovatele."
+    if web:
+        ib_act = f'<a class="btn primary" href="{esc(web)}" rel="noopener" target="_blank">{ib_btn} ↗</a>'
+    elif c.get("phone"):
+        ib_act = f'<p><b>Telefon:</b> {esc(c["phone"])}</p>'
+    else:
+        ib_act = ""
+    infobox = f'<div class="infobox" id="cenik"><h2>{ib_h}</h2><p>{ib_p}</p>{ib_act}</div>'
     closed = '<p style="background:#FBE3DF;color:#8A2A1B;padding:12px 16px;border-radius:6px;font-weight:600">Toto místo je podle našich informací trvale uzavřené.</p>' if t.get("closed") else ""
     near = ""
     if kind == "trip" and t.get("geo"):
@@ -323,9 +344,9 @@ def detail(t, d, crumbs, kind="trip"):
 <span class="muted">{esc(c.get('address') or t.get('region',''))}</span></div>
 <div style="display:flex;gap:10px">{f'<a class="btn" href="{esc(web)}" rel="noopener" target="_blank">Oficiální web</a>' if web else ''}{f'<a class="btn primary" href="{nav}" rel="noopener" target="_blank">Navigovat</a>' if nav else ''}</div></div>
 {facts}
-<div class="dbody"><article class="article" id="info">{closed}{t['html']}{vids}</article>
+<div class="dbody"><article class="article" id="info">{closed}{t['html']}{infobox}{vids}</article>
 <aside class="aside">{aside_map}<dl class="dl">{dl}</dl>
-<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div>{near}"""
+</aside></div></div>{near}"""
     return body
 
 def page_trips():

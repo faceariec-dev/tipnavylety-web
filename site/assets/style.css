@@ -186,3 +186,7 @@ h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
   .sidemap{position:static;height:360px;flex-basis:100%}
   .aside{position:static}
 }
+
+.infobox{margin:28px 0;padding:20px 22px;background:#EEF4F0;border-left:4px solid var(--green);border-radius:6px}
+.infobox h2{margin:0 0 6px;font-size:20px}.infobox p{margin:0 0 14px}.infobox .btn{display:inline-block}
+.article .infobox a.btn{text-decoration:none;color:#fff}
