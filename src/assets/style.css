@@ -43,7 +43,7 @@ h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
 .band{background:var(--bg2)}
 
 /* Fotka s textem přes */
-.photo{position:relative;overflow:hidden;border-radius:var(--radius);background:#5E6E5A;color:#fff}
+.photo{display:block;position:relative;overflow:hidden;border-radius:var(--radius);background:#5E6E5A;color:#fff}
 .photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
 .photo .cap{position:absolute;left:0;right:0;bottom:0;padding:20px;background:linear-gradient(transparent,rgba(0,0,0,.65))}
 .photo .cap small{color:#E2E6DE;font-size:13px}
@@ -171,7 +171,10 @@ h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
   .search{order:5;flex-basis:100%}
   .hero{height:380px}.hero .cap{padding:18px}.hero h1{font-size:32px}
   .mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:180px}
-  .mosaic .big{grid-column:span 2;grid-row:span 1;height:260px}
+  .mosaic .big{grid-column:span 2;grid-row:span 1}
+  .mosaic .big h3{font-size:22px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+  .item b{font-size:16px}
   .reglist{columns:1}
   .intro h1,.dhead h1{font-size:34px}
   .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 0}

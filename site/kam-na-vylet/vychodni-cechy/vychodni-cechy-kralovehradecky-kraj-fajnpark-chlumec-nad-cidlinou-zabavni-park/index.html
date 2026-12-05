@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny | Tipnavylety.cz</title>
+<meta name="description" content="Vítejte ve Fajnparku, v zemi stvořené pro trávení volného času. Zábavní park se nachází mezi Prahou a Hradcem Králové, kousek od EXITU 62, dálnice D11. FAJNPARK je novým konceptem zábavního parku, který Vám přináší mnoho…">
+<meta property="og:title" content="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny | Tipnavylety.cz">
+<meta property="og:description" content="Vítejte ve Fajnparku, v zemi stvořené pro trávení volného času. Zábavní park se nachází mezi Prahou a Hradcem Králové, kousek od EXITU 62, dálnice D11. FAJNPARK je novým konceptem zábavního parku, který Vám přináší mnoho…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a> › Atrakce a zoo › FAJNPARK Chlumec nad Cidlinou</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086707-0ee2910d78/Dinoprales.jpg" data-lb data-alt="FAJNPARK Chlumec nad Cidlinou"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086707-0ee2910d78/Dinoprales.jpg" alt="FAJNPARK Chlumec nad Cidlinou" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086757-72289741ba/vstup do dinopralesa.jpg" data-lb data-alt="FAJNPARK Chlumec nad Cidlinou"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200086757-72289741ba/vstup do dinopralesa.jpg" alt="FAJNPARK Chlumec nad Cidlinou" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086725-217422253d/Dinoprales.jpg" data-lb data-alt="FAJNPARK Chlumec nad Cidlinou"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200086725-217422253d/Dinoprales.jpg" alt="FAJNPARK Chlumec nad Cidlinou" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086727-7ddbc7f73f/dinosauři.jpg" data-lb data-alt="FAJNPARK Chlumec nad Cidlinou"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200086727-7ddbc7f73f/dinosauři.jpg" alt="FAJNPARK Chlumec nad Cidlinou" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086736-e5a74e6a16/koza-zubatá-4..jpg" data-lb data-alt="FAJNPARK Chlumec nad Cidlinou"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200086736-e5a74e6a16/koza-zubatá-4..jpg" alt="FAJNPARK Chlumec nad Cidlinou" loading="lazy"><span class="all">Všech 54 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086737-ab0d6ac07c/kozí-hora.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086738-aba84aca3e/Kozov-1-–-kopie.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086720-1ddf11ed98/3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086760-11ed213e0f/zoo cars.png" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086754-459b3478ec/Ufo-cars.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086755-d71eed912d/Ufo-cars2.png" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086739-68e0069da9/Mini-cars.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086740-bf4f0c0490/Mini-cars2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086758-5c8845e7bd/Vzduchová děla.png" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086759-4f57c514c2/Vzduchová děla2.png" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086761-56840577e4/ZOOKOUTEK.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086734-d8008d8fac/Jogi-jumping-2-–-kopie.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086751-45ff546f94/šikmá-trampolina-se-skokem.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086732-147a415762/ikmé-trampoliny-3-e1462387856678.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086728-ef221f01b2/Hopsálkov-3-e1462387712963.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086762-4cff94ed1c/Zorbing-fotbal.png" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086723-7f3ce8036f/bunge-jumping.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086722-6e4a46f436/bungee-e1462387990674.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086763-2a8e72c445/Zvířátkov.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086721-ee3a3ef33b/bosou-nohou.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086745-58da359d50/odpočinkové-místo.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086731-71428723bd/idle-2.-e1449430357894.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086726-ea62beb5cf/Dinoprales2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086729-556f25669c/Hopsálkov-4-e1462388282582.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086730-7339574339/Hopsálkov-míče-bez-loga-–-kopie.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086733-d266fd3617/IMG_7479.png" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086735-c6300c72a3/Kemp-Chlumec.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086741-21f4b22ed4/Miniměsto.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086742-054140639e/miniměsto.png" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086743-16f3017ecd/Miniměsto2.png" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086744-ccf40cded6/Miniměsto3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086749-963839731c/Skákací-hřiště.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086756-72e2e73dd3/uvod.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086764-44e8b45e28/Zvířátkov2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086765-de91fe0850/žába.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086766-a2fe3a4d7c/želva.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086847-3fd1b40cba/fajnpark chlumec m.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086705-da015dafab/zoo cars.png" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086708-008a20184a/odpočinkové-místo.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086709-b700bb7fb3/bosou-nohou.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086710-2a66f2b622/Zvířátkov.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086711-96112970c0/kozí-hora.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086712-6e72c7065c/koza-zubatá-4..jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086713-bee9dbfe3c/Ufo-cars.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086714-bd438be3cb/Mini-cars.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086715-db5acdc557/Zorbing-fotbal.png" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086716-dcb4addaec/Vzduchová děla.png" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086717-0f9041182f/bunge-jumping.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086718-e66d1e7683/Jogi-jumping-2-–-kopie.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny</h1>
+<span class="muted">Kozelkova 898 Chlumec nad Cidlinou</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.fajnpark.cz/" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.16857754861204,15.45967650873603" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Východní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Vítejte ve Fajnparku, v zemi stvořené pro trávení volného času.</strong>  Zábavní park se nachází mezi Prahou a Hradcem Králové, kousek od EXITU 62, dálnice D11. FAJNPARK je novým konceptem zábavního parku, který Vám přináší mnoho originálních atrakcí a zajímavých akcí. Poznání, zábava, relaxace, radost a zážitek… to je FAJNPARK.</p>
+<h2>Atrakce pro děti</h2>
+<p><strong>Zoo-cars</strong></p>
+<p>Zoo-cars jsou bateriová autíčka určená k dovednostní jízdě na vymezené trati.</p>
+<p><img alt="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086705-da015dafab/zoo cars.png"/></p>
+<p>Atrakce je určena pro děti od 8-mi let a dospělé.</p>
+<p><b>Otevírací doba:</b> stejná jako celého parku</p>
+<p><strong>Zavírací doba:</strong> hodinu před uzavřením celého parku</p>
+<p><strong>Dinoprales</strong></p>
+<p>Malý výlet do druhohor, při kterém se přeneseme <strong>v čase zpět o rovných 67 mil. let a potkáme mnoho vyhynulých dinosaurů.</strong></p>
+<p><img alt="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086707-0ee2910d78/Dinoprales.jpg"/></p>
+<p>Atrakce je určena pro všechny věkové kategorie.</p>
+<p><b>Otevírací doba:</b> viz otevírací doba celého parku</p>
+<p><strong>Zavírací doba:</strong> viz zavírací doba celého parku a v případě nepříznivého větrného počasí</p>
+<p><b>Kočárky:</b> trasa je pro kočárky mírně obtížná (na cestě je 14 schodů a úzké místo široké 80 cm)</p>
+<p><strong>Bosov</strong></p>
+<p>Stezka na boso, klikatící se přírodou Polabské nížiny. Cestou potkáte různé prolézačky, aby si Vaše děti zpestřily cupitání. Projdete se zklidňujícím jemným pískem i masážními oblázky.</p>
+<p><img alt="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086708-008a20184a/odpočinkové-místo.jpg"/></p>
+<p><strong>1. přípravná fáze</strong></p>
+<p>chůzi začínáme na jemném bílém či jemném žlutém písku. Tento povrch jemně promasíruje a prokrví chodidlo tak, aby bylo připraveno na masáž nervových zakončení.</p>
+<p><br/>
+<strong>2. Písková masáž prstů.</strong></p>
+<p>Pokračujeme na červený písek, který začíná plnit masážní funkci. Snažte se vždy došlápnout na přední část chodidla tak, aby aby se písek dostával i mezijednotlivé prsty. Tímto stimulujeme nervová zakončení štítné žlázy, krčních obratlů, očí, uší, pokožky a nosní dutiny</p>
+<p><strong>3. Regenerace</strong></p>
+<p>tato fáze probíhá přibližně uprostřed stezky. jemný bílý písek navozuje příjemné pocity z chůze naboso a posečená, místy i travnatá plocha vám dává na vědomí to, že k chůzi naboso můžete využívat i jakýkoliv jiný povrch.</p>
+<p><img alt="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086709-b700bb7fb3/bosou-nohou.jpg"/></p>
+<p><strong>4. Masáž chodidlové klenby</strong></p>
+<p>Masáž provádíme na říčních kamíncích tak, že si hledáme hromádky kameniva vzniklé chůzí v těchto kamíncích a snažíme se celou klenbou chodidla tuto hromádku rozšlápnout. Tak nejlépe promasírujeme body na které je často zapomínáno. Jedná se hlavně o body nervových zakončení těchto orgánů: játra, nadledviny, ledviny, žlučník, tlusté střevo, žaludek, srdce, močovod, tenké střevo, slinivka. Pokud cítíme uvnitř břišní dutiny nebo hrudníku, napětí, svědění, či jiné ne běžné pocity, tak je masáž chodidel prováděna správně.</p>
+<p><strong>5. Závěrečná fáze</strong></p>
+<p>k závěrečné fázi masáže používáme opět jemný bílý nebo žlutý písek. Slouží k celkovému zklidnění chodidla a i celého těla.</p>
+<p><strong>Zvířátkov</strong></p>
+<p>Pěší mini safari ve výběhu s býložravci.</p>
+<p><img alt="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086710-2a66f2b622/Zvířátkov.jpg"/></p>
+<p>Atrakce je určena pro všechny věkové kategorie.</p>
+<p><b>Otevírací doba:</b>viz otevírací doba celého parku</p>
+<p><strong>Zavírací doba:</strong> viz zavírací doba celého parku</p>
+<p><b>Kočárky:</b> z důvodu bezpečnosti je vstup s kočárky pouze na vlastní zodpovědnost</p>
+<p><strong>Kozov</strong></p>
+<p>Kozí hora slouží našim zvířatům jako chlívek, a také jako skákací hřiště pro hbité holandské zakrslé kozy. Tvoří dominantu Kozova, území určeného pro kozy. Kozy si můžete nakrmit zakoupením granulí v dávkovacím automatu.</p>
+<p><img alt="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086711-96112970c0/kozí-hora.jpg"/><img alt="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086712-6e72c7065c/koza-zubatá-4..jpg"/></p>
+<p>Atrakce je určena pro všechny věkové kategorie.</p>
+<p><b>Otevírací doba:</b> viz otevírací doba celého parku</p>
+<p><strong>Zavírací doba:</strong> viz zavírací doba celého parku</p>
+<p><strong>Ufo-cars</strong></p>
+<p>Vozidlo bez volantu a bez řídítek? Ano, je to možné. Vyzkoušej si, jak se nádherně manévruje s vesmírným Ufovozítkem které má obrovský nafukovací nárazník.</p>
+<p><img alt="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086713-bee9dbfe3c/Ufo-cars.jpg"/></p>
+<p>Atrakce je určena pro děti od 12 let a dospělé.</p>
+<p><b>Otevírací doba:</b> stejná jako celého parku</p>
+<p><strong>Zavírací doba:</strong> hodinu před uzavřením celého parku</p>
+<p><strong>Mini-cars</strong></p>
+<p>Mini auta, mini traktor a mini čtyřkolka. To je ta pravá první autoškola pro naše miniděti.</p>
+<p><img alt="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086714-bd438be3cb/Mini-cars.jpg"/></p>
+<p>Atrakce je určena pro děti od 5 do 12 let a jejich doprovod.</p>
+<p><b>Otevírací doba:</b> stejná jako celého parku</p>
+<p><strong>Zavírací doba:</strong> hodinu před uzavřením celého parku</p>
+<p><strong>Zorbing fotbal</strong></p>
+<p>Hraje ten, kdo si v den utkání zarezervuje místo na pokladně areálu. Místo si mohou rezervovat jednotlivci i skupiny. Hra trvá 2 x 15 min., hry se účastní min. 4 a max. 14 hráčů.</p>
+<p><img alt="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086715-db5acdc557/Zorbing-fotbal.png"/></p>
+<p><strong>Bubble football je určen pro děti od 12-ti let a dospělé. </strong>Přesné určení věku sledujte u jednotlivých utkání, která jsou vypsána v akcích.</p>
+<p><b>Začátek zápasu: </b>Přesné určení začátku sledujte u jednotlivých utkání, které jsou vypsány v akcích.</p>
+<p><strong>Vzduchová děla</strong></p>
+<p>Nabij molitanový míček, zamiř na cíl a můžeš pálit. Když se ti podaří trefit nepřítele, vyhráváš.</p>
+<p><img alt="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086716-dcb4addaec/Vzduchová děla.png"/></p>
+<p>Atrakce je určena pro děti od 4 let a dospělé.</p>
+<p><b>Otevírací doba:</b> stejná jako celého parku</p>
+<p><strong>Zavírací doba:</strong> stejná jako celého parku</p>
+<p><strong>Bungee jumping</strong></p>
+<p>Zařízení má výšku 8 metrů a je tak nejvyšší bungee trampolínou na trhu. Pak už je jen jeřáb. Zkušený bungee jumpista může dosáhnout výšku skoku až 10 metrů!</p>
+<p><img alt="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086717-0f9041182f/bunge-jumping.jpg"/></p>
+<p>Atrakce je určena pro děti od 4 let a dospělé.</p>
+<p><b>Otevírací doba:</b> stejná jako celého parku</p>
+<p><strong>Zavírací doba:</strong> 30 min. před zavřením celého parku</p>
+<p><strong>Jogi jumping</strong></p>
+<p>Téměř 70-ti metrový Jogi jumpingový okruh je stvořen pro běhoskoky a skokoběhy. Neběhá se, neskáče se, ale běhoskáče. Je to druh pohybu, který je podobný chůzi na měsíci. Vznášíte se a lehce dopadáte. Dopady na podložku tlumí stovky pružin a tak v maximální míře šetří klouby běhoskokana. Vhodné jako náhrada za klasický běh pro seniory. Nejvíce ale na Jogi jumpingu budou řádit naši nejmenší.</p>
+<p><img alt="FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200086718-e66d1e7683/Jogi-jumping-2-–-kopie.jpg"/></p>
+<p>Atrakce je určena pro děti od 2 let a dospělé.</p>
+<p><b>Otevírací doba:</b> stejná jako celého parku</p>
+<p><strong>Zavírací doba:</strong> stejná jako celého parku</p>
+<h2>Otevírací doba:</h2>
+<table>
+<tbody>
+<tr>
+<td><strong>Červen</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>pondělí - Pátek</strong></td>
+<td><strong>09.00-17.00</strong></td>
+</tr>
+<tr>
+<td><strong>sobota</strong></td>
+<td><strong>10.00-20.00</strong></td>
+</tr>
+<tr>
+<td><strong>neděle</strong></td>
+<td><strong>10.00-19.00</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<tbody>
+<tr>
+<td><strong>Červenec a Srpen</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>pondělí - neděle</strong></td>
+<td><strong>10.00-20.00</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<tbody>
+<tr>
+<td><strong>Září - Říjen</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>pondělí - pátek</strong></td>
+<td><strong>zavřeno</strong></td>
+</tr>
+<tr>
+<td><strong>sobota</strong></td>
+<td><strong>10.00-19.00</strong></td>
+</tr>
+<tr>
+<td><strong>neděle</strong></td>
+<td><strong>10.00-18.00</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Vstupné do parku</h2>
+<table>
+<thead>
+<tr>
+<td><strong>Základní vstupné</strong></td>
+<td><strong>240,- Kč / os.</strong></td>
+<td> </td>
+<td><strong>Rodinné vstupné </strong></td>
+<td> </td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>děti do 2 let</td>
+<td><strong>zdarma</strong></td>
+<td> </td>
+<td> 2 dospělí +2 děti</td>
+<td><strong>880,- Kč</strong></td>
+</tr>
+<tr>
+<td>senioři nad 65 let</td>
+<td><strong>180,- Kč / os.</strong></td>
+<td> </td>
+<td> 2 dospělí + 3 dětí</td>
+<td><strong>1090,- Kč</strong></td>
+</tr>
+<tr>
+<td>zdravotně tělesně postižení</td>
+<td><strong>180,- Kč / os.</strong></td>
+<td> </td>
+<td> 2 dospělí + 4 děti</td>
+<td><strong> 1290,- Kč</strong></td>
+</tr>
+<tr>
+<td></td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+<h2>Vstupné na atrakce</h2>
+<p>Vstupné na atrakce je zdarma. Pouze ve výjimečných případech mohou být některé atrakce zpoplatněny.</p>
+<h2>Parkoviště</h2>
+<table>
+<tbody>
+<tr>
+<td><strong>Osobní vozy</strong></td>
+<td><strong>zdarma</strong></td>
+</tr>
+<tr>
+<td><strong>Motocykly</strong></td>
+<td><strong>zdarma</strong></td>
+</tr>
+<tr>
+<td><strong>Kola</strong></td>
+<td><strong>zdarma</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Školy</h2>
+<p><strong>Předem hlášené dětské školní výlety </strong><strong>nad 20 osob</strong></p>
+<p>–  základní školy  <strong>180,- Kč /osobu</strong></p>
+<p>– mateřské školy  <strong>150,- Kč/osobu</strong></p>
+<p>(platí pouze v rámci školních dnů).</p>
+<p>Na každých 10 dětí je pro jednu osobu pedagogického doprovodu vstupné zdarma.</p>
+<p><strong><em>Akuální a podrobnější informace na  <a href="http://www.fajnpark.cz/" rel="noopener" target="_blank">www.fajnpark.cz</a></em></strong></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Fajnpark Chlumec nad Cidlinou</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/vychodni-cechy-vylety/?mobileVersion=0">Východní Čechy</a> – Chlumec nad Cidlinou  </td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Kozelkova 898</p>
+<p>Chlumec nad Cidlinou</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td>
+<p><strong><a href="http://www.fajnpark.cz/" rel="noopener" target="_blank">www.fajnpark.cz</a></strong></p>
+</td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/atrakce-pro-deti-zabavni-parky-a-sportovne-relaxacni-arealy-fotogalerie-a-videa/?mobileVersion=0">Zábavní parky a sportovní areály</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně </strong>OD 10 HODIN - DO  20 HODIN - <strong>Letní sezona</strong></td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Senioři / Děti do 2 let / Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(240 KČ/ 180 KČ / zdarma / 880 KČ)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 605 270 194</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong>fajnpark@email.cz</strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="kOJDhaDuKcQ" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/kOJDhaDuKcQ/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;vychodni-cechy-kralovehradecky-kraj-fajnpark-chlumec-nad-cidlinou-zabavni-park&quot;, &quot;lat&quot;: 50.16858, &quot;lng&quot;: 15.45968, &quot;t&quot;: &quot;FAJNPARK Chlumec nad Cidlinou&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/vychodni-cechy/vychodni-cechy-kralovehradecky-kraj-fajnpark-chlumec-nad-cidlinou-zabavni-park/index.html&quot;, &quot;r&quot;: &quot;Východní Čechy&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Kozelkova 898 Chlumec nad Cidlinou</dd></div><div><dt>Telefon</dt><dd>+420 605 270 194</dd></div><div><dt>E-mail</dt><dd>fajnpark@email.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.fajnpark.cz/" rel="noopener" target="_blank">fajnpark.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/stredni-cechy/muzeum-ceskeho-venkova-zamek-kacina-/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200003205-c8fd4c9f68/NZM Kačina - Muzeum českého venkova.jpg" alt="Muzeum českého venkova" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Muzeum českého venkova</b><span class="small muted">Střední Čechy</span><span class="small muted">22 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/zabavni-park-tongo-hradec-kralove/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200054803-f37a1004fb/Zábavní park Tongo Hradec Králové 3.JPG" alt="Zábavní park Tongo" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Zábavní park Tongo</b><span class="small muted">Východní Čechy</span><span class="small muted">23 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/zamek-choltice-pohadkovy-zamek/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200004453-53665545fd/Cestovniruch_cestovniruch_vyletypookoli_Cholticezamek.jpg" alt="Zámek Choltice" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Zámek Choltice</b><span class="small muted">Východní Čechy</span><span class="small muted">23 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/vodni-svet-kolin-aquapark/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200004613-8651288448/06-plavecky_bazen_vodni_svet_kolin.jpg" alt="Vodní svět Kolín" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Vodní svět Kolín</b><span class="small muted">Střední Čechy</span><span class="small muted">25 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

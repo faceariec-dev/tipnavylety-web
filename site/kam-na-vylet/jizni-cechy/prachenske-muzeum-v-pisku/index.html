@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prácheňské muzeum v Písku | Tipnavylety.cz</title>
+<meta name="description" content="Písecké muzeum vzniklo v roce 1884 v období celkového vzestupu české národní společnosti. Zprvu bylo umístěno v různých prostorách ve městě a po roce 1902, kdy objekt bývalého královského hradu opustilo vojsko, přestěhovalo své…">
+<meta property="og:title" content="Prácheňské muzeum v Písku | Tipnavylety.cz">
+<meta property="og:description" content="Písecké muzeum vzniklo v roce 1884 v období celkového vzestupu české národní společnosti. Zprvu bylo umístěno v různých prostorách ve městě a po roce 1902, kdy objekt bývalého královského hradu opustilo vojsko, přestěhovalo své…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a> › Jeskyně a muzea › Prácheňské muzeum v Písku</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178094-de2a3df23a/Prachenske muzeum uvod.jpg" data-lb data-alt="Prácheňské muzeum v Písku"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178094-de2a3df23a/Prachenske muzeum uvod.jpg" alt="Prácheňské muzeum v Písku" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178117-1d3641e303/Prachenske muzeum uvod.jpg" data-lb data-alt="Prácheňské muzeum v Písku"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200178117-1d3641e303/Prachenske muzeum uvod.jpg" alt="Prácheňské muzeum v Písku" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178118-5a3ac5b34f/Prachenske muzeum uvod2.jpg" data-lb data-alt="Prácheňské muzeum v Písku"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200178118-5a3ac5b34f/Prachenske muzeum uvod2.jpg" alt="Prácheňské muzeum v Písku" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178119-ec39bed336/Prachenske muzeum uvod3.jpg" data-lb data-alt="Prácheňské muzeum v Písku"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200178119-ec39bed336/Prachenske muzeum uvod3.jpg" alt="Prácheňské muzeum v Písku" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178114-974b59845e/Obrazová galerie českých panovníků.jpg" data-lb data-alt="Prácheňské muzeum v Písku"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200178114-974b59845e/Obrazová galerie českých panovníků.jpg" alt="Prácheňské muzeum v Písku" loading="lazy"><span class="all">Všech 26 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178110-8e8758f80a/Galerie muzea.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178111-2cdd32dd7b/Chráněná území.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178112-aad64abd06/Kulturní tradice Písecka.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178113-3f68740639/Nerostné bohatství.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178115-2bde62cd87/Počátky hradu a města Písku.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178120-618c56286b/Prácheňské muzeum.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178121-d4c75d5c1a/Pravěk a doba slovanská.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178122-58c0159ba6/Ryby a rybářství.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178123-c90ceca073/Zlato v Pootaví.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178098-e524be61e4/Prachenske muzeum uvod2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178099-602c56126a/Galerie muzea.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178100-26a8227a28/Prácheňské muzeum stale expozice.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178101-b753db84d2/Počátky hradu a města Písku.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178102-2ece82fc8c/Dějiny regionu.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178103-45603465ae/Kulturní tradice Písecka.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178104-60f4561ede/Nerostné bohatství.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178105-ef8aaf083f/Chráněná území.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178106-43d5f44d02/Zlato v Pootaví.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178107-618f762894/Ryby a rybářství.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178095-1138a12335/Obrazová galerie českých panovníků.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178096-08d2209cc7/Prácheňské muzeum.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Jeskyně a muzea</span><h1>Prácheňské muzeum v Písku</h1>
+<span class="muted">Velké náměstí 114 397 24 Písek</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.prachenskemuzeum.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=49.309103013100255,14.145402291795941" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Jižní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Jeskyně a muzea</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>všechny · za každého počasí</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Písecké muzeum vzniklo v roce 1884 v období celkového vzestupu české národní společnosti.</strong> Zprvu bylo umístěno v různých prostorách ve městě a po roce 1902, kdy objekt bývalého královského hradu opustilo vojsko, přestěhovalo své sbírky sem. V té době byl jeho ředitelem prof. August Sedláček, věhlasný historik, autor monumentálního patnáctisvazkového díla Hrady, zámky a tvrze Království českého. Ten nejen řídil muzeum, ale též v jeho rámci uspořádal městský archiv, z něhož vytěžil fakta pro své Dějiny královského krajského města nad Otavou.</p>
+<p><img alt="Prácheňské muzeum v Písku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178098-e524be61e4/Prachenske muzeum uvod2.jpg"/></p>
+<p><strong>Muzeum užívalo zpočátku pouze gotický hradní sál, kancelář a šest místností. </strong>Postupným rozšiřováním získalo v bývalém hradu a vojenských kasárnách desítky místností, které dnes slouží expozicím, výstavám, depozitářům i jako zázemí pro odborné pracovníky a technický personál. Srdečně zveme k návštěvě  stálých expozic, krátkodobých výstav, přednášek, knihovny (internet) a dalších kulturních a přírodovědných akcí. </p>
+<p><img alt="Prácheňské muzeum v Písku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178099-602c56126a/Galerie muzea.jpg"/></p>
+<p><strong>Když výbor při Radě Evropy ocenil v roce 1996 Prácheňské muzeum v Písku čestnou cenou</strong> "Evropské muzeum roku", konstatovala naprostá většina českých i zahraničních návštěvníků, že se tak stalo oprávněně. Vzorně upravené, moderně navržené expozice poskytují plastický obraz píseckého regionu v širším kontextu někdejšího prácheňského kraje. </p>
+<h2>STÁLÉ EXPOZICE</h2>
+<p><strong>Návštěvníka čekají témata Pravěk a doba slovanská, Počátky hradu a města Písku. </strong>Dějiny regionu, Chráněná území, Nerostné bohatství, Kulturní tradice Písecka, Zlato v Pootaví, Ryby a rybářství (což je ojedinělá expoziceživých tvorů v muzeu). V roce 2010 přibyly k tomuto výčtu další dvě zajímavé expozice: Písecký venkov v 19. století a Obrazová galerie českých panovníků. Kromě toho disponuje muzeum prostorami pro krátkodobé výstavy. Jsou jimi především rozlehlá Galerie ve druhém patře křídla nad řekou a Malé výstavní síně v přízemí, pro drobnější výstavy je pak využívána chodba podél muzejní knihovny.</p>
+<p><img alt="Prácheňské muzeum v Písku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178100-26a8227a28/Prácheňské muzeum stale expozice.jpg"/></p>
+<h2>Počátky hradu a města Písku</h2>
+<p><strong>V expozici - umístěné v rytířském sále (unikátní dochovaná část gotického hradu z 13. století) </strong>- lze najít údaje o původním charakteru hradu i poznatky o vzniku města. Ve vitrínách jsou vystaveny různé sbírkové předměty, které toto téma ilustrují. Zajímavé jsou vystavené modely hradu, kreré vznikaly při různých stádiích jeho výzkumu.</p>
+<p><img alt="Prácheňské muzeum v Písku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178101-b753db84d2/Počátky hradu a města Písku.jpg"/></p>
+<h2>Dějiny regionu</h2>
+<p><strong>Expozice navazuje kontinuálně na celek "Počátky hradu a města Písku",</strong> kde se návštěvník informuje o historii regionu od poloviny 13. století až do nedávných událostí roku 1989. Nejbohatší zastoupení sbírkovými předměty různého charakteru nabízí všechna dokumentovaná období. Zájemce o historii zde nachází ukázky různých zbraní, keramiky, uměleckých předmětů a nábytku. Oblíbené jsou ukázky dobových platidel, městská pokladna a vybavení lékárny z období baroka.</p>
+<p><img alt="Prácheňské muzeum v Písku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178102-2ece82fc8c/Dějiny regionu.jpg"/></p>
+<h2>Kulturní tradice Písecka</h2>
+<p><strong>Toto široké téma - nedílná organická součást celkové historie města Písku a jeho okolí</strong> - je pojato v celcích : Jan Zachariáš Quast, malíř na porcelán, osobnosti (spisovatelé, další malíři aj.), hudba a školství na Písecku. Všechny tyto celky jsou zpracovány volným náhledem do historie hlavně od 2. poloviny 19. století do 1. poloviny 20. století. Osobnosti jsou dokumentovány jak ilustrativními texty, tak i osobními předměty v symbolicky vytvořených celcích ve vitrínách navozujících svou architektonikou atmosféru měšťanských domů z výše uvedeného období. Celky dokresluje velké množství vystavených předmětů z období tzv. "krásného měšťanského slohu"...</p>
+<p>Před vstupem do expozice "Kulturní tradice" návštěvníka jistě upoutá <strong>funkční stroj věžních hodin</strong> (z místní radnice) ze druhé poloviny 18. století. Jejich pohybující se kyvadlo vítá příchozího již o patro níže hned naproti schodišti.</p>
+<p><img alt="Prácheňské muzeum v Písku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178103-45603465ae/Kulturní tradice Písecka.jpg"/></p>
+<h2>Nerostné bohatství</h2>
+<p><strong>Expozice návštěvníky seznamuje s geologií a mineralogií Písecka. </strong>Je členěna chronologicky podle geologických jednotek a minerálních paragenezí, které jsou ve vitrínách dokumentovány ukázkami nejvýznamnějších hornin a nerostů. Na panelech je expozice doplněna geologickými mapami a fotografiemi jednotlivých geologických lokalit. Velká pozornost je věnována významnému fenoménu -  píseckým pegmatitům, kterými Písek získal v mineralogii světovou proslulost. V samostatné vitríně jsou prezentovány i ukázky populárních vltavínů z lokalit v okolí Písku.</p>
+<p><img alt="Prácheňské muzeum v Písku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178104-60f4561ede/Nerostné bohatství.jpg"/></p>
+<h2>Chráněná území</h2>
+<p><strong>V této expozici je prezentováno 30 chráněných území okresu Písek,</strong> která patří do tří ochranářských kategorií: jedná se o 1 národní přírodní rezervaci, 6 přírodních rezervací a 23 přírodních památek Podle typu chráněného prostředí jsou v expozici chráněná území rozdělena na 6 celků.</p>
+<p><img alt="Prácheňské muzeum v Písku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178105-ef8aaf083f/Chráněná území.jpg"/></p>
+<h2>Zlato v Pootaví</h2>
+<p><strong>Expozice seznamuje návštěvníky s historií těžby zlata na Písecku.</strong> Podrobně je dokumentována technologie pravěké a středověké těžby - na kresbách, snímcích, modelech i konkrétních sbírkových předmětech.Ústředním exponátem je přírodní zlato, nalezené roku 1927 u Křepic na Vodňansku. Vystaveny jsou též kopie pravěkých zlatých předmětů nalezených na Písecku. Páteř expozice tvoří nálezy ze středověkých zlatorudných mlýnů, ve kterých se zpracovávala místní ruda. Starší mlýny byly poháněny ručně, mladší vodním proudem. Další exponáty pocházejí z archeologických výzkumů rýžovišť a zlatodolů.</p>
+<p><img alt="Prácheňské muzeum v Písku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178106-43d5f44d02/Zlato v Pootaví.jpg"/></p>
+<h2>Ryby a rybářství</h2>
+<p><strong>Expozice prezentuje ryby českých řek, rybníků a přehradních nádrží v sedmi akváriích o objemu 2 000 litrů,</strong> dvou akvárií o objemu 2 500 litrů a jedné průhledové nádrži o objemu 130 litrů. Pravidelně zde bývá vystaveno 16 až 20 druhů ryb, přičemž některé exempláře dosahují značných rozměrů (sumec, kapři, štika). Expozice živých ryb je doplněna ukázkou historického vybyvení používaného dříve v rybničním rybářství a dále výstavkou říčních perel místního původu.</p>
+<p><img alt="Prácheňské muzeum v Písku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178107-618f762894/Ryby a rybářství.jpg"/></p>
+<h2>Pravěk a doba slovanská</h2>
+<p><strong>Expozice svou bohatou dokumentací ukazuje historii počátků osídlení území města a jeho okolí.</strong> Jsou zde prezentovány výsledky dlouholetých výzkumů, které jsou podloženy bohatým materiálem z různých oblastí Písecka. Vystaveny jsou štípané kamenné nástroje ze starší a střední doby kamenné a broušené nástroje prvních zemědělců z mladší a pozdní doby kamenné. Doba bronzová je zastoupena výrobky z bronzu a keramikou ze sídlišť, hradišť a pohřebišť. Podobně je tomu s nálezy ze starší doby železné - halštatské kultury – kdy se navíc objevují železné předměty. Zde převažuje pohřební výbava z mohyl. Mladší dobu železnou reprezentují výrobky Keltů.</p>
+<h2>Ostatní Expozice</h2>
+<ul>
+<li>
+<p><strong>Písecký venkov v 19. Století</strong></p>
+</li>
+<li>
+<p><strong>Obrazová galerie českých panovníků</strong></p>
+</li>
+<li>
+<p><strong>Galerie muzea</strong></p>
+</li>
+</ul>
+<h2>OTEVÍRACÍ DOBA:</h2>
+<p><strong>březen - září</strong></p>
+<ul>
+<li>
+<p><strong>pondělí            zavřeno</strong></p>
+</li>
+<li>
+<p><strong>úterý - neděle  9-18 hod</strong></p>
+</li>
+</ul>
+<p><strong>říjen - prosinec</strong></p>
+<ul>
+<li>
+<p><strong>pondělí            zavřeno</strong></p>
+</li>
+<li>
+<p><strong>úterý - neděle  9-17 hod</strong></p>
+</li>
+</ul>
+<p><img alt="Prácheňské muzeum v Písku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178095-1138a12335/Obrazová galerie českých panovníků.jpg"/></p>
+<blockquote>
+<ul>
+<li>
+<p><strong>* Muzeum je z části přístupné vozíčkářům </strong></p>
+</li>
+<li>
+<p><strong>* </strong><strong>Pro matky s malými dětmi je nově k dispozici přebalovací pult</strong></p>
+</li>
+<li>
+<p><strong>*</strong><strong> V muzejním obchodě možnost občersvení /káva, čaj.../</strong></p>
+</li>
+</ul>
+</blockquote>
+<h2>Vstupné:</h2>
+<ul>
+<li>
+<p><strong>děti, studenti, důchodci    20 Kč</strong></p>
+</li>
+<li>
+<p><strong>dospělí  40 Kč</strong></p>
+</li>
+<li>
+<p><strong>turistické   fotografování  20 Kč</strong></p>
+</li>
+</ul>
+<p><img alt="Prácheňské muzeum v Písku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200178096-08d2209cc7/Prácheňské muzeum.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na </em> <a href="http://www.prachenskemuzeum.cz" rel="noopener" target="_blank">www.prachenskemuzeum.cz</a></strong></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Prácheňské muzeum v Písku</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/jizni-cechy-vylety/?mobileVersion=0"><strong>Jižní Čechy</strong></a>  – <strong>Písek</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Velké náměstí 114</p>
+<p>397 24 Písek</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="http://www.prachenskemuzeum.cz" rel="noopener" target="_blank">www.prachenskemuzeum.cz</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/muzea-a-stale-expozice-fotogalerie-a-videa/?mobileVersion=0">Muzea a expozice</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně  </strong>09:00-18:00<strong> Březen - Září </strong>mimo pondělí</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Dospělí / Studenti, Senioři / Děti )</td>
+</tr>
+<tr>
+<td> </td>
+<td>(40 Kč / 20 Kč / 20 Kč)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>
+<p>+ 420 382201111</p>
+</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong>e-mail: info@prachenskemuzeum.cz</strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="xuPuSJSUhCY" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/xuPuSJSUhCY/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;prachenske-muzeum-v-pisku&quot;, &quot;lat&quot;: 49.3091, &quot;lng&quot;: 14.1454, &quot;t&quot;: &quot;Prácheňské muzeum v Písku&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/jizni-cechy/prachenske-muzeum-v-pisku/index.html&quot;, &quot;r&quot;: &quot;Jižní Čechy&quot;, &quot;c&quot;: &quot;m&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Velké náměstí 114 397 24 Písek</dd></div><div><dt>Telefon</dt><dd>+ 420 382201111</dd></div><div><dt>E-mail</dt><dd>e-mail: info@prachenskemuzeum.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.prachenskemuzeum.cz" rel="noopener" target="_blank">prachenskemuzeum.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/jizni-cechy/pohadkova-kovarna-selibov/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200176612-eaf9febf35/muzeum ceske pohadky.jpg" alt="Pohádková kovárna Selibov" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Pohádková kovárna Selibov</b><span class="small muted">Jižní Čechy</span><span class="small muted">7 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-cechy/zoo-protivin-krokodyli-zoologicka-zahrada/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200014026-283bd2a2e6/Krokodýlí ZOO Protivín.jpg" alt="ZOO Protivín" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>ZOO Protivín</b><span class="small muted">Jižní Čechy</span><span class="small muted">13 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-cechy/vodni-zamek-blatna-strakonicko/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200110752-e82c2e9254/vodni zamek blatna - FOTO markéta Kunstová.jpg" alt="Vodní Zámek Blatná" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Vodní Zámek Blatná</b><span class="small muted">Jižní Čechy</span><span class="small muted">23 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-cechy/panstvi-bechyne-zamek/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200002740-c2b3ac3adf/bechyne zamek-zamek.jpg" alt="Panství Bechyně" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Panství Bechyně</b><span class="small muted">Jižní Čechy</span><span class="small muted">23 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

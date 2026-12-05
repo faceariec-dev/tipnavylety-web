@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jenštejn – vodní hrad a zřícenina | Tipnavylety.cz</title>
+<meta name="description" content="Hrad Jenštejn je kulturní památkou středověké architektury. Byl založen ve 14. století arcibiskupem Janem z Jenštejna. Hradní zřícenina je situována do středu dnešní obce Jenštejn rozložena na skalním výchozu, jehož dominantou…">
+<meta property="og:title" content="Jenštejn – vodní hrad a zřícenina | Tipnavylety.cz">
+<meta property="og:description" content="Hrad Jenštejn je kulturní památkou středověké architektury. Byl založen ve 14. století arcibiskupem Janem z Jenštejna. Hradní zřícenina je situována do středu dnešní obce Jenštejn rozložena na skalním výchozu, jehož dominantou…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a> › Hrady a zámky › Jenštejn</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200008432-6d47d6e423/hrad_Jenštejn_2.jpg" data-lb data-alt="Jenštejn"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200008432-6d47d6e423/hrad_Jenštejn_2.jpg" alt="Jenštejn" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200008434-6bc766cc1d/hrad_Jenštejn_2.jpg" data-lb data-alt="Jenštejn"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200008434-6bc766cc1d/hrad_Jenštejn_2.jpg" alt="Jenštejn" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200008433-0c6170d5a7/01Jenštejn se zbylou kamennou věží původního hradu..jpg" data-lb data-alt="Jenštejn"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200008433-0c6170d5a7/01Jenštejn se zbylou kamennou věží původního hradu..jpg" alt="Jenštejn" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124875-76a1a779b1/Jenštejn – vodni hrad a zřícenina86.jpg" data-lb data-alt="Jenštejn"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200124875-76a1a779b1/Jenštejn – vodni hrad a zřícenina86.jpg" alt="Jenštejn" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124876-95df296b73/Jenštejn – vodni hrad a zřícenina87.jpg" data-lb data-alt="Jenštejn"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200124876-95df296b73/Jenštejn – vodni hrad a zřícenina87.jpg" alt="Jenštejn" loading="lazy"><span class="all">Všech 13 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124874-bd12bbe0d6/Jenštejn – vodni hrad a zřícenina85.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200008436-60e9761e37/jenstejn02.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200008435-daeb8dbe4b/IMG_2148.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200008437-ba199bb145/Zřícenina hradu Jenštejn.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157208-6baf86ca9d/jenstejn3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124875-76a1a779b1/Jen%C5%A1tejn%20%E2%80%93%20vodni%20hrad%20a%20z%C5%99%C3%ADcenina86.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200008433-0c6170d5a7/01Jen%C5%A1tejn%20se%20zbylou%20kamennou%20v%C4%9B%C5%BE%C3%AD%20p%C5%AFvodn%C3%ADho%20hradu..jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124876-95df296b73/Jen%C5%A1tejn%20%E2%80%93%20vodni%20hrad%20a%20z%C5%99%C3%ADcenina87.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Hrady a zámky</span><h1>Jenštejn – vodní hrad a zřícenina</h1>
+<span class="muted">V podhradí 52 250 73 Jenštejn</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://jenstejn.muzeumbrandys.cz/cz/" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.15353499512378,14.61103723014777" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Střední Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Hrady a zámky</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>všechny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><h2>Historie a současnost</h2>
+<p><strong>Hrad Jenštejn je kulturní památkou středověké architektury. </strong>Byl založen ve 14. století arcibiskupem Janem z Jenštejna. Hradní zřícenina je situována do středu dnešní obce Jenštejn rozložena na skalním výchozu, jehož dominantou zůstala kulatá, 22 metrů vysoká věž. Na severní a východní straně byla stavba chráněna uměle vyhloubeným vodním příkopem napouštěným z rybníka vzniklého přehrazením potoka. Ochranné hradby byly na jižní straně přimknuté k okrouhlé obranné věži a na západní straně k původně jednopatrovému paláci. <strong>Z východní strany byla mohutná brána a padací most.</strong></p>
+<p><img alt="Jenštejn – vodní hrad a zřícenina" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157208-6baf86ca9d/jenstejn3.jpg"/></p>
+<p><strong>Celkovou výšku opevnění ze dna příkopu lze odhadnout na 16m a síla zdi spodní části věže jsou 3m.</strong> V přistavěné části věže se nachází i zřejmě soukromá kaple Jana z Jenštejna. Spolu s věží a palácem byl tehdy přestavěn a lépe zabezpečen i vchod do hradu. Hrad však nebyl nikdy v historii dobýván nebo obléhán.</p>
+<p><img alt="Jenštejn – vodní hrad a zřícenina" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124875-76a1a779b1/Jen%C5%A1tejn%20%E2%80%93%20vodni%20hrad%20a%20z%C5%99%C3%ADcenina86.jpg"/></p>
+<p><strong>Objekt zříceniny hradu Jenštejn je památkově chráněn a je v majetku obce Jenštejn,</strong> veřejnosti byl zpřístupněn po náročné opravě v roce 1977.Hrad byl zpřístupněn roku 1977. Provozovatelem  a správcem sbírek, galerie a expozic je Oblastní muzeum Praha-východ. Jedná se o jednu z mála gotických památek v kraji, s možností <strong>krásného výhledu do kraje a při dobré viditelnosti lze pouhým okem pozorovat i vrcholky Krkonoš.</strong></p>
+<h2>Expozice hradu Jenštejn</h2>
+<p><strong>Oblastní muzeum Praha-východ připravilo a provozuje v prostorách hradu menší expozici, </strong>věnovanou stavebnímu a historickému vývoji hradu, výsledkům archeologického výzkumu a rovněž novodobé historii a etnografii obce. V areálu hradu Jenštejn najdete dva malé expoziční prostory – bývalý strážní domek vpravo od brány, kde je i prodej vstupenek, a okrouhlou věž hradu.</p>
+<p><img alt="Jenštejn – vodní hrad a zřícenina" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200008433-0c6170d5a7/01Jen%C5%A1tejn%20se%20zbylou%20kamennou%20v%C4%9B%C5%BE%C3%AD%20p%C5%AFvodn%C3%ADho%20hradu..jpg"/></p>
+<p><strong>V přízemí hradní věže můžete nahlédnou proskleným průhledem do podzemní „hladomorny“,</strong> ve vyšších patrech, kam vystoupáte po původním točitém schodišti, na vás čeká expozice věnovaná historii hradu, výsledkům archeologického výzkumu a osobě Jana z Jenštejna, nejvýznamnějšího z dlouhé řady jeho majitelů. Prohlédnete si hezky zachovalý zaklenutý prostor gotické kaple a po zdolání posledního úseku schodů a těžkého poklopu vystoupíte na samý vrchol věže, který je upraven jako rozhledna.</p>
+<p><img alt="Jenštejn – vodní hrad a zřícenina" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124876-95df296b73/Jen%C5%A1tejn%20%E2%80%93%20vodni%20hrad%20a%20z%C5%99%C3%ADcenina87.jpg"/></p>
+<h2>Letní otevírací doba - Od začátku dubna do konce září</h2>
+<table>
+<tbody>
+<tr>
+<td>
+<p><strong>čtvrtek</strong></p>
+</td>
+<td>
+<p><strong>10.00 - 12.00</strong></p>
+</td>
+<td>
+<p><strong>13.00 - 17.00</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>pátek</strong></p>
+</td>
+<td>
+<p><strong>10.00 - 12.00</strong></p>
+</td>
+<td>
+<p><strong>13.00 - 17.00</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>sobota</strong></p>
+</td>
+<td>
+<p><strong>10.00 - 12.00</strong></p>
+</td>
+<td>
+<p><strong>13.00 - 17.00</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>neděle</strong></p>
+</td>
+<td>
+<p><strong>10.00 - 12.00</strong></p>
+</td>
+<td>
+<p><strong>13.00 - 17.00</strong></p>
+</td>
+</tr>
+</tbody>
+</table>
+<h2>Vstupné:</h2>
+<table>
+<tbody>
+<tr>
+<td><strong>Dospělí </strong></td>
+<td><strong>40 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Důchodci, studenti, děti </strong></td>
+<td><strong>30 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Hromadné děti,studenti,důchodci </strong></td>
+<td><strong>25 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Hromadné dospělí </strong></td>
+<td><strong>35 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>ZTP, ZTP+P </strong></td>
+<td><strong>20 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Rodinné vstupné </strong></td>
+<td><strong>70 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Matky na mateřské dovolené </strong></td>
+<td><strong>20 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Děti do 4 let </strong></td>
+<td><strong>zdarma</strong></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Jenštejn – vodní hrad a zřícenina" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200008435-daeb8dbe4b/IMG_2148.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na</em></strong><a href="http://jenstejn.muzeumbrandys.cz/cz/" rel="noopener" target="_blank"><b><i>https://jenstejn.muzeumbrandys.cz/cz/</i></b></a></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>JENŠTEJN - Vodní hrad a zřícenina</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/stredni-cechy-vylety/">STŘEDNÍ ČECHY</a> - <strong>Stará Boleslav</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>V podhradí 52</p>
+<p>250 73 Jenštejn </p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><a href="http://jenstejn.muzeumbrandys.cz/cz/" rel="noopener" target="_blank"><b>https://jenstejn.muzeumbrandys.cz/cz/</b></a></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/hrady-fotogalerie-videa/?mobileVersion=0">Hrady a tvrze</a></strong><strong><strong>   /   <a href="https://mapsengine.google.com/map/viewer?mid=zzAjjWUNkF2o.k0kcbMwmjlkw" rel="noopener" target="_blank">Hrady - Mapa</a></strong></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td>
+<p><strong>Čtvrtek až Neděle</strong>  <strong>Duben - Září  </strong>10–17:00 h</p>
+</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Dospělí / Studenti, Senioři / Děti do 4 let / Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(40  KČ/ 30 KČ / zdarma / 70 KČ)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td> +420 775 310 953, +420 326 396 599</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong>Hradjenstejn@gmail.com</strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="eYTW5u3hVQo" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/eYTW5u3hVQo/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;jenstejn-vodni-hrad-a-zricenina&quot;, &quot;lat&quot;: 50.15353, &quot;lng&quot;: 14.61104, &quot;t&quot;: &quot;Jenštejn&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/stredni-cechy/jenstejn-vodni-hrad-a-zricenina/index.html&quot;, &quot;r&quot;: &quot;Střední Čechy&quot;, &quot;c&quot;: &quot;h&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>V podhradí 52 250 73 Jenštejn</dd></div><div><dt>Telefon</dt><dd>+420 775 310 953 , +420 326 396 599</dd></div><div><dt>E-mail</dt><dd>Hradjenstejn@gmail.com</dd></div><div><dt>Web</dt><dd><a href="http://jenstejn.muzeumbrandys.cz/cz/" rel="noopener" target="_blank">jenstejn.muzeumbrandys.cz/cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/praha/zamek-ctenice/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200152658-9961c9a5bb/Ctěnice (Zámek)2.jpg" alt="Zámek Ctěnice" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Zámek Ctěnice</b><span class="small muted">Praha</span><span class="small muted">3 km</span></a><a class="item" href="../../../kam-na-vylet/praha/chvalsky-zamek-cerny-most-chvaly/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200003695-ed479ee420/Chvalský zámek s kostelem sv. Ludmily.jpg" alt="Chvalský zámek" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Chvalský zámek</b><span class="small muted">Praha</span><span class="small muted">5 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/cisarsky-a-kralovsky-zamek-brandys-nad-labem-/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200011486-6a8856b809/brandýs.jpg" alt="Zámek Brandýs nad Labem" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Zámek Brandýs nad Labem</b><span class="small muted">Střední Čechy</span><span class="small muted">5 km</span></a><a class="item" href="../../../kam-na-vylet/praha/lanove-centrum-proud-praha/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200153288-9c7459d6e3/lanoce centrum proud 33.jpg" alt="Lanové centrum PROUD Praha" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Lanové centrum PROUD Praha</b><span class="small muted">Praha</span><span class="small muted">10 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

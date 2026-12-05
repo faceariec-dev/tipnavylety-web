@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zámek Kunštát - kolébka sjednocené Evropy | Tipnavylety.cz</title>
+<meta name="description" content="Jeden z nejstarších moravských hradů, postupně přestavěný na renesanční a barokní zámek. Zpřístupněné interiéry představují návštěvníkům zámku kulturu bydlení posledních šlechtických majitelů a nejstarší prostory původního hradu.…">
+<meta property="og:title" content="Zámek Kunštát - kolébka sjednocené Evropy | Tipnavylety.cz">
+<meta property="og:description" content="Jeden z nejstarších moravských hradů, postupně přestavěný na renesanční a barokní zámek. Zpřístupněné interiéry představují návštěvníkům zámku kulturu bydlení posledních šlechtických majitelů a nejstarší prostory původního hradu.…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a> › Hrady a zámky › Zámek Kunštát</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200185294-0527206211/Zamek Kunstat - Exteriéry zámku5.jpg" data-lb data-alt="Zámek Kunštát"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200185294-0527206211/Zamek Kunstat - Exteriéry zámku5.jpg" alt="Zámek Kunštát" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185319-7af7d7bf21-public/Zamek Kunstat - Exteriéry zámku5.jpg" data-lb data-alt="Zámek Kunštát"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185319-7af7d7bf21-public/Zamek Kunstat - Exteriéry zámku5.jpg" alt="Zámek Kunštát" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185318-4062e415cd-public/Zamek Kunstat - Exteriéry zámku4.jpg" data-lb data-alt="Zámek Kunštát"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185318-4062e415cd-public/Zamek Kunstat - Exteriéry zámku4.jpg" alt="Zámek Kunštát" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185305-085ed09594-public/Reprezentační prostory jižního křídla (základní okruh) galerie.jpg" data-lb data-alt="Zámek Kunštát"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185305-085ed09594-public/Reprezentační prostory jižního křídla (základní okruh) galerie.jpg" alt="Zámek Kunštát" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185306-947f69578f-public/Reprezentační prostory jižního křídla (základní okruh) jidelna.jpg" data-lb data-alt="Zámek Kunštát"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185306-947f69578f-public/Reprezentační prostory jižního křídla (základní okruh) jidelna.jpg" alt="Zámek Kunštát" loading="lazy"><span class="all">Všech 24 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185307-b4b61b5b08-public/Reprezentační prostory jižního křídla (základní okruh) -pansky-salon.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185308-520f8530a3-public/Reprezentační prostory jižního křídla (základní okruh) pilastr.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185309-89b788ab17-public/Reprezentační prostory jižního křídla (základní okruh) toaleta.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185310-34bf535b97-public/V erbu tří pruhů (základní okruh) kunstatkivafoto.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185311-ca27dcb220-public/V erbu tří pruhů (základní okruh) vystava03.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185312-57e4658dec-public/V erbu tří pruhů (základní okruh) vystava04.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185313-eec1defbc1-public/V erbu tří pruhů (základní okruh) vystava07.jpeg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185314-5a50c5b4bf-public/V erbu tří pruhů (základní okruh) vystava07.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185315-d0777d171e-public/Zamek Kunstat - Exteriéry zámku.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185316-2fd0b30cb2-public/Zamek Kunstat - Exteriéry zámku2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185317-b6914b78b1-public/Zamek Kunstat - Exteriéry zámku3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185320-0c99d0d948-public/Zamek Kunstat - Exteriéry zámku6.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185323-f3881005e1-public/Život na středověkém hradě I (mimořádný okruh).jpeg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185321-bf4e2c0487-public/Zamek Kunstat - Exteriéry zámku7.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200185322-84b5885ae3-public/Zamek Kunstat - Exteriéry zámku8.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200185295-a83dfa9393/Zamek Kunstat - Exteriéry zámku4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200185296-6319264139/Zamek Kunstat - Exteriéry zámku8.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200185297-ac09fad034/Zamek Kunstat - Exteriéry zámku7.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200185298-32928338c2/Zamek Kunstat - Exteriéry zámku6.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Hrady a zámky</span><h1>Zámek Kunštát - kolébka sjednocené Evropy</h1>
+<span class="muted">Zámecká 1 679 72 Kunštát</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="https://www.zamek-kunstat.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=49.502538571110414,16.510212242037426" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Jižní Morava</dd></div>
+<div><dt>Kategorie</dt><dd>Hrady a zámky</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>všechny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Jeden z nejstarších moravských hradů, postupně přestavěný na renesanční a barokní zámek. </strong>Zpřístupněné interiéry představují návštěvníkům zámku kulturu bydlení posledních šlechtických majitelů a nejstarší prostory původního hradu. Hodnotný komplex zámeckých budov je obklopen parkem, zřízeným v 17. století a ve století následujícím rozšířeným na celé zámecké návrší. Součástí parku je ojedinělý psí hřbitov založený na konci 19. století.</p>
+<p><img alt="Zámek Kunštát - kolébka sjednocené Evropy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200185295-a83dfa9393/Zamek Kunstat - Exteriéry zámku4.jpg"/></p>
+<p><strong>Do roku 1520 rodové sídlo pánů z Kunštátu,</strong> kde v mládí pobýval i český král Jiří z Kunštátu a Poděbrad, který v roce 1464 předložil evropským panovníkům návrh Smlouvy o všeobecné mírové organizaci, projekt vypracovaný v letech 1462 – 1463. Založení Kunštátu je spjato s osobou Kuna z Kunštátu, příslušníkem významného moravského panského rodu, jenž v dějinách zemí Koruny české sehrál zcela mimořádnou úlohu a pocházel z něho jediný volený český král z řad šlechty – Jiří z Kunštátu a z Poděbrad.</p>
+<p><img alt="Zámek Kunštát - kolébka sjednocené Evropy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200185296-6319264139/Zamek Kunstat - Exteriéry zámku8.jpg"/></p>
+<p><strong>První písemná zmínka o Kunštátu pochází z roku 1279,</strong> avšak objev průčelí románsko-gotického hradního paláce za arkádou západního zámeckého křídla posouvá založení původního hradu, spočívající ve stavbě obvodní hradby, hradního paláce a vstupní věže na místě dnešního zámku již do poloviny 13. století.</p>
+<p><strong>Páni z Kunštátu drželi rodové panství do roku 1521 a postupně, </strong>v průběhu od poloviny 14. století do počátku 16. století kunštátský hrad rozšiřovali a přestavovali. Posledními šlechtickými majiteli zámku byl rod říšských hrabat Coudenhove-Honrichsů, který kunštátský velkostatek držel v letech 1901–1945. V roce 1948 byl kunštátské zámek zestátněn a postupně sloužil jako sběrný objekt Národní kulturní komise, depozitář Moravského zemského archivu v Brně a mobilizační sklad ministerstva vnitra.</p>
+<p><strong>K 1. lednu 2005 převzal správu státního zámku Kunštát Národní památkový ústav, </strong>územní odborné pracoviště v Brně, které ihned přistoupilo k pracím zaměřeným na to, aby byl zámek alespoň částečně co nejdříve zpřístupněn veřejnosti. Díky mimořádným dotacím byly zahájeny investiční stavební akce, prioritně obnova krovu a výměna střešního pláště a na ně navazující statické zajištění objektu. Rovněž zámecké interiéry postupně získávají původní podobu představující kulturu bydlení posledních šlechtických majitelů.</p>
+<p><img alt="Zámek Kunštát - kolébka sjednocené Evropy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200185297-ac09fad034/Zamek Kunstat - Exteriéry zámku7.jpg"/></p>
+<p><strong>Dne 1. června 2005 byl státní zámek Kunštát za účasti tehdejších ministrů kultury </strong>a financí slavnostně zpřístupněn veřejnosti. Od roku 2002 je areál kunštátského zámku národní kulturní památkou.</p>
+<p><img alt="Zámek Kunštát - kolébka sjednocené Evropy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200185298-32928338c2/Zamek Kunstat - Exteriéry zámku6.jpg"/></p>
+<p><strong>Reprezentační prostory jižního křídla (základní okruh)</strong></p>
+<p>Interiéry zařízené původním vybavením seznamují návštěvníky s kulturou bydlení posledních šlechtických majitelů. Absence novodobých úprav dodává vnitřním prostorám zcela jedinečný autentický výraz. Prohlídková trasa probíhá v rozsahu prvního a druhého patra jižního křídla zámku.</p>
+<table>
+<thead>
+<tr>
+<td colspan="3">I. trasa - <strong>Reprezentační prostory jižního křídla</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>Květen - Červen</strong></td>
+<td>denně mimo pondělí</td>
+<td><strong> 10.00-16.00</strong></td>
+</tr>
+<tr>
+<td><strong>Červenec a Srpen</strong></td>
+<td>denně mimo pondělí </td>
+<td><strong>9.00-17.00</strong></td>
+</tr>
+<tr>
+<td><strong>Září</strong></td>
+<td>denně mimo pondělí</td>
+<td><strong> 10.00-16.00</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>V erbu tří pruhů (základní okruh)</strong></p>
+<p>Výstavní expozice instalovaná ve středověkých a renesančních částech zámku mapuje čtyři století historie rodu na pozadí dějin Moravy a oslnivé rytířské kultury urozených válečníků, stavitelů hradů, zakladatelů klášterů, zemských úředníků a dvořanů.</p>
+<table>
+<thead>
+<tr>
+<td colspan="3">
+<p><strong>II. trasa - </strong><strong>V erbu tří pruhů</strong></p>
+</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>Duben</strong></td>
+<td>pouze soboty, neděle a svátky</td>
+<td><strong>10.00-15.00</strong></td>
+</tr>
+<tr>
+<td><strong>Květen - Červen</strong></td>
+<td>denně mimo pondělí</td>
+<td><strong>10.00-16.00</strong></td>
+</tr>
+<tr>
+<td><strong>Červenec a Srpen</strong></td>
+<td>denně mimo pondělí</td>
+<td><strong>10.00-17.00</strong></td>
+</tr>
+<tr>
+<td><strong>Září</strong></td>
+<td>denně mimo pondělí</td>
+<td><strong>10.00-16.00</strong></td>
+</tr>
+<tr>
+<td>
+<p><strong>Říjen </strong></p>
+</td>
+<td>pouze soboty, neděle a svátky</td>
+<td><strong>10.00-15.00</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Život na středověkém hradě I (mimořádný okruh)</strong></p>
+<p><strong><em>Výukový program pro </em></strong><strong><em>I. stupeň základní školy</em></strong></p>
+<p>Program vychází ze současných požadavků škol na aktivní zapojení žáků do prohlídek památkových objektů. Život na středověkých rytířských sídlech přibližuje interaktivní výstava na zámku Kunštát, která využívá mimo jiné smyslové vnímání návštěvníků. Zakládání hradů, význam víry, válečné události i mimořádný mocenský vzestup rodu vrcholící korunovací Jiřího z Kunštátu a Poděbrad na českého krále mohou žáci sledovat v nejstarší středověké části zámku prostřednictvím dobových předmětů, dotykových obrazovek, kvizů, her a audionahrávek. V renesančních prostorách zámku se žáci seznamují s tématem stravování a morových epidemií a zjišťují, kdo je ze současných panovníků potomkem krále Jiřího z Kunštátu a Poděbrad. Prohlídka probíhá bez výkladu, průvodce žákům pouze pomáhá orientovat se v prostoru, případně usměrňuje jejich „bádání“, které je vedeno pracovními listy určenými zvlášť pro první a druhý stupeň. <strong>Délka programu: 60 minut. Maximální počet žáků ve skupině: 25 osob</strong></p>
+<table>
+<thead>
+<tr>
+<td colspan="3">
+<p><strong>III. trasa - </strong><strong>Život na středověkém hradě </strong><strong>I</strong></p>
+</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>Květen, Červen </strong>  </td>
+<td>úterý - pátek</td>
+<td><strong> 10.00-16.00</strong></td>
+</tr>
+<tr>
+<td><strong>Září</strong></td>
+<td>úterý - pátek</td>
+<td><strong>10.00-16.00</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Vstupné na I. a II. Trasu:</strong></p>
+<ul>
+<li>
+<p><em><strong>Reprezentační prostory jižního křídla - výklad v češtině</strong></em></p>
+</li>
+<li>
+<p><strong>Dospělí  120 Kč / 110 Kč</strong></p>
+</li>
+<li>
+<p><strong>Děti do 6 let  Zdarma</strong></p>
+</li>
+<li>
+<p><strong>Mládež 6–18 let  80 Kč / 70 Kč</strong></p>
+</li>
+<li>
+<p><strong>Držitelé karty ISIC, ITIC, EYCA, EUROBEDS  80 Kč / 70 Kč</strong></p>
+</li>
+<li>
+<p><strong>Senioři nad 65 let  80 Kč / 70 Kč</strong></p>
+</li>
+<li>
+<p><strong>Rodinné vstupné (max. 2 dospělí a 3 děti)  320 Kč / 270 Kč</strong></p>
+</li>
+<li>
+<p><strong>Držitelé průkazu ZTP/P a průvodci ZTP/P  Zdarma</strong></p>
+</li>
+</ul>
+<p><strong>Vstupné na III. Trasu - </strong><strong>Život na středověkém hradě I</strong></p>
+<ul>
+<li>
+<p><strong>Žák  60 Kč</strong></p>
+</li>
+<li>
+<p><strong>Pedagogický doprovod (2 osoby na skupinu)  Zdarma</strong></p>
+</li>
+</ul>
+<p><strong><em>Akuální a podrobnější informace na</em></strong> <a href="https://www.zamek-kunstat.cz" rel="noopener" target="_blank">www.zamek-kunstat.cz</a></p>
+<h2><strong>ADRESA:</strong></h2>
+<p><strong>Státní zámek Kunštát</strong></p>
+<p>Zámecká 1</p>
+<p>679 72 Kunštát</p>
+<table>
+<thead>
+<tr>
+<td>NÁZEV MÍSTA</td>
+<td>Státní zámek Kunštát</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/jizni-cechy-vylety/?mobileVersion=0"><strong>Jižní Čechy</strong></a>  – <strong>Kunštát</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Zámecká 1</p>
+<p>679 72 Kunštát</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td>
+<p><a href="https://www.zamek-kunstat.cz" rel="noopener" target="_blank">www.zamek-kunstat.cz</a></p>
+</td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td>
+<p><strong><a href="https://www.tipnavylety.cz/products/zamky-fotogalerie-a-videa/?mobileVersion=0">Zámky a panství</a></strong></p>
+</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně </strong>od 10:00 hodin (do 16h) 17 hodin Letní sezona <br/>
+mimo pondělí</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti do 6 let / ZTP nad 18 let)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(120 KČ/ 80 KČ / zdarma / 320 KČ)</td>
+</tr>
+<tr>
+<td> </td>
+<td>
+</td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>
+<p>+420 516 462 062</p>
+</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong>kunstat@npu.cz</strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="hEtnwWiXdbI" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/hEtnwWiXdbI/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="qlGWrWr90YU" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/qlGWrWr90YU/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;zamek-kunstat-kolebka-sjednocene-evropy&quot;, &quot;lat&quot;: 49.50254, &quot;lng&quot;: 16.51021, &quot;t&quot;: &quot;Zámek Kunštát&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/jizni-morava/zamek-kunstat-kolebka-sjednocene-evropy/index.html&quot;, &quot;r&quot;: &quot;Jižní Morava&quot;, &quot;c&quot;: &quot;h&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Zámecká 1 679 72 Kunštát</dd></div><div><dt>Telefon</dt><dd>+420 516 462 062</dd></div><div><dt>E-mail</dt><dd>kunstat@npu.cz</dd></div><div><dt>Web</dt><dd><a href="https://www.zamek-kunstat.cz" rel="noopener" target="_blank">zamek-kunstat.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/jizni-morava/burianova-rozhledna-na-kopci-milenka/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200181248-89d4f8acee/Burianova rozhledna12 - J.Sedláček.JPG" alt="Burianova rozhledna na kopci Milenka" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Burianova rozhledna na kopci Milenka</b><span class="small muted">Jižní Morava</span><span class="small muted">2 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-morava/jeskyne-blanickych-rytiru/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200179030-e0d0be1cad/Jeskyně Blanických rytířů.gif" alt="Jeskyně Blanických rytířů" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Jeskyně Blanických rytířů</b><span class="small muted">Jižní Morava</span><span class="small muted">2 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-morava/statni-zamek-lysice-narodni-kulturni-pamatka/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200169494-b5f11b6ea8/Státní zámek Lysice555.jpg" alt="Státní Zámek Lysice" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Státní Zámek Lysice</b><span class="small muted">Jižní Morava</span><span class="small muted">6 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-morava/olesnicke-muzeum-strasidel/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200006617-082040a13f/Olešnické muzeum strašidel.jpg" alt="Olešnické muzeum strašidel" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Olešnické muzeum strašidel</b><span class="small muted">Jižní Morava</span><span class="small muted">9 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

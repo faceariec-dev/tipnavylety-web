@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Státní Hrad Trosky - NKP | Tipnavylety.cz</title>
+<meta name="description" content="Bizarní zřícenina gotického hradu z konce 14. století se stala jedním ze symbolů Ćeského ráje. Vybudování hradu na dvou strmých čedičových skaliscích učinilo z Trosek nedobytný hrad - nikdy nebyl vojensky dobyt. Při prohlídce má…">
+<meta property="og:title" content="Státní Hrad Trosky - NKP | Tipnavylety.cz">
+<meta property="og:description" content="Bizarní zřícenina gotického hradu z konce 14. století se stala jedním ze symbolů Ćeského ráje. Vybudování hradu na dvou strmých čedičových skaliscích učinilo z Trosek nedobytný hrad - nikdy nebyl vojensky dobyt. Při prohlídce má…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a> › Hrady a zámky › Státní Hrad Trosky</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047928-231cf2510d/hrad-trosky-uvod.jpg" data-lb data-alt="Státní Hrad Trosky"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047928-231cf2510d/hrad-trosky-uvod.jpg" alt="Státní Hrad Trosky" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047930-905a8924e6/hrad-trosky-uvod.jpg" data-lb data-alt="Státní Hrad Trosky"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200047930-905a8924e6/hrad-trosky-uvod.jpg" alt="Státní Hrad Trosky" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047931-41b7742b1c/kopietrosky1.jpg" data-lb data-alt="Státní Hrad Trosky"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200047931-41b7742b1c/kopietrosky1.jpg" alt="Státní Hrad Trosky" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047929-898808b7a9/Hrad_Trosky_-_vystup_na_vez_Baba.JPG" data-lb data-alt="Státní Hrad Trosky"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200047929-898808b7a9/Hrad_Trosky_-_vystup_na_vez_Baba.JPG" alt="Státní Hrad Trosky" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047932-ee723ef6c0/kopietrosky2.jpg" data-lb data-alt="Státní Hrad Trosky"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200047932-ee723ef6c0/kopietrosky2.jpg" alt="Státní Hrad Trosky" loading="lazy"><span class="all">Všech 24 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047933-888568a796/kopietrosky3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047934-47ca248c3e/pohled z Panny na Babu.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047935-2159322527/pohled z Panny na Babu3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047936-be364c0295/schodiště na věž Baba.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047937-6704867ff3/schodiště na vyhlídku pod věží Panna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047938-4f38a50349/trosky1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047939-4de1a4fce2/trosky3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047940-070ba08063/trosky4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047941-cb36acc2fb/trosky5.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047942-9d0d69f00a/vez panna2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047943-7d1167e0b9/vež panna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047944-442a9461e7/vchod do vnitřní části hradu.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047945-c6eadc8df2/výhled z věže Baba3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047946-33cbb34c65/vyhlídka z hradu Trosky.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047947-27d1329c52/vyhlídka z hradu Trosky2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200048050-89c038bb37/pohled z Panny na Babu3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047942-9d0d69f00a/vez%20panna2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047937-6704867ff3/schodi%C5%A1t%C4%9B%20na%20vyhl%C3%ADdku%20pod%20v%C4%9B%C5%BE%C3%AD%20Panna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047947-27d1329c52/vyhl%C3%ADdka%20z%20hradu%20Trosky2.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Hrady a zámky</span><h1>Státní Hrad Trosky - NKP</h1>
+<span class="muted">512 63 Rovensko pod Troskami</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="https://www.hrad-trosky.cz/cs" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.516606087337316,15.231283684603763" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Východní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Hrady a zámky</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>všechny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Bizarní zřícenina gotického hradu z konce 14. století se stala jedním ze symbolů Ćeského ráje. </strong>Vybudování hradu na dvou strmých čedičových skaliscích učinilo z Trosek nedobytný hrad - nikdy nebyl vojensky dobyt. Při prohlídce má návštěvník možnost seznámit se s historií hradu a vystoupat na věž "Babu" i na vyhlídku pod věží "Panna", které skýtají jedinečný rozhled do okolní krajiny. Státní hrad Trosky je národní kulturní památkou spravovanou Národním památkovým ústavem, územní památkovou správou na Sychrově.</p>
+<p><img alt="Státní Hrad Trosky - NKP" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047938-4f38a50349/trosky1.jpg"/></p>
+<h2>Historie a Současnost hradu Trosky</h2>
+<p><strong>Základ hradu tvoří velice zajímavý a ojedinělý skalnatý útvar sopečného původu.</strong> Dva lávové sopouchy vyvřely z nitra země v době třetihor. Následná eroze splavila zakrývající hlínu, písek a ostatní měkké horniny a obnažila tento útvar do dnešní podoby. Celek je světovou přírodní raritou.Založení hradu spadá až do pozdního středověku - přibližně mezi roky 1380 až 1390, kdy majitel zdejšího panství Čeněk z Vartemberka využil přirozené obranné vlastnosti čedičových skal. </p>
+<p><img alt="Státní Hrad Trosky - NKP" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047929-898808b7a9/Hrad_Trosky_-_vystup_na_vez_Baba.JPG"/></p>
+<p><strong>Na hřebenu mezi oběma vrcholy založil vnitřní hrad s obytnými paláci a na vrcholu</strong> obou skal pak nechal vybudovat obranné, ale zároveň obytné věže. Na nižším, nazývaném pro jeho rozložitější vzhled Baba, stávala šestiboká dvoupatrová stavba, přístupná z paláce ze severní strany. Na vyšším a štíhlejším vrcholu nazývaném Panna stával palác obdélníkový, původně třípatrový, v jehož prostoru byla prý i hradní kaple.</p>
+<p><img alt="Státní Hrad Trosky - NKP" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200048050-89c038bb37/pohled z Panny na Babu3.jpg"/></p>
+<p><strong>Výrazné výškové uspořádání staveb (relativní převýšení Panny oproti prvnímu nádvoří cca 57 m, Baby cca 47 m) </strong>umožnilo vybudovat systém obrany v nedostupnosti a dokonalém kruhovém přehledu vnitřního hradu, jeho svahů i dalekého okolí. Vlastní paláce obývané pouze ve vrchních partiích poskytovaly ve spodních částech dostatečné skladovací prostory pro uložení zásob na doby obléhání. Vodu poskytovala vlastní hradní studna na prvním nádvoří, asi 30 metrů hluboká, a na Panně byly ve skále vybudované důmyslné cisterny na dešťovou vodu. Pod hradem se údajně  dále nacházejí rozsáhlá sklepení a v bludišti pískovcových skal a trhlin jeskynní prostory s jezírky, dnes nepřístupné, ústící patrně v jeskynním systému zvaném Sklepy (skalní město Apolena nedaleko pod hradem).</p>
+<p><strong>Vlastní systém tří obranných pásů tvořily hradby 1,5 - 2 m široké a až 15 m vysoké. </strong>Všechna nároží jsou armována pískovcovými kvádry. Za první - vstupní branou jsou zbytky bývalého purkrabství, strážnice, kde ještě kolem 19. století byly zbytky krbu. Tento prostor prvního nádvoří - tzv. vnějšího hradu sloužil i jako menší hospodářské zázemí. Druhou - tzv. kulisovou branou jsme prošli do prostoru vnitřního hradu, kde u jižní zdi stávaly konírny a po stranách menší obytné budovy. V místě nového schodiště na věž Babu stál vysoký dřevěný palác, kterým se vystoupalo až do vrchního kamenného paláce vytápěného původně kachlovými kamny. </p>
+<p><img alt="Státní Hrad Trosky - NKP" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047942-9d0d69f00a/vez%20panna2.jpg"/></p>
+<p><strong>Vlevo z tohoto nádvoří byl přístup po kamenných schodech malou brankou pro pěší </strong>do nejlépe chráněné části hradu, dnes se zbytky hlavního paláce. Ten byl původně podélně dělený, s trámovými stropy, čtyřpatrový, s viditelnými zbytky děr jednotlivých podlaží. Na vrchu jsou patrné zbytky oken s kamenným ostěním a sedátky pod okny. Vybudované točité schodiště zvané Aehrenthalské vzniklo v prostoru pravého paláce v letech 1841 - 1843.</p>
+<p><img alt="Státní Hrad Trosky - NKP" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047937-6704867ff3/schodi%C5%A1t%C4%9B%20na%20vyhl%C3%ADdku%20pod%20v%C4%9B%C5%BE%C3%AD%20Panna.jpg"/></p>
+<p><strong>Četní malíři ho proslavili svými obrazy a básníci jej opěvovali verši,</strong> jmenujme Svatopluka Čecha a Julia Fučíka. V roce 1928 se staly Trosky majetkem Klubu českých turistů. V roce 2000 byla postavena hradní vyhlídka pod věží Panna na konci starého nedokončeného schodiště z aehrentalské éry a nově bylo postaveno přístupové schodiště a vyhlídkový ochoz na věži Baba, který umožňuje kruhový rozhled do širého okolí a zajímavý pohled na druhou věž Panna. Hrad je nyní majetkem státu a je spravován Národním památkovým ústavem Praha - územním odborným pracovištěm v Liberci.</p>
+<p><img alt="Státní Hrad Trosky - NKP" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200047947-27d1329c52/vyhl%C3%ADdka%20z%20hradu%20Trosky2.jpg"/></p>
+<h2>Otevírací doba:</h2>
+<table>
+<tbody>
+<tr>
+<td><strong>duben a říjen</strong></td>
+<td><strong>soboty, neděle a svátky</strong></td>
+<td><strong>9.00 - 16.00</strong></td>
+</tr>
+<tr>
+<td><strong>květen a červen</strong></td>
+<td><strong>denně mimo pondělí</strong></td>
+<td><strong>9.00 - 17.30</strong></td>
+</tr>
+<tr>
+<td><strong>červenec a srpen</strong></td>
+<td><strong>denně</strong></td>
+<td><strong>9.00 - 17.30</strong></td>
+</tr>
+<tr>
+<td><strong>září</strong></td>
+<td><strong>denně mimo pondělí</strong></td>
+<td><strong>9.00 - 16.00 </strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Vstupné:</h2>
+<table>
+<tbody>
+<tr>
+<td>
+<strong>Dospělí </strong>
+</td>
+<td>
+<strong>90,- Kč </strong>
+</td>
+</tr>
+<tr>
+<td>
+<strong>Senioři nad 65 let </strong>
+</td>
+<td>
+<strong>60,- Kč </strong>
+</td>
+</tr>
+<tr>
+<td>
+<strong>Děti 6-15 let </strong>
+</td>
+<td><strong>60,- Kč</strong></td>
+</tr>
+<tr>
+<td>
+<strong>Studenti 15-26 let (s platným studentským průkazem) </strong>
+</td>
+<td><strong>60,- Kč</strong></td>
+</tr>
+<tr>
+<td>
+<strong>Držitelé průkazů ZTP a ZTP/P </strong>
+</td>
+<td><strong>60,- Kč</strong></td>
+</tr>
+<tr>
+<td>
+<strong>Rodina (dva dospělí + dvě až tři děti do 15 let) </strong>
+</td>
+<td>
+<strong>240,- Kč </strong>
+</td>
+</tr>
+<tr>
+<td>
+<strong>Průvodce držitele průkazu ZTP/P* </strong>
+</td>
+<td>
+<strong>zdarma</strong>
+</td>
+</tr>
+<tr>
+<td>
+<strong>Pracovník NPÚ + max. 3 rodinní příslušníci* </strong>
+</td>
+<td><strong>zdarma</strong></td>
+</tr>
+<tr>
+<td>
+<strong>Děti do 6 let* </strong>
+</td>
+<td><strong>zdarma</strong></td>
+</tr>
+<tr>
+<td>
+<strong>Organizované skupiny dětí do 6 let (MŠ) – poplatek za osobu </strong>
+</td>
+<td>
+<strong>20,- Kč </strong>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Akuální a podrobnější informace na<a href="https://www.hrad-trosky.cz/cs" rel="noopener" target="_blank">https://www.hrad-trosky.cz/cs</a></strong></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Státní hrad Trosky</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/vychodni-cechy-vylety/?mobileVersion=0">Východní Čechy</a> –<strong> Rovensko pod Troskami</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>512 63   Rovensko pod Troskami</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="https://www.hrad-trosky.cz/cs" rel="noopener" target="_blank">https://www.hrad-trosky.cz/cs</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/hrady-fotogalerie-videa/?mobileVersion=0">Hrady a tvrze</a></strong></td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="6ZfvmeDp0U0" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/6ZfvmeDp0U0/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="xRPsIBsNC-0" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/xRPsIBsNC-0/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;statni-hrad-trosky&quot;, &quot;lat&quot;: 50.51661, &quot;lng&quot;: 15.23128, &quot;t&quot;: &quot;Státní Hrad Trosky&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/vychodni-cechy/statni-hrad-trosky/index.html&quot;, &quot;r&quot;: &quot;Východní Čechy&quot;, &quot;c&quot;: &quot;h&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>512 63 Rovensko pod Troskami</dd></div><div><dt>Web</dt><dd><a href="https://www.hrad-trosky.cz/cs" rel="noopener" target="_blank">hrad-trosky.cz/cs</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/severni-cechy/areal-stastna-zeme-prirodni-zabavni-park/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200032465-1653b18479/stastna_zeme_areal.JPG" alt="Areál Štastná Země" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Areál Štastná Země</b><span class="small muted">Severní Čechy</span><span class="small muted">4 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/zamek-hruba-skala-/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200031221-2149922449/hruba-skala uvod.jpg" alt="ZÁMEK HRUBÁ SKÁLA" loading="lazy"></span><span class="label">Hrady a zámky</span><b>ZÁMEK HRUBÁ SKÁLA</b><span class="small muted">Východní Čechy</span><span class="small muted">4 km</span></a><a class="item" href="../../../kam-na-vylet/severni-cechy/hrad-valdstejn/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200088570-77db479ceb/Kaple z nádvoří - Hrad Valdstejn.jpg" alt="Hrad Valdštejn" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Hrad Valdštejn</b><span class="small muted">Severní Čechy</span><span class="small muted">7 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/hrad-kost/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200225450-8655c8655e/hrad kost 12.jpg" alt="Hrad Kost" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Hrad Kost</b><span class="small muted">Východní Čechy</span><span class="small muted">8 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

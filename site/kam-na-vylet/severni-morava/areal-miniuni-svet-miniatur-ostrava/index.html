@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Areál Miniuni - svět miniatur Ostrava | Tipnavylety.cz</title>
+<meta name="description" content="Během jednoho dne projít téměř celou Evropou. Vyfotit se u Eiffelovy věže, zamávat odplouvajícímu parníku, projít se okolo londýnského Big Benu. To vše může návštěvník v areálu miniatur.">
+<meta property="og:title" content="Areál Miniuni - svět miniatur Ostrava | Tipnavylety.cz">
+<meta property="og:description" content="Během jednoho dne projít téměř celou Evropou. Vyfotit se u Eiffelovy věže, zamávat odplouvajícímu parníku, projít se okolo londýnského Big Benu. To vše může návštěvník v areálu miniatur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a> › Atrakce a zoo › Areál Miniuni</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200149068-d24a7d3449/Miniuni – svět miniatur Ostrava88.jpg" data-lb data-alt="Areál Miniuni"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200149068-d24a7d3449/Miniuni – svět miniatur Ostrava88.jpg" alt="Areál Miniuni" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093753-3347534838/Miniuni – svět miniatur Ostrava23.jpg" data-lb data-alt="Areál Miniuni"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093753-3347534838/Miniuni – svět miniatur Ostrava23.jpg" alt="Areál Miniuni" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093781-cd854ce7ec/Miniuni – svět miniatur Ostrava73.jpg" data-lb data-alt="Areál Miniuni"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093781-cd854ce7ec/Miniuni – svět miniatur Ostrava73.jpg" alt="Areál Miniuni" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006140-afe0bb0da3/Do ostravského areálu Miniuni.jpeg" data-lb data-alt="Areál Miniuni"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006140-afe0bb0da3/Do ostravského areálu Miniuni.jpeg" alt="Areál Miniuni" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093780-3d01b3dfc4/Miniuni – svět miniatur Ostrava64.jpg" data-lb data-alt="Areál Miniuni"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093780-3d01b3dfc4/Miniuni – svět miniatur Ostrava64.jpg" alt="Areál Miniuni" loading="lazy"><span class="all">Všech 25 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093759-5638557330/Miniuni – svět miniatur Ostrava10.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093758-1bc9d1cc4e/Šikmá věž v Pise.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093751-373933831d/Miniuni – svět miniatur Ostrava11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093782-863a287351/Miniuni – svět miniatur Ostrava76.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093778-db5f1dd530/Miniuni – svět miniatur Ostrava - Brandeburská brána v Berlíně.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093754-3e4564039e/Miniuni – svět miniatur Ostrava44.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093779-94e9995e43/Miniuni – svět miniatur Ostrava - Hornické muzeum Landek.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093757-7310275042/Miniuni – svět miniatur Ostrava88.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093755-db39cdc334/Miniuni – svět miniatur Ostrava55.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093752-81add82a7f/Miniuni – svět miniatur Ostrava22.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200093756-a1982a2910/Miniuni – svět miniatur Ostrava77.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006142-3877a3a50a/Miniuni – svět miniatur Ostrava2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006143-bbebabce64/Miniuni – svět miniatur Ostrava3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006144-6c15d6e090/Miniuni – svět miniatur Ostrava4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006145-0202e02fe0/Miniuni – svět miniatur Ostrava5.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006146-98664995f6/Miniuni – svět miniatur Ostrava6.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006147-720c574003/Miniuni6.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006149-ab47aac423/radeg-miniuni-ostrava.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093753-3347534838/Miniuni%20%E2%80%93%20sv%C4%9Bt%20miniatur%20Ostrava23.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093739-9321695153/Miniuni – svět miniatur Ostrava.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Areál Miniuni - svět miniatur Ostrava</h1>
+<span class="muted">Výstaviště Černá louka 3235 702 00 Ostrava - Moravská Ostrava</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://miniuni.cerna-louka.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=49.83177540660758,18.292276844987022" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Severní Morava</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p style="background:#FBE3DF;color:#8A2A1B;padding:12px 16px;border-radius:6px;font-weight:600">Toto místo je podle našich informací trvale uzavřené.</p><p><strong>Areál Miniuni v Ostravě je Zrušen. </strong></p>
+<h2>Za miniaturami nemusíte do Bruselu, stačí do Ostravy</h2>
+<p>Během jednoho dne projít téměř celou Evropou. <strong>Vyfotit se u Eiffelovy věže, zamávat odplouvajícímu parníku, projít se okolo londýnského Big Benu. </strong>To vše může návštěvník v areálu miniatur.</p>
+<p><img alt="Areál Miniuni - svět miniatur Ostrava" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093753-3347534838/Miniuni%20%E2%80%93%20sv%C4%9Bt%20miniatur%20Ostrava23.jpg"/></p>
+<p><strong>Miniuni je venkovní areál, v jehož půvabně upraveném exteriéru můžete shlédnout 34 modelů významných evropských staveb</strong> jako například londýnský Big Ben, Staroměstkou radnici, jednu z největších pamětihodností Berlína Braniborskou bránu či 12 metrů vysokou Eiffelovu věž nebo 7 divů světa a další. Modely jsou postaveny v měřítku 1:25. Dále se zde nachází jezírka, největším z nich proplouvá model lodě se jménem Stefan Bathory. Celý areál křižují železniční tratě se zahradními vláčky v měřítku 1:22,5 a mini nástupiště Ostrava - Střed.<strong> Součástí areálu je expozice historických lodí a nová atrakce – Dobývání hradu. </strong>Jedná se o střílení z děl s molitanovými míčky v imitaci hradu.</p>
+<p><img alt="Areál Miniuni - svět miniatur Ostrava" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093739-9321695153/Miniuni – svět miniatur Ostrava.jpg"/></p>
+<p><strong>Pro nejmenší jsou v areálu připravena indiánská hřiště.</strong> Každoročně se v areálu koná spousta naučných a zajímavých programů pro děti i jejich rodiče.V posledních letech se areál společně se Slezskoostravským hradem a Pohádkovým sklepem strašidel zařadil na přední místa ve statistikách návštěvnosti kulturních památek a je bohatě navštěvován i zahraničními turisty. K posezení láká restaurace nabízející speciality evropské kuchyně.</p>
+<br/>
+<table>
+<tbody>
+<tr>
+<td><strong>Leden - 14. Březen</strong></td>
+<td><strong>ZAVŘENO</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>15. Březen - 31. Květen</strong></td>
+<td><strong>úterý - neděle</strong></td>
+<td><strong>10:00 - 18:00 hod.</strong></td>
+</tr>
+<tr>
+<td><strong>Červen - Srpen</strong></td>
+<td><strong>pondělí - neděle</strong></td>
+<td><strong>09:00 - 19:00 hod.</strong></td>
+</tr>
+<tr>
+<td><strong>Září - říjen</strong></td>
+<td><strong>úterý - neděle</strong></td>
+<td><strong>10:00 - 18:00 hod.</strong></td>
+</tr>
+<tr>
+<td><strong>Listopad, prosinec</strong></td>
+<td><strong>úterý - neděle</strong></td>
+<td><strong>10:00 - 16:00</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>V zimních měsících otevřeno dle klimatických podmínek.</em></p>
+<table>
+<tbody>
+<tr>
+<td><strong>Dospělí</strong></td>
+<td><strong>70,- Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Děti od 3 let, studenti, ZTP, důchodci</strong></td>
+<td><strong>40,- Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Rodina = 2 dospělí + 2 děti</strong></td>
+<td><strong>170,- Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Hromadný vstup (min. 15 osob)</strong></td>
+<td><strong>35,- Kč</strong></td>
+</tr>
+<tr>
+<td><strong>KARTA TRIO* dospělí</strong></td>
+<td><strong>150,- Kč</strong></td>
+</tr>
+<tr>
+<td><strong>KARTA TRIO* děti, studenti(ISIC), důchodci</strong></td>
+<td><strong>80,- Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Školní výlety</strong></td>
+<td><strong>70,-Kč/osoba</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Karta TRIO</h2>
+<p>Jedinečná možnost zvýhodněného vstupného pro návštěvu Slezskoostravského hradu, MINIUNI - světa miniatur a Expozice historických motocyklů. A jako bonus vstup zdarma do Pohádkového sklepa strašidel. <strong>Karta TRIO Vám tak nabídne prohlídku 4 zajímavých expozic za cenu 150 Kč pro dospělou osobu.</strong> Karta TRIO platí pouze pro klasickou prohlídku výše uvedených objektů. Neplatí v době konání akcí s programem. TRIO kartu lze zakoupit pouze na pokladně Slezskoostravského hradu, Miniuni a Expozici historických motocyklů.</p>
+<p><strong><em>Akuální a podrobnější informace na</em></strong><strong><em><a href="http://miniuni.cerna-louka.cz" rel="noopener" target="_blank">miniuni.cerna-louka.cz</a></em></strong></p>
+<p><strong>Areál Miniuni v Ostravě je Zrušen.</strong></p>
+<h2><strong>ADRESA:</strong></h2>
+<p><strong>OSTRAVSKÉ VÝSTAVY, a.s. - </strong><strong>MINIUNI SVĚT MINIATUR  </strong></p>
+<p>Výstaviště Černá louka  3235     </p>
+<p>702 00 Ostrava - Moravská Ostrava</p>
+<p>(pozemek za Divadlem A. Dvořáka)     </p>
+<table>
+<thead>
+<tr>
+<td>NÁZEV MÍSTA</td>
+<td>MINIUNI SVĚT MINIATUR</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-morava-vylety/?mobileVersion=0">SEVERNÍ MORAVA</a> - <strong>Ostrava</strong> - Moravská Ostrava</td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Výstaviště Černá louka  3235    </p>
+<p>702 00 Ostrava - Moravská Ostrava</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="http://miniuni.cerna-louka.cz" rel="noopener" target="_blank">miniuni.cerna-louka.cz</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/atrakce-pro-deti-zabavni-parky-a-sportovne-relaxacni-arealy-fotogalerie-a-videa/?mobileVersion=0">Zábavní parky a sportovní areály</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně</strong> OD 9 (10h) HODIN - DO  (16h) 19 HODIN</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti od 3let / Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(70 KČ/ 40 KČ / 40 KČ /170 KČ)</td>
+</tr>
+<tr>
+<td> </td>
+<td>Správa Miniuni</td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 723 981 518 , 596 119 900</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong><a href="mailto:miniuni.ovas@cerna-louka.cz">miniuni.ovas@cerna-louka.cz</a></strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="FhOy1vHwW9Q" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/FhOy1vHwW9Q/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="S6UWG-y6V4M" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/S6UWG-y6V4M/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;areal-miniuni-svet-miniatur-ostrava&quot;, &quot;lat&quot;: 49.83178, &quot;lng&quot;: 18.29228, &quot;t&quot;: &quot;Areál Miniuni&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/severni-morava/areal-miniuni-svet-miniatur-ostrava/index.html&quot;, &quot;r&quot;: &quot;Severní Morava&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Výstaviště Černá louka 3235 702 00 Ostrava - Moravská Ostrava</dd></div><div><dt>Telefon</dt><dd>+420 723 981 518 , 596 119 900</dd></div><div><dt>E-mail</dt><dd>miniuni.ovas@cerna-louka.cz</dd></div><div><dt>Web</dt><dd><a href="http://miniuni.cerna-louka.cz" rel="noopener" target="_blank">miniuni.cerna-louka.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/severni-morava/pohadkovy-sklep-strasidel-ostrava/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200035586-a15c5a255e/1066.jpg" alt="Pohádkový sklep strašidel Ostrava" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Pohádkový sklep strašidel Ostrava</b><span class="small muted">Severní Morava</span><span class="small muted">0 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/divadlo-loutek-ostrava/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200004532-b27e1b4720/Divadlo loutek Ostrava.jpg" alt="Divadlo loutek Ostrava" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Divadlo loutek Ostrava</b><span class="small muted">Severní Morava</span><span class="small muted">0 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/laser-arena-ostrava-marianske-hory/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200035270-dc25cdd1fc/xlasergame_fb.jpg" alt="Laser Arena Ostrava" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Laser Arena Ostrava</b><span class="small muted">Severní Morava</span><span class="small muted">0 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/zabavni-centrum-hornik/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200242759-a3109a310b/1539-1027.jpg" alt="Bang Bang Ostrava" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Bang Bang Ostrava</b><span class="small muted">Severní Morava</span><span class="small muted">0 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

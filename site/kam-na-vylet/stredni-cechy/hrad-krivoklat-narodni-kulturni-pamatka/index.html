@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hrad Křivoklát - národní kulturní památka | Tipnavylety.cz</title>
+<meta name="description" content="Jeden z nejvýznamnějších hradů českých králů. Jeho podobu utvářeli Přemyslovci, Lucemburkové i Jagellonci. Hrad Křivoklát byl nejprve využíván jako lovecký hrad knížat a králů. Mezi unikátními interiéry je i pozdně gotická kaple…">
+<meta property="og:title" content="Hrad Křivoklát - národní kulturní památka | Tipnavylety.cz">
+<meta property="og:description" content="Jeden z nejvýznamnějších hradů českých králů. Jeho podobu utvářeli Přemyslovci, Lucemburkové i Jagellonci. Hrad Křivoklát byl nejprve využíván jako lovecký hrad knížat a králů. Mezi unikátními interiéry je i pozdně gotická kaple…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a> › Hrady a zámky › Hrad Křivoklát</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011159-c7449c83e8/krivoklat.jpg" data-lb data-alt="Hrad Křivoklát"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011159-c7449c83e8/krivoklat.jpg" alt="Hrad Křivoklát" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011180-75137760cb/Krivoklat_castle_01.jpg" data-lb data-alt="Hrad Křivoklát"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200011180-75137760cb/Krivoklat_castle_01.jpg" alt="Hrad Křivoklát" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124501-a4aeea5a92/hrad krivoklat facebook3333.jpg" data-lb data-alt="Hrad Křivoklát"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200124501-a4aeea5a92/hrad krivoklat facebook3333.jpg" alt="Hrad Křivoklát" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124498-abdbbacd4c/hrad krivoklat facebook33.jpg" data-lb data-alt="Hrad Křivoklát"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200124498-abdbbacd4c/hrad krivoklat facebook33.jpg" alt="Hrad Křivoklát" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124500-6aba76bb3a/hrad krivoklat facebook3333 - Foto Markéta Kunstová.jpg" data-lb data-alt="Hrad Křivoklát"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200124500-6aba76bb3a/hrad krivoklat facebook3333 - Foto Markéta Kunstová.jpg" alt="Hrad Křivoklát" loading="lazy"><span class="all">Všech 34 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124503-870ea88087/hrad krivoklat facebook33333 - Foto Markéta Kunstová.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124508-397bf3a762/hrad krivoklat facebook33334545 - Foto Markéta Kunstová.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011183-22c2c23bd8/obsah39_1_big.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124506-f3bca00918/hrad krivoklat facebook333444.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124497-3ffc140f68/hrad krivoklat facebook.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124505-2487d2581c/hrad krivoklat facebook33345.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124499-dcab8dda50/hrad krivoklat facebook333.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124502-1d9a41e94b/hrad krivoklat facebook3334.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124507-c2b88c3b2a/hrad krivoklat facebook333454.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124504-4a1f74b195/hrad krivoklat facebook33344.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011170-a9e18aab6b/1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011171-1721f181cb/006545_56_335570.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011177-8a57c8b51e/krivoklat.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011173-eb0a7ec036/kaple.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011174-657fb667a7/knihovna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011182-a05cda1177/obrazarna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011181-478624880e/model krovu Velké věže).jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011186-d5ce0d6c7c/sbírka loveckých pušek.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011188-b0ef8b1e8c/vězení.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011175-c1094c2042/Královská hradní kaple.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011176-3d74f3e4a2/Královský sál.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011178-7209b73030/Krivoklat_-_Bednarska_stezka_01.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011184-c97e1ca789/Pěší turistika na Křivoklátsku a Rakovnicku - vycházkový okruh Sokolí.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011185-68ae369a8c/Pěší turistika na Křivoklátsku a Rakovnicku - vycházkový okruh Sokolí2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124501-a4aeea5a92/hrad%20krivoklat%20facebook3333.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011161-c3ff0c4f97/Kr%C3%A1lovsk%C3%BD%20s%C3%A1l.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011162-4b6d64c67c/vězení.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200048699-261fc27198/knihovna1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011169-71a31729df/Krivoklat_-_Bednarska_stezka_01.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Hrady a zámky</span><h1>Hrad Křivoklát - národní kulturní památka</h1>
+<span class="muted">Křivoklát 47 270 23 Křivoklát</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="https://www.hrad-krivoklat.cz/cs" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.037789006341534,13.872313999999966" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Střední Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Hrady a zámky</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>všechny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><h2>Historie a současnost</h2>
+<p><strong>Jeden z nejvýznamnějších hradů českých králů. </strong>Jeho podobu utvářeli Přemyslovci, Lucemburkové i Jagellonci. <strong>Hrad Křivoklát byl nejprve využíván jako lovecký hrad knížat a králů. Mezi unikátními interiéry je i pozdně gotická kaple </strong>s bohatou sochařskou a malířskou výzdobou<strong> nebo Královský sál s velkolepou hvězdovou klenbou.</strong> <strong>Navštívíte rovně</strong>ž <strong>knihovnu s 52 tisíci svazky,</strong> mučírnu nebo Velkou věž s vyhlídkou a loveckými sbírkami.</p>
+<p><img alt="Hrad Křivoklát - národní kulturní památka" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200124501-a4aeea5a92/hrad%20krivoklat%20facebook3333.jpg"/></p>
+<p><strong>Křivoklát je unikátním dokladem středověkého stavitelství v našem i evropském měřítku. </strong>V prostorách hradu se uchovalo v téměř intaktní historické podobě několik mimořádně cenných interiérů. Především Hradní kaple a Královský sál mají silnou uměleckou působnost prostřednictvím ztvárněného prostoru a architektonických prvků. <strong>Hrad Křivoklát mnohokrát v historii těžce poškozovaly požáry. Hořelo zde každých 200 let.</strong></p>
+<h3>Prohlídkové trasy 2014</h3>
+<p><strong>Volit můžete mezi třemi prohlídkovými trasami s průvodcem a novinkou</strong> - volně přístupnou trasou do prostoru parkánu, hradebních ochozů a Velké věže s expozicí lovectví.</p>
+<p><img alt="Hrad Křivoklát - národní kulturní památka" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011183-22c2c23bd8/obsah39_1_big.jpg"/></p>
+<h2>I. Prohlídková trasa - Gotické paláce (základní)</h2>
+<p><strong>Základní prohlídková trasa, zahrnující horní nádvoří a většinu interiérů horního hradu. </strong>Navštívíte místnost odjakživa nazývanou Stříbrnice,  hradní sklepení, užívané nejčastěji jako vězení, a přízemí Velké věže - hladomornu.Uvidíte samozřejmě srdce Křivoklátu — hradní kapli, sály rytířský a <strong>Velký královský.</strong> Na závěr Vás průvodce zavede do lapidária.</p>
+<p><img alt="Hrad Křivoklát - národní kulturní památka" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011161-c3ff0c4f97/Kr%C3%A1lovsk%C3%BD%20s%C3%A1l.jpg"/></p>
+<p><strong>Seznámíte se nejen s historií hradu a českých zemí od středověku až po dvacáté století,</strong> ale také s vývojem uměleckých slohů u nás, především pak od románského slohu přes ranou gotiku až po pozdní gotiku Vladislavskou. Trasa je vhodná díky své délce i pro naše nejmenší návštěvníky, či seniory, jelikož neabsovujete množství schodů.</p>
+<p><strong>Doba trvání prohlídky: 45 minut</strong></p>
+<p><img alt="Hrad Křivoklát - národní kulturní památka" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011162-4b6d64c67c/vězení.jpg"/></p>
+<h2>II. Prohlídková trasa - Gotické paláce (rozšířená)</h2>
+<p><strong>Rozšířená prohlídková trasa, zahrnující celou trasu základní prohlídky Gotických paláců, </strong>vás navíc provede jednou z největších <strong>hradních knihoven </strong>u nás a shlédnete rodovou obrazárnu knížat z Furstenberku a jejich muzeum s unikátní sbírkou saní. </p>
+<p><strong>Doba trvání prohlídky: 80 minut.</strong></p>
+<p><img alt="Hrad Křivoklát - národní kulturní památka" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200048699-261fc27198/knihovna1.jpg"/></p>
+<h2>III. Prohlídková trasa - Celým hradem</h2>
+<p><strong>Výběrová prohlídková trasa, kdy navštívíte hrad opravdu od sklepů po půdy. </strong>Kromě prostor rozšířené trasy Gotických paláců, zavítáte i na oratoř kaple, do Furstenberské knihovny a obrazárny a hradního muzea s expozicí saní. V exteriérové části odhalíte důmyslně propracovaný středověký fortifikační systém, tedy jižní hradbu horního hradu, východní hradební břit, "pruhovanou" baštu a křivoklátský donjon, tedy obrannou a obytnou velkou věž (první, druhé a třetí patro). Na závěr zavítáte do nově otevřené <strong>Alchymistické laboratoře Magistra edwarda Kellyho. </strong>Trasa je fyzicky náročnější, návštěvníci v jejím průběhu zdolají přes tři sta schodů!</p>
+<p><strong>Doba trvání prohlídky: 100 minut</strong></p>
+<p><img alt="Hrad Křivoklát - národní kulturní památka" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011182-a05cda1177/obrazarna.jpg"/></p>
+<h2>IV. Vycházkové okruhy kolem hradu Křivoklát</h2>
+<p><strong>K nejkrásnějším vyhlídkám na hrad Křivoklát a nejzajímavějším místům v okolí hradu vás z rozcestí pod Velkou věží</strong> zavedou čtyři vycházkové okruhy v délce 3-8 km: vycházkový okruh Sokolí (3 km - vyhlídka na hrad Křivoklát od pomníku knížete Karla Egona II. Fürstenberka, vyhlídka do údolí řeky Berounky od altánu Paraplíčko), Leontýnina cesta (8 km - vyhlídka do údolí řeky Berounky od altánu Gloriet, kaple sv. Eustacha - poutní místo křivoklátských myslivců), Královská pěšina (3 km neobvyklé pohledy na hrad - díky velkým výškovým rozdílům na trase uvidíte Křivoklát vysoko nad sebou i téměř z ptačí perspektivy) a<strong> Bednářská stezka (4 km) s neobvyklými výhledy na severní stranu hradu.</strong></p>
+<p><img alt="Hrad Křivoklát - národní kulturní památka" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011169-71a31729df/Krivoklat_-_Bednarska_stezka_01.jpg"/></p>
+<h3>Otevírací doba : III. Okruh Celým Hradem</h3>
+<table>
+<tbody>
+<tr>
+<td><strong>Období</strong></td>
+<td><strong>Dny</strong></td>
+<td><strong>Hodiny</strong></td>
+</tr>
+<tr>
+<td><strong>1. 9.–30. 9.</strong></td>
+<td><strong>út–ne</strong></td>
+<td><strong>10.00–17.00</strong></td>
+</tr>
+<tr>
+<td><strong>1. 10.–31. 3.</strong></td>
+<td><strong>uzavřen</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>1. 4.–30. 4.</strong></td>
+<td><strong>út–ne</strong></td>
+<td><strong>10.00–16.00</strong></td>
+</tr>
+<tr>
+<td><strong>1. 5.–31. 5.</strong></td>
+<td><strong>út–ne</strong></td>
+<td><strong>9.00–17.00</strong></td>
+</tr>
+<tr>
+<td><strong>1. 6.–30. 6.</strong></td>
+<td><strong>út–ne</strong></td>
+<td><strong>9.00–17.00</strong></td>
+</tr>
+<tr>
+<td><strong>1. 7.–31. 8.</strong></td>
+<td><strong>út–ne</strong></td>
+<td><strong>9.00–18.00</strong></td>
+</tr>
+</tbody>
+</table>
+<p><br/>
+<img alt="Hrad Křivoklát - národní kulturní památka" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200011171-1721f181cb/006545_56_335570.jpg"/></p>
+<table>
+<tbody>
+<tr>
+<td rowspan="2"><strong>Návštěvnický okruh<br/>
+			(s průvodcem)</strong></td>
+<td colspan="3"><strong>Výklad</strong></td>
+</tr>
+<tr>
+<td><strong>Plné</strong><br/>
+			Kč/osoba</td>
+<td><strong>Snížené</strong><br/>
+			Kč/osoba</td>
+<td><strong>Rodinné</strong></td>
+</tr>
+<tr>
+<td><strong>I. okruh – Gotické paláce - 80 minut</strong></td>
+<td><strong>170 Kč</strong></td>
+<td><strong>120 Kč</strong></td>
+<td><strong>460 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>II. okruh - Gotické paláce - 45 minut </strong></td>
+<td><strong>120 Kč</strong></td>
+<td><strong>80 Kč</strong></td>
+<td><strong>320 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>III. okruh - Celým hradem</strong></td>
+<td><strong>200 Kč</strong></td>
+<td><strong>140 Kč</strong></td>
+<td><strong>540 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>IV. Volně (bez průvodce) - NA HRADBY!</strong></td>
+<td><strong>80 Kč</strong></td>
+<td><strong>60 Kč</strong></td>
+<td><strong>220 Kč</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong><em>Akuální a podrobnější informace na </em></strong><strong><a href="https://www.hrad-krivoklat.cz/cs" rel="noopener" target="_blank">https://www.hrad-krivoklat.cz/cs</a></strong></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>HRAD KŘIVOKLÁT - NKP</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/stredni-cechy-vylety/">STŘEDNÍ ČECHY</a> - <strong>Křivoklát</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Křivoklát 47</p>
+<p>270 23     Křivoklát</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="https://www.hrad-krivoklat.cz/cs" rel="noopener" target="_blank">https://www.hrad-krivoklat.cz/cs</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/hrady-fotogalerie-videa/?mobileVersion=0">Hrady a tvrze</a></strong><strong><strong>  /   <a href="https://mapsengine.google.com/map/viewer?mid=zzAjjWUNkF2o.k0kcbMwmjlkw" rel="noopener" target="_blank">Hrady - Mapa</a></strong></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně </strong> OD 9 Hodin - DO  17 Hodin - letní měsíce mimo Po</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti do 6 let / Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(200  KČ/ 140 KČ / zdarma /540 KČ) - III. okruh</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 313 558 440</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong><a href="mailto:krivoklat@stc.npu.cz">krivoklat@npu.cz</a></strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="sFxLNiX0oKI" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/sFxLNiX0oKI/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="i1CswMr91Vc" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/i1CswMr91Vc/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;hrad-krivoklat-narodni-kulturni-pamatka&quot;, &quot;lat&quot;: 50.03779, &quot;lng&quot;: 13.87231, &quot;t&quot;: &quot;Hrad Křivoklát&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/stredni-cechy/hrad-krivoklat-narodni-kulturni-pamatka/index.html&quot;, &quot;r&quot;: &quot;Střední Čechy&quot;, &quot;c&quot;: &quot;h&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Křivoklát 47 270 23 Křivoklát</dd></div><div><dt>Telefon</dt><dd>+420 313 558 440</dd></div><div><dt>E-mail</dt><dd>krivoklat@npu.cz</dd></div><div><dt>Web</dt><dd><a href="https://www.hrad-krivoklat.cz/cs" rel="noopener" target="_blank">hrad-krivoklat.cz/cs</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/stredni-cechy/muzeum-moto-veteranu-v-pavlikove-u-rakovnika-muzeum-splneny-sen/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200131570-833878431a/Muzeum Veteránů Pavlíkov1.JPG" alt="Muzeum moto veteránů v Pavlíkově u Rakovníka" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Muzeum moto veteránů v Pavlíkově u Rakovníka</b><span class="small muted">Střední Čechy</span><span class="small muted">10 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/rozhledna-na-senecke-hore-u-pavlikova/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200085486-c6fc5c7f63/Pavlíkovská rozhledna1.jpg" alt="Rozhledna na Senecké hoře u Pavlíkova" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Rozhledna na Senecké hoře u Pavlíkova</b><span class="small muted">Střední Čechy</span><span class="small muted">11 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/cd-muzeum-luzna-u-rakovnika-nejvetsi-zeleznicni-muzeum-v-cr/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200005544-a9706aa6b0/t678001.jpg" alt="ČD muzeum Lužná u Rakovníka" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>ČD muzeum Lužná u Rakovníka</b><span class="small muted">Střední Čechy</span><span class="small muted">14 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/medvedarium-beroun/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200032053-39d123ac9a/P1080979.JPG" alt="Medvědárium Beroun" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Medvědárium Beroun</b><span class="small muted">Střední Čechy</span><span class="small muted">16 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

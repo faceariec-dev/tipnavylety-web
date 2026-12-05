@@ -1,0 +1,424 @@
+"""Vygeneruje statický web do složky site/ z data/content.json.
+Odkazy jsou relativní, takže web jde otevřít i přímo z disku (site/index.html)."""
+import json, os, re, shutil, html, unicodedata, csv
+from collections import OrderedDict
+
+C = json.load(open("data/content.json", encoding="utf-8"))
+OUT = "site"
+CDN = "https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/"
+REGIONS = OrderedDict([("praha", "Praha"), ("stredni-cechy", "Střední Čechy"), ("jizni-cechy", "Jižní Čechy"),
+    ("zapadni-cechy", "Západní Čechy"), ("severni-cechy", "Severní Čechy"), ("vychodni-cechy", "Východní Čechy"),
+    ("jizni-morava", "Jižní Morava"), ("severni-morava", "Severní Morava")])
+CATS = OrderedDict([("atrakce", "Atrakce pro děti, zoo a lázně"), ("hrady", "Hrady, zámky a rozhledny"),
+    ("muzea", "Jeskyně, muzea a výstavy")])
+CAT_SHORT = {"atrakce": "Atrakce a zoo", "hrady": "Hrady a zámky", "muzea": "Jeskyně a muzea"}
+# Témata pro „Co chcete dělat?“ (podle slov v názvu a štítcích)
+TOPICS = OrderedDict([
+    ("hrady-a-zamky", ("Hrady a zámky", "H", r"\b(hrad|zámek|zámk|zřícenin|tvrz|letohrádek|klášter)")),
+    ("rozhledny", ("Rozhledny", "R", r"rozhled|vyhlídk|věž")),
+    ("zoo-a-parky", ("Zoo, farmy a zahrady", "Z", r"\bzoo|zoopark|farm|botanick|zahrad|skanzen|obora|safari|dinopark|minizoo|zvířat")),
+    ("aquaparky-a-lazne", ("Aquaparky a lázně", "A", r"aquapark|akvapark|koupališt|bazén|lázn|wellness|aqua")),
+    ("atrakce-pro-deti", ("Zábavní parky a atrakce", "D", r"zábavn|bobov|lanov|park|herna|trampol|minigolf|golf|motokár|bludiště|hřiště|vláč|pohádk|centrum")),
+    ("jeskyne", ("Jeskyně a podzemí", "J", r"jeskyn|propast|podzem|důl|štol")),
+    ("muzea-a-vystavy", ("Muzea a výstavy", "M", r"muze|výstav|expozic|galeri|planetári|hvězdárn|science|svět miniatur")),
+    ("cyklo", ("Cyklovýlety a stezky", "C", r"cyklo|stezk|koloběž|kolo\b")),
+])
+INDOOR = r"muze|výstav|jeskyn|aquapark|akvapark|bazén|lázn|herna|expozic|planetári|galeri|aqua|wellness|science"
+
+def esc(s): return html.escape(s or "", quote=True)
+
+def clean_title(t):
+    t = re.sub(r"\s+", " ", t).strip()
+    return t
+
+def short_title(t):
+    """Kratší název do výpisů: část před pomlčkou, pokud je dost dlouhá."""
+    parts = re.split(r"\s+[-–]\s+", t, maxsplit=1)
+    return parts[0] if len(parts[0]) >= 8 else t
+
+def thumb(u):
+    if not u: return ""
+    m = re.match(re.escape(CDN) + r"(\d{9}-[0-9a-f]+)/(.+)$", u)
+    return f"{CDN}system_preview_detail_{m.group(1)}/{m.group(2)}" if m else u
+
+def topics_of(t):
+    hay = (t["title"] + " " + " ".join(t.get("tags", []))).lower()
+    out = [k for k, (_, _, pat) in TOPICS.items() if re.search(pat, hay)]
+    if not out:
+        out = {"hrady": ["hrady-a-zamky"], "muzea": ["muzea-a-vystavy"], "atrakce": ["atrakce-pro-deti"]}[t["cat"]]
+    return out
+
+# ---------- příprava dat ----------
+trips = C["trips"]
+seen = set()
+for t in trips:
+    t["title"] = clean_title(t["title"])
+    t["short"] = short_title(t["title"])
+    base = t["slug"]; s = base; n = 2
+    while (t["region_slug"], s) in seen: s = f"{base}-{n}"; n += 1
+    seen.add((t["region_slug"], s)); t["slug"] = s
+    t["path"] = f"kam-na-vylet/{t['region_slug']}/{t['slug']}/"
+    pics = ([t["lead"]] if t.get("lead") else []) + [g for g in t["gallery"] if g != t.get("lead")] + \
+           [i for i in t["images"] if i not in t["gallery"] and i != t.get("lead")]
+    t["pics"] = pics
+    t["img"] = thumb(pics[0]) if pics else ""
+    t["topics"] = topics_of(t)
+    low = (t["title"] + " " + t["html"]).lower()
+    flags = []
+    if t["cat"] == "atrakce" or "dět" in low[:3000]: flags.append("deti")
+    if re.search(INDOOR, t["title"].lower()): flags.append("pocasi")
+    if re.search(r"vstup(né)? (je )?zdarma|volně přístupn|bez vstupného", low): flags.append("zdarma")
+    t["flags"] = flags
+    t["perex"] = t.get("perex") or ""
+
+by_region = OrderedDict((r, [t for t in trips if t["region_slug"] == r]) for r in REGIONS)
+for r in by_region: by_region[r].sort(key=lambda t: t["title"].lower())
+
+stays = C.get("stays", [])
+for s in stays:
+    s["title"] = re.sub(r"^\d+\.\s*", "", clean_title(s["title"])); s["short"] = short_title(s["title"])
+    s["path"] = f"ubytovani/{s['slug']}/"
+    s["pics"] = ([s["lead"]] if s.get("lead") else []) + [g for g in s["gallery"] if g != s.get("lead")] + \
+                [i for i in s["images"] if i not in s["gallery"] and i != s.get("lead")]
+    s["img"] = thumb(s["pics"][0]) if s["pics"] else ""
+
+def find(slug_part):
+    for t in trips:
+        if slug_part in t["slug"]: return t
+    return None
+
+# ---------- šablona ----------
+def rel(depth, path):
+    p = "../" * depth + path
+    if p == "" or p.endswith("/"): p += "index.html"
+    return p
+
+def head(depth, title, desc="", map=False, active=""):
+    R = lambda p: rel(depth, p)
+    regs = "".join(f'<a href="{R("kam-na-vylet/"+k+"/")}">{v}</a>' for k, v in REGIONS.items())
+    tops = "".join(f'<a href="{R("co-delat/"+k+"/")}">{v[0]}</a>' for k, v in TOPICS.items())
+    leaflet = ('<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">'
+               '<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>') if map else ""
+    on = lambda k: ' class="on"' if active == k else ""
+    return f"""<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)[:300]}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)[:300]}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="{R('assets/style.css')}">
+{leaflet}
+<script defer src="{R('assets/app.js')}"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="{R('')}">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li{on('kraje')}><a href="{R('kam-na-vylet/')}">Kam pojedete? ▾</a><div class="drop">{regs}</div></li>
+   <li{on('co')}><a href="{R('co-delat/')}">Co chcete dělat? ▾</a><div class="drop">{tops}</div></li>
+   <li{on('ubytovani')}><a href="{R('ubytovani/')}">Ubytování</a></li>
+   <li{on('dovolena')}><a href="{R('dovolena/')}">Dovolená</a></li>
+  </ul>
+  <form class="search" action="{R('hledat/')}" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="{R('mapa/')}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+"""
+
+def foot(depth):
+    R = lambda p: rel(depth, p)
+    return f"""</main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="{R('')}" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="{R('kam-na-vylet/')}">Kam na výlet</a><a href="{R('ubytovani/')}">Ubytování po ČR</a><a href="{R('dovolena/')}">Dovolená</a><a href="{R('kontakt/')}">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>
+"""
+
+def write(path, content):
+    full = os.path.join(OUT, path, "index.html") if path.endswith("/") or path == "" else os.path.join(OUT, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    open(full, "w", encoding="utf-8").write(content)
+
+def img_tag(src, alt, cls=""):
+    if not src: return ""
+    return f'<img src="{esc(src)}" alt="{esc(alt)}" loading="lazy"{" class="+chr(34)+cls+chr(34) if cls else ""}>'
+
+def item(t, depth):
+    closed = ' <span class="closed">Zrušeno</span>' if t.get("closed") else ""
+    return (f'<a class="item" href="{rel(depth, t["path"])}"><span class="img">{img_tag(t["img"], t["short"])}</span>'
+            f'<span class="label">{CAT_SHORT.get(t.get("cat"), "")}</span><b>{esc(t["short"])}</b>'
+            f'<span class="small muted">{esc(t.get("region", ""))}{closed}</span></a>')
+
+def pins(ts, depth):
+    return esc(json.dumps([{"id": t["slug"], "lat": round(t["geo"]["lat"], 5), "lng": round(t["geo"]["lng"], 5),
+        "t": t["short"], "u": rel(depth, t["path"]), "r": t.get("region", ""),
+        "c": {"atrakce": "a", "hrady": "h", "muzea": "m"}.get(t.get("cat"), "u")} for t in ts if t.get("geo")], ensure_ascii=False))
+
+def listing(ts, depth, tabs=True):
+    counts = {k: sum(1 for t in ts if t["cat"] == k) for k in CATS}
+    tab_html = ""
+    if tabs:
+        tab_html = ('<div class="tabs" role="tablist" aria-label="Kategorie">'
+            f'<button role="tab" aria-selected="true" data-cat="all">Vše <span>{len(ts)}</span></button>'
+            + "".join(f'<button role="tab" aria-selected="false" data-cat="{k}">{v} <span>{counts[k]}</span></button>' for k, v in CATS.items() if counts[k])
+            + "</div>")
+    chips = ('<div class="filters"><span class="small muted">Oblíbené filtry:</span>'
+        '<button class="chip" data-flag="deti" aria-pressed="false">S dětmi</button>'
+        '<button class="chip" data-flag="pocasi" aria-pressed="false">Za každého počasí</button>'
+        '<button class="chip" data-flag="zdarma" aria-pressed="false">Vstup zdarma</button>'
+        '<button class="chip" data-flag="closed" aria-pressed="false">Zobrazit i zrušená místa</button>'
+        f'<span class="small muted" style="margin-left:auto">Zobrazeno <b data-count>{len(ts)}</b> míst</span></div>')
+    lis = []
+    for t in ts:
+        closed = ' <span class="closed">Zrušeno</span>' if t.get("closed") else ""
+        lis.append(f'<li data-id="{t["slug"]}" data-cat="{t["cat"]}" data-flags="{" ".join(t["flags"])}" data-closed="{1 if t.get("closed") else 0}">'
+            f'<a href="{rel(depth, t["path"])}"><span class="img">{img_tag(t["img"], t["short"])}</span>'
+            f'<span class="t"><span class="label">{CAT_SHORT[t["cat"]]}</span><b>{esc(t["short"])}{closed}</b>'
+            f'<p>{esc(t["perex"])}</p><span class="small muted">{esc(t["region"])}{" · " + esc(t["contacts"].get("address","")) if t["contacts"].get("address") else ""}</span></span></a></li>')
+    return (tab_html + chips + '<div class="split"><ul class="list" data-list>' + "".join(lis) + "</ul>"
+            f'<div class="sidemap" data-map="{pins(ts, depth)}" data-filterable></div></div>')
+
+# ---------- stránky ----------
+def page_home():
+    d = 0
+    feat = [find(s) for s in ["hrad-karlstejn", "petrinska-rozhledna", "chynovska-jeskyne", "aquapark-tabor", "cd-muzeum-luzna"]]
+    feat = [f for f in feat if f]
+    big = feat[0]
+    hero = feat[0]
+    mosaic = f'<a class="photo big" href="{rel(d, big["path"])}">{img_tag(big["pics"][1] if len(big["pics"])>1 else big["pics"][0], big["short"])}<span class="cap"><small>{big["region"]} · {CAT_SHORT[big["cat"]]}</small><h3>{esc(big["short"])}</h3></span></a>'
+    for f in feat[1:5]:
+        mosaic += f'<a class="photo" href="{rel(d, f["path"])}">{img_tag(f["img"], f["short"])}<span class="cap"><small>{f["region"]}</small><h3>{esc(f["short"])}</h3></span></a>'
+    cats = "".join(f'<li><a href="{rel(d, "co-delat/"+k+"/")}"><i>{v[1]}</i>{v[0]}</a></li>' for k, v in TOPICS.items())
+    regs = "".join(f'<li><a href="{rel(d, "kam-na-vylet/"+k+"/")}">{v}<span>{len(by_region[k])}</span></a></li>' for k, v in REGIONS.items())
+    pop = [find(s) for s in ["hrad-krivoklat", "bobova-draha-lipno", "jeskyne-konepruske", "botanicka-zahrada-hl-m-prahy", "zoo-", "hrad-kokorin", "dinopark", "aquapalace"]]
+    pop = [p for p in pop if p][:8]
+    stays_html = "".join(f'<li style="border-top:1px solid var(--line)"><a href="{rel(d, s["path"])}" style="display:flex;gap:16px;align-items:center;padding:12px 0"><span style="width:88px;height:64px;flex:none;border-radius:4px;overflow:hidden;background:#9AA894">{img_tag(s["img"], s["short"])}</span><span><b>{esc(s["short"])}</b></span></a></li>' for s in stays[:5])
+    hol = C["holiday"]
+    hol_img = hol["images"][0] if hol["images"] else ""
+    body = f"""
+<div class="wrap">
+ <a class="photo hero" href="{rel(d, hero['path'])}">{img_tag(hero['pics'][0], hero['short'])}
+  <span class="cap"><span class="tag">Tip na výlet</span><h1>Kam na výlet s dětmi i bez nich</h1>
+  <p>402 tipů po celé republice: {esc(hero['short'])} a další hrady, zoo, aquaparky, jeskyně a muzea.</p></span></a>
+</div>
+<section class="sec"><div class="wrap">
+ <div class="sec-head"><h2>Co chcete dělat?</h2></div>
+ <ul class="cats">{cats}</ul>
+</div></section>
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="sec-head"><h2>Tipy na víkend</h2><a class="more" href="{rel(d,'kam-na-vylet/')}">Všechny tipy →</a></div>
+ <div class="mosaic">{mosaic}</div>
+</div></section>
+<section class="sec band"><div class="wrap">
+ <div class="sec-head"><h2>Kam pojedete?</h2><a class="more" href="{rel(d,'mapa/')}">Celá mapa →</a></div>
+ <div class="regions"><div style="flex:1 1 520px;min-width:0;height:380px;border-radius:6px;overflow:hidden" data-map="{pins(trips, d)}"></div>
+ <ul class="reglist">{regs}</ul></div>
+</div></section>
+<section class="sec"><div class="wrap">
+ <div class="sec-head"><h2>Nejoblíbenější místa</h2><a class="more" href="{rel(d,'kam-na-vylet/')}">Zobrazit další →</a></div>
+ <div class="grid">{"".join(item(p, d) for p in pop)}</div>
+</div></section>
+<section class="sec" style="padding-top:0"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px">
+ <div style="flex:1 1 520px;min-width:0"><div class="sec-head"><h2>Ubytování po ČR</h2><a class="more" href="{rel(d,'ubytovani/')}">Všechna ubytování →</a></div><ul style="list-style:none;margin:0;padding:0">{stays_html}</ul></div>
+ <a class="photo" href="{rel(d,'dovolena/')}" style="flex:1 1 380px;min-height:340px">{img_tag(hol_img, 'Baška Voda')}<span class="cap"><small style="color:#F6D9A8;font-weight:600">Dovolená · Chorvatsko</small><h3 style="font-size:30px;margin:6px 0">Baška Voda</h3><small>Pláže pod Biokovem a vodní sporty →</small></span></a>
+</div></section>
+"""
+    write("", head(d, "Kam na výlet v ČR: tipy na výlety s dětmi | Tipnavylety.cz",
+          "Přes 400 tipů na výlety po České republice: hrady, zámky, rozhledny, zoo, aquaparky, jeskyně a muzea. S mapou, otevírací dobou a vstupným.", map=True) + body + foot(d))
+
+def page_regions():
+    d = 1
+    rows = "".join(f'<li><a href="{rel(d, "kam-na-vylet/"+k+"/")}">{v}<span>{len(by_region[k])}</span></a></li>' for k, v in REGIONS.items())
+    body = f"""<div class="wrap"><nav class="crumbs"><a href="{rel(d,'')}">Úvod</a> › Kam pojedete?</nav>
+<div class="sec-head" style="margin-top:16px"><h1 style="font-size:44px">Kam pojedete?</h1></div>
+<div class="regions"><div style="flex:1 1 520px;min-width:0;height:520px;border-radius:6px;overflow:hidden" data-map="{pins(trips, d)}"></div><ul class="reglist">{rows}</ul></div>
+</div><div class="wrap" style="margin-top:40px">{listing(sorted(trips, key=lambda t: t['title'].lower()), d)}</div>"""
+    write("kam-na-vylet/", head(d, "Kam na výlet: všechny kraje | Tipnavylety.cz", "Tipy na výlety podle krajů České republiky.", map=True, active="kraje") + body + foot(d))
+
+REGION_INTRO = {
+ "praha": "Aquaparky, zoo, rozhledny, hrady i desítky muzeí. Výlety v Praze zvládnete MHD a často i za deštivého počasí.",
+ "stredni-cechy": "Karlštejn, Křivoklát, Kokořín, Koněpruské jeskyně a farmy pro děti. Většina míst je do hodiny jízdy z Prahy.",
+ "jizni-cechy": "Lipno, Český Krumlov, Třeboňsko a Tábor. Hrady, bobové dráhy, aquaparky i muzea čokolády.",
+ "zapadni-cechy": "Lázeňský trojúhelník, hrady a zámky Plzeňska a Šumava s atrakcemi pro celou rodinu.",
+ "severni-cechy": "Hrady a zříceniny, skalní města a zábavní parky Libereckého a Ústeckého kraje.",
+ "vychodni-cechy": "Krkonoše, Orlické hory a Pardubicko. Aquaparky, bobové dráhy, hrady a zámky.",
+ "jizni-morava": "Brno, Lednicko-valtický areál, Moravský kras a vinařské oblasti.",
+ "severni-morava": "Ostravsko, Beskydy a Jeseníky. Technické památky, zoo, lanovky a hrady.",
+}
+
+def page_region(k):
+    d = 2
+    ts = by_region[k]; name = REGIONS[k]
+    hero = next((t for t in ts if t["cat"] == "hrady" and t["pics"]), ts[0])
+    counts = {c: sum(1 for t in ts if t["cat"] == c) for c in CATS}
+    body = f"""<div class="wrap"><nav class="crumbs"><a href="{rel(d,'')}">Úvod</a> › <a href="{rel(d,'kam-na-vylet/')}">Kam pojedete?</a> › {name}</nav>
+<div class="intro"><a class="photo" href="{rel(d, hero['path'])}">{img_tag(hero['pics'][0], hero['short'])}<span class="cap"><small>{esc(hero['short'])}</small></span></a>
+<div class="txt"><h1>{name}</h1><p style="margin:0;font-size:17px;color:#3B423E">{REGION_INTRO[k]}</p>
+<div class="stats"><span><b>{len(ts)}</b> míst</span><span><b>{counts['hrady']}</b> hradů a rozhleden</span><span><b>{counts['atrakce']}</b> atrakcí</span><span><b>{counts['muzea']}</b> muzeí a jeskyní</span></div></div></div>
+{listing(ts, d)}</div>"""
+    write(f"kam-na-vylet/{k}/", head(d, f"Kam na výlet – {name}: {len(ts)} tipů | Tipnavylety.cz",
+          f"Tipy na výlety – {name}: {REGION_INTRO[k]}", map=True, active="kraje") + body + foot(d))
+
+def page_topics():
+    d = 1
+    rows = "".join(f'<li><a href="{rel(d, "co-delat/"+k+"/")}"><i>{v[1]}</i>{v[0]} ({sum(1 for t in trips if k in t["topics"])})</a></li>' for k, v in TOPICS.items())
+    body = f"""<div class="wrap"><nav class="crumbs"><a href="{rel(d,'')}">Úvod</a> › Co chcete dělat?</nav>
+<h1 style="font-size:44px;margin:16px 0 24px">Co chcete dělat?</h1><ul class="cats">{rows}</ul></div>"""
+    write("co-delat/", head(d, "Co chcete dělat? | Tipnavylety.cz", "Tipy na výlety podle toho, co chcete dělat.", active="co") + body + foot(d))
+    for k, (name, _, _) in TOPICS.items():
+        d = 2
+        ts = sorted([t for t in trips if k in t["topics"]], key=lambda t: (list(REGIONS).index(t["region_slug"]), t["title"].lower()))
+        body = f"""<div class="wrap"><nav class="crumbs"><a href="{rel(d,'')}">Úvod</a> › <a href="{rel(d,'co-delat/')}">Co chcete dělat?</a> › {name}</nav>
+<h1 style="font-size:44px;margin:16px 0 0">{name}</h1><p class="muted">{len(ts)} míst po celé ČR</p>{listing(ts, d, tabs=False)}</div>"""
+        write(f"co-delat/{k}/", head(d, f"{name} – tipy na výlet | Tipnavylety.cz", f"{name}: {len(ts)} tipů na výlet po ČR.", map=True, active="co") + body + foot(d))
+
+def detail(t, d, crumbs, kind="trip"):
+    pics = t["pics"]
+    gal = ""
+    if pics:
+        cells = []
+        for i, p in enumerate(pics[:5]):
+            extra = f'<span class="all">Všech {len(pics)} fotek</span>' if i == 4 and len(pics) > 5 else ""
+            cells.append(f'<a href="{esc(p)}" data-lb data-alt="{esc(t["short"])}">{img_tag(thumb(p) if i else p, t["short"])}{extra}</a>')
+        hidden = "".join(f'<a href="{esc(p)}" data-lb hidden></a>' for p in pics[5:])
+        gal = f'<div class="gallery">{"".join(cells)}</div>{hidden}'
+    c = t.get("contacts", {})
+    web = c.get("web", "")
+    webtxt = re.sub(r"^https?://(www\.)?", "", web).rstrip("/")
+    nav = f"https://www.google.com/maps/dir/?api=1&destination={t['geo']['lat']},{t['geo']['lng']}" if t.get("geo") else ""
+    facts = f"""<dl class="facts">
+<div><dt>Kraj</dt><dd>{esc(t.get('region','Česká republika'))}</dd></div>
+<div><dt>Kategorie</dt><dd>{esc(CAT_SHORT.get(t.get('cat'),'Ubytování'))}</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>{'děti, rodiny' if 'deti' in t.get('flags',[]) else 'všechny'}{' · za každého počasí' if 'pocasi' in t.get('flags',[]) else ''}</dd></div></dl>""" if kind == "trip" else ""
+    vids = "".join(f'<div class="video"><button data-yt="{v}" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/{v}/hqdefault.jpg)">▶ Přehrát video</button></div>' for v in t.get("videos", [])[:3])
+    dl = ""
+    for lab, key in (("Adresa", "address"), ("Telefon", "phone"), ("E-mail", "email")):
+        if c.get(key): dl += f"<div><dt>{lab}</dt><dd>{esc(c[key])}</dd></div>"
+    if web: dl += f'<div><dt>Web</dt><dd><a href="{esc(web)}" rel="noopener" target="_blank">{esc(webtxt)}</a></dd></div>'
+    closed = '<p style="background:#FBE3DF;color:#8A2A1B;padding:12px 16px;border-radius:6px;font-weight:600">Toto místo je podle našich informací trvale uzavřené.</p>' if t.get("closed") else ""
+    near = ""
+    if kind == "trip" and t.get("geo"):
+        import math
+        def dist(a):
+            return math.hypot((a["geo"]["lat"] - t["geo"]["lat"]) * 111, (a["geo"]["lng"] - t["geo"]["lng"]) * 71)
+        cand = sorted([a for a in trips if a is not t and a.get("geo") and not a.get("closed")], key=dist)[:4]
+        near = f"""<section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid">{"".join(item(a, d).replace('</a>', f'<span class="small muted">{dist(a):.0f} km</span></a>') for a in cand)}</div></div></section>"""
+    aside_map = f'<div class="minimap" data-map="{pins([t], d)}"></div>' if t.get("geo") else ""
+    body = f"""<div class="wrap"><nav class="crumbs">{crumbs}</nav>{gal}
+<div class="dhead"><div><span class="label">{esc(CAT_SHORT.get(t.get('cat'),'Ubytování'))}</span><h1>{esc(t['title'])}</h1>
+<span class="muted">{esc(c.get('address') or t.get('region',''))}</span></div>
+<div style="display:flex;gap:10px">{f'<a class="btn" href="{esc(web)}" rel="noopener" target="_blank">Oficiální web</a>' if web else ''}{f'<a class="btn primary" href="{nav}" rel="noopener" target="_blank">Navigovat</a>' if nav else ''}</div></div>
+{facts}
+<div class="dbody"><article class="article" id="info">{closed}{t['html']}{vids}</article>
+<aside class="aside">{aside_map}<dl class="dl">{dl}</dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div>{near}"""
+    return body
+
+def page_trips():
+    for t in trips:
+        d = 3
+        crumbs = (f'<a href="{rel(d,"")}">Úvod</a> › <a href="{rel(d,"kam-na-vylet/"+t["region_slug"]+"/")}">{t["region"]}</a> › '
+                  f'{CAT_SHORT[t["cat"]]} › {esc(t["short"])}')
+        write(t["path"], head(d, f'{t["title"]} | Tipnavylety.cz', t["perex"], map=True, active="kraje") + detail(t, d, crumbs) + foot(d))
+
+def page_stays():
+    d = 1
+    lis = "".join(f'<li><a href="{rel(d, s["path"])}"><span class="img">{img_tag(s["img"], s["short"])}</span><span class="t"><span class="label">Ubytování</span><b>{esc(s["short"])}</b><p>{esc(s.get("perex",""))}</p><span class="small muted">{esc(s["contacts"].get("address",""))}</span></span></a></li>' for s in stays)
+    body = f"""<div class="wrap"><nav class="crumbs"><a href="{rel(d,'')}">Úvod</a> › Ubytování po ČR</nav>
+<div class="sec-head" style="margin-top:16px;flex-wrap:wrap"><h1 style="font-size:44px">Ubytování po ČR</h1><a class="btn primary" href="{rel(d,'kontakt/')}">Přidat ubytování za 800 Kč</a></div>
+<p class="muted" style="margin-top:0">Penziony, hotely a apartmány. {len(stays)} ubytování.</p>
+<div class="split"><ul class="list">{lis}</ul><div class="sidemap" data-map="{pins([dict(s, cat='u') for s in stays], d)}"></div></div></div>"""
+    write("ubytovani/", head(d, "Ubytování po ČR: penziony a apartmány | Tipnavylety.cz", "Penziony, hotely a apartmány po České republice.", map=True, active="ubytovani") + body + foot(d))
+    for s in stays:
+        d = 2
+        crumbs = f'<a href="{rel(d,"")}">Úvod</a> › <a href="{rel(d,"ubytovani/")}">Ubytování</a> › {esc(s["short"])}'
+        write(s["path"], head(d, f'{s["title"]} | Tipnavylety.cz', s.get("perex", ""), map=True, active="ubytovani") + detail(s, d, crumbs, kind="stay") + foot(d))
+
+def page_holiday():
+    h = C["holiday"]; d = 1
+    img = h["images"][0] if h["images"] else ""
+    vids = "".join(f'<div class="video"><button data-yt="{v}" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/{v}/hqdefault.jpg)">▶ Přehrát video</button></div>' for v in h["videos"])
+    body = f"""<div class="wrap"><nav class="crumbs"><a href="{rel(d,'')}">Úvod</a> › Dovolená › Chorvatsko</nav>
+<div class="photo hero">{img_tag(img, 'Baška Voda')}<span class="cap"><span class="tag">Chorvatsko</span><h1>Baška Voda</h1><p>{esc(h['perex'])}</p></span></div>
+<div class="dbody"><article class="article">{h['html']}{vids}</article>
+<aside class="aside"><h2 style="font-size:20px">Další destinace</h2><p class="muted">Sekce je připravená na další země a letoviska.</p></aside></div></div>"""
+    write("dovolena/", head(d, "Dovolená v Chorvatsku: Baška Voda | Tipnavylety.cz", h["perex"], active="dovolena") + body + foot(d))
+
+def page_contact():
+    d = 1
+    body = f"""<div class="wrap" style="max-width:820px"><nav class="crumbs"><a href="{rel(d,'')}">Úvod</a> › Kontakt</nav>
+<h1 style="font-size:44px;margin:16px 0">Kontakt a reklama</h1>
+<p>Máte tip na výlet, akci nebo ubytování? Napište nám a rádi ho zveřejníme.</p>
+<table class="article" style="width:100%;border-collapse:collapse;font-size:16px"><tbody>
+<tr><td style="padding:12px 0;border-bottom:1px solid var(--line)">PR článek – výlet nebo akce</td><td style="text-align:right;border-bottom:1px solid var(--line);font-weight:600">1 200 Kč</td></tr>
+<tr><td style="padding:12px 0;border-bottom:1px solid var(--line)">Zápis ubytování</td><td style="text-align:right;border-bottom:1px solid var(--line);font-weight:600">800 Kč</td></tr>
+<tr><td style="padding:12px 0;border-bottom:1px solid var(--line)">Bannerová reklama</td><td style="text-align:right;border-bottom:1px solid var(--line);font-weight:600">dle dohody</td></tr></tbody></table>
+<form style="display:grid;gap:14px;margin:32px 0 64px" onsubmit="alert('Formulář zatím neodesílá – v WordPressu ho napojíme.');return false">
+<label>Jméno<br><input required style="width:100%;padding:12px;border:1px solid var(--line2);border-radius:6px;font:inherit"></label>
+<label>E-mail<br><input type="email" required style="width:100%;padding:12px;border:1px solid var(--line2);border-radius:6px;font:inherit"></label>
+<label>Zpráva<br><textarea rows="6" required style="width:100%;padding:12px;border:1px solid var(--line2);border-radius:6px;font:inherit"></textarea></label>
+<label class="small"><input type="checkbox" required> Souhlasím se zpracováním osobních údajů pro vyřízení dotazu.</label>
+<button class="btn primary" style="justify-self:start;cursor:pointer">Odeslat</button></form></div>"""
+    write("kontakt/", head(d, "Kontakt a reklama | Tipnavylety.cz", "Kontakt a ceník reklamy na Tipnavylety.cz.") + body + foot(d))
+
+def page_map():
+    d = 1
+    body = f"""<div class="wrap"><nav class="crumbs"><a href="{rel(d,'')}">Úvod</a> › Mapa výletů</nav>
+<h1 style="font-size:40px;margin:12px 0 16px">Mapa výletů</h1>
+<div style="height:72vh;min-height:480px;border-radius:6px;overflow:hidden;margin-bottom:48px" data-map="{pins(trips, d)}"></div></div>"""
+    write("mapa/", head(d, "Mapa výletů | Tipnavylety.cz", "Všechny tipy na výlet na jedné mapě.", map=True) + body + foot(d))
+
+def page_search():
+    d = 1
+    idx = [{"t": t["title"], "u": t["path"], "r": t["region"], "i": t["img"], "c": CAT_SHORT[t["cat"]]} for t in trips] + \
+          [{"t": s["title"], "u": s["path"], "r": "Ubytování", "i": s["img"], "c": "Ubytování"} for s in stays]
+    os.makedirs(f"{OUT}/assets", exist_ok=True)
+    open(f"{OUT}/assets/search-index.js", "w", encoding="utf-8").write("window.TNV_INDEX=" + json.dumps(idx, ensure_ascii=False) + ";")
+    body = f"""<div class="wrap"><nav class="crumbs"><a href="{rel(d,'')}">Úvod</a> › Hledat</nav>
+<h1 style="font-size:40px;margin:12px 0">Výsledky hledání</h1><p class="muted" id="sinfo"></p><div class="grid" id="sres" style="margin-bottom:56px"></div></div>
+<script src="{rel(d,'assets/search-index.js')}"></script>
+<script>
+(function(){{var q=(new URLSearchParams(location.search).get('q')||'').trim();document.getElementById('q').value=q;
+function n(s){{return s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')}}
+var w=n(q).split(/\\s+/).filter(Boolean),res=window.TNV_INDEX.filter(function(x){{var h=n(x.t+' '+x.r+' '+x.c);return w.length&&w.every(function(k){{return h.indexOf(k)>=0}})}});
+document.getElementById('sinfo').textContent=q?('Hledáno „'+q+'“: '+res.length+' výsledků'):'Zadejte, co hledáte.';
+document.getElementById('sres').innerHTML=res.map(function(x){{return '<a class="item" href="../'+x.u+'index.html"><span class="img">'+(x.i?'<img loading="lazy" alt="" src="'+x.i+'">':'')+'</span><span class="label">'+x.c+'</span><b>'+x.t.replace(/</g,'&lt;')+'</b><span class="small muted">'+x.r+'</span></a>'}}).join('');}})();
+</script>"""
+    write("hledat/", head(d, "Hledat | Tipnavylety.cz", "") + body + foot(d))
+
+def redirects():
+    rows = [(t["old_url"].replace("https://www.tipnavylety.cz", ""), "/" + t["path"]) for t in trips]
+    rows += [(s["old_url"].replace("https://www.tipnavylety.cz", ""), "/" + s["path"]) for s in stays]
+    for r_old, r_new in [("praha-vylety", "praha"), ("stredni-cechy-vylety", "stredni-cechy"), ("jizni-cechy-vylety", "jizni-cechy"),
+                         ("zapadni-cechy-vylety", "zapadni-cechy"), ("severni-cechy-vylety", "severni-cechy"),
+                         ("vychodni-cechy-vylety", "vychodni-cechy"), ("jizni-morava-vylety", "jizni-morava"), ("severni-morava-vylety", "severni-morava")]:
+        rows.append((f"/kam-na-vylet/{r_old}/", f"/kam-na-vylet/{r_new}/"))
+        for c in ("vylety-zabava-atrakce-pro-deti", "hrady-zamky-tvrze-rozhledny", "jeskyne-muzea-vystavy"):
+            rows.append((f"/kam-na-vylet/{r_old}/{c}/", f"/kam-na-vylet/{r_new}/"))
+    rows += [("/ubytovani-po-cr/", "/ubytovani/"), ("/ubytovani-po-cr-penziony-hotely-residence-a-apartmany/", "/ubytovani/"),
+             ("/dovolena-chorvatsko/", "/dovolena/"), ("/napiste-nam/", "/kontakt/"), ("/home/", "/")]
+    with open("data/redirects.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f); w.writerow(["source", "target"]); w.writerows(rows)
+
+if __name__ == "__main__":
+    if os.path.exists(OUT): shutil.rmtree(OUT)
+    shutil.copytree("src/assets", f"{OUT}/assets")
+    page_home(); page_regions()
+    for k in REGIONS: page_region(k)
+    page_topics(); page_trips(); page_stays(); page_holiday(); page_contact(); page_map(); page_search(); redirects()
+    n = sum(len(f) for _, _, f in os.walk(OUT))
+    print("souborů:", n)

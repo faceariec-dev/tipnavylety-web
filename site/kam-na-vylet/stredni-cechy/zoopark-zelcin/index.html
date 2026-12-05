@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zoopark Zelčín | Tipnavylety.cz</title>
+<meta name="description" content="Zelčín, malá vesnička s asi 22 trvale žijícími obyvateli se nachází na ostrově ohraničeném Vltavou, Labem a Vraňansko-Hořínským plavebním kanálem. Jak už názvy našich dvou největších řek napovídají, jsme nedaleko Mělníka,…">
+<meta property="og:title" content="Zoopark Zelčín | Tipnavylety.cz">
+<meta property="og:description" content="Zelčín, malá vesnička s asi 22 trvale žijícími obyvateli se nachází na ostrově ohraničeném Vltavou, Labem a Vraňansko-Hořínským plavebním kanálem. Jak už názvy našich dvou největších řek napovídají, jsme nedaleko Mělníka,…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a> › Atrakce a zoo › Zoopark Zelčín</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200156717-ccd52cdcf0/foto77.jpg" data-lb data-alt="Zoopark Zelčín"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200156717-ccd52cdcf0/foto77.jpg" alt="Zoopark Zelčín" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200059830-b49c4b68f7/zoopark zelcin.jpg" data-lb data-alt="Zoopark Zelčín"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200059830-b49c4b68f7/zoopark zelcin.jpg" alt="Zoopark Zelčín" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200156693-3a1163b0b6/foto13.jpg" data-lb data-alt="Zoopark Zelčín"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200156693-3a1163b0b6/foto13.jpg" alt="Zoopark Zelčín" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200156682-5b60c5c5b7/foto6.jpg" data-lb data-alt="Zoopark Zelčín"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200156682-5b60c5c5b7/foto6.jpg" alt="Zoopark Zelčín" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200156718-9c3399d2d8/Tábor 2016.jpg" data-lb data-alt="Zoopark Zelčín"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200156718-9c3399d2d8/Tábor 2016.jpg" alt="Zoopark Zelčín" loading="lazy"><span class="all">Všech 22 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200156719-27f1728e9e/foto77.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200031649-c03e9c138f/Emu hnědý.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200031653-37c6839ba3/zoopark.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200031664-80922818be/makak rhesus.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200031663-004c002404/Koza kamerunská.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200031654-089050a83d/ZOOPARKU Zelčín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200031650-a7584a8516/hostinci U Bedřicha.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200031651-8e4dd8f47c/zelcin.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200031652-62db364b5e/zoo.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200156720-981e299175/IMG_4305-001.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171924-cb3dbcc371/zoopark zelcin 3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171925-b6a2ab79ce/zoopark zelcin 33.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171926-303a831350/zoopark zelcin 333.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171927-8704f87ff8/zoopark zelcin 3333.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171928-6bf7c6cf2d/zoopark zelcin 33333.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171929-70409713a8/zoopark zelcin 333333.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171930-2ac482bbeb/zoopark zelcin 333333 hostinec u bedricha.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Zoopark Zelčín</h1>
+<span class="muted">Zelland s.r.o. Zelčín 1 276 01 Hořín</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.zooparkzelcin.cz/" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.32645161268428,14.436010131124796" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Střední Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Zelčín, malá vesnička s asi 22 trvale žijícími obyvateli se nachází na ostrově ohraničeném </strong>Vltavou, Labem a Vraňansko-Hořínským plavebním kanálem. Jak už názvy našich dvou největších řek napovídají, jsme nedaleko Mělníka, přesněji asi 6 km. </p>
+<p><img alt="Zoopark Zelčín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171924-cb3dbcc371/zoopark zelcin 3.jpg"/></p>
+<p><strong>Do Prahy je to od nás přibližně 30 km. </strong>Díky poloze v blízkosti řeky je v okolí spousta krásných terenů, ať už louky, pastviny a pole, tak ale také lužní lesy a tůně. Když k tomu přidáme spousty kilometrů polních cest bez aut, máme pěkné místo na vyjížďky na koních. </p>
+<p><img alt="Zoopark Zelčín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171925-b6a2ab79ce/zoopark zelcin 33.jpg"/></p>
+<h2>Zoopark Zelčín</h2>
+<p><strong>ZOOPARK s našimi zvířátky si samozřejmě může prohlédnout každý návštěvník denně od 10 do 20 hodin, </strong>vstupné je dobrovolné. Součástí ZooParku je i útulný hostinec U Bedřicha s denním provozem a širokým výběrem domácích jídel a nápojů. Je zde možnost venkovního posezení, pro děti s pískovištěm a prolejzačkami. Pravidelně se u nás konají různé akce, zaměřené zejména na rodiny s dětmi. Nejaktuálnější nabídkou našeho ZooParku jsou výlety pro školy se zábavným programem a občerstvením a možnost ubytování v chatkách na louce vedle areálu ZOOPARKU.</p>
+<p><img alt="Zoopark Zelčín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171926-303a831350/zoopark zelcin 333.jpg"/></p>
+<h2>Zoopark Zelčín - zážitkové programy</h2>
+<p><strong>VODĚNÍ NA KONÍCH</strong>  <strong>A VÝUKA JÍZDY NA KONÍCH</strong></p>
+<p>Pro malé děti máme připraven okruh pro vodění na konících. Zde se nachází také nástupní rampa, aby si na koníka mohli sednout také tělesně a duševně handicapovaní v rámci hipoterapie. Cena za 1 kolečko je 30,- Kč a lístek si můžete zakoupit v hostinci U Bedřicha. </p>
+<p><strong>Vodění na koních nelze objednat předem, vodí se každý den</strong></p>
+<p>pondělí - pátek    v   11, 13, 15 a 17 hod<br/>
+sobota - neděle   v   11, 12, 13, 14, 15, 16 a 17 hod</p>
+<p><img alt="Zoopark Zelčín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171927-8704f87ff8/zoopark zelcin 3333.jpg"/></p>
+<p><strong>Pro větší děti a dospělé je v provozu jízdárna s pískovým povrchem pro výuku jízdy na koních,</strong> pro zdatnější jezdce jsme potom připravili vyjížďky s doprovodem do přírody. Projížky jsou v krásném terému podél neregulované Vltavy, mnoho kilometrů cest bez silnic a aut.</p>
+<h2>JÍZDA KOČÁREM</h2>
+<p>Nabízíme Vám vyjížďku kočárem v krásném prostředí polabské nížiny u soutoku dvou našich největších řek, Labe a Vltavy. <strong>Cena 20 minutové vyjížďky pro 1-3 osoby je 800,- Kč. </strong></p>
+<p><img alt="Zoopark Zelčín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171928-6bf7c6cf2d/zoopark zelcin 33333.jpg"/></p>
+<h2>Otevřeno máme každý den</h2>
+<table>
+<tbody>
+<tr>
+<td><strong>Po - Čt</strong></td>
+<td><strong>10-19 hod</strong></td>
+</tr>
+<tr>
+<td><strong>Pá - So  </strong></td>
+<td><strong>10-20 hod</strong></td>
+</tr>
+<tr>
+<td><strong>Neděle</strong></td>
+<td><strong>10-19 hod</strong></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Zoopark Zelčín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171929-70409713a8/zoopark zelcin 333333.jpg"/></p>
+<h2>Vstup zdarma</h2>
+<p><strong>VODĚNÍ NA KONÍCH</strong>  <strong>A VÝUKA JÍZDY NA KONÍCH</strong></p>
+<h3>Cena za 1 kolečko je 30,- Kč</h3>
+<p><strong>JÍZDA KOČÁREM</strong></p>
+<h3>Cena 20 minutové vyjížďky pro 1-3 osoby  je 800,- Kč. </h3>
+<p><img alt="Zoopark Zelčín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200171930-2ac482bbeb/zoopark zelcin 333333 hostinec u bedricha.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace nac</em></strong><a href="http://www.zooparkzelcin.cz/" rel="noopener" target="_blank">www.zooparkzelcin.cz</a></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Zoopark Zelčín</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/stredni-cechy-vylety/?mobileversion=0">STŘEDNÍ ČECHY</a> – <strong>Hořín</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p><strong>Zelland s.r.o.</strong></p>
+<p>Zelčín 1</p>
+<p>276 01 Hořín</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><a href="http://www.zooparkzelcin.cz/" rel="noopener" target="_blank">www.zooparkzelcin.cz</a></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/zahrady-fotogalerie-a-videa/?mobileVersion=0">Zoo, parky, skanzeny</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně</strong>  OD 10 HODIN - DO  20 HODIN</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti do 1M / Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>
+<p>(<strong>Cena za 1 kolečko je 30,- Kč, </strong></p>
+<p><strong>Cena 20 minutové vyjížďky pro 1-3 osoby  je 800,- Kč</strong>)</p>
+</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 777 334 064 , 775 286 348</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong><a href="mailto:info@zooparkzelcin.cz">info@zooparkzelcin.cz</a>, <a href="mailto:zelland@zelland.cz">zelland@zelland.cz</a> </strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="QBY-ZXCTZHM" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/QBY-ZXCTZHM/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;zoopark-zelcin&quot;, &quot;lat&quot;: 50.32645, &quot;lng&quot;: 14.43601, &quot;t&quot;: &quot;Zoopark Zelčín&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/stredni-cechy/zoopark-zelcin/index.html&quot;, &quot;r&quot;: &quot;Střední Čechy&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Zelland s.r.o. Zelčín 1 276 01 Hořín</dd></div><div><dt>Telefon</dt><dd>+420 777 334 064 , 775 286 348</dd></div><div><dt>E-mail</dt><dd>info@zooparkzelcin.cz , zelland@zelland.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.zooparkzelcin.cz/" rel="noopener" target="_blank">zooparkzelcin.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/stredni-cechy/zamek-melnik-a-vinne-sklepy-jiriho-lobkowicze/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200013968-48725496c7/melnik-dsc_8214_1.jpg" alt="Zámek Mělník" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Zámek Mělník</b><span class="small muted">Střední Čechy</span><span class="small muted">4 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/letni-koupaliste-a-bazen-melnik/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200060732-d6785d7711/koupaliste melnik2.jpg" alt="Letní Koupaliště a bazén Mělník" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Letní Koupaliště a bazén Mělník</b><span class="small muted">Střední Čechy</span><span class="small muted">5 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/zamek-veltrusy/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200061151-f07fdf26c2/zamek veltrusy11.jpg" alt="Zámek Veltrusy" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Zámek Veltrusy</b><span class="small muted">Střední Čechy</span><span class="small muted">9 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/zrcadlovy-labyrint-v-prizemi-divadla-pavla-koziska/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200179355-a0506a14ae/Martina-a-Alena-v-bludisti.jpg" alt="Zrcadlový labyrint v přízemi Divadla Pavla Kožíška" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Zrcadlový labyrint v přízemi Divadla Pavla Kožíška</b><span class="small muted">Střední Čechy</span><span class="small muted">15 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

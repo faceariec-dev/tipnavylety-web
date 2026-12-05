@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky | Tipnavylety.cz</title>
+<meta name="description" content="Vysílač Ještěd je symbolem Libereckého kraje a svojí polohou v 1012 metrech nadmořské výšky též dominantou severních Čech. Pro svoji jedinečnou architekturu získal Ještěd Perretovu cenu, stal se národní kulturní památkou a…">
+<meta property="og:title" content="Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky | Tipnavylety.cz">
+<meta property="og:description" content="Vysílač Ještěd je symbolem Libereckého kraje a svojí polohou v 1012 metrech nadmořské výšky též dominantou severních Čech. Pro svoji jedinečnou architekturu získal Ještěd Perretovu cenu, stal se národní kulturní památkou a…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a> › Hrady a zámky › Rozhledna Ještěd</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054884-05392072d7/Ještěd, Míra Chmela.jpg" data-lb data-alt="Rozhledna Ještěd"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054884-05392072d7/Ještěd, Míra Chmela.jpg" alt="Rozhledna Ještěd" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054900-36cae38beb-public/Ještěd, Míra Chmela.jpg" data-lb data-alt="Rozhledna Ještěd"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054900-36cae38beb-public/Ještěd, Míra Chmela.jpg" alt="Rozhledna Ještěd" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054895-a8889a981f-public/JESTED_43.JPG" data-lb data-alt="Rozhledna Ještěd"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054895-a8889a981f-public/JESTED_43.JPG" alt="Rozhledna Ještěd" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054909-7f0d781014-public/Ještěd9.jpg" data-lb data-alt="Rozhledna Ještěd"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054909-7f0d781014-public/Ještěd9.jpg" alt="Rozhledna Ještěd" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054886-0f8cb1180b-public/01 VSTUPNI HALA.jpg" data-lb data-alt="Rozhledna Ještěd"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054886-0f8cb1180b-public/01 VSTUPNI HALA.jpg" alt="Rozhledna Ještěd" loading="lazy"><span class="all">Všech 38 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054887-6babe6d9fe-public/04 RECEPCE 1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054888-6d0596dff9-public/031 - Ještěd 2015.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054889-8472e856d2-public/034 - Ještěd 2015.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054890-87b7789ab6-public/039 - Ještěd 2015.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054891-2e3d630315-public/068 - Jested 2014.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054894-9254d934f1-public/DSCN1585.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054896-1702317fc3-public/JESTED_47.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054897-59fe65bf25-public/JESTED_interier.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054892-b82fdb92a4-public/097 - Jested 2014.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054898-9a18e9b13d-public/JESTED_interier2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054899-de899df848-public/JESTED_interier3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054901-4709d4804a-public/Ještěd.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054902-8e69d8f650-public/Ještěd2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054903-bbb30bda64-public/Ještěd3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054904-07fef09f2e-public/Ještěd4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054905-9dff99efa1-public/Ještěd5.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054906-7b2fa7d239-public/Ještěd6.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054907-2233d24276-public/Ještěd7.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054908-b0421b13d6-public/Ještěd8.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054910-6face70a59-public/JS000269.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054911-4c81f4d7b6-public/JS001558.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054912-54e7a56db9-public/Konference 2014 (17).JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200054913-926f094634-public/lanovka4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054913-926f094634/lanovka4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054909-7f0d781014/Je%C5%A1t%C4%9Bd9.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054887-6babe6d9fe/04%20RECEPCE%201.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054886-0f8cb1180b/01%20VSTUPNI%20HALA.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054908-b0421b13d6/Je%C5%A1t%C4%9Bd8.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054910-6face70a59/JS000269.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054907-2233d24276/Je%C5%A1t%C4%9Bd7.jpg" data-lb hidden></a><a href="https://jested.cz/files/gallery/8/file_554a20a25a846.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054899-de899df848/JESTED_interier3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054889-8472e856d2/034%20-%20Je%C5%A1t%C4%9Bd%202015.JPG" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Hrady a zámky</span><h1>Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky</h1>
+<span class="muted">Horní Hanychov 153 460 08 Liberec</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.jestedliberec.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.73255362417938,14.984744785174694" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Severní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Hrady a zámky</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>všechny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Vysílač Ještěd je symbolem Libereckého kraje a svojí polohou v 1012 metrech nadmořské výšky</strong> též dominantou severních Čech. Pro svoji jedinečnou architekturu získal Ještěd Perretovu cenu, stal se národní kulturní památkou a stavbou století.</p>
+<p><img alt="Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054913-926f094634/lanovka4.jpg"/></p>
+<p><strong>Ještěd (německy Jeschken nebo Jeschkenkoppe) </strong>je hora na severu Česka, jihozápadně od Liberce, nejvyšší vrchol Ještědsko-kozákovského hřbetu. <strong>S prominencí 517 metrů (převýšení od sedla v Jeřmanicích, které ho odděluje od Jizerských hor) </strong>jde o jednu z 10 nejprominentnějších hor v Česku.</p>
+<p><img alt="Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054909-7f0d781014/Je%C5%A1t%C4%9Bd9.jpg"/></p>
+<p><strong>Ještěd Vám nabízí příjemné posezení v restauraci nad oblaky s kapacitou až 190 míst a ubytování v hotelu s kapacitou 59 lůžek.</strong> Ještěd je technický unikát. V jedné věži se architekt Karel Hubáček rozhodl umístit televizní vysílač, restauraci i hotel. Z Ještědu si můžete vychutnat romantický výhled do kraje. V zimní sezóně je Vám k dispozici blízký lyžařský areál, léto je jako stvořené pro výlety do okolí.</p>
+<p><img alt="Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054887-6babe6d9fe/04%20RECEPCE%201.jpg"/></p>
+<p><b>V zimní sezóně</b> nabízí Ještěd nový skiareál – 1 velká kabinová lanovka, 3 sedačkové lanovky, 5 moderních vleků, 13 km sjezdových tratí různých obtížností, a snowpark.</p>
+<p><b>V letní sezóně</b> jsou tady možnosti výletů do krásného okolí Jizerských hor. Je tady velké množství značených turistických a cyklistických tras. Město Liberec nabízí kulturní i sportovní vyžití - ZOO, botanická zahrada, nákupní a zábavní centrum Babylon, aj. V blízkém okolí můžete navštívit města Jablonec nad Nisou, lázně Libverda, zámek Sychrov a Frýdlant.</p>
+<p><strong>Siluleta věže je dnes už natolik vžitým symbolem Liberecka, že se dostala i do erbu krajského znaku</strong> nebo emblému Technické univerzity v Liberci. Výstavba Ještědu přinesla pro tehdejší československý průmysl řadu nových poznatků a ověřených materiálů, jako byl například v realizaci velkorozponových konstrukcí s umělých hmot (toho času největší konstrukce na světě), zavedení výroby ochranných válců pro anténní systémy televizního programu navíjecí technikou, navedení prototypů tlumičů příčného kmitání (poprvé v ČSSR), řešení metalicko-plastického pláště a řadu drobných stavebních zlepšení.</p>
+<p><img alt="Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054886-0f8cb1180b/01%20VSTUPNI%20HALA.jpg"/></p>
+<p><strong>Díky těmto vývojovým a experimentálním krokům byl hotel prohlášen v roce 1998 za kulturní památku. </strong>V roce 2000 se stavba stala stavbou století v české architektuře. V roce 2006 byla stavba prohlášena národní kulturní památkou a následně v roce 2007 byl vysílač přidán na indikativní seznam UNESCO.</p>
+<h2>Lanovka</h2>
+<p><strong>Technickou zajímavostí a dodnes velmi atraktivním dopravním prostředkem, kterým je možno velmi rychle a pohodlně dosáhnout vrcholu Ještědu, je kabinová lanovka. Jedná se o jednu z vůbec prvních visutých lanovek v České republice. (Ještědská lanovka je druhá nejstarší, vůbec první byla vybudována roku 1928 v Krkonoších z Janských Lázní na Černou horu.)</strong> Již po 1. světové válce začal o stavbě lanovky uvažovat Německý horský spolek pro Ještědské a Jizerské hory, který potřeboval zajistit pohodlný přístup a zásobování do své chaty na Ještědu. Dokonce byl v Lipsku na počátku 20. let 20. století zpracován návrh technického řešení. Ze stavby ovšem v důsledku pozemkové reformy a vysokých finančních nákladů sešlo. Na začátku 30. let ovšem myšlenku převzaly Československé státní dráhy a po majetkoprávním vypořádání, kdy dráhy k velkému zklamání horského spolku získaly rozsáhlé pozemky na svahu Ještědu včetně parcel přímo na vrcholu, byla realizace lanovky zadána chrudimské strojírně František Wiesner (pozdější Transporta). </p>
+<p><strong>Stavba byla započata v roce 1932 a provoz byl zahájen již v červnu 1933. </strong>Bezpochyby šlo o velmi úctyhodný výkon, který byl pro státní dráhy na Liberecku i velmi prestižní záležitostí. Původní technické řešení spočívalo zjednodušeně ve vybudování dvou stanic, mezi kterými se na lanech pohybovaly dvě kabinky; lana byla podepřena ve dvou místech nýtovanými sloupy. <strong>Celková délka dráhy byla 1 183 metry, na nichž překonávala 400 výškových metrů. Lanová dráha byla schopna v kyvadlovém provozu přepravit 330 osob za hodinu</strong> a provoz lanovky byl bez větších potíží zajišťován až do roku 1971, kdy již byla původní technologie natolik opotřebovaná, že muselo dojít k zastavení provozu. </p>
+<p><img alt="Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054908-b0421b13d6/Je%C5%A1t%C4%9Bd8.JPG"/></p>
+<p><strong>Bylo rozhodnuto o celkové přestavbě dráhy v původní trase a koncepci.</strong> Prováděla ji opět chrudimská Transporta, nicméně pozoruhodné je, že tato přestavba trvala nakonec tři roky (1972–1975) a byla podstatně delší než samotná stavba. <strong>Celková dráha byla prodloužena na 1 188 metrů, převýšení na 402 metry, původní dva sloupy (dodnes jsou v trase \"pod lany\" dochovaná torza jejich uchycení) byly nahrazeny jednou podpěrou o výšce 30 metrů.</strong> Nová lanovka je schopna přepravit v nových kabinách až 525 osob za hodinu.</p>
+<p><img alt="Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054910-6face70a59/JS000269.jpg"/></p>
+<p><strong>Provoz:</strong> Lanová dráha není při nepříznivých povětrnostních podmínkách v provozu. Mimořádné jízdy se konají, dovolují-li to provozní podmínky a je-li za každou mimořádnou jízdu zaplaceno jízdné dle tarifu nejméně za 30 osob. <strong>Jízdné jedním směrem činí 75,- Kč, jízdné zpáteční 120,- Kč. Děti do 15 let platí poloviční jízdné.</strong></p>
+<p><img alt="Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054907-2233d24276/Je%C5%A1t%C4%9Bd7.jpg"/></p>
+<p><strong>Přístup k lanové dráze:</strong> Od železniční stanice Liberec ze zastávky tramvaje MHD \"Nádraží ČD\" nebo od železniční stanice Liberec-Horní Růžodol ze zastávky tramvaje \"Janův Důl\" tramvajovou linkou č. 3 na konečnou stanici MHD \"Horní Hanychov\". K dolní stanici lanové dráhy pěšky cca 10 minut. Celková doba k překonání této vzdálenosti činí cca 30 – 40 minut.</p>
+<h2>Kabinová lanovka </h2>
+<p><strong>Kabinová lanová dráha na Ještěd je v provozu denně, jezdí v pravidelných intervalech podle jízdního řádu ČD</strong>, trať číslo 900. Při větším zájmu se konají další mimořádné jízdy. Při nepříznivých povětrnostních podmínkách není lanová dráha v provozu.Cesta trvá 4 minuty a maximální rychlost je 10m/s.</p>
+<p><strong>Přístup:</strong> z konečné stanice MHD Horní Hanychov pěšky zhruba 10 minut, příjezd autem je možný přímo k dolní stanici lanové dráhy, kde je k dispozici parkoviště.</p>
+<ul>
+<li><strong>Dolní stanice:</strong> Horní Hanychov (595 m)</li>
+<li><strong>Horní stanice:</strong> Ještěd (995 m)</li>
+<li><strong>Čas jízdy:</strong> 4 min</li>
+<li><strong>Provoz:</strong> celoroční</li>
+</ul>
+<p><img alt="undefined" loading="lazy" src="https://jested.cz/files/gallery/8/file_554a20a25a846.jpg"/></p>
+<h2>Otevírací doba</h2>
+<table>
+<tbody>
+<tr>
+<td rowspan="2"><strong>všechny měsíce</strong></td>
+<td><strong>Po</strong></td>
+<td><strong>14:00 - 19:00</strong></td>
+</tr>
+<tr>
+<td><strong>Po - Ne</strong></td>
+<td><strong>  8:00 - 19:00</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Od 1. listopadu do 31. března jezdí lanovka pouze do 18 hodin.</strong> Ve svátek začíná provoz lanovky až od 9 hodin. * Lanová dráha není při nepříznivých povětrnostních podmínkách v provozu. * Odjezdy kabin z obou stanic jsou současné. * Mimořádné jízdy se konají mimo pravidelný řád, dovolují-li to provozní podmínky a je i za mimořádnou jízdu zaplaceno jízdné nejméně za 30 osob pro příslušný směr jízdy. * Přeprava horských kol je omezena a může být z provozních důvodů vyloučena.</p>
+<h2>Restaurace </h2>
+<p>Restaurace je otevřena po celý rok (24.12. zavřeno). Orientační cena oběda či večeře je 150 Kč. Restaurace je nekuřácká, kouření je povoleno pouze v prostorech baru. Restaurace disponuje WIFI připojením k internetu.<br/>
+<br/>
+<strong>Kapacita restaurace: </strong>120 míst</p>
+<p><strong>Kapacita kavárny a baru: </strong>50 míst</p>
+<p><strong>Otevírací doba:</strong> 10:00 - 24:00 </p>
+<p><img alt="Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054899-de899df848/JESTED_interier3.jpg"/></p>
+<h2>Hotel - ubytování</h2>
+<ul>
+<li>
+<p><strong>Celková lůžková kapacita: </strong>59 míst</p>
+</li>
+<li>
+<p><strong>Orientační cena za 2-lůžkový pokoj: </strong>1.800 - 3.100 Kč</p>
+</li>
+<li>
+<p><strong>Snídaně je v ceně: </strong>švédský stůl nebo výběr ze snídaňového menu</p>
+</li>
+<li>
+<p><strong>Celková kapacita je 42 lůžek a 17 přistýlek.</strong></p>
+</li>
+</ul>
+<p><img alt="Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054889-8472e856d2/034%20-%20Je%C5%A1t%C4%9Bd%202015.JPG"/></p>
+<h2>Lanovka</h2>
+<p><strong>Jízdné jedním směrem </strong><strong>činí 99,- Kč</strong><strong>, jízdné zpáteční </strong><strong>149,- Kč</strong>.<strong> Děti do 15 let platí </strong><strong>poloviční jízdné</strong>.</p>
+<p><img alt="Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200054907-2233d24276/Je%C5%A1t%C4%9Bd7.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na</em></strong><a href="http://www.jestedliberec.cz" rel="noopener" target="_blank">www.jestedliberec.cz</a> nebo <a href="http://www.jested.cz" rel="noopener" target="_blank">www.jested.cz</a></p>
+<h2><strong>ADRESA:</strong></h2>
+<p><strong>HOTEL JEŠTĚD</strong></p>
+<p>Horní Hanychov 153</p>
+<p>460 08 Liberec 8</p>
+<p>Česká republika
+ </p>
+<table>
+<thead>
+<tr>
+<td>NÁZEV MÍSTA</td>
+<td>Rozhledna Ještěd  - restaurace nad oblaky</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/praha-vylety/">  </a><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-cechy-vylety/?mobileVersion=0">S</a><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-cechy-vylety/?mobileVersion=0">EVERNÍ ČECHY  </a> - </strong>Liberec</td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Horní Hanychov 153</p>
+<p>460 08 Liberec </p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><a href="http://www.jestedliberec.cz" rel="noopener" target="_blank">www.jestedliberec.cz</a></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/rozhledny-fotogalerie-a-videa/?mobileVersion=0">Rozhledny</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td>
+<p><strong>Denně </strong>OD 08 HODIN - DO  19 HODIN - Lanovka</p>
+<p><strong>Denně </strong>OD 10 HODIN - DO  24 HODIN - Restaurace</p>
+</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(1 směr / zpáteční jízdné / Děti do 15 let )</td>
+</tr>
+<tr>
+<td> </td>
+<td>(99 KČ/ 149 KČ / poloviční) - jízdné</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 485 104 291<br/>
++420 605 292 563</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong>recepce@jested.cz</strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="X03-7E4st4w" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/X03-7E4st4w/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="RSdt8tdFrjM" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/RSdt8tdFrjM/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="VAr3IusgTQ4" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/VAr3IusgTQ4/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;rozhledna-jested-hotel-a-restaurace-nad-oblaky&quot;, &quot;lat&quot;: 50.73255, &quot;lng&quot;: 14.98474, &quot;t&quot;: &quot;Rozhledna Ještěd&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/severni-cechy/rozhledna-jested-hotel-a-restaurace-nad-oblaky/index.html&quot;, &quot;r&quot;: &quot;Severní Čechy&quot;, &quot;c&quot;: &quot;h&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Horní Hanychov 153 460 08 Liberec</dd></div><div><dt>Telefon</dt><dd>+420 485 104 291 +420 605 292 563</dd></div><div><dt>E-mail</dt><dd>recepce@jested.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.jestedliberec.cz" rel="noopener" target="_blank">jestedliberec.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/severni-cechy/centrum-babylon-liberec-lunapark-a-aquapark-/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200127228-c4e73c5e11/centrum babylon liberec - aquapark uvod.JPG" alt="Centrum Babylon Liberec" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Centrum Babylon Liberec</b><span class="small muted">Severní Čechy</span><span class="small muted">6 km</span></a><a class="item" href="../../../kam-na-vylet/severni-cechy/iq-park-science-center-liberec1/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200001553-95d6a96d0b/iqparkuvod.jpg" alt="IQ park science center, Liberec" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>IQ park science center, Liberec</b><span class="small muted">Severní Čechy</span><span class="small muted">6 km</span></a><a class="item" href="../../../kam-na-vylet/severni-cechy/muzeum-betlemu-krystofovo-udoli-/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200168263-533bf54361/Museum-betlemu krystof.jpg" alt="Muzeum betlémů" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Muzeum betlémů</b><span class="small muted">Severní Čechy</span><span class="small muted">6 km</span></a><a class="item" href="../../../kam-na-vylet/severni-cechy/prvni-volnocasovy-ekopark-liberec/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200193226-dd1e8de182/Ekopark Liberrec.jpg" alt="První volnočasový EKOPark Liberec" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>První volnočasový EKOPark Liberec</b><span class="small muted">Severní Čechy</span><span class="small muted">6 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

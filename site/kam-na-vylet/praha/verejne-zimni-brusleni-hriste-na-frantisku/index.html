@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veřejné zimní bruslení - hřiště Na Františku | Tipnavylety.cz</title>
+<meta name="description" content="Ledová plocha v areálu na Františku v Praze 1 je opět v provozu od poloviny listopadu. Na venkovním kluzišti o rozměrech 40 x 20 metrů můžete zabruslit každý den v týdnu, k využití je i půjčovna bruslí a jejich broušení.">
+<meta property="og:title" content="Veřejné zimní bruslení - hřiště Na Františku | Tipnavylety.cz">
+<meta property="og:description" content="Ledová plocha v areálu na Františku v Praze 1 je opět v provozu od poloviny listopadu. Na venkovním kluzišti o rozměrech 40 x 20 metrů můžete zabruslit každý den v týdnu, k využití je i půjčovna bruslí a jejich broušení.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/praha/index.html">Praha</a> › Atrakce a zoo › Veřejné zimní bruslení</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200000877-945b595555/zimni brusleni-na-frantisku.jpg" data-lb data-alt="Veřejné zimní bruslení"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200000877-945b595555/zimni brusleni-na-frantisku.jpg" alt="Veřejné zimní bruslení" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001106-438e744883/zimni brusleni-na-frantisku.jpg" data-lb data-alt="Veřejné zimní bruslení"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200001106-438e744883/zimni brusleni-na-frantisku.jpg" alt="Veřejné zimní bruslení" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001107-ef651f05f5/Brusleni_Na_Frantisku_640px.jpg" data-lb data-alt="Veřejné zimní bruslení"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200001107-ef651f05f5/Brusleni_Na_Frantisku_640px.jpg" alt="Veřejné zimní bruslení" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200103914-e4c73e5c14/frantisek333.jpg" data-lb data-alt="Veřejné zimní bruslení"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200103914-e4c73e5c14/frantisek333.jpg" alt="Veřejné zimní bruslení" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200103913-5057a5151f/Frantisek46.jpg" data-lb data-alt="Veřejné zimní bruslení"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200103913-5057a5151f/Frantisek46.jpg" alt="Veřejné zimní bruslení" loading="lazy"><span class="all">Všech 12 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200103911-718e272887/Frantisek23.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200151973-d8e60d9e03/hristenafrantisku23.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200151974-a602fa6fd2/hristenafrantisku24.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200103910-f277df3723/Frantisek4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200103912-d087ad1823/frantisek33.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200103909-9018491114/frantisek1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200151973-d8e60d9e03-public/hristenafrantisku23.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Veřejné zimní bruslení - hřiště Na Františku</h1>
+<span class="muted">Areál vedle Nemocnice Na Františku v Kozí ulici na Praze 1</span></div>
+<div style="display:flex;gap:10px"><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.092541995835326,14.42252199999938" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Praha</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p style="background:#FBE3DF;color:#8A2A1B;padding:12px 16px;border-radius:6px;font-weight:600">Toto místo je podle našich informací trvale uzavřené.</p><h2>Sportovní areál Na Františku - trvale uzavřen.</h2>
+<p><strong>Ledová plocha v areálu na Františku v Praze 1 je opět v provozu od poloviny listopadu.</strong> Na venkovním kluzišti o rozměrech 40 x 20 metrů můžete zabruslit každý den v týdnu, k využití je i půjčovna bruslí a jejich broušení.</p>
+<p><img alt="Veřejné zimní bruslení - hřiště Na Františku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001107-ef651f05f5/Brusleni_Na_Frantisku_640px.jpg"/></p>
+<p><strong>Kluziště na Františku má poněkud jiné podmínky, je určeno i školám v Praze 1,</strong> a tak bude veřejné bruslení orientováno především na odpoledne.  Na venkovním kluzišti o rozměrech 40 x 20 metrů můžete zabruslit každý den v týdnu, k využití je i půjčovna bruslí a jejich brousení.</p>
+<p><strong>Součástí bruslařské sezony Na Františku je zajímavý kurz </strong><strong>EXTREME SKATING.</strong> Jedná se o kondiční bruslařský program pod vedením profesionálních trenérů. Program je uzpůsoben pro zdatné či pokročilé bruslaře, stejně tak pro úplné začátečníky. Tréninkové jednotky budou <strong>každou středu</strong> v čase od 6:45 do 7:45 hod. , od listopadu do března. Cena kurzu je 1 200,- Kč a zahrnuje 4 tréninkové jednotky včetně využití šatnového prostoru, sprch, půjčení bruslí a parkování v objektu. Po tréninku je možné občerstvení přímo v areálu.</p>
+<p><img alt="Veřejné zimní bruslení - hřiště Na Františku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200103911-718e272887/Frantisek23.jpg"/></p>
+<h2>Pondělí - Čtvrtek</h2>
+<table>
+<tbody>
+<tr>
+<td><strong>8:00 - 15:00 hod</strong></td>
+<td><strong>bruslení pro veřejnost</strong></td>
+</tr>
+<tr>
+<td><strong>8:00 - 09:45 hod  </strong><strong>jen Úterý</strong></td>
+<td><strong>hokej pro školy Prahy 1</strong></td>
+</tr>
+<tr>
+<td><strong>10:00 - 11:30 hod  jen Úterý</strong></td>
+<td><strong>tréninky základních škol Prahy 1</strong></td>
+</tr>
+<tr>
+<td><strong>11:30 - 15:00 hod  jen Úterý</strong></td>
+<td><strong>bruslení pro veřejnost</strong></td>
+</tr>
+<tr>
+<td><strong>15:00 - 15:30 hod</strong></td>
+<td><strong>úprava ledové plochy</strong></td>
+</tr>
+<tr>
+<td><strong>15:30 - 17:30 hod</strong></td>
+<td><strong>bruslení pro veřejnost</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Pátek</h2>
+<table>
+<tbody>
+<tr>
+<td><strong>08:00 - 13:00 hod</strong></td>
+<td><strong>bruslení pro veřejnost</strong></td>
+</tr>
+<tr>
+<td><strong>13:00 - 13:30 hod</strong></td>
+<td><strong>tréninky pro děti z Prahy 1</strong></td>
+</tr>
+<tr>
+<td><strong>15:30 - 16:00 hod</strong></td>
+<td><strong>úprava ledové plochy</strong></td>
+</tr>
+<tr>
+<td><strong>16:00 - 17:30 hod</strong></td>
+<td><strong>bruslení pro veřejnost</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Sobota</h2>
+<table>
+<tbody>
+<tr>
+<td><strong>10:30 - 12:00 hod</strong></td>
+<td><strong>hokej pro veřejnost 70,-Kč/os</strong></td>
+</tr>
+<tr>
+<td><strong>12:30 - 14:30 hod</strong></td>
+<td><strong>bruslení pro veřejnost</strong></td>
+</tr>
+<tr>
+<td><strong>15:00 - 17:00 hod</strong></td>
+<td><strong>bruslení pro veřejnost</strong></td>
+</tr>
+<tr>
+<td><strong>17:30 - 19:00 hod</strong></td>
+<td><strong>bruslení pro veřejnost</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Neděle</h2>
+<table>
+<tbody>
+<tr>
+<td><strong>10:00 - 12:00 hod</strong></td>
+<td><strong>bruslení pro veřejnost</strong></td>
+</tr>
+<tr>
+<td><strong>12:30 - 14:30 hod</strong></td>
+<td><strong>bruslení pro veřejnost</strong></td>
+</tr>
+<tr>
+<td><strong>15:00 - 17:00 hod</strong></td>
+<td><strong>bruslení pro veřejnost</strong></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Veřejné zimní bruslení - hřiště Na Františku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200103910-f277df3723/Frantisek4.jpg"/></p>
+<p><strong>Vstupenka je platná vždy na jedno časové pásmo!!! </strong><br/>
+Časové pásmo je jednotlivý čas (úsek) bruslení, od - do.</p>
+<table>
+<tbody>
+<tr>
+<td><strong>Děti 0 - 14 let</strong></td>
+<td><strong>40,-Kč/os</strong></td>
+</tr>
+<tr>
+<td><strong>Dospělí</strong></td>
+<td><strong>70,-Kč/os</strong></td>
+</tr>
+<tr>
+<td><strong>Pronájem led.plochy</strong></td>
+<td><strong>2100,-Kč/hod</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em><strong>Po - Pá 8:00 - 15:30 ZŠ a Střední školy se sídlem MČ Praha 1 v rámci výuky bruslení zdarma</strong>.</em></p>
+<table>
+<tbody>
+<tr>
+<td><img alt="Veřejné zimní bruslení - hřiště Na Františku" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200151973-d8e60d9e03-public/hristenafrantisku23.jpg"/></td>
+<td> </td>
+<td>
+<p><strong>Půjčení bruslí </strong><br/>
+			jeden pár 50,-Kč / vratná záloha 500,- Kč</p>
+<p><strong>Broušení bruslí</strong></p>
+<table>
+<tbody>
+<tr>
+<td><strong>Normální - čisté brusle</strong></td>
+<td><strong>50,- Kč/pár</strong></td>
+</tr>
+<tr>
+<td><strong>Nové, zrezavělénebo </strong><strong>dámské brusle</strong></td>
+<td><strong>80,- Kč/pár</strong></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<h2>Sportovní areál Na Františku - trvale uzavřen.</h2>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Veřejné bruslení - Na Františku</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/praha-vylety/?mobileVersion=0">PRAHA</a> - Praha 1 – Josefov</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p><strong>Areál vedle Nemocnice Na Františku</strong></p>
+<p>v Kozí ulici    na Praze 1</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/zabavni-parky-a-atrakce-pro-deti-bobove-drahy-lanove-parky-vyletni-vlacky/?mobileVersion=0">Atrakce pro děti</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně</strong>  OD 8 (10h) HODIN - DO  17:30 HODIN - zimní sezona</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti do 14 let / Pronájem plochy)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(70 KČ/ 70 KČ / 40 KČ / 2100 KČ/hod)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="YG1J_UWr2tY" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/YG1J_UWr2tY/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;verejne-zimni-brusleni-hriste-na-frantisku&quot;, &quot;lat&quot;: 50.09254, &quot;lng&quot;: 14.42252, &quot;t&quot;: &quot;Veřejné zimní bruslení&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/praha/verejne-zimni-brusleni-hriste-na-frantisku/index.html&quot;, &quot;r&quot;: &quot;Praha&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Areál vedle Nemocnice Na Františku v Kozí ulici na Praze 1</dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/praha/muzeum-alchymie-speculum-alchemiae-nejtajemnejsi-dum-v-praze/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200190785-8e6e58f678/V destilační peci vznikl i věhlasný elixír věčného mládí.jpg" alt="Muzeum alchymie" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Muzeum alchymie</b><span class="small muted">Praha</span><span class="small muted">0 km</span></a><a class="item" href="../../../kam-na-vylet/praha/narodni-zemedelske-muzeum-letna/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200154394-d77d1d8770/Laboratoř ticha.jpg" alt="Národní zemědělské muzeum" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Národní zemědělské muzeum</b><span class="small muted">Praha</span><span class="small muted">0 km</span></a><a class="item" href="../../../kam-na-vylet/praha/postovni-muzeum-praha/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200007755-5437655315/Poštovní muzeum Praha.jpg" alt="Poštovní muzeum Praha" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Poštovní muzeum Praha</b><span class="small muted">Praha</span><span class="small muted">0 km</span></a><a class="item" href="../../../kam-na-vylet/praha/narodni-technicke-muzeum-v-praze/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200038107-72cf3732e1/foto-narodni-technicke-muzeum.jpg" alt="Národní technické muzeum v Praze" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Národní technické muzeum v Praze</b><span class="small muted">Praha</span><span class="small muted">1 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyklostezka - Z České Skalice na Kuks za Matyášem Bernardem Braunem | Tipnavylety.cz</title>
+<meta name="description" content="Nenáročný cyklovýlet Vás provede přírodou a rovinatým terénem mezi Českou Skalicí a Jaroměří. Navštívíte jednu z nejkrásnějších památek Podzvičínska, Hospital Kuks.Jedná se o bývalý klášter se špitálem a kostelem Nejsvětější…">
+<meta property="og:title" content="Cyklostezka - Z České Skalice na Kuks za Matyášem Bernardem Braunem | Tipnavylety.cz">
+<meta property="og:description" content="Nenáročný cyklovýlet Vás provede přírodou a rovinatým terénem mezi Českou Skalicí a Jaroměří. Navštívíte jednu z nejkrásnějších památek Podzvičínska, Hospital Kuks.Jedná se o bývalý klášter se špitálem a kostelem Nejsvětější…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a> › Atrakce a zoo › Cyklostezka</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093207-6bdec6cd85/zamek-ratiborice uvod.jpeg" data-lb data-alt="Cyklostezka"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093207-6bdec6cd85/zamek-ratiborice uvod.jpeg" alt="Cyklostezka" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093029-81f0b83e48/_f_630foto20_nadrazi ceska skalice.jpg" data-lb data-alt="Cyklostezka"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200093029-81f0b83e48/_f_630foto20_nadrazi ceska skalice.jpg" alt="Cyklostezka" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093035-6435b65312/Husovo náměstí - ceska skalice.jpg" data-lb data-alt="Cyklostezka"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200093035-6435b65312/Husovo náměstí - ceska skalice.jpg" alt="Cyklostezka" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093033-087090969c/Česká Skalice, autor Jan Špelda.JPG" data-lb data-alt="Cyklostezka"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200093033-087090969c/Česká Skalice, autor Jan Špelda.JPG" alt="Cyklostezka" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093031-e81c4e917d/ceska skalice stara radnice.jpg" data-lb data-alt="Cyklostezka"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200093031-e81c4e917d/ceska skalice stara radnice.jpg" alt="Cyklostezka" loading="lazy"><span class="all">Všech 42 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093057-34123350cb/Ratibořice,_skleník.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093037-344f735497/IMG_0572.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093039-75f0e76eb8/IMG_0574.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093040-f05a8f24ee/IMG_0575.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093067-264a727443/zamek-ratiborice-2-.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093208-9c0779dfaf/zamek-ratiborice uvod.jpeg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093060-c44d1c641f/RR-CR-KP-ratiboricky-mlyn.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093068-b7cacb8c4c/zamek-ratiborice3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093062-65cb966c53/Rudrův mlýn v Ratibořicích.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093030-50bfc51b97/babiččino udoli.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093045-e8d8ee9d41/kuks1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093046-792887b1c7/kuks-2.gif" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093047-7156e72cb5/KUKS-05.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093063-ef218f016c/sochy.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093064-7b85e7c7f3/th_nkp_hospital_kuks.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093043-8446885417/krizova cesta 21. stoleti.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093034-ac7c4ad755/expozice kuks.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093042-0553e064e5/josefov-pevnost-1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093055-499544aaf7/pevnost josefov3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093059-5b1a35c150/RR-CR-KP-pevnost-josefov.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093053-0e0a40f027/pevnost josefov1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093056-092010a196/Pevnost Josefov-2006.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093054-b40c2b5062/pevnost josefov2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093049-c0c82c1c19/motogalerie.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093061-9e7169f6b4/RR-CR-Šestajovice-04.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093050-1fe2720de0/motogalerie2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093051-e9c69eac10/motogalerie3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093048-0c1ff0d1a3/motogalerie sestajovice.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093052-82df684d41/obec-vlckovice-v-podkrkonosi.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093058-19ae81aa7f/rozkos vodni nadrz.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093032-653db66394/cyklo ceska skalice kuks m.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093026-ac3d3ae311/Husovo náměstí - ceska skalice.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093062-65cb966c53/Rudr%C5%AFv%20ml%C3%BDn%20v%20Ratibo%C5%99ic%C3%ADch.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093022-b2c72b4bb0/zamek-chvalkovice.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093023-9af129bec1/expozice kuks.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093024-e4b2fe6a6c/krizova cesta 21. stoleti.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093025-a1a24a29b8/motogalerie sestajovice.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Cyklostezka - Z České Skalice na Kuks za Matyášem Bernardem Braunem</h1>
+<span class="muted">Z České Skalice na Kuks za Matyášem Bernardem Braunem</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.ceskaskalice.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.379254271533064,15.90324164032135" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Východní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Nenáročný cyklovýlet Vás provede přírodou a rovinatým terénem mezi Českou Skalicí a Jaroměří. </strong>Navštívíte jednu z nejkrásnějších památek Podzvičínska, Hospital Kuks.Jedná se o bývalý klášter se špitálem a kostelem Nejsvětější Trojice s hrobkou rodiny Sporck. <strong>Za shlédnutí stojí i křížová cesta 21. Století od 15 sochařů tří generací a Přírodní galerie Braunových plastik.</strong></p>
+<p><strong>Průběh Trasy: žlutá turistická značka</strong></p>
+<p>Česká Skalice, železniční stanice – Česká Skalice, Pivovarská ulice (0,5 km) – Cyklotrasa 4018 Česká Skalice – Ratibořice (3,5 km) – Cyklotrasa 4098  Ratibořice – Vlčkovice v Podkrkonoší (15 km) – modrá turistická zn. – Kuks (18 km) – Cyklotrasa (24 km) Kuks – Josefov (27 km) – Cyklotrasa 4034 Josefov – Šestajovice (34 km) – cyklotrasa 4058 Šestajovice – přehrada Rozkoš (40 km) – Česká Skalice, železniční stance (43 km).</p>
+<p><strong>Česká Skalice - Husovo. náměstí</strong></p>
+<p><img alt="Cyklostezka - Z České Skalice na Kuks za Matyášem Bernardem Braunem" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093026-ac3d3ae311/Husovo náměstí - ceska skalice.jpg"/></p>
+<h2>Popis trasy:</h2>
+<p><strong>Výlet začneme u železniční stanice v České Skalici. Odsud nás vyvede žlutá tur. značka městem do Pivovarské ulice k modré pásové cykloznačce cyklotrasy  4018.</strong> Projedeme podle firmy Dedra, po lávce přes řeku Úpu a odbočíme vpravo směrem k Ratibořicím. Trasu č. 4018 opustíme asi  50 m za parkovištěm u Ratibořického zámku, kde směrovka ukazuje odbočit vlevo na trasu č. 4098 směr Choustíkovo Hradiště. </p>
+<p><img alt="Cyklostezka - Z České Skalice na Kuks za Matyášem Bernardem Braunem" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093067-264a727443/zamek-ratiborice-2-.jpg"/></p>
+<p><strong>Projedeme ovocnými sady, osadou Větrník, obcemi Miskolezy, Chvalkovice, Velká Bukovina</strong> a před koncem obce Vlčkovice v Podkrkonoší nesmíme přehlédnout modrou tur. značku. Na to je třeba odbočit ze silnice vlevo přes mostek ( před žlutým rodinným domem) a dovede nás přímo do Kuksu k mostu přes řeku Labe. Od mostu se napojíme na národní cyklotrasu č.24 zvanou Labská cesta vedoucí přes obec Heřmanice do Jaroměře a po obvodu města mezi dva mosty pod Josefovem. Odbočíme vlevo na most přes řeku Metuji a nastoupíme na začínající cyklotrasu č. 4034. Projedem náměstí v Josefově, pak kolem letiště do obce Starý Ples a Šestajovice. V této obci na křižovatce odbočíme vlevo na začátek cyklotrasy č. 4058 vedoucí do Velké Jesenice a k přehradě Rozkoš. Polní cesta končí u silnice. Zde odbočíme vlevo a dojedeme do Ćeské Skalice pod náměstí. Vpravo Lidickou ulicí se dostaneme k nádraží.</p>
+<p><img alt="Cyklostezka - Z České Skalice na Kuks za Matyášem Bernardem Braunem" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093062-65cb966c53/Rudr%C5%AFv%20ml%C3%BDn%20v%20Ratibo%C5%99ic%C3%ADch.jpg"/></p>
+<p><strong>Zajímavá místa na trase:</strong></p>
+<h2>Zámek Ratibořice</h2>
+<p><strong>Původní barokní letohrádek přestavěn v duchu pozdního středověkého klasicismu.</strong> Při návštěvě Starého bělidla a Rudrova mlýna se ocitnete přímo ve světě postav z Babičky Boženy Němcové. V zámeckých salonech na vás dýchne fluidum vznešeného panského sídla a pod staletými stromy zámeckého parku můžete romanticky snít o krásné a záhadné paní kněžně a o její půvabné schovance.</p>
+<h2>Zámek Chvalkovice</h2>
+<p><strong>Tvrz která se připomíná již ve 14.stol., byla postavena z kamene </strong>a částečně sroubena ze dřeva. V letech 1830-1833 pobývala na zámku Barunka Panklová v rodině správce Hocha. Dnes je zámek v rukou soukromého majitele a prochází rozsáhlou rekonstrukcí. Kostel sv. Jiljí ve Chvalkovivích - Původně gotický kostel, založený Berkou z Dubé, byl přestavěn v letech 1690 -1694 nákladem Ferdinanda Rudolfa Dobřenského v barokním slohu.</p>
+<p><img alt="Cyklostezka - Z České Skalice na Kuks za Matyášem Bernardem Braunem" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093022-b2c72b4bb0/zamek-chvalkovice.jpg"/></p>
+<h2>Hospital Kuks</h2>
+<p><strong>Barokní komplex, lapidárium soch Matyáše B. Brauna, </strong>barokní lékárna, kostel nejsvětější trojice, kaple, hrobka a zahrada. Myšlenka zřídit v kuksském hospitálu České farmaceutické muzeum (ČFM) se rodila v letech 1970-72.</p>
+<h2>Expozice Českého farmatického muzea na Kuksu</h2>
+<p><strong>Kromě výstavních úkolů, zdravotně farmaceutické osvěty, </strong>má ČFM jako vědecké pracoviště v oblasti dějin farmacie a farmaceutické muzeologie sloužit i pedagogickým potřebám farmaceutických škol. Sbírka s archivem a knihovnou se proto stala badatelskou základnou farmaceutické muzeologie i historie farmacie.</p>
+<p><strong>Historická sbírka fakulty obsahuje nejrůznější sbírkové předměty (muzeálie), jako např. léčiva a přípravky farmaceutického průmyslu </strong>(na 6.000 registrovaných kusů), lékárenské stojatky a jiné nádoby, též obalový materiál: sáčky, krabičky, etikety. Dále výrobní nástroje a přístroje jako váhy a závaží, hmoždíře, mlýnky, lisy, pilulkovnice, tabletovačky, chemické sklo. Několik mobiliářů z lékáren, skříně, táry, některé jsou již vystavené. Je tu i sbírka fotografií, plakátů, reklamních tisků a téměř tisíc exlibris českých a slovenských farmaceutů, sochy, reliéfy, obrazy; diplomy farmaceutů jsou rovněž zastoupeny. Muzeálie doplňuje rozsáhlý archiv a 14.306 evidovaných svazků knih a časopisů. <strong>Je to největší farmaceutická historická knihovna v ČR.</strong></p>
+<p><img alt="Cyklostezka - Z České Skalice na Kuks za Matyášem Bernardem Braunem" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093023-9af129bec1/expozice kuks.jpg"/></p>
+<h2>Braunův Betlém</h2>
+<p><strong>Braunův Betlém je monumentální sochařské umělecké dílo z období baroka </strong>z 18tého století. Jedná se o skupinu soch a reliéfů vytvořených proslulým barokním umělcem Matyášem Bernardem Braunem, které byly vytvořeny a ponechány ve volné přírodě v Novém lese mezi městem Dvorem Králové a obcí Kuks.</p>
+<h2>Křížová cesta 21. Století</h2>
+<p><strong>Kuks nejsou jen barokní sochy Matyáše Brauna.</strong> Naleznete tu i soudobé sochy předních českých sochařů. Mezi Kuksem a Braunovým Betlémem takzvaná Křížová cesta 21. století. Tvoří ji 15 soch, které ztvárňují příběh nadějí a utrpení člověka. Galerie moderního sochařství v přírodě je volně přístupná. Sochy tu stojí od roku 2008. Místo je jen 2 km daleko z Kuksu v sousední obci Stanovice. Dovede vás k němu <strong>naučná stezka Půjdem spolu do Betléma</strong> nebo červená turistická značka. Vůz můžete zaparkovat v obci Stanovice.</p>
+<p><img alt="Cyklostezka - Z České Skalice na Kuks za Matyášem Bernardem Braunem" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093024-e4b2fe6a6c/krizova cesta 21. stoleti.jpg"/></p>
+<h2>Pevnost Josefov</h2>
+<p><strong>Romantická a tajuplná prohlídka podzemních chodeb s osvětlením ručními lampami. </strong>Jakmile vstoupíte do Josefova, již se v pevnosti samotné nacházíte. Jedná se totiž o jedinečný komplex, o ideální pevnostní město. Všimněte si místních domů – dosahují jen určité předepsané výšky a dále hradebních valů a příkopů, které lemují město po jeho obvodu.</p>
+<p><img alt="Cyklostezka - Z České Skalice na Kuks za Matyášem Bernardem Braunem" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093042-0553e064e5/josefov-pevnost-1.jpg"/></p>
+<h2>Motogalerie v Koutě v Šestajovicích</h2>
+<p>Zavede vás do kouzelného světa historických motocyklů  a zároveň nahlédněte do světa historických hraček pro nejmenší. <strong>Návštěvníkům nabízíme k zhlédnutí více než 80 cestovních a sportovních motocyklů a také výstavu hraček, kočárků a panenek našich babiček.</strong></p>
+<p><strong><img alt="Cyklostezka - Z České Skalice na Kuks za Matyášem Bernardem Braunem" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200093025-a1a24a29b8/motogalerie sestajovice.jpg"/></strong></p>
+<h2>Vodní dílo Rozkoš</h2>
+<p><strong>Vodní nádrž Rozkoš, s nadsázkou též přezdívaná Východočeské moře, </strong>slouží jako protipovodňová ochrana, ale také k rekreaci, vodním sportům a ryb.</p>
+<p><strong><em>Akuální a podrobnější informace na  <a href="http://www.ceskaskalice.cz" rel="noopener" target="_blank">www.ceskaskalice.cz</a></em></strong></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Cyklostezka z České Skalice na Kuks</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/vychodni-cechy-vylety/?mobileVersion=0">Východní Čechy</a><strong> - Česká Skalice</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Z České Skalice na Kuks za Matyášem Bernardem Braunem</p>
+</td>
+</tr>
+<tr>
+<td><strong>TRASA:</strong></td>
+<td><strong>24 Km</strong> - 5 zastávek</td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/cyklotrasy-a-cyklostezky-fotogalerie-a-videa/?mobileVersion=0">Cyklostezky</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td>Celoročně otevřeno</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti do 1M / Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>Zdarma</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 491 453 870, 773 578 112 </td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td><strong><a href="mailto:infocentrum@ceskaskalice.cz">infocentrum@ceskaskalice.cz</a>                                      </strong></td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="L8EB8sHk_is" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/L8EB8sHk_is/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="vMrvvQEdfco" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/vMrvvQEdfco/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="4t4IPvav_44" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/4t4IPvav_44/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;cyklostezka-z-ceske-skalice-na-kuks-za-matyasem-bernardem-braunem&quot;, &quot;lat&quot;: 50.37925, &quot;lng&quot;: 15.90324, &quot;t&quot;: &quot;Cyklostezka&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/vychodni-cechy/cyklostezka-z-ceske-skalice-na-kuks-za-matyasem-bernardem-braunem/index.html&quot;, &quot;r&quot;: &quot;Východní Čechy&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Z České Skalice na Kuks za Matyášem Bernardem Braunem</dd></div><div><dt>Telefon</dt><dd>+420 491 453 870, 773 578 112</dd></div><div><dt>E-mail</dt><dd>infocentrum@ceskaskalice.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.ceskaskalice.cz" rel="noopener" target="_blank">ceskaskalice.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/vychodni-cechy/ceske-farmaceuticke-muzeum-hospital-kuks/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200162953-6ab926bb32/ceske-farmaceuticke-muzeum-hospital-kuks44.jpg" alt="České farmaceutické muzeum" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>České farmaceutické muzeum</b><span class="small muted">Východní Čechy</span><span class="small muted">2 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/zoo-dvur-kralove-nad-labem/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200057573-db33edc2e1/025_Pavilon_selem__Vybehy_tygru_Letecky.JPG" alt="ZOO Dvůr Králové nad Labem" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>ZOO Dvůr Králové nad Labem</b><span class="small muted">Východní Čechy</span><span class="small muted">10 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/cyklostezkou-z-hradce-kralove-do-josefova-a-jaromere/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200000869-b0014b0faf/cyklostezka z hradce do jaroměre.jpg" alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Cyklostezkou z Hradce Králové do Josefova a Jaroměře</b><span class="small muted">Východní Čechy</span><span class="small muted">11 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/fly-zone-park-hradec-kralove/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200198313-3675b3675d/Dodgeball a Larpgame.jpg" alt="FLY ZONE PARK" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>FLY ZONE PARK</b><span class="small muted">Východní Čechy</span><span class="small muted">19 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

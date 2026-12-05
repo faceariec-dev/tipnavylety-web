@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muzeum MHD - V tramvajové vozovně v Praze-Střešovicích | Tipnavylety.cz</title>
+<meta name="description" content="V tramvajové vozovně v Praze-Střešovicích se nachází jedinečná sbírka památek z historie městské hromadné dopravy v hlavním městě České republiky. Stálou expozici „Muzea městské hromadné dopravy v Praze“ otevřel v květnu 1993…">
+<meta property="og:title" content="Muzeum MHD - V tramvajové vozovně v Praze-Střešovicích | Tipnavylety.cz">
+<meta property="og:description" content="V tramvajové vozovně v Praze-Střešovicích se nachází jedinečná sbírka památek z historie městské hromadné dopravy v hlavním městě České republiky. Stálou expozici „Muzea městské hromadné dopravy v Praze“ otevřel v květnu 1993…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/praha/index.html">Praha</a> › Jeskyně a muzea › Muzeum MHD</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188960-b43e8b538f/VYSTAVA MUZEUM MHD.jpg" data-lb data-alt="Muzeum MHD"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188960-b43e8b538f/VYSTAVA MUZEUM MHD.jpg" alt="Muzeum MHD" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188969-e8783e972a/Stručně o muzeu.jpg" data-lb data-alt="Muzeum MHD"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200188969-e8783e972a/Stručně o muzeu.jpg" alt="Muzeum MHD" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188970-7727e78210/VYSTAVA MUZEUM MHD.jpg" data-lb data-alt="Muzeum MHD"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200188970-7727e78210/VYSTAVA MUZEUM MHD.jpg" alt="Muzeum MHD" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188971-7723a781e2/VYSTAVA MUZEUM MHD1.jpg" data-lb data-alt="Muzeum MHD"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200188971-7723a781e2/VYSTAVA MUZEUM MHD1.jpg" alt="Muzeum MHD" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188972-ebd53eccee/VYSTAVA MUZEUM MHD2.jpg" data-lb data-alt="Muzeum MHD"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200188972-ebd53eccee/VYSTAVA MUZEUM MHD2.jpg" alt="Muzeum MHD" loading="lazy"><span class="all">Všech 18 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188973-8aa9b8ba44/VYSTAVA MUZEUM MHD3.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188974-1a5ae1b545/VYSTAVA MUZEUM MHD4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188976-cb132cc0ce/VYSTAVA MUZEUM MHD6.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188977-7139a72335/VYSTAVA MUZEUM MHD7.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188975-52f5953f04/VYSTAVA MUZEUM MHD5.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188978-b2a1bb39b9/VYSTAVA MUZEUM MHD8.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188961-b148ab242b/Stručně o muzeu.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188965-1f74f206ef/VYSTAVA MUZEUM MHD4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188966-667e867784/VYSTAVA MUZEUM MHD5.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188967-6483e657da/VYSTAVA MUZEUM MHD3.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188968-afd07b0c9d/VYSTAVA MUZEUM MHD6.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188962-e107de202d/VYSTAVA MUZEUM MHD7.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188959-bcfc6bdf5b/VYSTAVA MUZEUM MHD8.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Jeskyně a muzea</span><h1>Muzeum MHD - V tramvajové vozovně v Praze-Střešovicích</h1>
+<span class="muted">Patočkova 4 Praha 6 Střešovice</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.dpp.cz/muzeum-mhd" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.0944533707049,14.386415065563313" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Praha</dd></div>
+<div><dt>Kategorie</dt><dd>Jeskyně a muzea</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>všechny · za každého počasí</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>V tramvajové vozovně v Praze-Střešovicích se nachází jedinečná sbírka památek</strong> z historie městské hromadné dopravy v hlavním městě České republiky. Stálou expozici „Muzea městské hromadné dopravy v Praze“ otevřel v květnu 1993 Dopravní podnik hl. m. Prahy, akciová společnost. Veřejnosti jsou v ní představeny více než čtyři desítky historických vozidel a mnoho dalších exponátů - modelů, fotografií, historických dokumentů, jízdenek, plánků.</p>
+<h2>Stručně o muzeu...</h2>
+<p><strong>Dne 14. května 1993 otevřel pražský primátor Jan Koukal slavnostně Muzeum městské hromadné dopravy</strong> v Praze, které je umístěno v historickém objektu tramvajové vozovny v Praze - Střešovicích. Už samotná vozovna byla v roce 1991 vyhlášena technickou památkou. Byla postavena v roce 1909 a je typickou ukázkou účelových dopravních staveb Elektrických podniků hlavního města Prahy z období počátků pražské městské hromadné dopravy. Svému účelu - deponování a údržbě tramvajových vozidel sloužila až do roku 1992, kdy byla zahájena její adaptace na muzeum.</p>
+<p><img alt="Muzeum MHD - V tramvajové vozovně v Praze-Střešovicích" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188961-b148ab242b/Stručně o muzeu.jpg"/></p>
+<p><strong>Dne 21. července 1998 byl soubor 50 historických vozidel městské hromadné dopravy</strong> a 34 dalších sbírkových předmětů v Muzeu prohlášen Ministerstvem kultury ČR za kulturní památku. Kromě vlastních vozidel a předmětů Muzeum vystavuje také dlouhodobě zapůjčené exponáty Národního technického muzea.</p>
+<p><img alt="Muzeum MHD - V tramvajové vozovně v Praze-Střešovicích" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188965-1f74f206ef/VYSTAVA MUZEUM MHD4.jpg"/></p>
+<p><strong>Střešovická vozovna však není jen muzeem. </strong>Z jedné její haly jsou vypravovány i některé provozní soupravy historických tramvají - ty však nejsou muzejními exponáty. Vyjíždějí odsud na svoji trasu o sobotách, nedělích a svátcích v letní sezóně například okružní linka 41, případně i vozy podle přání různých zahraničních i tuzemských zájemců.</p>
+<p><img alt="Muzeum MHD - V tramvajové vozovně v Praze-Střešovicích" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188966-667e867784/VYSTAVA MUZEUM MHD5.jpg"/></p>
+<h2>Výstava o historii MHD v Praze</h2>
+<p><strong>Nedílnou součástí expozice je stálá výstava o historii městské hromadné dopravy v Praze</strong>. Vznikla za spolupráce Historického archivu Dopravního podniku hl. m. Prahy, akciové společnosti s celou řadou institucí: Státním ústředním archivem, Archivem hlavního města Prahy, Společností městské dopravy i se členy Kroužku městské dopravy Kulturního domu Vltavská v Praze 7. </p>
+<p><img alt="Muzeum MHD - V tramvajové vozovně v Praze-Střešovicích" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188967-6483e657da/VYSTAVA MUZEUM MHD3.JPG"/></p>
+<p><strong>Návštěvníci muzea mají možnost shlédnout unikátní fotografie, kopie historických dokumentů, plánků, jízdenek</strong>, ale také videopořady s jedinečnými filmovými materiály z fondů Národního filmového archivu. Muzeum hlavního města Prahy do expozice dlouhodobě zapůjčilo soubor modelů dalších pražských historických vozidel MHD, které se do dnešních dnů již nedochovaly. Akciová společnost ČKD Tatra v muzeu vystavuje model rychlodrážního vozidla R 1, připravovaného na počátku 70. let pro pražské metro.</p>
+<p><img alt="Muzeum MHD - V tramvajové vozovně v Praze-Střešovicích" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188968-afd07b0c9d/VYSTAVA MUZEUM MHD6.jpg"/></p>
+<p><strong>Muzeum je otevřeno od 30. března do 18. listopadu </strong></p>
+<p><strong><em>o sobotách, nedělích a svátcích </em></strong></p>
+<p><strong>v době od 9.00 do 17.00 hodin.</strong></p>
+<p><strong><img alt="Muzeum MHD - V tramvajové vozovně v Praze-Střešovicích" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188962-e107de202d/VYSTAVA MUZEUM MHD7.jpg"/></strong></p>
+<h2>Vstupenky:</h2>
+<p><em><strong>Základní vstupné</strong></em></p>
+<ul>
+<li>
+<p><strong>děti do 6 let:   zdarma</strong></p>
+</li>
+<li>
+<p><strong>děti 6–15 let:  30 Kč</strong></p>
+</li>
+<li>
+<p><strong>dospělí:   50 Kč</strong></p>
+</li>
+</ul>
+<p><em><strong>Slevy ze základního vstupného</strong></em></p>
+<p><strong>Výpravy nad 15 osob</strong></p>
+<ul>
+<li>
+<p><strong>děti 6–15 let:  20 Kč</strong></p>
+</li>
+<li>
+<p><strong>dospělí:  40 Kč</strong></p>
+</li>
+<li>
+<p><strong>Senioři</strong> - Držitelé senior pasu: <strong>vstup volný.</strong></p>
+</li>
+<li>
+<p><strong><em>Zaměstnanci Dopravního podniku</em><em> hl. m. Prahy, akciové společnosti</em></strong></p>
+</li>
+<li>
+<p><strong><em>Zaměstnanci DP, a. s., jejich rodinní příslušníci a důchodci DP</em><em>, a. s. </em><em>mají vstup zdarma.</em></strong></p>
+</li>
+</ul>
+<p><img alt="Muzeum MHD - V tramvajové vozovně v Praze-Střešovicích" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200188959-bcfc6bdf5b/VYSTAVA MUZEUM MHD8.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na</em></strong><strong>  <a href="http://www.dpp.cz/muzeum-mhd" rel="noopener" target="_blank">www.dpp.cz/muzeum-mhd</a></strong></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Muzeum MHD</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/praha-vylety/?mobileVersion=0">PRAHA</a> - Střešovice</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Patočkova 4</p>
+<p>Praha 6 Střešovice</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="http://www.dpp.cz/muzeum-mhd" rel="noopener" target="_blank">www.dpp.cz/muzeum-mhd</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/muzea-a-stale-expozice-fotogalerie-a-videa/?mobileVersion=0">Muzea a expozice</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>duben až listopad </strong>OD 9 HODIN - DO 17 HODIN víkendy</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Děti 6-15 let / Senioři / Děti do 6 let, Zaměstnanci)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(50 KČ/ 30 KČ / zdarma / zdarma)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 296 128 900, 296 128 923</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong>laska@dpp.cz</strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="TvyBapq6otg" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/TvyBapq6otg/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;muzeum-mhd&quot;, &quot;lat&quot;: 50.09445, &quot;lng&quot;: 14.38642, &quot;t&quot;: &quot;Muzeum MHD&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/praha/muzeum-mhd/index.html&quot;, &quot;r&quot;: &quot;Praha&quot;, &quot;c&quot;: &quot;m&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Patočkova 4 Praha 6 Střešovice</dd></div><div><dt>Telefon</dt><dd>+420 296 128 900, 296 128 923</dd></div><div><dt>E-mail</dt><dd>laska@dpp.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.dpp.cz/muzeum-mhd" rel="noopener" target="_blank">dpp.cz/muzeum-mhd</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/praha/mullerova-vila-narodni-kulturni-pamatka/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200107615-e81e4ea122/vila.jpg" alt="Müllerova vila" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Müllerova vila</b><span class="small muted">Praha</span><span class="small muted">1 km</span></a><a class="item" href="../../../kam-na-vylet/praha/petrinska-rozhledna-praha-1-mala-strana/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200008222-be539bf4dd/petrinska-rozhledna-w-3702.jpg" alt="Petřínská rozhledna" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Petřínská rozhledna</b><span class="small muted">Praha</span><span class="small muted">1 km</span></a><a class="item" href="../../../kam-na-vylet/praha/zrcadlove-bludiste-na-petrine/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200023444-309ec3198c/bludiste na petrine.jpg" alt="Zrcadlové bludiště na Petříně" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Zrcadlové bludiště na Petříně</b><span class="small muted">Praha</span><span class="small muted">1 km</span></a><a class="item" href="../../../kam-na-vylet/praha/ceske-muzeum-hudby-v-kostele-sv-mari-magdaleny/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200153979-c75bcc8550/Česke-muzeum-hudby1.jpg" alt="České muzeum hudby" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>České muzeum hudby</b><span class="small muted">Praha</span><span class="small muted">2 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

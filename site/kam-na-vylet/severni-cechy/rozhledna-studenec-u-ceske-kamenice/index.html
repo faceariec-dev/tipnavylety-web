@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rozhledna Studenec u České Kamenice | Tipnavylety.cz</title>
+<meta name="description" content="Studenec je jednou z našich nejstarších železných rozhleden. Byla postavena roku 1888 a zároveň se jednalo o významný triangulační bod Čech. Rozhledna se nachází na vrchu Studenec (736 m) cca 25 km východně od Děčína.">
+<meta property="og:title" content="Rozhledna Studenec u České Kamenice | Tipnavylety.cz">
+<meta property="og:description" content="Studenec je jednou z našich nejstarších železných rozhleden. Byla postavena roku 1888 a zároveň se jednalo o významný triangulační bod Čech. Rozhledna se nachází na vrchu Studenec (736 m) cca 25 km východně od Děčína.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a> › Hrady a zámky › Rozhledna Studenec u České Kamenice</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200005666-2a0512afe2/studenec.jpg" data-lb data-alt="Rozhledna Studenec u České Kamenice"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200005666-2a0512afe2/studenec.jpg" alt="Rozhledna Studenec u České Kamenice" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200005674-b462bb55d2-public/studenec.jpg" data-lb data-alt="Rozhledna Studenec u České Kamenice"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200005674-b462bb55d2-public/studenec.jpg" alt="Rozhledna Studenec u České Kamenice" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200005672-987819971d-public/rozhl2007.jpg" data-lb data-alt="Rozhledna Studenec u České Kamenice"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200005672-987819971d-public/rozhl2007.jpg" alt="Rozhledna Studenec u České Kamenice" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200005673-bcd70bdd0f-public/Studenec u České Kamenice..JPG" data-lb data-alt="Rozhledna Studenec u České Kamenice"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200005673-bcd70bdd0f-public/Studenec u České Kamenice..JPG" alt="Rozhledna Studenec u České Kamenice" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200005671-c029bc11b9-public/62213--resizecrop-c302x302.jpg" data-lb data-alt="Rozhledna Studenec u České Kamenice"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200005671-c029bc11b9-public/62213--resizecrop-c302x302.jpg" alt="Rozhledna Studenec u České Kamenice" loading="lazy"><span class="all">Všech 14 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200005675-4e37b4f320-public/vyhled_rozhledna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200166796-9dd6e9ed12-public/studenec323.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200166797-a13dfa2383-public/studenec333.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200166784-5fe7a60e1d/studenec333.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200005673-bcd70bdd0f/Studenec%20u%20%C4%8Cesk%C3%A9%20Kamenice..JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200166785-691ef6a18c/studenec323.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200005682-7722877dc1/Rozhledna_Studenec_097.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200005669-46dd047d6b/62213--resizecrop-c302x302.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200005667-a6496a83d9/vyhled_rozhledna.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Hrady a zámky</span><h1>Rozhledna Studenec u České Kamenice</h1>
+<span class="muted">vrch Studenec 405 02 Česká Kamenice</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.rozhlednastudenec.cz" rel="noopener" target="_blank">Oficiální web</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Severní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Hrady a zámky</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>všechny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Studenec je jednou z našich nejstarších železných rozhleden. Byla postavena roku 1888 a zároveň se jednalo o významný triangulační bod Čech. </strong>Rozhledna se nachází na vrchu Studenec (736 m) cca 25 km východně od Děčína.</p>
+<p><img alt="Rozhledna Studenec u České Kamenice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200166784-5fe7a60e1d/studenec333.jpg"/></p>
+<p><strong>Na vrcholu Studence stála již od roku 1854 dřevěná vyhlídková stavba, </strong>kterou zde nechal postavit majitel zdejšího panství kníže Ferdinand Kinský. Vyhlídka pravděpodobně sloužila i k zeměměřičským účelům, neboť vrchol Studence byl jedním z bodů tehdejší triangulace. Stavba však byla v roce 1865 kvůli špatnému stavu stržena. O postavení nové rozhledny na vrcholu rozhodl Horský spolek pro Českosaské Švýcarsko. Konstrukce byla zvolena jako příhradová z železných dílů s točitým schodištěm vyrobeným z litiny. 6 tun těžkou nýtovanou, 16 m vysokou konstrukci zajišťovaly v zemi 4 patky. Samotná realizace byla zadána Pražské strojírenské akciové společnosti Ruston a spol. Otevření se konalo 15. července 1888. <strong>V roce 1890 byl na vrchol vystavěn chodník z čedičových kamenů a 1893 rod Kinských nechal postavit ještě dřevěné pohostinství s nocležnou.</strong></p>
+<p><img alt="Rozhledna Studenec u České Kamenice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200005673-bcd70bdd0f/Studenec%20u%20%C4%8Cesk%C3%A9%20Kamenice..JPG"/></p>
+<p><strong>Od roku 1938 se z rozhledny dokonce stala i vojenská pozorovatelna,</strong> pro veřejnost však mohla sloužit dále. V 50. letech 20. stol. vyhořelo pohostinství, dodnes jsou patrné základy a sklepení. O rozhlednu se nikdo nestaral a proto v 90. letech 20. stol. již podléhala značné korozi a konstrukce se začala rozpadat, pro veřejnost se výstup stal dosti nebezpečným. V roce 1995 se Společnost přátel Děčína - Amici Decini rozhodla, že podnikne kroky k záchraně rozhledny. To se však setkalo s nevolí CHKO Lužické hory a Lesů ČR. Situace došla tak daleko, že údajný majitel rozhledny (majetkoprávní vztahy byly nejisté - pozemek pod rozhlednou byl Lesů ČR) chtěl nechat rozhlednu strhnout. Den před demolicí však Ministerstvo kultury ČR a Státní ústav památkové péče uznaly konstrukci rozhledny za ojedinělou a později zapsali do památkového fondu Státního ústavu památkové péče. v roce 1998 byly další snahy o záchranu konstrukce, jednání však ztroskotala na uznání majitele stavby až nakonec KČT dokázal, že je právoplatným vlastníkem a značně zchátralou rozhlednu v roce 2003 předal městu Česká Kamenice. </p>
+<p><img alt="Rozhledna Studenec u České Kamenice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200166785-691ef6a18c/studenec323.jpg"/></p>
+<p><strong>Dle odborníků však věž již nebyla schopná opravy. Začalo být uvažováno i postavení repliky rozhledny, </strong>z toho však sešlo. Roku 2007 bylo založeno Občanské sdružení Studený a Lipnice, kterému se podařilo s přispěním KČT, města Česká Kamenice a mnoha dobrovolným přispěvatelům a dalším institucím, že byla konstrukce v září 2007 rozřezána na 3 části a postupně snesena vrtulníkem do areálu soukromé firmy, kde čekala na opravu. Ta se uskutečnila a proto mohla být konstrukce po přípravných pracích na vrcholu (výstavba patek) znovu vrácena v celé své kráse na původní místo. Usazení proběhlo 14. března 2009 a slavnostní otevření 21. června 2009. <strong>Rozhledna nese na schodech tabulky se jmény sponzorů jednotlivých schodových stupňů.</strong></p>
+<p><img alt="Rozhledna Studenec u České Kamenice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200005682-7722877dc1/Rozhledna_Studenec_097.jpg"/></p>
+<p><strong>Rozhledna stojí na jednom z vrcholů Lužických hor, </strong>čedičovém vrchu Studenec, asi 4,5 km SV od města Česká Kamenice <strong>ve výšce 736 m n.m. </strong>K rozhledně se dá zaparkovat nejblíže v obci Líska, do které se dostaneme, když zabočíme ze silnice vedoucí z České Kamenice do Chřibské. Z Lísky se vydáme po modré TZT a poté narazíme na červenou. na rozcestí s názvem "Sedlo po Studencem" budeme pokračovat po červené TZT až na vrchol k rozhledně. Cesta je dlouhá asi 1,5 km. Vlakem se nejblíže dostaneme do České Kamenice (žel. trať č. 081 Děčín - Rumburk) kde půjdeme od nádraží kolem železniční tratě, která nás dovede na zelenou TZT, po té se vydáme do centra města, kde se napojíme na modrou TZT, ta nás zavede až do Lísky a dále po červené dle popisu výše. Cesta je dlouhá asi 7,5 km.</p>
+<p><img alt="Rozhledna Studenec u České Kamenice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200005669-46dd047d6b/62213--resizecrop-c302x302.jpg"/></p>
+<p><strong>Informace o rozhledně</strong></p>
+<ul>
+<li>
+<p><strong>Oficiální zpřístupnění:</strong> 15. července 1888 / 21. června 2009</p>
+</li>
+<li>
+<p><strong>postavena roku:</strong> 1888</p>
+</li>
+<li>
+<p><strong>Výška rozhledny:</strong> cca 15,5m</p>
+</li>
+<li>
+<p><strong>Výška vyhlídkové plošiny:</strong> 17m</p>
+</li>
+<li>
+<p><strong>Počet schodů:</strong> 93</p>
+</li>
+<li>
+<p><strong>přístupnost: </strong>volná</p>
+</li>
+<li>
+<p><strong>rozhled:</strong> částečný</p>
+</li>
+<li>
+<p><strong>konstrukce:</strong> železná</p>
+</li>
+<li>
+<p><strong>typ:</strong> samostatně stojící</p>
+</li>
+<li>
+<p><strong>Typ/materiál:</strong> železná rozhledna</p>
+</li>
+</ul>
+<p><strong>Lokalita: </strong>vrch Studenec cca 8km severovýchodně od České Kamenice, cca 25km východně od Děčína</p>
+<p><strong>Nadmořská výška:</strong> 736m</p>
+<h3>Výhled do okolí</h3>
+<p>Výhledu z rozhledny sice částečně brání stromy, ale přesto je možné vidět okolní vrcholky Lužických hor jako jsou Vlčí hora s rozhlednou, Jedlová s rozhlednou, Česká Kamenice, některé vrcholky Českého středohoří, Krušných hor, Děčínský Sněžník a za dobré viditelnosti je možné spatřit i Ještěd, Jizerské hory a Krkonoše.</p>
+<p><img alt="Rozhledna Studenec u České Kamenice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200005667-a6496a83d9/vyhled_rozhledna.jpg"/></p>
+<p><strong>Při návštěvě Studence bychom si neměli nechat ujít blízký Zlatý vrch,</strong> kde se po těžbě čediče v minulém století ukázaly až 30 m vysoké pěti a šestiboké čedičové sloupy. Kolem vrchu prochází naučná stezka a na vrchol nás dovede červená TZT. Zlatý vrch není sice tak známý jako podobně utvořená Panská skála u Kamenického Šenova, o to je však impozantnější.</p>
+<p><strong><em>Rozhledna je celoročně přístupná</em></strong></p>
+<p><strong>vstupné zdarma</strong></p>
+<p><em><strong>Akuální a podrobnější informace na</strong></em><a href="http://www.rozhlednastudenec.cz" rel="noopener" target="_blank">www.rozhlednastudenec.cz</a></p>
+<p><strong>Lokalita:</strong> vrch Studenec cca 8km severovýchodně od České Kamenice, cca 25km východně od Děčína</p>
+<h2><strong>ADRESA:</strong></h2>
+<p><strong>Rozhledna Studenec u České Kamenice</strong></p>
+<p>vrch Studenec</p>
+<p>405 02 Česká Kamenice</p>
+<table>
+<thead>
+<tr>
+<td>NÁZEV MÍSTA</td>
+<td>Rozhledna Studenec u Č. Kamenice</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-cechy-vylety/?mobileVersion=0">S</a><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-cechy-vylety/?mobileVersion=0">EVERNÍ ČECHY</a> </strong><strong>- Česká Kamenice</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>vrch Studenec</p>
+<p>405 02 Česká Kamenice</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="http://www.rozhlednastudenec.cz" rel="noopener" target="_blank">www.rozhlednastudenec.cz</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/rozhledny-fotogalerie-a-videa/?mobileVersion=0">Rozhledny</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně</strong>  <strong>celoročně</strong></td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti do 6 let)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(zdarma)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+</td>
+</tr>
+</tbody>
+</table></article>
+<aside class="aside"><dl class="dl"><div><dt>Adresa</dt><dd>vrch Studenec 405 02 Česká Kamenice</dd></div><div><dt>Web</dt><dd><a href="http://www.rozhlednastudenec.cz" rel="noopener" target="_blank">rozhlednastudenec.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

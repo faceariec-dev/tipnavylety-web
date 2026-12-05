@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tropic Hukvaldy - exotické rostliny a zvířata - Zoo | Tipnavylety.cz</title>
+<meta name="description" content="Expozice Tropic Hukvaldy je zaměřená hlavně na rodiny s dětmi .">
+<meta property="og:title" content="Tropic Hukvaldy - exotické rostliny a zvířata - Zoo | Tipnavylety.cz">
+<meta property="og:description" content="Expozice Tropic Hukvaldy je zaměřená hlavně na rodiny s dětmi .">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a> › Atrakce a zoo › Tropic Hukvaldy</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130707-1601116fb6/tropic.jpg" data-lb data-alt="Tropic Hukvaldy"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130707-1601116fb6/tropic.jpg" alt="Tropic Hukvaldy" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130731-c8a8cc9a39-public/Hrad-Hukvaldy-565.jpg" data-lb data-alt="Tropic Hukvaldy"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130731-c8a8cc9a39-public/Hrad-Hukvaldy-565.jpg" alt="Tropic Hukvaldy" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130730-249952593b-public/hradem-Hukvaldy.jpg" data-lb data-alt="Tropic Hukvaldy"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130730-249952593b-public/hradem-Hukvaldy.jpg" alt="Tropic Hukvaldy" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130757-584815941a-public/procházka-hradem-Hukvaldy.jpg" data-lb data-alt="Tropic Hukvaldy"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130757-584815941a-public/procházka-hradem-Hukvaldy.jpg" alt="Tropic Hukvaldy" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130767-265da2757a-public/zahrada-rododendrony.jpg" data-lb data-alt="Tropic Hukvaldy"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130767-265da2757a-public/zahrada-rododendrony.jpg" alt="Tropic Hukvaldy" loading="lazy"><span class="all">Všech 63 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130768-10dfc11dac-public/zahrada-v-asijskem-stylu.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130766-0701907fb2-public/zahrada-hukvaldy-jarni.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130717-08a34099d9-public/asijka-zahrada-hukvaldy2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130761-ae0caaf06e-public/tropic.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130725-d0a41d19e2-public/bonsaje-tropic-hukvaldy-19.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130751-7c9627d906-public/okrasna-zahrada.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130726-88f7f89f23-public/buhha-asijska-zahrada.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130758-0d33e0e2db-public/puma-hukvaldy.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130762-585d659578-public/tukan-hukvaldy.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130760-dda9adea4f-public/sklipkan.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130742-6611b670c6-public/kocka-bengalska.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130745-0ad8c0bd28-public/mainsky-myvali-kocour.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130769-b6e22b7dbb-public/zvěř-v-oboře-na-Hukvaldech.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130743-0e4bc0f469-public/leguan-zeleny.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130729-799287a8c1-public/holandsky-kozlik.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130763-4e7694f711-public/vodopad-tropic-hukvaldy.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130756-94c8995c2a-public/prodej-kaktusu.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130765-09f4b0aeed-public/vystavy-tropic-hukvaldy-5.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130744-48e1649db3-public/leknin5.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130719-bd074be013-public/asijska-zahrada2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130712-a3b2aa4ad7-public/10845768_877947272269739_4448066163560217002_o.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130713-905b791555-public/11001525_877947138936419_6167603082137288773_o.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130764-41616425ae-public/vystavy-tropic-hukvaldy-4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130714-80d7c81d2b-public/11018632_877947802269686_5266931108899549628_o-1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130715-90652915e8-public/11018721_877946932269773_5713072754957158637_o.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130716-44648455e5-public/ara-hukvaldy-2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130718-eb30fec2a9-public/asijska-lampa.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130720-9de779ee1c-public/asijska-zahrada3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130721-82acc83a6b-public/asijska-zahrada-hukvaldy.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130722-3c3b73d353-public/barevne-kaktusy.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130723-21dac22b35-public/bonsaje-tropic-hukvaldy-1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130724-e6429e73c1-public/bonsaje-tropic-hukvaldy-18.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130727-533e9543a7-public/expozice-6.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130728-ec16eed106-public/expozice-7.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130732-6dd576ecf0-public/hrad-prohlídka-54.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130733-839f584998-public/japonska-zahrada4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130734-405864152b-public/japonska-zahrada-v-noci.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130735-f2dfbf3da0-public/japonske-javory-tropic-hukvaldy.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130736-da31bdb2be-public/japonsky-javor-v-zahrade.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130737-c08c0c185d-public/jaro-v-asijske-zahrade.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130738-99db19ad57-public/jaro-v-japonske-zahrade.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130739-50bba51b4e-public/kaktu-5.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130740-058820681a-public/kaktusy-ve-skleniku.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130741-b1465b23fd-public/kameny-chodnik.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130746-b041cb13ba-public/mineraly-kameny-hukvaldy-1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130747-6df7f6ef16-public/mluvici-ptak-loskutak.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130748-2c8812d81d-public/motyli-091.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130749-b9263ba205-public/motyli-174.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130750-94d5895ceb-public/okrasna-japonska-zahrada.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130752-417bb42758-public/okrasna-zahrada-hukvaldy.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130753-e9d2deacca-public/opuncie.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130754-95d5096cef-public/orchideje-30.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130755-b6e3bb7ddb-public/orchideje-40.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130759-0bf5b0cf03-public/skleniky-v-tropic-hukvaldy.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130768-10dfc11dac/zahrada-v-asijskem-stylu.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130711-cce0dcdda6/11018632_877947802269686_5266931108899549628_o-1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130708-8287383818/Hrad-Hukvaldy-565.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130709-9fe98a0e44/japonsky-javor-v-zahrade.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Tropic Hukvaldy - exotické rostliny a zvířata - Zoo</h1>
+<span class="muted">Hukvaldy 51 739 46 Hukvaldy</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.tropichukvaldy.cz/oteviraci-doba" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=49.62460114870737,18.224862765052276" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Severní Morava</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Expozice Tropic Hukvaldy je zaměřená hlavně na rodiny s dětmi</strong><strong>.</strong></p>
+<p>Pro děti, na které jsme se zvlášť zaměřili, máme připraveny vodní překlápěčky, vodní kola, ve skleníku 2m vysoký vodopád a na zahradě potok se třemi jezírky s rybičkama. Děti se u nás často zajímají také o motýly, minerály, které jsou i prodejné, kvetoucí kaktusy, sukulenty a masožravé rostliny.Také si rády povídají s našimi mluvícími papoušky : Ara, Amazoňan, Žako a Kakadu, který nejen mluví, ale umí například i mávat.Nebo také s Loskutákem, který umí lépe napodobit intonaci lidského hlasu, než papoušci.</p>
+<p><img alt="Tropic Hukvaldy - exotické rostliny a zvířata - Zoo" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130768-10dfc11dac/zahrada-v-asijskem-stylu.jpg"/></p>
+<p><strong>Děti v Hukvaldském Tropicu  mohou vstoupit do výběhu králíků.</strong>Z dalších zvířat je možno shlédnout Leguána zeleného, původem z Jižní Ameriky, Amadiny, pestře zbarvené zlaté a diamantové bažanty, málo známá plemena holubů a sklípkany. V našich tropických sklenících si můžete prohlédnout citrusy, fíkovníky, papáje, mučenky, vavříny…</p>
+<p><strong>Na zahradě rostou druhy bambusy</strong>, které snáší naše klima, moruše, které již dnes nejsou příliš rozšířené, Schisandry které mají podobný účinek jako Žen-Šen, odolné druky Kaki, nebo u nás dosud málo rozšířené ovoce Asiminy, s plody chutí tropického ovoce, kiwi, které v našich podmínkách nevymrzá, Muchovník, který má podobné plody borůvkám, Zimolez jehož plody dozrávají již v květnu, Kustovnici čínskou…Z okrasných venkovních rostlin můžete vidět například rostliny, které přežily z pravěku – Jinan dvoulaločný nebo Araucarií araucanu, japonské javory, v ČR málo rozšířenou Cunninghamii, Taxodium, Rododendrony, Azalky a Čarověníky. <strong>Součastí asijské zahrady je také sbírka bonsají.</strong></p>
+<p>Na Hukvaldech nás můžete navštíviti i v případě, že Vás na Vašem výletě zastihne déšť.Expozice je z vyjímkou zahrady celá v interiéru. <strong>Psi k nám mohou a neplatí žádné vstupné.</strong></p>
+<p><strong>Expozice</strong></p>
+<p>Velikost našich expozic  japonská zahrada a prodejní plochy rostlin – 500 m², skleník č.1 – 29 m², skleník č.2 – 100m² ,skleník č.3 – 28 m² ( přístupný jen v zimních měsících, kdy dozrávají plody citrusů a během letních prázdnin, kdy je v něm expozice motýlů ),expozice minerálů, zkamenělin, brouků, mušlí a krabů –  12 m². Najednou můžeme přijmout až 80 návštěvníku.</p>
+<p><img alt="Tropic Hukvaldy - exotické rostliny a zvířata - Zoo" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130711-cce0dcdda6/11018632_877947802269686_5266931108899549628_o-1.jpg"/></p>
+<h3>Hukvaldy hrad, obora, zámek …Tipy na výlety v okolí</h3>
+<p>Připravili jsme pro vás další tipy na výlet s dětmi, o víkendu nebo o prázdninách.Na Hukvaldech můžete navštívit nejenom známý Hukvaldský hrad, na kterém se pořádají různé akce, jako rytířské turnaje a pod. , památník a rodný dům hudebního skladatele  Leoše Janáčka, oboru se známou sochou Lišky Bystroušky, ale i další turisticky zajímavá místa – zámecký park, vodní mlýn …. Můžete si také prohlédnout fotografie Hukvald, připravili jsme pro vás  i foto z letadla, z televizního vysílače nebo z hlubin hradní studny. V letošním roce, se opět do obory vrátila známá socha – Liška Bystrouška.</p>
+<p><img alt="Tropic Hukvaldy - exotické rostliny a zvířata - Zoo" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130708-8287383818/Hrad-Hukvaldy-565.jpg"/></p>
+<h3>Září - duben (zimní období)</h3>
+<p><strong>Víkendy a svátky 10.00–17.30 hod.</strong></p>
+<h3>Květen - srpen (letní období)</h3>
+<p><strong>Denně 10.00–17.30 hod.</strong></p>
+<p><em><strong>Během roku se otevírací doba obměňuje,</strong> takže je jinak otevřeno v zimních měsících, jarních nebo během letních prázdnin.</em></p>
+<p><strong>Otevřeno o všech státních svátcích.</strong></p>
+<blockquote>
+<p><strong>Platí</strong><strong> vždy jen otevírací doba,na oficiálních stránkách</strong> <a href="http://www.tropichukvaldy.cz/oteviraci-doba" rel="noopener" target="_blank">Tropic Hukvaldy</a></p>
+</blockquote>
+<h3>Vstupné do Tropic Hukvaldy: expozice zahrnuje vstup do 2 tropických skleníku,expozici motýlů,mušlí, krabů, minerálů, zkamenělin a  japonské zahrady,o celkové ploše 700 m².</h3>
+<table>
+<tbody>
+<tr>
+<td><strong>Dospělý  </strong></td>
+<td><strong>100 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Děti od 2–15 let  </strong></td>
+<td><strong>50 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Rodinné (4 členná rodina) </strong></td>
+<td><strong>240 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Děti školní výlety + průvodce</strong></td>
+<td><strong>40 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Důchodci, ZTP </strong></td>
+<td><strong>100 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Nekomerční fotografování a filmování :</strong></td>
+<td><strong>zdarma</strong></td>
+</tr>
+</tbody>
+</table>
+<p><br/>
+<strong>Platí</strong><strong> vždy jen VSTUPNÉ,na oficiálních stránkách</strong> <a href="http://www.tropichukvaldy.cz/oteviraci-doba" rel="noopener" target="_blank">Tropic Hukvaldy</a></p>
+<p><img alt="Tropic Hukvaldy - exotické rostliny a zvířata - Zoo" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130709-9fe98a0e44/japonsky-javor-v-zahrade.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na</em></strong><strong> <a href="http://www.tropichukvaldy.cz" rel="noopener" target="_blank">www.tropichukvaldy.cz</a></strong></p>
+<h2><strong>ADRESA:</strong></h2>
+<p><strong>TROPIC HUKVALDY - </strong><strong>exotické rostliny a zvířata </strong>  </p>
+<p>Hukvaldy 51</p>
+<p>739 46 Hukvaldy</p>
+<table>
+<thead>
+<tr>
+<td>NÁZEV MÍSTA</td>
+<td>TROPIC HUKVALDY - exotické zoo</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-morava-vylety/?mobileVersion=0">SEVERNÍ MORAVA</a> - Hukvaldy</td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Hukvaldy 51</p>
+<p>739 46 Hukvaldy</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><a href="http://www.tropichukvaldy.cz" rel="noopener" target="_blank">www.tropichukvaldy.cz</a></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/zahrady-fotogalerie-a-videa/?mobileVersion=0">Zoo, parky, skanzeny</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně</strong> OD 11 HODIN - DO 16:30 HODIN<br/>
+<strong>Zimní období</strong> jen <strong>víkendy</strong></td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Dospělí, studenti / Důchodci / Děti 2-15 let / Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(80  KČ/ 60 KČ / 50 KČ /180 KČ)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>
+<p>+420 603 592 173 - <strong>Stanislav REK</strong></p>
+</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong>tropichukvaldy@seznam.cz</strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="iBY8EGRdg50" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/iBY8EGRdg50/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="g7oRLdjRfcM" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/g7oRLdjRfcM/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;tropic-hukvaldy-exoticke-rostliny-a-zvirata-zoo&quot;, &quot;lat&quot;: 49.6246, &quot;lng&quot;: 18.22486, &quot;t&quot;: &quot;Tropic Hukvaldy&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/severni-morava/tropic-hukvaldy-exoticke-rostliny-a-zvirata-zoo/index.html&quot;, &quot;r&quot;: &quot;Severní Morava&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Hukvaldy 51 739 46 Hukvaldy</dd></div><div><dt>Telefon</dt><dd>+420 603 592 173 - Stanislav REK</dd></div><div><dt>E-mail</dt><dd>tropichukvaldy@seznam.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.tropichukvaldy.cz/oteviraci-doba" rel="noopener" target="_blank">tropichukvaldy.cz/oteviraci-doba</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/severni-morava/aqua-terra-mini-zoo-stramberk-sladkovodni-akvarium/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200129651-d1617d25ae/mini zoo stramberk13.jpg" alt="AQUA TERRA" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>AQUA TERRA</b><span class="small muted">Severní Morava</span><span class="small muted">9 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/panoramaticka-stezka-valaska-pustevny-beskydy/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200225199-7bc287bc2b/Stezka Valaska14.jpg" alt="Panoramatická Stezka Valaška Pustevny" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Panoramatická Stezka Valaška Pustevny</b><span class="small muted">Severní Morava</span><span class="small muted">15 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/gibon-park-zabavni-centrum-roznov-pod-radhostem1/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200002211-5808559026/Gibon park Roznov po Radhostem - uvod.JPG" alt="Gibon park" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Gibon park</b><span class="small muted">Severní Morava</span><span class="small muted">18 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/jurkovicova-rozhledna-v-roznove-pod-radhostem-karluv-kopec/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200055343-9c7599e688/12_rozhledna.jpg" alt="Jurkovičova rozhledna" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Jurkovičova rozhledna</b><span class="small muted">Severní Morava</span><span class="small muted">19 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

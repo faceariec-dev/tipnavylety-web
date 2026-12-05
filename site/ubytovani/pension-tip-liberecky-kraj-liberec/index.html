@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pension TIP - Liberecký kraj - Liberec | Tipnavylety.cz</title>
+<meta name="description" content="Vážení hosté, Pension Vám nabizí 3 samostetně oddělené pokoje. Našim cílem je nabídnout Vám levné ubytování v Liberci, které splní Vaše představy kvalitního ubytování. Doufáme, že zde naleznete všechny potřebné informace, které…">
+<meta property="og:title" content="Pension TIP - Liberecký kraj - Liberec | Tipnavylety.cz">
+<meta property="og:description" content="Vážení hosté, Pension Vám nabizí 3 samostetně oddělené pokoje. Našim cílem je nabídnout Vám levné ubytování v Liberci, které splní Vaše představy kvalitního ubytování. Doufáme, že zde naleznete všechny potřebné informace, které…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li><a href="../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../kam-na-vylet/praha/index.html">Praha</a><a href="../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li class="on"><a href="../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../index.html">Úvod</a> › <a href="../../ubytovani/index.html">Ubytování</a> › Pension TIP</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223459-34ee534ee7/Pensionu TIP - Ubytování Liberec uvod2.jpg" data-lb data-alt="Pension TIP"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223459-34ee534ee7/Pensionu TIP - Ubytování Liberec uvod2.jpg" alt="Pension TIP" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223470-9a9aa9a9ac-public/Pensionu TIP - Ubytování Liberec uvod.jpg" data-lb data-alt="Pension TIP"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223470-9a9aa9a9ac-public/Pensionu TIP - Ubytování Liberec uvod.jpg" alt="Pension TIP" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223471-6f8526f854-public/Pensionu TIP - Ubytování Liberec uvod2.jpg" data-lb data-alt="Pension TIP"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223471-6f8526f854-public/Pensionu TIP - Ubytování Liberec uvod2.jpg" alt="Pension TIP" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223469-ad5cdad5cf-public/Pensionu TIP - Ubytování Liberec - pokoj č.1.jpg" data-lb data-alt="Pension TIP"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223469-ad5cdad5cf-public/Pensionu TIP - Ubytování Liberec - pokoj č.1.jpg" alt="Pension TIP" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223472-5311f53121-public/Pensionu TIP - Ubytování Liberec uvod3.jpg" data-lb data-alt="Pension TIP"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223472-5311f53121-public/Pensionu TIP - Ubytování Liberec uvod3.jpg" alt="Pension TIP" loading="lazy"><span class="all">Všech 24 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223473-93f8b93f8d-public/Pensionu TIP - Ubytování Liberec uvod4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223474-87b0c87b0f-public/Pensionu TIP - Ubytování Liberec.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223475-955f9955fc-public/Pensionu TIP - Ubytování Liberec1 - pokoj č.1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223476-c6f95c6f97-public/Pensionu TIP - Ubytování Liberec1 - pokoj č.2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223477-28fff29003-public/Pensionu TIP - Ubytování Liberec1 - pokoj č.3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223478-60c8a60c8d-public/Pensionu TIP - Ubytování Liberec2 - pokoj č.1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223479-5e1d75e1d9-public/Pensionu TIP - Ubytování Liberec2 - pokoj č.2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223480-56b5656b58-public/Pensionu TIP - Ubytování Liberec3 - pokoj č.2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200223481-4be834be85-public/Pensionu TIP - Ubytování Liberec3 - pokoj č.3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223458-d005dd0060/Pensionu TIP - Ubytování Liberec uvod.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223460-8d45d8d460/Pensionu TIP - Ubytování Liberec uvod4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223461-985a2985a4/Pensionu TIP - Ubytování Liberec1 - pokoj č.1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223462-2e4062e408/Pensionu TIP - Ubytování Liberec2 - pokoj č.1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223463-af1e3af1e6/Pensionu TIP - Ubytování Liberec2 - pokoj č.2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223464-02bcb02bcd/Pensionu TIP - Ubytování Liberec.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223465-7e8f27e8f5/Pensionu TIP - Ubytování Liberec1 - pokoj č.3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223466-bfe54bfe56/Pensionu TIP - Ubytování Liberec1 - pokoj č.2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223467-2201122014/Pensionu TIP - Ubytování Liberec - pokoj č.1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223468-43b8443b86/Pensionu TIP - Ubytování Liberec3 - pokoj č.3.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Ubytování</span><h1>Pension TIP - Liberecký kraj - Liberec</h1>
+<span class="muted">Jiří Brandejský Pension Tip Ještědská 161 Liberec 19, 460 08</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="https://www.pensiontip.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.7390618556905,15.016201386165733" rel="noopener" target="_blank">Navigovat</a></div></div>
+
+<div class="dbody"><article class="article" id="info"><h2>Pension Tip - ubytování Liberec</h2>
+<p><strong>Vážení hosté, Pension Vám nabizí 3 samostetně oddělené pokoje.</strong> Našim cílem je nabídnout Vám levné ubytování v Liberci, které splní Vaše představy kvalitního ubytování. Doufáme, že zde naleznete všechny potřebné informace, které Vám pomohou se rozhodnout nocovat právě u nás.</p>
+<p><img alt="2. Pension TIP - Liberecký kraj - Liberec" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223458-d005dd0060/Pensionu TIP - Ubytování Liberec uvod.jpg"/></p>
+<p><strong>Toto ubytování v Liberci leží na vyhledávaném místě pro pobyt. </strong>Je jím klidná část města Horní Hanychov, pod místní dominantou horským hotelem Ještěd. Svojí polohou je vhodný pro vyznavače turistiky, cykloturistiky, lyžování na Ještědu a dostupností všemu co město pod Ještědem nabízí. Více naleznete v odkaze Okolí.</p>
+<p><img alt="2. Pension TIP - Liberecký kraj - Liberec" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223460-8d45d8d460/Pensionu TIP - Ubytování Liberec uvod4.jpg"/></p>
+<h2>Pokoje pro ubytování</h2>
+<p><strong>Součástí každého pokoje je teráska, z které je také samostatně oddělený vchod do pokoje.</strong> Pokoje jsou vybaveny bezdrátovým připojením WIFI, TV-SAT, malou kuchyňskou linkou bez vařiče s mikrovlnou troubou, ledničkou, vlastním soc. zařízením a sprchou. Našich služeb mohou využít rodiny, skupiny, ale i jednotlivci.</p>
+<p><img alt="2. Pension TIP - Liberecký kraj - Liberec" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223461-985a2985a4/Pensionu TIP - Ubytování Liberec1 - pokoj č.1.jpg"/></p>
+<p><strong>Pokoje jsou situovány takto:</strong></p>
+<p>Pokoj č.1. - Kapacita 2+1 (manželská postel+rozkládací 1,5 lůžka)</p>
+<p>Pokoj č.2. - Kapacita 2+2 (manželská postel+rozkládací 2lůžko)</p>
+<p>Pokoj č.3. - Kapacita 3+1 (bungalov) (manželská postel+palanda)</p>
+<p><img alt="2. Pension TIP - Liberecký kraj - Liberec" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223462-2e4062e408/Pensionu TIP - Ubytování Liberec2 - pokoj č.1.jpg"/></p>
+<p><strong>Vybavení pokojů:</strong></p>
+<ul>
+<li>
+<p><strong>Koupelna s toaletou a sprchou</strong></p>
+</li>
+<li>
+<p>malá kuchyňka s pracovní deskou bez vařiče</p>
+</li>
+<li>
+<p>TV / SAT</p>
+</li>
+<li>
+<p>INTERNET WIFI</p>
+</li>
+<li>
+<p>chladnička</p>
+</li>
+</ul>
+<img alt="2. Pension TIP - Liberecký kraj - Liberec" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223463-af1e3af1e6/Pensionu TIP - Ubytování Liberec2 - pokoj č.2.jpg"/>
+<ul>
+<li>
+<p><strong>mikrovlná trouba</strong></p>
+</li>
+<li>
+<p>rychlovarná konvice</p>
+</li>
+<li>
+<p>základní nádobí (příbory, hrnky, skleničky, talíře atd.)</p>
+</li>
+<li>
+<p>zákaz používání vlastních spotřebičů</p>
+</li>
+</ul>
+<p><img alt="2. Pension TIP - Liberecký kraj - Liberec" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223464-02bcb02bcd/Pensionu TIP - Ubytování Liberec.jpg"/></p>
+<p><strong>Pokoje jsou výhradně nekuřácké. K tomuto zlozvyku slouží teráska před pokojem.</strong> Samozřejmostí je využití zahrady k posezení s rodinou či přáteli s možností grilování. Na přidělené parkovací místo je z každého pokoje vidět. Zahrada je celá oplocená, kde může pobývat i Váš hodný pejsek.</p>
+<p><img alt="2. Pension TIP - Liberecký kraj - Liberec" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223465-7e8f27e8f5/Pensionu TIP - Ubytování Liberec1 - pokoj č.3.jpg"/></p>
+<p><strong>Do našich pokojů se můžete ubytovat od 11h. do 20h.</strong> (nebo dle dohody ve večerních hodinách za příplatek 100,-Kč). Opustit pokoj se musí do 10h., nebo dle dohodyza poplatek.</p>
+<p><strong>Ceny prodloužení pobytu:</strong></p>
+<p>do 13h. 200,-Kč/pokoj</p>
+<p>do 17h. 300,-Kč/pokoj</p>
+<p><img alt="2. Pension TIP - Liberecký kraj - Liberec" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223466-bfe54bfe56/Pensionu TIP - Ubytování Liberec1 - pokoj č.2.jpg"/></p>
+<p><strong>Vzdálenosti od Pensionu TIP:</strong></p>
+<ul>
+<li>
+<p>Tramvajová zastávka (nejezdí kolem pensionu)   150m</p>
+</li>
+<li>
+<p>Babylon,Aquapark(autem)           5min</p>
+</li>
+<li>
+<p>Centrum (tramvají)         20min</p>
+</li>
+<li>
+<p>Centrum (autem)             10min</p>
+</li>
+<li>
+<p>Obchodní centrum NISA              2km</p>
+</li>
+<li>
+<p>4 sedačková lanovka      400m</p>
+</li>
+<li>
+<p>Lanovka kabinková na Ještěd (chůzí)       20min</p>
+</li>
+<li>
+<p>5 Restaurace      v okruhu 350m</p>
+</li>
+<li>
+<p>Vše zajímavé je dostupné tramvají.</p>
+</li>
+</ul>
+<img alt="2. Pension TIP - Liberecký kraj - Liberec" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223467-2201122014/Pensionu TIP - Ubytování Liberec - pokoj č.1.jpg"/>
+<h2>Ceník ubytování</h2>
+<ul>
+<li>
+<p>Dospělá osoba <strong> 350,- Kč/noc</strong></p>
+</li>
+<li>
+<p>Obsazení pokoje pouze 1 osobou      <strong> 450,- Kč/noc</strong></p>
+</li>
+<li>
+<p>Pobyt pouze 1 noc          <strong>+50,- Kč/dosp. osoba/noc</strong></p>
+</li>
+<li>
+<p>Dítě do 3 let       <strong>zdarma</strong> - bez nároku na lůžkoviny</p>
+</li>
+<li>
+<p>Dítě 3 - 15 let</p>
+</li>
+<li>
+<p>(platí pouze v doprovodu 2 dosp. osob)<strong> 150,- Kč/noc</strong></p>
+</li>
+<li>
+<p>Domácí mazlíček             <strong>70,- Kč/noc</strong> (pouze malé rasy)</p>
+</li>
+<li>
+<p>Cestovní postýlka (včetně lůžkovin)         <strong>300,-Kč/pobyt</strong></p>
+</li>
+<li>
+<p>Snídaně s donáškou na pokoj</p>
+</li>
+<li>
+<p>(nutno dohodnout při příjezdu) <strong> 90,- Kč</strong></p>
+</li>
+<li>
+<p>Týdenní pobyty pro pracující min 2 os.   <strong>250-300,-Kč/noc</strong></p>
+</li>
+<li>
+<p>Parkování v zahradě      <strong> zdarma</strong></p>
+</li>
+<li>
+<p>Připojení na INTERNET - WIFI     <strong>zdarma</strong></p>
+</li>
+</ul>
+<p><img alt="2. Pension TIP - Liberecký kraj - Liberec" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200223468-43b8443b86/Pensionu TIP - Ubytování Liberec3 - pokoj č.3.jpg"/></p>
+<h2>Kontakty a informace</h2>
+<table>
+<thead>
+<tr>
+<td>NÁZEV MÍSTA</td>
+<td>Pension Tip - Liberec</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-cechy-vylety/?mobileVersion=0">S</a><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-cechy-vylety/?mobileVersion=0">EVERNÍ ČECHY</a></strong> –<strong> Liberec</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Jiří Brandejský</p>
+<p>Pension Tip</p>
+<p>Ještědská 161</p>
+<p>Liberec 19, 460 08</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><a href="https://www.pensiontip.cz" rel="noopener" target="_blank">https://www.pensiontip.cz</a></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/ubytovani-po-cr-penziony-hotely-residence-a-apartmany/?mobileVersion=0">Ubytování po ČR</a></strong><strong> - </strong><strong>Pensiony</strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>POZNÁMKA:</strong></td>
+<td><strong>Do našich pokojů se můžete ubytovat od 11h. do 20h.</strong> (nebo dle dohody ve večerních hodinách za příplatek 100,-Kč). Opustit pokoj se musí do 10h., nebo dle dohodyza poplatek.</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td><strong>Cena ubytování:</strong> <strong>350,</strong>- Kč/ noc</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>
+<p>tel.: +420 482 770 775</p>
+<p>mobil: +420 602 883 522            </p>
+</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong>jiri.brandejsky@seznam.cz</strong></p>
+</td>
+</tr>
+</tbody>
+</table></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;pension-tip-liberecky-kraj-liberec&quot;, &quot;lat&quot;: 50.73906, &quot;lng&quot;: 15.0162, &quot;t&quot;: &quot;Pension TIP&quot;, &quot;u&quot;: &quot;../../ubytovani/pension-tip-liberecky-kraj-liberec/index.html&quot;, &quot;r&quot;: &quot;&quot;, &quot;c&quot;: &quot;u&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Jiří Brandejský Pension Tip Ještědská 161 Liberec 19, 460 08</dd></div><div><dt>Telefon</dt><dd>tel.: +420 482 770 775 mobil: +420 602 883 522</dd></div><div><dt>E-mail</dt><dd>jiri.brandejsky@seznam.cz</dd></div><div><dt>Web</dt><dd><a href="https://www.pensiontip.cz" rel="noopener" target="_blank">pensiontip.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../ubytovani/index.html">Ubytování po ČR</a><a href="../../dovolena/index.html">Dovolená</a><a href="../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

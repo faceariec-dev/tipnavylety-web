@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velbloudí Ráj Záhostice | Tipnavylety.cz</title>
+<meta name="description" content="Přijďte si zajezdit na velbloudech, vezměte lamu na procházku, odpočiňte si pohledem na veliké a spokojené stádo velbloudů... Majitelka Žaneta Krátošková, nadšenkyně do velbloudů, velbloudy poprvé potkala během cestování po…">
+<meta property="og:title" content="Velbloudí Ráj Záhostice | Tipnavylety.cz">
+<meta property="og:description" content="Přijďte si zajezdit na velbloudech, vezměte lamu na procházku, odpočiňte si pohledem na veliké a spokojené stádo velbloudů... Majitelka Žaneta Krátošková, nadšenkyně do velbloudů, velbloudy poprvé potkala během cestování po…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a> › Atrakce a zoo › Velbloudí Ráj Záhostice</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177476-2ee282fdce/velbloud MOHY.JPG" data-lb data-alt="Velbloudí Ráj Záhostice"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177476-2ee282fdce/velbloud MOHY.JPG" alt="Velbloudí Ráj Záhostice" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177486-a602ea6fd5/delsi_jizda velbloudi.jpg" data-lb data-alt="Velbloudí Ráj Záhostice"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200177486-a602ea6fd5/delsi_jizda velbloudi.jpg" alt="Velbloudí Ráj Záhostice" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177487-8545d863fa/kratsi_jizda velbloudi.jpg" data-lb data-alt="Velbloudí Ráj Záhostice"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200177487-8545d863fa/kratsi_jizda velbloudi.jpg" alt="Velbloudí Ráj Záhostice" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177488-5aca15bc46/lamatreking velbloudi.jpg" data-lb data-alt="Velbloudí Ráj Záhostice"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200177488-5aca15bc46/lamatreking velbloudi.jpg" alt="Velbloudí Ráj Záhostice" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177489-18602195a1/lamatreking velbloudi2.jpg" data-lb data-alt="Velbloudí Ráj Záhostice"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200177489-18602195a1/lamatreking velbloudi2.jpg" alt="Velbloudí Ráj Záhostice" loading="lazy"><span class="all">Všech 21 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177490-eeb66efb1d/pronajem_velblouda.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177491-c0cc8c1c7a/pronajem_velblouda2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177492-cb0b9cc071/skolka velbloudi.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177493-a012ea10c5/skupina velbloudi.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177494-9b2939c22e/velbloud MOHY.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177495-d6b5dd7af2/velbloud SÁBA.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177496-f1889f2829/velbloud ZENOBIA.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177479-0b31b0c2ba/velbloud ZENOBIA.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177482-b3a14b49bb/lamatreking velbloudi.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177484-ca8facb8a1/skupina velbloudi.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177483-a63baa7358/skolka velbloudi.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177478-d60c7d6fb4/velbloud SÁBA.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177519-ebe94ece2c/lamatreking velbloudi2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177480-c1eb0c2e4e/kratsi_jizda velbloudi.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177481-08b9a09b43/delsi_jizda velbloudi.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177475-d563ad65ce/pronajem_velblouda.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Velbloudí Ráj Záhostice</h1>
+<span class="muted">Žaneta Krátošková Záhostice 38 39155, Chýnov Táborsko</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.velbloudi.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=49.39986493189364,14.813891915787298" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Jižní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Přijďte si zajezdit na velbloudech, vezměte lamu na procházku, </strong>odpočiňte si pohledem na veliké a spokojené stádo velbloudů... Majitelka Žaneta Krátošková, nadšenkyně do velbloudů, velbloudy poprvé potkala během cestování po Austrálii v roce 2001. Tam pracovala na velbloudí farmě a také se zúčastnila tamních velbloudích dostihů.</p>
+<p><img alt="Velbloudí Ráj Záhostice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177479-0b31b0c2ba/velbloud ZENOBIA.JPG"/></p>
+<p><strong>Od roku 2007 svůj sen o podnikání s velbloudy přeměňuje pomalu na realitu.</strong> Nejdříve koupila 2 velbloudy, ty vycvičila na vožení lidí a za utržené peníze pořídila další velbloudy do stáda. Začala s chovem velbloudů a nyní je na statku celkem 13 velbloudů.</p>
+<p><strong>V současné době se Žaneta věnuje agroturistice, </strong>pořádá jízdy na velbloudech, jezdí s velbloudy po celé republice po různých akcích a věnuje se chovu velbloudů. Zatím se na farmě narodilo 7 velblouďat.</p>
+<p><img alt="Velbloudí Ráj Záhostice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177482-b3a14b49bb/lamatreking velbloudi.jpg"/></p>
+<p><strong>Statek se pomalu otevírá pro oči návštěvníků. </strong>V roce 2017 - 2018 zde proběhla malá rekonstrukce. Velbloudi dostali prostorné vyčištěné stáje, ze kterých mohou volně vstupovat na pastvinu. Pro návštěvníky farmy se vybudovaly nové toalety a společenská místnost. A v areálku jsou nové ohrady.</p>
+<p><img alt="Velbloudí Ráj Záhostice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177484-ca8facb8a1/skupina velbloudi.jpg"/></p>
+<h3>Služby</h3>
+<ul>
+<li>
+<p><strong>Jízdy na velbloudech</strong></p>
+</li>
+<li>
+<p><strong>Pronájem velbloudů</strong></p>
+</li>
+<li>
+<p><strong>Zábava na farmě</strong></p>
+</li>
+<li>
+<p><strong>S velbloudem do školky - S VELBLOUDEM NA VÁŠ DVŮR</strong></p>
+</li>
+<li>
+<p><strong>Lamatreking - PROCHÁZKA SE STÁDEM LAM</strong></p>
+</li>
+</ul>
+<p><img alt="Velbloudí Ráj Záhostice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177483-a63baa7358/skolka velbloudi.jpg"/></p>
+<p><strong>OTEVŘENO denně celoročně</strong></p>
+<p><strong>Pozor! Farma nemá žádnou otvírací dobu. </strong>Nefungujeme jako zoo, kam se chodí koukat na zvířátka. Nabízíme vyjížďky na velbloudech a komentované programy pro skupiny. <strong>Každou vyjížďku je nutno rezervovat dopředu. </strong>Plánujete-li nás navštívit, nejdříve dopředu zavolejte. Bez rezervace se Vám nemůžeme věnovat a třeba nás ani na statku nezastihnete. Děkujeme za pochopení.</p>
+<p><strong><img alt="Velbloudí Ráj Záhostice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177478-d60c7d6fb4/velbloud SÁBA.JPG"/></strong></p>
+<blockquote>
+<p><strong>Popis cesty:</strong><strong> v Chýnově na předměstí odbočte směr Kamenice nad Lipou nebo Choustník. Po 700 metrech zahněte nalevo na příjezdovou cestu ke statku.</strong></p>
+</blockquote>
+<h2>Vstupné JÍZDY NA VELBLOUDECH</h2>
+<ul>
+<li><strong>Plánujete dovolenou v Čechácha přesto chcete prožít něco exotického? </strong><strong>Vyzkoušejte si jízdy na velbloudech</strong></li>
+</ul>
+<p><img alt="Velbloudí Ráj Záhostice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177519-ebe94ece2c/lamatreking velbloudi2.jpg"/></p>
+<h3>Krátká jízda:</h3>
+<ul>
+<li>
+<p>Vhodná pro malé, větší i největší, lehké i těžké, mladé i staré. Doba trvání cca 5 minut, plus nějaký čas na nasedání a sesedání z velbloudů.</p>
+</li>
+<li>
+<p><strong>1. osoba            Kč 200,-</strong></p>
+</li>
+<li>
+<p><strong>2. a více osob    Kč 150,-</strong></p>
+</li>
+</ul>
+<p><img alt="Velbloudí Ráj Záhostice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177480-c1eb0c2e4e/kratsi_jizda velbloudi.jpg"/></p>
+<h3>Delší jízda:</h3>
+<ul>
+<li>
+<p>Vydejte se s námi na vyjížďku do terénu. Po krátké chvilce si zvyknete na houpavou chůzi velblouda a pohled z výšky si pěkně vychutnáte. Vhodné pro aktivní lidi, nevhodné pro malé děti.</p>
+</li>
+<li>
+<p> Vyjížďka nám zabere více jak 30 minut.</p>
+</li>
+<li>
+<p><strong> Cena: Kč 650,- za osobu.            </strong></p>
+</li>
+</ul>
+<p><img alt="Velbloudí Ráj Záhostice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177481-08b9a09b43/delsi_jizda velbloudi.jpg"/></p>
+<h2>Pronájem velbloudů</h2>
+<ul>
+<li>
+<p><strong>Toto majestátní zvíře dovezeme na Vámi určené místo.</strong></p>
+</li>
+<li>
+<p> Zařadíme ho do Vámi připraveného programu.</p>
+</li>
+<li>
+<p> Můžeme být jak venku na trávě či na betonu, tak i kdekoli uvnitř objektů. Kamkoli velbloud projde s hrby (230 cm).</p>
+</li>
+<li>
+<p> Náš velbloud miluje muziku a lidi. Nekope, nekouše, chová se slušně i za lehce stresujících okolností.</p>
+</li>
+<li>
+<p> Návštěvníci Vaší akce si mohou velblouda hladit a zblízka prozkoumat.</p>
+</li>
+<li>
+<p> Děti i dospělé povozíme mezi hrby (nosnost 120kg).</p>
+</li>
+<li>
+<p><strong> Cena pronájmu velblouda je Kč 12.000,- + doprava (Kč 15,-/km)</strong></p>
+</li>
+<li>
+<p>Potřebujete-li velblouda, volejte 774221368 nebo pište na velbloudi.cz@seznam.cz.</p>
+</li>
+</ul>
+<p><img alt="Velbloudí Ráj Záhostice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200177475-d563ad65ce/pronajem_velblouda.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na  </em><a href="http://www.velbloudi.cz" rel="noopener" target="_blank">www.velbloudi.cz</a></strong></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Velbloudí Ráj Záhostice</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/jizni-cechy-vylety/?mobileVersion=0"><strong>Jižní Čechy</strong></a> –<strong> Chýnov</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Žaneta Krátošková</p>
+<p>Záhostice 38</p>
+<p>39155, Chýnov</p>
+<p>Táborsko</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="http://www.velbloudi.cz" rel="noopener" target="_blank">www.velbloudi.cz</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/zabavni-parky-a-atrakce-pro-deti-bobove-drahy-lanove-parky-vyletni-vlacky/?mobileVersion=0">Atrakce pro děti</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně</strong> <strong>Celoročně</strong> dle objednávky</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Dospělí / Senioři / Děti do 3 let / Studenti, Děti)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(1 krátká jízda 200 Kč / 1 delší jízda 650 Kč) / osoba</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>
+<p>Žaneta Krátošková   tel. 774 221 368</p>
+</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><a href="mailto:velbloudi.cz@seznam.cz">velbloudi.cz@seznam.cz</a></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="KQU_lUAsuII" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/KQU_lUAsuII/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;velbloudi-raj-zahostice&quot;, &quot;lat&quot;: 49.39986, &quot;lng&quot;: 14.81389, &quot;t&quot;: &quot;Velbloudí Ráj Záhostice&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/jizni-cechy/velbloudi-raj-zahostice/index.html&quot;, &quot;r&quot;: &quot;Jižní Čechy&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Žaneta Krátošková Záhostice 38 39155, Chýnov Táborsko</dd></div><div><dt>Telefon</dt><dd>Žaneta Krátošková tel. 774 221 368</dd></div><div><dt>E-mail</dt><dd>velbloudi.cz@seznam.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.velbloudi.cz" rel="noopener" target="_blank">velbloudi.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/jizni-cechy/chynovska-jeskyne-dolni-luznice-taborsko/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200156201-183631930b/chynovska jeskyne uvod.jpg" alt="Chýnovská jeskyně" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Chýnovská jeskyně</b><span class="small muted">Jižní Čechy</span><span class="small muted">3 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-cechy/zricenina-kozi-hradek/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200177720-bf636c05e4/Kozí hrádek7.jpg" alt="Zřícenina Kozí Hrádek" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Zřícenina Kozí Hrádek</b><span class="small muted">Jižní Čechy</span><span class="small muted">7 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-cechy/zricenina-hradu-choustnik-hrad-dvou-panu/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200177591-95feb96f82/Choustník - hrad dvou pánů10.JPG" alt="Zřícenina hradu Choustník" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Zřícenina hradu Choustník</b><span class="small muted">Jižní Čechy</span><span class="small muted">8 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-cechy/aquapark-tabor/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200061976-e3173e4110/Aquapark Tábor5.jpg" alt="Aquapark Tábor" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Aquapark Tábor</b><span class="small muted">Jižní Čechy</span><span class="small muted">11 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

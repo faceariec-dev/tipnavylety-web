@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toulcův dvůr - ekologické centrum a farma | Tipnavylety.cz</title>
+<meta name="description" content="K Toulcovu dvoru náleží zhruba 10 hektarů přírodního areálu. Rozkládá se pod Toulcovým dvorem směrem k Zahradnímu Městu až po potok Botič. Areál slouží návštěvníkům k relaxaci, dětem, školám k výuce a našim domácím zvířatům k…">
+<meta property="og:title" content="Toulcův dvůr - ekologické centrum a farma | Tipnavylety.cz">
+<meta property="og:description" content="K Toulcovu dvoru náleží zhruba 10 hektarů přírodního areálu. Rozkládá se pod Toulcovým dvorem směrem k Zahradnímu Městu až po potok Botič. Areál slouží návštěvníkům k relaxaci, dětem, školám k výuce a našim domácím zvířatům k…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/praha/index.html">Praha</a> › Atrakce a zoo › Toulcův dvůr</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189503-01e2202db7/toulcuv dvur24.jpg" data-lb data-alt="Toulcův dvůr"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189503-01e2202db7/toulcuv dvur24.jpg" alt="Toulcův dvůr" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189540-54113550bc/toulcuv dvur24.jpg" data-lb data-alt="Toulcův dvůr"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200189540-54113550bc/toulcuv dvur24.jpg" alt="Toulcův dvůr" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189538-d912cda0ca/toulcuv dvur22.jpg" data-lb data-alt="Toulcův dvůr"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200189538-d912cda0ca/toulcuv dvur22.jpg" alt="Toulcův dvůr" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189524-16ebe17e5f/toulcuv dvur3.jpg" data-lb data-alt="Toulcův dvůr"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200189524-16ebe17e5f/toulcuv dvur3.jpg" alt="Toulcův dvůr" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189522-0388d04831/toulcuv dvur.jpg" data-lb data-alt="Toulcův dvůr"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200189522-0388d04831/toulcuv dvur.jpg" alt="Toulcův dvůr" loading="lazy"><span class="all">Všech 37 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189532-9e0ff9f0a3/toulcuv dvur13.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189523-afcb9b0c6c/toulcuv dvur2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189527-d6181d7122/toulcuv dvur6.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189529-f0503f14a3/toulcuv dvur10.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189531-1eaf41fa92/toulcuv dvur12.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189528-60d5461d09/toulcuv dvur8.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189525-9d9da9e97f/toulcuv dvur4.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189521-04a46059ee/podzim na farmě 1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189526-3dd503ecf4/toulcuv dvur5.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189541-cd190ce129/toulcuv dvur25.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189530-93762946f6/toulcuv dvur11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189519-24243251d7/KRECEK ZLATY.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189520-26f1227e98/krecik-dzungarsky.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189533-4af7e4bf19/toulcuv dvur16.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189534-dbe8ddce1a/toulcuv dvur17.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189535-9310e9409e/toulcuv dvur18.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189536-1bdb31cd53/toulcuv dvur20.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189537-edb39eead8/toulcuv dvur21.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189539-b7c1ab8bb8/toulcuv dvur23.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189542-3c0523cfe5/toulcuv dvur26.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189543-116e712692/toulcuv dvur27.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189509-7cfd17df75/toulcuv dvur27.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189510-e52d4e627a/toulcuv dvur3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189511-8d2348e1e3/toulcuv dvur.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189512-872908823c/toulcuv dvur13.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189513-b7d17b8cae/toulcuv dvur25.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189508-8b49e8c441/toulcuv dvur23.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189517-1a47e1b41a/KRECEK ZLATY.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189518-57c1e58bb0/krecik-dzungarsky.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189507-3b7393c6ec/toulcuv dvur10.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189514-c563cc65e4/toulcuv dvur21.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189506-8e4548f3f4/toulcuv dvur22.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Toulcův dvůr - ekologické centrum a farma</h1>
+<span class="muted">Středisko ekologické výchovy Kubatova 32/1 102 00 Praha 10 - Hostivař</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.toulcuvdvur.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.048298250381364,14.519395442727243" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Praha</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>K Toulcovu dvoru náleží zhruba 10 hektarů přírodního areálu.</strong> Rozkládá se pod Toulcovým dvorem směrem k Zahradnímu Městu až po potok Botič. Areál slouží návštěvníkům k relaxaci, dětem, školám k výuce a našim domácím zvířatům k pastvě. Je součástí přírodního parku Záběhlice - Hostivař, jehož smyslem je chránit krajinný ráz.</p>
+<p><img alt="Toulcův dvůr - ekologické centrum a farma" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189509-7cfd17df75/toulcuv dvur27.jpg"/></p>
+<p><strong>Na Toulcově dvoře máme farmu s domácími zvířaty původních českých plemen.</strong> Zvířata nám pomáhají jako významný motivační prvek při ekologických výukových programech, seminářích, nebo v rámci chovatelských kroužků a příměstských táborů. Farma má nezastupitelné místo při pracovním začleňováním.</p>
+<p><img alt="Toulcův dvůr - ekologické centrum a farma" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189510-e52d4e627a/toulcuv dvur3.jpg"/></p>
+<p><strong>Na farmě probíhá projekt Noemova archa, při kterém pomáháme zachovat agrobiodiverzitu</strong> a zachránit původní česká plemena hospodářských zvířat. Naše zvířata jsou zařazena do programu zachování genových zdrojů. Každoročně odchováváme mláďata, většina z nich je zařazena do dalšího chovu. Se zvířaty z Toulcova dvora se můžete je potkat na výstavách v celé ČR a často přivezeme čestnou cenu nebo pohár.</p>
+<p><img alt="Toulcův dvůr - ekologické centrum a farma" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189511-8d2348e1e3/toulcuv dvur.jpg"/></p>
+<h2>Zvířata ze zookoutku</h2>
+<p><strong>Kromě zvířat na farmě máme v zookoutku Toulcova dvora také celou řadu domácích mazlíčků. </strong>Kromě nás o ně pečují děti z chovatelských kroužků, které se chtějí dozvědět něco dalšího z teorie i praxe týkající se zvířat. Mají k dispozici také knihovnu, odborně zaměřenou na zvířata, jejich chov, péči o ně i soužití lidí a zvířat.</p>
+<p><img alt="Toulcův dvůr - ekologické centrum a farma" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189512-872908823c/toulcuv dvur13.JPG"/></p>
+<p><strong>Zookoutek slouží rovněž jako výukový prostor.</strong> V rámci některých programů se zde děti učí o správné péči o domácí mazlíčky, o jejich potřebách a vhodnosti pro domácí chov.</p>
+<p><img alt="Toulcův dvůr - ekologické centrum a farma" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189513-b7d17b8cae/toulcuv dvur25.jpg"/></p>
+<p><strong>V zookoutku naleznete kromě zvířat i konkrétní návody na jejich chov, krmení a správnou péči.</strong> Zookoutek je k prohlédnutí při většině akcí pro veřejnost pořádaných na Toulcově dvoře.</p>
+<p><img alt="Toulcův dvůr - ekologické centrum a farma" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189508-8b49e8c441/toulcuv dvur23.jpg"/></p>
+<h2>ZVÍŘATA V ZOOKOUTKU</h2>
+<ul>
+<li>
+<p><strong>Užovka červená</strong> - Pochází ze střední a východní části Severní Ameriky, v dospělosti dorůstá délky do 180 cm. Nejraději má sušší terária s  úkryty z kamenů nebo kusů kůry. Vůči člověku nebývá kousavá.</p>
+</li>
+<li>
+<p><strong>Křeček zlatý</strong> - Křečci zlatí pocházejí z polopouštních oblastí Asie. Jedná o samotářský druh, proto je vhodné chovat pouze jednoho jedince. Aktivní jsou především v noci, ve dne většinu času prospí. Rádi zkoumávají svoje okolí, v teráriu nesmí chybět dostatek prolézaček a úkrytů.</p>
+</li>
+</ul>
+<img alt="Toulcův dvůr - ekologické centrum a farma" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189517-1a47e1b41a/KRECEK ZLATY.jpg"/>
+<ul>
+<li>
+<p><strong>Morče domácí </strong>- Morče domácí pochází z Jižní Ameriky. Dosahuje značné velikosti (až jeden kg) a potřebuje dostatek prostoru. Jsou to mírumilovní živočichové, nikdy člověka nekousnou.</p>
+</li>
+<li>
+<p><strong>Pískomil mongolský</strong> - Pískomilové pocházejí z pouštních oblastí Asie. Jsou velmi pohybliví, rychle běhají a dobře skáčou. Potřebují dostatečný životní prostor. Rádi hrabou a budují labyrinty chodeb.</p>
+</li>
+<li>
+<p><strong>Osmák degu</strong> - Pochází z Jižní Ameriky. Nejraději žije ve skupině s jinými osmáky. Je to kontaktní živočich, který potřebuje komunikovat.</p>
+</li>
+<li>
+<p><strong>Křečík džungarský </strong>- Křečík džungarský pochází z území Kazachstánu a jihozápadní Sibiře. Je přizpůsoben velkým výkyvům počasí, v zimě má bílý kožíšek. Jedná se o zvířata spíše samotářské povahy, nejlépe se jim žije samotným nebo v páru.</p>
+</li>
+<li>
+<p><strong>Včely na Toulcově dvoře</strong></p>
+</li>
+</ul>
+<p><img alt="Toulcův dvůr - ekologické centrum a farma" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189518-57c1e58bb0/krecik-dzungarsky.jpg"/></p>
+<p>Farma přístupná veřejnosti zdarma každý den od 8:00 do 18:00.</p>
+<ul>
+<li><strong> Zvířata jsou ve výbězích v závislosti na počasí.</strong></li>
+</ul>
+<p><img alt="Toulcův dvůr - ekologické centrum a farma" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189507-3b7393c6ec/toulcuv dvur10.jpg"/></p>
+<p><strong>Z návštěvního řádu:</strong></p>
+<ul>
+<li>
+<p><strong>Pro skupiny je areál přístupný pouze ve všední dny odpoledne a o víkendech. </strong></p>
+</li>
+<li>
+<p>V dopoledních hodinách probíhá v areálu řada výukových programů a není možné areál navštívit.</p>
+</li>
+<li>
+<p><strong>Vstup je zpoplatněn pouze v době konání velkých sobotních akcí (dožínky, jarmarky apod.).</strong></p>
+</li>
+<li>
+<p>Zvířata se pasou v ohradách. Prosíme, dodržujte bezpečnou vzdálenost a nedotýkejte se jich.</p>
+</li>
+<li>
+<p><strong>Dodržujte zákaz krmení zvířat!</strong></p>
+</li>
+</ul>
+<p><img alt="Toulcův dvůr - ekologické centrum a farma" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189514-c563cc65e4/toulcuv dvur21.jpg"/></p>
+<p><strong>Vstup je zpoplatněn pouze v době konání sobotních akcí </strong></p>
+<ul>
+<li><em><strong>(dožínky, jarmarky apod.).</strong></em></li>
+</ul>
+<p><img alt="Toulcův dvůr - ekologické centrum a farma" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200189506-8e4548f3f4/toulcuv dvur22.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na </em> </strong><strong><a href="http://www.toulcuvdvur.cz" rel="noopener" target="_blank">www.toulcuvdvur.cz</a></strong></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Toulcův Dvůr - ekolog. centrum a farma</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/praha-vylety/?mobileVersion=0">PRAHA</a> - Hostivař</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Středisko ekologické výchovy</p>
+<p>Kubatova 32/1</p>
+<p>102 00 Praha 10 - Hostivař</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="http://www.toulcuvdvur.cz" rel="noopener" target="_blank">www.toulcuvdvur.cz</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/zahrady-fotogalerie-a-videa/?mobileVersion=0">Zoo, parky, skanzeny</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Celoročně</strong><strong>  Denně</strong>  od 8 HODIN do 18 HODIN -<br/>
+<strong>areál </strong>volně přístupný</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Dospělí / Studenti, Senioři / Děti do 80cm / Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(<strong>Vstup </strong>je <strong>zpoplatněn</strong> pouze v době <strong>konání sobotníc akcí </strong>)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 272 660 500</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong><a href="mailto:info@toulcuvdvur.cz">info@toulcuvdvur.cz</a></strong></p>
+</td>
+</tr>
+</tbody>
+</table></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;toulcuv-dvur-ekologicke-centrum-a-farma&quot;, &quot;lat&quot;: 50.0483, &quot;lng&quot;: 14.5194, &quot;t&quot;: &quot;Toulcův dvůr&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/praha/toulcuv-dvur-ekologicke-centrum-a-farma/index.html&quot;, &quot;r&quot;: &quot;Praha&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Středisko ekologické výchovy Kubatova 32/1 102 00 Praha 10 - Hostivař</dd></div><div><dt>Telefon</dt><dd>+420 272 660 500</dd></div><div><dt>E-mail</dt><dd>info@toulcuvdvur.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.toulcuvdvur.cz" rel="noopener" target="_blank">toulcuvdvur.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/praha/koupaliste-hostivarska-prehrada/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200237776-3f2953f299/padleboard (2).jpg" alt="Koupaliště Hostivařská přehrada" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Koupaliště Hostivařská přehrada</b><span class="small muted">Praha</span><span class="small muted">1 km</span></a><a class="item" href="../../../kam-na-vylet/praha/koala-cafe-koala-bar-hostivar-zabavni-centrum-pro-deti/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200196467-e322fe3230/Koala Cafe7.JPG" alt="KOALA CAFÉ" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>KOALA CAFÉ</b><span class="small muted">Praha</span><span class="small muted">2 km</span></a><a class="item" href="../../../kam-na-vylet/praha/chodovska-vodni-tvrz-jizni-mesto/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200149364-e3aa5e4a3e/CHODOVSKA TVRZ111.jpg" alt="Chodovská vodní tvrz (hrad)" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Chodovská vodní tvrz (hrad)</b><span class="small muted">Praha</span><span class="small muted">2 km</span></a><a class="item" href="../../../kam-na-vylet/praha/milicovsky-dvur-s-domacimi-zviraty-minizoo-milicov/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200189403-2277e23715/Milíčovský dvůr s domácími zvířaty5.jpg" alt="Milíčovský dvůr s domácími zvířaty" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Milíčovský dvůr s domácími zvířaty</b><span class="small muted">Praha</span><span class="small muted">3 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

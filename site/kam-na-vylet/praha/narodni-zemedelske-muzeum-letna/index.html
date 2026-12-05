@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Národní zemědělské muzeum - Letná | Tipnavylety.cz</title>
+<meta name="description" content="Počátky Národního zemědělského muzea sahají do roku 1891. Jako samostatná instituce vzniklo Zemědělské muzeum v roce 1918. Budova v Praze na Letné, která je významnou památkou novodobé české architektury – funkcionalismu, byla…">
+<meta property="og:title" content="Národní zemědělské muzeum - Letná | Tipnavylety.cz">
+<meta property="og:description" content="Počátky Národního zemědělského muzea sahají do roku 1891. Jako samostatná instituce vzniklo Zemědělské muzeum v roce 1918. Budova v Praze na Letné, která je významnou památkou novodobé české architektury – funkcionalismu, byla…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/praha/index.html">Praha</a> › Jeskyně a muzea › Národní zemědělské muzeum</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200154394-d77d1d8770/Laboratoř ticha.jpg" data-lb data-alt="Národní zemědělské muzeum"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200154394-d77d1d8770/Laboratoř ticha.jpg" alt="Národní zemědělské muzeum" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003147-6add46bd7b/(Malá muzejní farma).jpg" data-lb data-alt="Národní zemědělské muzeum"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200003147-6add46bd7b/(Malá muzejní farma).jpg" alt="Národní zemědělské muzeum" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003148-27d2928cd5/„O stromech a o lese“ – interaktivní venkovní expozice.JPG" data-lb data-alt="Národní zemědělské muzeum"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200003148-27d2928cd5/„O stromech a o lese“ – interaktivní venkovní expozice.JPG" alt="Národní zemědělské muzeum" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003149-bfcfec0ca3/jedetraktor01.jpg" data-lb data-alt="Národní zemědělské muzeum"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200003149-bfcfec0ca3/jedetraktor01.jpg" alt="Národní zemědělské muzeum" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003150-54a44555c4/narodni zemedelske muzeum v praze.jpg" data-lb data-alt="Národní zemědělské muzeum"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200003150-54a44555c4/narodni zemedelske muzeum v praze.jpg" alt="Národní zemědělské muzeum" loading="lazy"><span class="all">Všech 15 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003151-0d1690e110/NZM.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003152-810ad81ea1/Od věku sloužím člověku - výstava o obalech a jejich recyklaci.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003153-3e40c3f3b7/praha-selske-trhy-mn-2011-01.jpg" data-lb hidden></a><a href="https://www.nzm.cz/file/4e7227f1a81dc3de0e56a96f60157937/7194/IMG_2087.jpg" data-lb hidden></a><a href="https://www.nzm.cz/file/6c24f667728dc3a0a22ccff9b196a9c9/7198/2018_03_08%20expozice%20Zemedelstvi%20NZM%20Praha%2029.jpg" data-lb hidden></a><a href="https://www.nzm.cz/file/c6d6cbaf1664439e5aea0987554b5df1/7195/IMG_2099.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003143-deacedfa76/jedetraktor01.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003144-94dc696cff/Od věku sloužím člověku - výstava o obalech a jejich recyklaci.jpg" data-lb hidden></a><a href="https://www.nzm.cz/file/4e5d065db1c4fa765ad21317119e67fa/7196/IMG_5105.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003146-af905b1847/praha-selske-trhy-mn-2011-01.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Jeskyně a muzea</span><h1>Národní zemědělské muzeum - Letná</h1>
+<span class="muted">Kostelní 44 170 00 Praha 7</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.nzm.cz/praha/" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.09684866024397,14.423329049999849" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Praha</dd></div>
+<div><dt>Kategorie</dt><dd>Jeskyně a muzea</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny · za každého počasí</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Počátky Národního zemědělského muzea sahají do roku 1891.</strong> Jako samostatná instituce vzniklo Zemědělské muzeum v roce 1918. Budova v Praze na Letné, která je významnou památkou novodobé české architektury – funkcionalismu, byla postavena v letech 1937 – 39, společně se sousedním objektem Národního technického muzea, podle projektu architekta Milana Babušky. Dalších více než padesát let však sloužila zcela jiným, než původním účelům. V současné době prochází budova NZM Praha náročnou stavební rekonstrukcí, která jí vrátí původní styl a umožní představit nové a moderní expozice<strong> (např. Expozice myslivost nebo Laboratoř Ticha, Voda v krajině či Živá voda).</strong></p>
+<p><img alt="Národní zemědělské muzeum - Letná" loading="lazy" src="https://www.nzm.cz/file/4e7227f1a81dc3de0e56a96f60157937/7194/IMG_2087.jpg"/></p>
+<p><strong>Expozice vytváří obraz myslivosti jako životního stylu</strong>, postoje, poslání, profese i koníčka mnoha lidí, oboru s tradicí, kde role člověka byla vždy zásadní. Představuje profesi, v níž je důležitá etika, morálka lidí, též jako obor  hospodářsky přínosný, schopný produkce kvalitních potravin.</p>
+<p><strong>Laboratoř ticha</strong><strong> umožňuje návštěvníkům díky moderním technologiím nahlédnout</strong> do buněčné úrovně lesního biotopu. Audiovizuální instalace byla do Národního zemědělského muzea přemístěna z českého pavilonu Světové výstavy EXPO 2015. </p>
+<p><img alt="Národní zemědělské muzeum - Letná" loading="lazy" src="https://www.nzm.cz/file/6c24f667728dc3a0a22ccff9b196a9c9/7198/2018_03_08%20expozice%20Zemedelstvi%20NZM%20Praha%2029.jpg"/></p>
+<h2>Další Expozice</h2>
+<h2>Jede traktor</h2>
+<p>Expozice na ploše více než 500 m2 ve velkém sále ve sníženém přízemí hlavní budovy NZM v Praze <strong>představuje dvacítku nejdůležitějších předmětů (traktory, stabilní motory mlátičky, motorové mlátičky a stroje ke sběru brambor) </strong>ze sbírky historické zemědělské techniky NZM (jejich hlavní část je uložena v NZM Čáslav). </p>
+<p><img alt="Národní zemědělské muzeum - Letná" loading="lazy" src="https://www.nzm.cz/file/c6d6cbaf1664439e5aea0987554b5df1/7195/IMG_2099.jpg"/></p>
+<p><strong>Celá expozice je koncipována jako příběh, </strong>který provází návštěvníka dějinami mechanizace náročné práce zemědělců. Stálá expozice JEDE TRAKTOR má interaktivní charakter a její součástí jsou i elektronické hry, herní konzole, vzdělávací a výukový lektorský program pro školy (viz také Pro školy).  Jeden z vystavených exponátů v expozici „<strong>Jede traktor“ – legendární ZETOR 15,</strong> si mohou dospělí návštěvníci, ale i děti pod dohledem dospělých, „vyzkoušet a „osahat“ či využít k fotografování.</p>
+<p><img alt="Národní zemědělské muzeum - Letná" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003143-deacedfa76/jedetraktor01.jpg"/></p>
+<h2>Od věku sloužím člověku</h2>
+<p>Výstava „Od věku sloužím člověku“, která vznikla za spolupráce NZM Praha a EKO-KOM, a.s., naleznete ve 3. patře Národního zemědělského muzea Praha. <strong>Výstava je věnována obalům, recyklaci, transportu potravin a obalové technice a je tematicky rozdělěna do dvou částí.</strong></p>
+<p><img alt="Národní zemědělské muzeum - Letná" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003144-94dc696cff/Od věku sloužím člověku - výstava o obalech a jejich recyklaci.jpg"/></p>
+<h2>Expozice rybářství</h2>
+<p>Expozice rybářství je moderní, interaktivní a využívá množství audio-vizuální techniky se zapojením zvukových a animačních technologií, 3D prezentace a rozšířené reality. Expozici oživují velká akvária s živými sladkovodními rybami. <strong>Návštěvníci tak uvidí např. sumce, štiku, kapra nebo krmné plotice. </strong>Samostatným tématem je i „Praha rybářská“. Po staletí řeka Vltava poskytovala obyvatelům Prahy i okolních osad obživu, rybářství mělo pro Prahu velký význam. Jeho stopy můžeme nalézt v pražských ulicích i dnes.</p>
+<p><img alt="Národní zemědělské muzeum - Letná" loading="lazy" src="https://www.nzm.cz/file/4e5d065db1c4fa765ad21317119e67fa/7196/IMG_5105.jpg"/></p>
+<p><strong>Další část s názvem „Rybníky nejen pro ryby“ </strong>ukáže, že rybníky nejsou pouze chovná zařízení, důležité jsou také jejich další funkce – například protipovodňová, ekologická a krajinářská. Téma „Kdo otravuje ryby“ připomene, že řada ryb je dnes v ohrožení, a to i díky lidské činnosti. Vědci, rybáři i další lidé ale také rozvíjejí řadu aktivit, které mají za cíl populacím ryb pomoci. „Couvají opravdu raci?“ – i na tuto otázku najdeme v nové expozici Národního zemědělského muzea v Praze odpověď. <strong>Další doprovodné informace </strong>(např. jak se žije pod vodou nebo anatomie ryby)<strong> si návštěvníci mohou sami vyhledat na dotykových LCD panelech.</strong> Expozice nabídne postupně i řadu dalších aktivit nejen pro děti, mj. prolézačku se sítěmi a skluzavkou, tvůrčí aktivitytypu „Nakresli si svoji rybu“ nebo „Obleč se jako rybář“ apod.</p>
+<h2>Aktivity</h2>
+<p>Národní zemědělské muzeum Praha pořádá krátkodobé výstavy, tématické akce <strong>(Letenské prase, Letenská husa a Košt Svatomartinského vína)</strong>, každoročně se účastní Pražské muzejní noci.</p>
+<p><img alt="Národní zemědělské muzeum - Letná" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003146-af905b1847/praha-selske-trhy-mn-2011-01.jpg"/></p>
+<h3><strong><strong>Otevírací doba pobočky NZM Praha</strong></strong></h3>
+<h3><strong>Celoročně, úterý – neděle, 9:00 – 17:00</strong></h3>
+<h3>ZÁKLADNÍ VSTUPNÉ<br/>
+<strong><em>110 Kč/os.</em></strong><br/>
+<em>Dospělí</em><br/>
+<br/>
+SNÍŽENÉ VSTUPNÉ<br/>
+<strong><em>70 Kč/os.</em></strong></h3>
+<p><strong><em>studenti nad 18 let, senioři nad 70 let, studenti SŠ a VŠ do 26 let věku po předložení studijního průkazu. </em></strong></p>
+<h3>RODINNÉ VSTUPNÉ<br/>
+<strong><em>200 Kč</em></strong><br/>
+<em>Max 2 dospělí + max 4 děti do 15 let.</em><br/>
+<br/>
+VOLNÝ VSTUP</h3>
+<p><strong><em>děti a mládež do 18 let, středoškoláci nad 18 let v rámci školních skupin</em></strong></p>
+<p><strong><em>Akuální a podrobnější informace na</em></strong><strong><em> <a href="http://www.nzm.cz/praha/" rel="noopener" target="_blank">www.nzm.cz/praha/</a></em></strong></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>NZM Praha</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/praha-vylety/?mobileVersion=0">PRAHA</a> - Letná</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Kostelní 44</p>
+<p>170 00 Praha 7</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><em><a href="http://www.nzm.cz/praha/" rel="noopener" target="_blank">www.nzm.cz/praha/</a></em></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/muzea-a-stale-expozice-fotogalerie-a-videa/?mobileVersion=0">Muzea a expozice</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně</strong> OD 9 HODIN - DO  17 HODIN  mimo pondělí</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti do 18 let / Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(110 KČ/ 70 KČ / zdarma / 200 KČ)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>
+<p>+420 220 308 111 - pokladna</p>
+<p>+420 220 308 200 - spojovatel</p>
+</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong><a>nzm.praha@nzm.cz</a></strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="s2QjXV1sP3Y" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/s2QjXV1sP3Y/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="qbxEm8eqwDw" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/qbxEm8eqwDw/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;narodni-zemedelske-muzeum-letna&quot;, &quot;lat&quot;: 50.09685, &quot;lng&quot;: 14.42333, &quot;t&quot;: &quot;Národní zemědělské muzeum&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/praha/narodni-zemedelske-muzeum-letna/index.html&quot;, &quot;r&quot;: &quot;Praha&quot;, &quot;c&quot;: &quot;m&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Kostelní 44 170 00 Praha 7</dd></div><div><dt>Telefon</dt><dd>+420 220 308 111 - pokladna +420 220 308 200 - spojovatel</dd></div><div><dt>E-mail</dt><dd>nzm.praha@nzm.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.nzm.cz/praha/" rel="noopener" target="_blank">nzm.cz/praha</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/praha/narodni-technicke-muzeum-v-praze/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200038107-72cf3732e1/foto-narodni-technicke-muzeum.jpg" alt="Národní technické muzeum v Praze" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Národní technické muzeum v Praze</b><span class="small muted">Praha</span><span class="small muted">0 km</span></a><a class="item" href="../../../kam-na-vylet/praha/muzeum-alchymie-speculum-alchemiae-nejtajemnejsi-dum-v-praze/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200190785-8e6e58f678/V destilační peci vznikl i věhlasný elixír věčného mládí.jpg" alt="Muzeum alchymie" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Muzeum alchymie</b><span class="small muted">Praha</span><span class="small muted">1 km</span></a><a class="item" href="../../../kam-na-vylet/praha/postovni-muzeum-praha/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200007755-5437655315/Poštovní muzeum Praha.jpg" alt="Poštovní muzeum Praha" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Poštovní muzeum Praha</b><span class="small muted">Praha</span><span class="small muted">1 km</span></a><a class="item" href="../../../kam-na-vylet/praha/choco-story-muzeum-cokolady/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200009313-899698b8a5/Muzeum čokolády – Praha.jpg" alt="Choco-Story" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Choco-Story</b><span class="small muted">Praha</span><span class="small muted">1 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

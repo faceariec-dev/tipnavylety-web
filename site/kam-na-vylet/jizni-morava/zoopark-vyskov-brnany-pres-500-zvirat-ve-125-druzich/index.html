@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zoopark Vyškov - Brňany - přes 500 zvířat ve 125 druzích | Tipnavylety.cz</title>
+<meta name="description" content="ZOO PARK Vyškov vznikl v roce 1965 a je zaměřen především na chov domácích a hospodářských zvířat z celého světa. V současné době chováme přes 500 zvířat ve 125 druzích nebo plemenech. Chtěli bychom hlavně dětem, ale i dospělým…">
+<meta property="og:title" content="Zoopark Vyškov - Brňany - přes 500 zvířat ve 125 druzích | Tipnavylety.cz">
+<meta property="og:description" content="ZOO PARK Vyškov vznikl v roce 1965 a je zaměřen především na chov domácích a hospodářských zvířat z celého světa. V současné době chováme přes 500 zvířat ve 125 druzích nebo plemenech. Chtěli bychom hlavně dětem, ale i dospělým…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a> › Atrakce a zoo › Zoopark Vyškov</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200142522-87be788b88/ZOO PARK a Dinoppark Vyškov - uvod.jpg" data-lb data-alt="Zoopark Vyškov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200142522-87be788b88/ZOO PARK a Dinoppark Vyškov - uvod.jpg" alt="Zoopark Vyškov" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142560-4ce314d248-public/ZOO PARK a Dinoppark Vyškov2266.jpg" data-lb data-alt="Zoopark Vyškov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142560-4ce314d248-public/ZOO PARK a Dinoppark Vyškov2266.jpg" alt="Zoopark Vyškov" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142542-e678fe773c-public/ZOO PARK a Dinoppark Vyškov - uvod.jpg" data-lb data-alt="Zoopark Vyškov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142542-e678fe773c-public/ZOO PARK a Dinoppark Vyškov - uvod.jpg" alt="Zoopark Vyškov" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142558-1e0621f006-public/ZOO PARK a Dinoppark Vyškov2222.jpg" data-lb data-alt="Zoopark Vyškov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142558-1e0621f006-public/ZOO PARK a Dinoppark Vyškov2222.jpg" alt="Zoopark Vyškov" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142550-2cdb02dd4f-public/ZOO PARK a Dinoppark Vyškov1.jpg" data-lb data-alt="Zoopark Vyškov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142550-2cdb02dd4f-public/ZOO PARK a Dinoppark Vyškov1.jpg" alt="Zoopark Vyškov" loading="lazy"><span class="all">Všech 39 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142553-daa9ddba3c-public/ZOO PARK a Dinoppark Vyškov111.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142538-acd67add02-public/ZOO PARK a Dinoppark Vyškov - osel domácí poitouský2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142537-3755a38500-public/ZOO PARK a Dinoppark Vyškov - osel domácí poitouský.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142536-5ea7e5fa21-public/ZOO PARK a Dinoppark Vyškov - Novinka v naší ZOO skot Cachena - Velmi vzácné plemeno původem z Portugalska..jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142526-ca65bcb5fc-public/ZOO PARK a Dinoppark Vyškov - čáp bílý.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142527-7b0937c02d-public/ZOO PARK a Dinoppark Vyškov - hriste.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142529-4284b437e4-public/ZOO PARK a Dinoppark Vyškov - hriste3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142528-d8e9ad9e34-public/ZOO PARK a Dinoppark Vyškov - hriste2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142530-b6d92b7d2e-public/ZOO PARK a Dinoppark Vyškov - krůta domácí.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142543-1d2871e218-public/ZOO PARK a Dinoppark Vyškov - velbloud dvouhrbý (drabař).jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142531-5aeb05be56-public/ZOO PARK a Dinoppark Vyškov - lama krotká.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142532-e1ce3e2c7d-public/ZOO PARK a Dinoppark Vyškov - malpa plačtivá.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142533-9a6279b5c2-public/ZOO PARK a Dinoppark Vyškov - malpa plačtivá2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142534-4a6cb4b662-public/ZOO PARK a Dinoppark Vyškov - malpa plačtivá3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142535-427a54373f-public/ZOO PARK a Dinoppark Vyškov - Morčata se přestěhovala z letního výběhu do svého zimoviště v zázemí zoo a těší se na vás opět na jaře..jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142539-c3f03c4e9b-public/ZOO PARK a Dinoppark Vyškov - ovce domácí valašská.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142540-82bfa83b9a-public/ZOO PARK a Dinoppark Vyškov - skot skotský náhorní.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142541-3fac640a64-public/ZOO PARK a Dinoppark Vyškov - skot stepní uherský.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142544-9f05aa000a-public/ZOO PARK a Dinoppark Vyškov bazant.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142545-6c7e36d783-public/ZOO PARK a Dinoppark Vyškov bazant2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142546-183f319394-public/ZOO PARK a Dinoppark Vyškov bazant3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142547-b0b6cb1b0f-public/ZOO PARK a Dinoppark Vyškov -Dino express.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142548-89f1f8aeb5-public/ZOO PARK a Dinoppark Vyškov Na sobotním Dnu Země jste hlasováním vybrali pro našeho sicilského oslíka jméno MARCO..jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142549-6e4a56f44b-public/ZOO PARK a Dinoppark Vyškov obchod.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142551-aaf30abed1-public/ZOO PARK a Dinoppark Vyškov11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142552-3d9193e8bb-public/ZOO PARK a Dinoppark Vyškov22.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142554-7c0ed7d084-public/ZOO PARK a Dinoppark Vyškov1111.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142555-25fd726f72-public/ZOO PARK a Dinoppark Vyškov1116.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142556-bf2c2c0264-public/ZOO PARK a Dinoppark Vyškov1166.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142557-664c767476-public/ZOO PARK a Dinoppark Vyškov1866.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200142559-9b0559bff7-public/ZOO PARK a Dinoppark Vyškov2226.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200142666-0ce230ddcb/ZOO PARK a Dinoppark Vyškov1111.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200142524-ac83cad7e2/ZOO PARK a Dinoppark Vyškov - velbloud dvouhrbý (drabař).jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200142525-0148d02431/ZOO PARK a Dinoppark Vyškov -Dino express.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Zoopark Vyškov - Brňany - přes 500 zvířat ve 125 druzích</h1>
+<span class="muted">Cukrovarská 424/9, 682 01, Vyškov</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="https://www.zoo-vyskov.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=49.272928283699436,16.995231561645276" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Jižní Morava</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><h2>Zoopark Vyškov - přes 500 zvířat ve 125 druzích</h2>
+<p>ZOO PARK Vyškov vznikl v roce 1965 a je zaměřen především na chov domácích a hospodářských zvířat z celého světa.<strong> V současné době chováme přes 500 zvířat ve 125 druzích nebo plemenech.</strong> Chtěli bychom hlavně dětem, ale i dospělým návštěvníkům, ukázat, že například kráva není fialová příšera nesoucí na hřbetě reklamní nápis, že vajíčko není vytvořeno uměle ve fabrice, ale že je „zařídí“ sama příroda v těle slepice a mnoho dalších skutečností, které mohou zůstat v dnešní přetechnizované době dětem utajeny.</p>
+<br/>
+<p><strong>V zoo se nachází Dvoreček naší babičky, kde přichází návštěvníci do přímého kontaktu s domácími zvířaty</strong> – mohou zde krmit nebo si pohladit kůzlátka, jehňátka a další zvířata. Součástí areálu zooparku je i replika hanáckého statku z přelomu 19. a 20. století s expozicí tradičního venkovského života a centrem environmentální výchovy, v němž jsou interaktivní expozice s ekologickými tématy. Součástí zooparku je i DinoPark a vyškovská hvězdárna v krásném přírodním prostředí Marchanického hájku.</p>
+<br/>
+<h2>V ZOO parku mimo jiné najdete</h2>
+<ul>
+<li>Expozice Afrika, Asie a Jižní Amerika se zajímavými domácími zvířaty z těchto kontinentů (velbloudi, lamy, watusi …)</li>
+<li>Dvoreček naší babičky – kontaktní část zoo</li>
+<li>Pavilon hrabavé drůbeže – expozice představující jak zajímavé a krásné mohou být „obyčejné“ slepice</li>
+<li>Expozice koček sibiřských a bengálských ukazuje život doma i v přírodě</li>
+<li>Expozice nutrií – jak asi žijí v původním prostředí</li>
+<li>Expozice králíků domácích – uvidíte 20 různých plemen</li>
+<li>Expozice malp plačtivých – potěšte se pohledem na jedny z nejšikovnějších opiček</li>
+<li>Výběh voní drůbeže</li>
+<li>Ale třeba i prosklený včelí úl a další zajímavosti</li>
+</ul>
+<p><img alt="Zoopark Vyškov - Brňany - přes 500 zvířat ve 125 druzích" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200142666-0ce230ddcb/ZOO PARK a Dinoppark Vyškov1111.jpg"/></p>
+<h2>ZOOPARK A DINOPARK VYŠKOV</h2>
+<p>otevřena každý den v roce včetně všech státních svátků.</p>
+<table>
+<thead>
+<tr>
+<td>
+<p>období</p>
+</td>
+<td>celá zoo</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>leden - únor -  březen</strong></td>
+<td>9.00 - 16.00</td>
+</tr>
+<tr>
+<td><strong>duben - květen - červen</strong></td>
+<td>9.00 - 18.00</td>
+</tr>
+<tr>
+<td><strong>červenec - srpen - září</strong></td>
+<td>9.00 - 18.00</td>
+</tr>
+<tr>
+<td><strong>říjen</strong></td>
+<td>9.00 - 17.00</td>
+</tr>
+<tr>
+<td><strong>listopad - prosinec</strong></td>
+<td>9.00 - 16.00</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Zoopark Vyškov - Brňany - přes 500 zvířat ve 125 druzích" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200142524-ac83cad7e2/ZOO PARK a Dinoppark Vyškov - velbloud dvouhrbý (drabař).jpg"/></p>
+<h2>ZOOPARK A DINOPARK VYŠKOV</h2>
+<table>
+<thead>
+<tr>
+<td>Ceny vstupného</td>
+<td>ZOO Park + DinoPark</td>
+<td>ZOO Park</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dospělí</strong></td>
+<td><strong>180 Kč</strong></td>
+<td><strong>80 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Studenti, senioři (60+)</strong></td>
+<td><strong>120 Kč</strong></td>
+<td><strong>50 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Děti 3 - 15 let</strong></td>
+<td><strong>120Kč</strong></td>
+<td><strong>50 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Děti do 3 let</strong></td>
+<td><strong>zdarma</strong></td>
+<td><strong>zdarma</strong></td>
+</tr>
+<tr>
+<td><strong>ZTP, ZTP/P dospělí / děti</strong></td>
+<td><strong>70/30 Kč</strong></td>
+<td><strong>zdarma</strong></td>
+</tr>
+</tbody>
+</table>
+<p>K uplatnění slev je třeba předložit platný průkaz. Při školních zájezdech pro pedagogický dozor na každých 10 dětí 1 vstup zdarma. Vstupné je kompletní, v ZOO ani DinoParku se návštěvník nesetká se skrytými poplatky. <strong>V ceně je zahrnuta doprava ze ZOO do Dino a zpět, vstupné do 4D kina, použití WC.</strong> Také Centrum environmentální výchovy HANÁCKÝ STATEK je v ceně vstupenky. V zimním období je DinoPark mimo provoz.</p>
+<p><img alt="Zoopark Vyškov - Brňany - přes 500 zvířat ve 125 druzích" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200142525-0148d02431/ZOO PARK a Dinoppark Vyškov -Dino express.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na </em></strong><strong> <a href="https://www.zoo-vyskov.cz" rel="noopener" target="_blank">www.zoo-vyskov.cz</a></strong></p>
+<h2><strong>ADRESA:</strong></h2>
+<p><strong>ZOO PARK Vyškov příspěvková organizace Města Vyškova</strong></p>
+<p>Cukrovarská 424/9, </p>
+<p>682 01, Vyškov</p>
+<table>
+<thead>
+<tr>
+<td>NÁZEV MÍSTA</td>
+<td>Zoopark a Dinopark Vyškov</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/jizni-morava-vylety/?mobileVersion=0">J</a><a href="https://www.tipnavylety.cz/kam-na-vylet/jizni-morava-vylety/?mobileVersion=0">IŽNÍ MORAVA</a> - </strong>Vyškov</td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Cukrovarská 424/9, </p>
+<p>682 01, Vyškov</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="https://www.zoo-vyskov.cz" rel="noopener" target="_blank">www.zoo-vyskov.cz</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/zahrady-fotogalerie-a-videa/?mobileVersion=0">Zoo, parky, skanzeny</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně </strong>OD 9:00 HODIN - DO  (16) 18 HODIN - <strong>Zoo</strong></td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti do 3 let / ZTP)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(80 KČ/ 50 KČ / zdarma /zdarma)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 517 346 356, +420 725 726 374</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong><a href="mailto:zoopark#zavinac#zoo.vyskov.cz">zoopark@zoo-vyskov.cz</a></strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="5g8EJ8UQaKE" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/5g8EJ8UQaKE/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="2ZJtuP96PNs" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/2ZJtuP96PNs/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;zoopark-vyskov-brnany-pres-500-zvirat-ve-125-druzich&quot;, &quot;lat&quot;: 49.27293, &quot;lng&quot;: 16.99523, &quot;t&quot;: &quot;Zoopark Vyškov&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/jizni-morava/zoopark-vyskov-brnany-pres-500-zvirat-ve-125-druzich/index.html&quot;, &quot;r&quot;: &quot;Jižní Morava&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Cukrovarská 424/9, 682 01, Vyškov</dd></div><div><dt>Telefon</dt><dd>+420 517 346 356, +420 725 726 374</dd></div><div><dt>E-mail</dt><dd>zoopark@zoo-vyskov.cz</dd></div><div><dt>Web</dt><dd><a href="https://www.zoo-vyskov.cz" rel="noopener" target="_blank">zoo-vyskov.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/jizni-morava/zamek-bucovice-vyskov/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200169704-c62ecc727e/BUCOVICE1111.jpg" alt="Zámek Bučovice" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Zámek Bučovice</b><span class="small muted">Jižní Morava</span><span class="small muted">14 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-morava/jeskyne-vypustek-moravsky-kras-a-okoli-krtiny/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200041653-56b7957b29/Objev v jeskyni Výpustek - Janin dóm.JPG" alt="Jeskyně Výpustek" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Jeskyně Výpustek</b><span class="small muted">Jižní Morava</span><span class="small muted">19 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-morava/jeskyne-balcarka-ostrov-u-macochy/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200003014-57f5758ed6/balcarka1.jpg" alt="Jeskyně Balcarka" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Jeskyně Balcarka</b><span class="small muted">Jižní Morava</span><span class="small muted">20 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-morava/punkevni-jeskyne-blansko1/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200159091-f0572f150f/Punkevní jeskyně222.jpg" alt="Punkevní Jeskyně" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Punkevní Jeskyně</b><span class="small muted">Jižní Morava</span><span class="small muted">22 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hrad Valdštejn | Tipnavylety.cz</title>
+<meta name="description" content="Valdštejn, nejstarší hrad Českého ráje, byl založen kolem roku 1260 Jaroslavem z Hruštice z rodu Markvarticů, předků pánů v Valdštejna. Valdštejnové drželi hrad asi do roku 1380 a další majitelé páni z Vartenberka do počátku…">
+<meta property="og:title" content="Hrad Valdštejn | Tipnavylety.cz">
+<meta property="og:description" content="Valdštejn, nejstarší hrad Českého ráje, byl založen kolem roku 1260 Jaroslavem z Hruštice z rodu Markvarticů, předků pánů v Valdštejna. Valdštejnové drželi hrad asi do roku 1380 a další majitelé páni z Vartenberka do počátku…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a> › Hrady a zámky › Hrad Valdštejn</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088570-77db479ceb/Kaple z nádvoří - Hrad Valdstejn.jpg" data-lb data-alt="Hrad Valdštejn"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088570-77db479ceb/Kaple z nádvoří - Hrad Valdstejn.jpg" alt="Hrad Valdštejn" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088585-c01d6c1181/1. Nádvoří - Hrad Valdstejn.jpg" data-lb data-alt="Hrad Valdštejn"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088585-c01d6c1181/1. Nádvoří - Hrad Valdstejn.jpg" alt="Hrad Valdštejn" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088586-644bb6545f/Brána do hradu.jpg" data-lb data-alt="Hrad Valdštejn"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088586-644bb6545f/Brána do hradu.jpg" alt="Hrad Valdštejn" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088587-efb00f0a9d/Hospudka u hradu.JPG" data-lb data-alt="Hrad Valdštejn"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088587-efb00f0a9d/Hospudka u hradu.JPG" alt="Hrad Valdštejn" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200090400-742b3761e2/Valdštejn.jpg" data-lb data-alt="Hrad Valdštejn"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200090400-742b3761e2/Valdštejn.jpg" alt="Hrad Valdštejn" loading="lazy"><span class="all">Všech 52 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088588-734df74484/Hradozámecká noc - Hrad Valdstejn.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088589-ee586ef51c/Kaple z nádvoří - Hrad Valdstejn - interier.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088590-6a2296b1cd/Kaple z nádvoří - Hrad Valdstejn.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088591-d6e5ed7e05/Klasicistní palác - Hrad Valdstejn - interier.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088592-4bdac4cd34/Klasicistní palác - Hrad Valdstejn - interier2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088593-c79e5c898c/Klasicistní palác - Hrad Valdstejn - interier3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088594-578fa5889d/Klasicistní palác - Hrad Valdstejn - interier4 - jídelna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088595-ce587cf52c/Klasicistní palác - Hrad Valdstejn - interier5.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088596-413734231d/Klasicistní palác a kaple - Hrad Valdstejn.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088597-be15dbf0fb/Kočárovna- Hrad Valdstejn.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088598-4c7314d6db/Letecký pohled Hrad Valdstejn.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088599-b73deb8372/Noční pohled na kapli - Hrad Valdstejn.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088600-4018141124/Podzimní letecký pohled  Hrad Valdstejn.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088601-cb63ccc5d1/Pohled na kapli a konírnu - Hrad Valdstejn.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088602-539d554972/Pohled z terasy ke kapli -  Hrad Valdstejn.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088603-c9e69cae0c/Pohled z terasy ke kapli - Hrad Valdstejn.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088604-52c2353bb2/prohlídky hradu s rytirem Šofem.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088605-cabcdcbb76/Pruchod od kaple na terasu - Hrad Valdstejn.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088606-3a9353b8eb/Romantický palác - Hrad Valdstejn - interier.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088607-9e2f19f284/Romantický palác - Hrad Valdstejn - interier2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088608-7c5947d53d/Romantický palác - Hrad Valdstejn.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088609-216bf2265b/rozhledna Hlavatice.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088610-9f44fa03e2/Sklepeni - Hrad Valdstejn.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088611-687086a655/Slavnostní sál a salonek s portrétní galerií posledních majitelů Lexů z Aehrenthalu.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088612-147241666a/stredoveka cast hradu.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088613-87ae189a19/Šermíři na hradě.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088614-10cac12be5/Valdštejn_kostelík - kaple sv. Jana Nepomuckého.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088615-90971928a9/Valdštejnská pouť.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088616-1568716610/Vyhlídka - Hrad Valdstejn.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088618-d6c29d7bd8/výstava modelů - Hrad Valdstejn.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200088685-e664fe8581/hrad valdstejn m.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088601-cb63ccc5d1/Pohled%20na%20kapli%20a%20kon%C3%ADrnu%20-%20Hrad%20Valdstejn.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088571-91b1c9324f/Klasicistní palác - Hrad Valdstejn - interier4 - jídelna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088572-3986b3b593/Romantický palác - Hrad Valdstejn.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088573-ec220ee157/výstava modelů - Hrad Valdstejn.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088574-e4ff9e5f8c/Valdštejn_kostelík - kaple sv. Jana Nepomuckého.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088575-981d69917f/Sklepeni - Hrad Valdstejn.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088576-72cf773c84/Kočárovna- Hrad Valdstejn.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088577-ae9c8af919/Brána do hradu.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088578-72a32739c2/Slavnostní sál a salonek s portrétní galerií posledních majitelů Lexů z Aehrenthalu.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088579-0fabb10a5a/1. Nádvoří - Hrad Valdstejn.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088580-4b3634d2a5/Pohled z terasy ke kapli - Hrad Valdstejn.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088581-2b3e02d322/stredoveka cast hradu.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088598-4c7314d6db/Leteck%C3%BD%20pohled%20Hrad%20Valdstejn.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088582-9adcf9cd07/prohlídky hradu s rytirem Šofem.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088583-38321392b8/Hospudka u hradu.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088609-216bf2265b/rozhledna%20Hlavatice.JPG" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Hrady a zámky</span><h1>Hrad Valdštejn</h1>
+<span class="muted">Kadeřavec 18, 511 22 Turnov</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.hrad-valdstejn.cz/" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.56244697778655,15.16655059672864" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Severní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Hrady a zámky</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>všechny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><h2>Historie a současnost</h2>
+<p>Valdštejn, nejstarší hrad Českého ráje, byl založen kolem roku 1260 Jaroslavem z Hruštice z rodu Markvarticů, předků pánů v Valdštejna. Valdštejnové drželi hrad asi do roku 1380 a další majitelé páni z Vartenberka do počátku husitských válek. Obsazení hradu husity, loupeživými rytíři, časté střídání majitelů v 15. století, bylo příčinou, že se hrad původně ostrožný rozdělil na hrady dva. <strong>V zadní části se oddělil tzv. typický skalní hrad s komplikovaným vstupem zdola na vrchol skalní plošiny.</strong></p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088601-cb63ccc5d1/Pohled%20na%20kapli%20a%20kon%C3%ADrnu%20-%20Hrad%20Valdstejn.jpg"/></p>
+<p><strong>Celý exteriér hradu, sklepení s expozicí archeologie a výstavou Chvála pískovci a biliárním sálem</strong>  procházejí návštěvníci samostatně. Interiéry klasicistního paláce a romantického paláce v zadní části hradu jsou přístupněny pouze s průvodcem. Na pokladně jsou k dispozici průvodcovské texty v několika jazykových mutacích. Na objednání je možné zajistit cizojazyčného průvodce.</p>
+<p><strong>Areál hradu se nachází na pískovcových skalách propojených mosty a je složen z několika částí.</strong></p>
+<p>Přední část hradu je hezbariérová, na druhém nádvoří je umístěno i sociální zařízení vhodné pro invalidy. Rovinné úseky v okolí  kaple sv. Jana Nepomuckého umožňují projížďky s invalidním vozíkem. Psům na vodítku je vstup do vnějších prostor hradu dovolen. V současné době je hrad Valdštejn v majetku Města Turnova, které se o svoji památku velmi dobře stará. Hrad navštěvuje ročně více než 60.000 turistů.</p>
+<p><strong>Expozice</strong></p>
+<p><strong>Klasicistní palác</strong></p>
+<p>Expozice je připravena v prvním patře tohoto paláce a zahrnuje dvě místnosti, <strong>Slavnostní sál a salonek.</strong></p>
+<p>Součástí bohaté expozice je ucelená portrétní galerie posledních majitelů Lexů z Aehrenthalu, kteří v 19. století vlastnili nejen hrad Valdštejn, ale i město Turnov a jeho okolí. Součástí jejich erbu jsou tři zlaté klasy obilí na modrém pozadí.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088571-91b1c9324f/Klasicistní palác - Hrad Valdstejn - interier4 - jídelna.jpg"/></p>
+<p><strong>Romantický palác</strong></p>
+<p>Romantický palác se nachází na třetím skalním bloku. Palác nechal roku 1836 postavit Alois Lexa z Aehrenthalu na místě původního středověkého paláce. Expozice jednotlivých místností je věnována místní flóře a fauně – přírodě a lovu či  Albrechtovi z Valdštejna. V rytířském sále se nachází kromě erbů majitelů hradu i původní lustr s lukostřelci a litinová kamna. Součástí expozice je i bohatě vybavená kuchyně.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088572-3986b3b593/Romantický palác - Hrad Valdstejn.jpg"/></p>
+<p><strong>Biliární sál</strong></p>
+<p>V současné době se zde nachází jedinečná <strong>výstava modelů hradů a zámků Českého ráje. </strong>Najdete zde hrad Valečov, Kost, zámek Mnichovo Hradiště, Sychrov, Humprecht, Hrubý Rohozec či Hrubou Skálu. Autorem modelů je Ladislav Koutský, bývalý kastelán tohoto objektu a jsou v jednotném měřítku 1:125.</p>
+<p><strong><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088573-ec220ee157/výstava modelů - Hrad Valdstejn.JPG"/></strong></p>
+<p><strong>Kaple sv. Jana Nepomuckého</strong></p>
+<p>Kapli nechala postavit v 1. čtvrtině 18. stol. hraběnka Marie Markéta z Valdštejna z odkazu svého manžela Františka Josefa hraběte z Valdštejna. Současná podoba kaple pochází z 19. století za Aloise Lexy z Aehrenthalu. Výmalbu provedl turnovský malíř Jan Prousek a Karel Zapp. Socha sv. Jana Nepomuckého na hlavním oltáři pochází od kosmonoského sochaře Josefa Jiřího Jelínka, autorem obrazu tohoto světce je pravděpodobně turnovský malíř Jan Jiří Hertl.</p>
+<p><strong>V interiéru kaple se nacházejí originály soch, které zhotovil Josef Jiří Jelínek </strong>z Kosmonos a původně byly součástí barokní výzdoby mostů. Sochy představují české patrony.Jedná se o: sv. Ludmilu, sv. Václava, sv. Jana Nepomuckého, sv. Vojtěcha, sv. Markétu, sv. Walburgu, sv. Prokopa, sv. Víta, sv. Josefa a bl. Ivana. Prostory kaple slouží ke koncertům i svatebním obřadům.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088574-e4ff9e5f8c/Valdštejn_kostelík - kaple sv. Jana Nepomuckého.JPG"/></p>
+<p><strong>Středověké sklepení hradu</strong></p>
+<p>V prostorách středověkého sklepení hradu Valdštejn<strong> je instalována první stálá expozice v Čechách věnovaná pískovcům.</strong> Výstava přibližuje významný fenomén krajiny Českého ráje, seznamuje se vznikem pískovcových skalních měst, vznikem a vlastnostmi pískovců a dokládá jeho význam pro člověka. Expozice připomíná také dílo akad. sochaře Jiřího Nováka, autora kopií valdštejnských soch.<strong>Druhá výstava instalovaná ve sklepeních s eznamuje s archeologickými vykopávkami a historii hradu.</strong> Hrad Valdštejn byl zpřístupněn jako druhá památka v Čechách. Nachází se v Hruboskalském skalním městě na Zlaté stezce Českého ráje a stojí na mohutných pískovcových skalních blocích. Turistické cesty vznikly na Hruboskalsku již v první třetině 19. století.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088575-981d69917f/Sklepeni - Hrad Valdstejn.JPG"/></p>
+<p><strong>Expozici připravili:</strong></p>
+<ul>
+<li>Geopark UNESCO Český ráj: RNDr. Tomáš Řídkošil, Doc.Dr.Václav Ziegler CSc. a Jiří Vlasák</li>
+<li>Geologický ústav Akademie věd ČR: Jiří Adamovič CSc., RNDr. Radek Mikuláš CSc., RNDr. Václav Cílek CSc</li>
+</ul>
+<p><strong>Kočárovna</strong></p>
+<p>Prostory bývalé kočárovny na prvním nádvoří slouží k pořádání sezonních výstav.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088576-72cf773c84/Kočárovna- Hrad Valdstejn.JPG"/></p>
+<p><strong>Procházka hradem</strong></p>
+<p>Ke vstupní bráně hradu vede kamenný most ozdobený barokními sochami českých patronů. Jedná se o kopie soch kosmonoských Jelínků, které vytvořil místni akademický sochař Jiří Novák. Za vstupní branou se nachází první nádvoří hradu. <strong>Pod prvním nádvoří je zpřístupněné sklepení se sbírkou archeologických nálezů hradu a expozicí věnovanou pískovcům </strong>- fenoménu Českého ráje. Součástí prvního nádvoří je i malá kaple s údajným portrétem Karla Hynka Máchy.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088577-ae9c8af919/Brána do hradu.jpg"/></p>
+<p><strong>Za druhým mostem, rovněž zdobeným sochami, stojí klasicistní dům.</strong> Pro návštěvníky je připravena expozice v prvním patře - Slavnostní sál a salonek s portrétní galerií posledních majitelů Lexů z Aehrenthalu.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088578-72a32739c2/Slavnostní sál a salonek s portrétní galerií posledních majitelů Lexů z Aehrenthalu.jpg"/></p>
+<p><strong>Na druhém nádvoří je kaple sv. Jana Nepomuckého, která je od 18. století zdaleka viditelnou dominantou hradu.</strong> V interiéru kaple našly své místo i originály sochařské výzdoby mostů. V sakristii je instalována expozice přibližující život a dílo zdejšího poustevníka a hudebního skladatele Václava Karla Holána Rovenského. Zajímavá je hladomorna, náhodně objevená při opravách objektu.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088579-0fabb10a5a/1. Nádvoří - Hrad Valdstejn.jpg"/></p>
+<p><strong>Ze druhého nádvoří vede romantické schodiště na terasu a do nejstarší části hradu.</strong> Pod terasou se nachází biliární sál, ve kterém jsou instalovány modely hradů a zámků Českého ráje. Tyto modely památkových objektů se mohou stát inspirací k dalším výletům po Českém ráji.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088580-4b3634d2a5/Pohled z terasy ke kapli - Hrad Valdstejn.jpg"/></p>
+<p><strong>Na třetím skalním bloku najdeme zajímavé pozůstatky středověku. </strong>Skalní sklepení, středověká hradní lednice, ruiny, které ohraničují nerovná nádvoříčka a staleté borovice, tvoří romantické kulisy místa. Při úpravách v 19. století byla na konci hradu vybudována vyhlídka na Trosky a blízké skalní město. Návštěvníky zaujme také prohlídka romantického paláce, jehož podstatnou částí je starobylý středověký palác pánů z Valdštejna.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088581-2b3e02d322/stredoveka cast hradu.jpg"/></p>
+<p><strong>Schody do sklepení a zazděná branka ke třetímu skalnímu bloku </strong>jsou pozůstatky vstupu a obranného systému do „skalního hradu” z 15. století. Na třetím skalním bloku se nachází středověké pozůstatky hradu. Skalní sklepení, středověká hradní lednice, ruiny, které ohraničují nerovná nádvoříčka a staleté borovice, tvoří romantické kulisy místa. Při úpravách v 19. století byla na konci hradu vybudována vyhlídka na Trosky a blízké skalní město. Pro návštěvníky jsou připraveny expozice v romantickém paláci, vybudovaném na starobylém středověkém paláci pánů z Valdštejna.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088575-981d69917f/Sklepeni - Hrad Valdstejn.JPG"/></p>
+<p>Hrad Valdštejn má pro své návštěvníky mnoho zajímavostí. Rozmanitost je hlavním znakem hradu, který utvářela staletí. Bizardní skály na kterých hrad stojí uprostřed lesů, tichá pokora památky v krajině a nádherné výhledy jenom dojem umocňují. <strong>Návštěva hradu bývá spojována s výletem do blízkého Hruboskalského skalního města.</strong> Český ráj nabízí návštěvníkům ojedinělé spojení přírodních krás a neobvyklého množství historických památek, hradů a zámků, seskupených na velmi malém území.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088598-4c7314d6db/Leteck%C3%BD%20pohled%20Hrad%20Valdstejn.JPG"/></p>
+<p><strong>Prohlídky pro školky a školy</strong></p>
+<p>Dětští návštěvníci budou s historii objektu seznámeni zajímavým způsobem. Výklad je přizpůsoben věku dětí ve skupině. <strong>Dětské skupiny může provést na Valdštejně dobrotivý a polepšený loupeživý rytíř Šof z Helfenburka, </strong>který se na hrad vrátil z 15. století. Poutavým způsobem přiblíží dětem život na hradech ve středověku i princip obrany hradů v pískovcích tzv. „mordovací soutěsku“. Děti si mohou pod verandu nebo na lavičky na nádvořích sednout, odpočinout a posvačit. Organizované skupiny dětí do šesti let platí vstupné 10,- Kč, školní děti a studenti do 26 let platí snížené vstupné 50,-Kč. Pedagogický dozor školních výprav – obvykle na 10 žáků 1 osoba též za snížené vstupné.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088582-9adcf9cd07/prohlídky hradu s rytirem Šofem.JPG"/></p>
+<p><strong>Hospůdka u hradu</strong></p>
+<p><strong>Hospůdka U Hradu</strong> Vám nabízí pohoštění v příjemném prostředí Českého ráje v předhradí Valdštejna. <strong>V rámci jídelníčku je v nabídce</strong><strong> langoš, obalovaný sýr, bramboráčky, kuřecí nugetky, výborné klobásy, horké maliny se zmrzlinou,</strong> pestrá nabídka nanuků a skvělá káva Lavazza. Hospůdka U Hradu nabízí také tradiční točené pivo z Malého Rohozce - regionální výrobek Českého ráje. Ochutnat můžete i místní pivní specialitu - malinové pivo. Součástí hospůdky je i stánek poblíž venkovního posezení, kde si můžete pochutnat na grilované klobásce nebo hermelínu.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088583-38321392b8/Hospudka u hradu.JPG"/></p>
+<p><strong>Výlety do blízkého okolí</strong></p>
+<p>Návštěvu hradu Valdštejna je možné spojit s krásným výletem. Může být celodenní, půldenní, může to být jenom krátká hodinová vycházka do blízkého Skalního města. Popsané trasy lze podle času a vašich možností různě kombinovat. <strong>Předpolím hradu prochází nejznámější tzv. Zlatá stezka Českého ráje značená červeně. </strong>V našem úseku vede z Turnova přes Hlavatici a Valdštejn na Hrubou Skálu a na Trosky. Skalní rozhledna Hlavatice se nachází 1,5 km od hradu Valdštejna s výhledy na Turnov, Kozákov, Ještěd, Bezděz, Rálsko a kopce Českého středohoří.</p>
+<p><img alt="Hrad Valdštejn" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200088609-216bf2265b/rozhledna%20Hlavatice.JPG"/></p>
+<table>
+<tbody>
+<tr>
+<td><strong>Měsíc </strong></td>
+<td><strong>Dny </strong></td>
+<td><strong>Čas</strong></td>
+</tr>
+<tr>
+<td><strong> DUBEN</strong></td>
+<td><strong>soboty, neděle, svátky   </strong></td>
+<td><strong>10.00 - 17.00</strong></td>
+</tr>
+<tr>
+<td><strong> KVĚTEN</strong></td>
+<td><strong>denně mimo pondělí </strong></td>
+<td><strong>  9.30 - 17.00 </strong></td>
+</tr>
+<tr>
+<td><strong> ČERVEN - SRPEN</strong></td>
+<td><strong>denně </strong></td>
+<td><strong>  9.00 - 18.00 </strong></td>
+</tr>
+<tr>
+<td><strong> ZÁŘÍ</strong></td>
+<td><strong>denně</strong></td>
+<td><strong>  9.30 - 17.00</strong></td>
+</tr>
+<tr>
+<td><strong> ŘÍJEN</strong></td>
+<td><strong>soboty, neděle, svátky</strong></td>
+<td><strong>10.00 - 17.00 </strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<tbody>
+<tr>
+<td><strong>Plné vstupné</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td>s průvodcem</td>
+<td><strong>80,- Kč </strong></td>
+</tr>
+<tr>
+<td>volná prohlídka</td>
+<td><strong>60,- Kč </strong></td>
+</tr>
+<tr>
+<td><strong>Snížené vstupné</strong>*</td>
+<td> </td>
+</tr>
+<tr>
+<td>s průvodcem</td>
+<td><strong>50,- Kč</strong></td>
+</tr>
+<tr>
+<td>volná prohlídka</td>
+<td><strong>40,- Kč </strong></td>
+</tr>
+<tr>
+<td><strong>Rodinné vstupné</strong>**</td>
+<td> </td>
+</tr>
+<tr>
+<td>s průvodcem</td>
+<td><strong>220,- Kč </strong></td>
+</tr>
+<tr>
+<td>volná prohlídka</td>
+<td><strong>170,- Kč </strong></td>
+</tr>
+<tr>
+<td><strong>Organizované skupiny dětí do 6 let</strong></td>
+<td><strong>10,- Kč/osoba </strong></td>
+</tr>
+<tr>
+<td><strong>Příplatek za prohlídku mimo stanovenou otevírací dobu</strong></td>
+<td><strong>40,- Kč/osoba </strong></td>
+</tr>
+<tr>
+<td><strong>Příplatek za cizojazyčný výklad</strong> (pouze předem objednané skupiny) </td>
+<td><strong>40,- Kč/osoba</strong></td>
+</tr>
+<tr>
+<td rowspan="1"><strong>Příplatek za psa </strong></td>
+<td rowspan="1"><strong>20,- Kč</strong></td>
+</tr>
+</tbody>
+</table>
+<p>* Snížené vstupné: děti od 6 do 15 let, studenti od 15 do 26 let s platným studentským průkazem, držitelé ZTP a ZTP/P, senioři nad 65 let</p>
+<p>** Na rodinné vstupné mají nárok 2 dospělí a max. 3 děti do 15 let. <strong>Na kulturní akce rodinné vstupné neplatí.</strong></p>
+<p>V případě konání akce může být vstupné výjimečně navýšeno o 10,- Kč až 20,- Kč.</p>
+<p>Zdarma je vstup na prohlídku umožněn dětem do 6 let v doprovodu rodičů a průvodcům držitelů průkazů ZTP/P.</p>
+<p><strong>NEPŘIJÍMÁME PLATEBNÍ KARTY!</strong></p>
+<p><strong><em>Akuální a podrobnější informace na</em></strong><strong><a href="http://www.hrad-valdstejn.cz/" rel="noopener" target="_blank">www.hrad-valdstejn.cz/</a></strong></p>
+<h2><strong>ADRESA:</strong></h2>
+<p><strong>Hrad Valdštejn</strong></p>
+<p><strong>Majitel:</strong> Město Turnov</p>
+<p><strong>Spravuje</strong>: Turnovské památky a cestovní ruch, příspěvková organizace Města Turnova </p>
+<p><strong>Adresa:</strong> Hrad Valdštejn, Kadeřavec 18, 511 22 Turnov</p>
+<table>
+<thead>
+<tr>
+<td>NÁZEV MÍSTA</td>
+<td>HRAD VALDŠTEJN</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/praha-vylety/"> </a><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-cechy-vylety/?mobileVersion=0">S</a><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-cechy-vylety/?mobileVersion=0">EVERNÍ ČECHY </a> - </strong>Turnov</td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Kadeřavec 18, </p>
+<p>511 22 Turnov</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="http://www.hrad-valdstejn.cz/" rel="noopener" target="_blank">www.hrad-valdstejn.cz</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/hrady-fotogalerie-videa/?mobileVersion=0">Hrady a tvrze</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>DENNĚ</strong> OD 9:30 (10) HODIN - DO  (17) 18 HODIN</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti / Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(60 KČ/ 40 KČ / 40 KČ /220 KČ)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 739 014 104, 733 565 254 </td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong><a href="mailto:info@hrad-valdstejn.cz">info@hrad-valdstejn.cz</a></strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="gP5IhTqc-LM" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/gP5IhTqc-LM/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="amBfAG3DsWU" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/amBfAG3DsWU/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;hrad-valdstejn&quot;, &quot;lat&quot;: 50.56245, &quot;lng&quot;: 15.16655, &quot;t&quot;: &quot;Hrad Valdštejn&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/severni-cechy/hrad-valdstejn/index.html&quot;, &quot;r&quot;: &quot;Severní Čechy&quot;, &quot;c&quot;: &quot;h&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Kadeřavec 18, 511 22 Turnov</dd></div><div><dt>Telefon</dt><dd>+420 739 014 104, 733 565 254</dd></div><div><dt>E-mail</dt><dd>info@hrad-valdstejn.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.hrad-valdstejn.cz/" rel="noopener" target="_blank">hrad-valdstejn.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/vychodni-cechy/aquapark-maskova-zahrada-sportovne-rekreacni-areal-turnov/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200002311-3a82c3b7ca/uvod.jpg" alt="Aquapark Maškova zahrada" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Aquapark Maškova zahrada</b><span class="small muted">Východní Čechy</span><span class="small muted">2 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/zamek-hruba-skala-/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200031221-2149922449/hruba-skala uvod.jpg" alt="ZÁMEK HRUBÁ SKÁLA" loading="lazy"></span><span class="label">Hrady a zámky</span><b>ZÁMEK HRUBÁ SKÁLA</b><span class="small muted">Východní Čechy</span><span class="small muted">3 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/zamek-hruby-rohozec/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200078572-6dfbf6fef0/letecký pohled na zámek.jpg" alt="Zámek Hrubý Rohozec" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Zámek Hrubý Rohozec</b><span class="small muted">Východní Čechy</span><span class="small muted">4 km</span></a><a class="item" href="../../../kam-na-vylet/severni-cechy/areal-stastna-zeme-prirodni-zabavni-park/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200032465-1653b18479/stastna_zeme_areal.JPG" alt="Areál Štastná Země" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Areál Štastná Země</b><span class="small muted">Severní Čechy</span><span class="small muted">4 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

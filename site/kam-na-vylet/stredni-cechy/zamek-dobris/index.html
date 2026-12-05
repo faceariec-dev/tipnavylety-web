@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zámek Dobříš | Tipnavylety.cz</title>
+<meta name="description" content="Rokokový zámek s výraznou fasádou upoutá při příjezdu z Prahy do Dobříše každého návštěvníka. Současná podoba zámku pochází z let 1745 - 1765, kdy přestavbu uskutečnil Jindřich Pavel Mansfeld. Jeho dcera Isabella byla provdána za…">
+<meta property="og:title" content="Zámek Dobříš | Tipnavylety.cz">
+<meta property="og:description" content="Rokokový zámek s výraznou fasádou upoutá při příjezdu z Prahy do Dobříše každého návštěvníka. Současná podoba zámku pochází z let 1745 - 1765, kdy přestavbu uskutečnil Jindřich Pavel Mansfeld. Jeho dcera Isabella byla provdána za…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a> › Hrady a zámky › Zámek Dobříš</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157765-f367c003d8/zámek Dobříš 1188.jpg" data-lb data-alt="Zámek Dobříš"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157765-f367c003d8/zámek Dobříš 1188.jpg" alt="Zámek Dobříš" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130291-babc8bbb6f/zámek Dobříš 1188.jpg" data-lb data-alt="Zámek Dobříš"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130291-babc8bbb6f/zámek Dobříš 1188.jpg" alt="Zámek Dobříš" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130292-542ff54e9c/zámek Dobříš 1199.jpg" data-lb data-alt="Zámek Dobříš"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130292-542ff54e9c/zámek Dobříš 1199.jpg" alt="Zámek Dobříš" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006376-e054ce1476/Dobříš – zámek, park a okolí2.jpg" data-lb data-alt="Zámek Dobříš"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006376-e054ce1476/Dobříš – zámek, park a okolí2.jpg" alt="Zámek Dobříš" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130283-563a757340/zámek Dobříš 1133.jpg" data-lb data-alt="Zámek Dobříš"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130283-563a757340/zámek Dobříš 1133.jpg" alt="Zámek Dobříš" loading="lazy"><span class="all">Všech 43 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006377-d62efd7297/Dobříš – zámek, park a okolí3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130285-82de183d80/zámek Dobříš 1166.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200071516-e9cb3eac49/Zámek Dobříš22.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200071517-2d8e72e880/zamek_11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130293-6729168221/zámek Dobříš 11111.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006378-60b7061b16/francouzsky park 1.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200071514-cb11bcc0b1/img00002.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130284-c3b88c4905/zámek Dobříš 1155.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130279-911f49219a/zámek Dobříš 11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130282-eddcaeed70/zámek Dobříš 1122.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130280-986c999666/zámek Dobříš 111.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130288-b8efcb9e9d/zámek Dobříš 1177 - interier3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006385-b0a17b19b6/panska_loznice.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200071515-8e9d38f964/muzeum mesta.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006386-2beb52cc62/zrcadlovy_sal_2012.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130287-092990a242/zámek Dobříš 1177 - interier2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006383-262142719e/knihovna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006380-ab25dac1f5/granatnik.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130281-d2684d3623/zámek Dobříš 1111.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006381-d381dd47b4/Heliova fontana.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130277-c9d7bcad24/zámek Dobříš 11 - Kaskádovitá fontána ... Napájení Heliových koní.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130278-8f00d8ffab/zámek Dobříš 11 - zahrada.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006374-57b9659ad5/damska_loznice.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006379-5bd195cc9f/GALERIE JCM.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200025275-d36abd4642/Zámek Dobříš m.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130286-5052d514e2/zámek Dobříš 1177 - interier.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130289-74c1775bba/zámek Dobříš 1177 - interier4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130290-17a8718a1f/zámek Dobříš 1177.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200130294-9f5bca0547/zámek Dobříš z výšky.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130292-542ff54e9c/z%C3%A1mek%20Dob%C5%99%C3%AD%C5%A1%201199.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006376-e054ce1476/Dob%C5%99%C3%AD%C5%A1%20%E2%80%93%20z%C3%A1mek,%20park%20a%20okol%C3%AD2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071514-cb11bcc0b1/img00002.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006372-c01e5c1184/Certuv most.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130287-092990a242/z%C3%A1mek%20Dob%C5%99%C3%AD%C5%A1%201177%20-%20interier2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006383-262142719e/knihovna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006385-b0a17b19b6/panska_loznice.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130285-82de183d80/z%C3%A1mek%20Dob%C5%99%C3%AD%C5%A1%201166.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130282-eddcaeed70/z%C3%A1mek%20Dob%C5%99%C3%AD%C5%A1%201122.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Hrady a zámky</span><h1>Zámek Dobříš</h1>
+<span class="muted">Colloredo-Mannsfeld spol. s r. o. 263 01 Dobříš č.p. 1</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.zamekdobris.cz/" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=49.78155471223851,14.178567558569258" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Střední Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Hrady a zámky</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>všechny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><h2>Historie a současnost</h2>
+<p><strong>Rokokový zámek s výraznou fasádou upoutá při příjezdu z Prahy do Dobříše každého návštěvníka. </strong>Současná podoba zámku pochází z let 1745 - 1765, kdy přestavbu uskutečnil Jindřich Pavel Mansfeld. Jeho dcera Isabella byla provdána za Františka Gundakara Colloreda. Tímto vznikl šlechtický rod Colloredo - Mannsfeld, který zde pobýval až do roku 1942, kdy byl zámek vyvlastněn německou říší, a posléze roku 1945 konfiskován Československým státem a využíván jako Domov spisovatelů.</p>
+<p><img alt="Zámek Dobříš" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130292-542ff54e9c/z%C3%A1mek%20Dob%C5%99%C3%AD%C5%A1%201199.jpg"/></p>
+<p><strong>V roce 1998 byl zámek spolu s francouzským a anglickým parkem vrácen do soukromého vlastnictví.</strong> Současným majitelem zámku je Dipl. Ing. Jerome Colloredo-Mannsfeld z Rakouska. Zámek je otevřen celoročně široké veřejnosti včetně expozice a francouzského parku. Expozice je provozována správou zámku Dobříš.</p>
+<p><img alt="Zámek Dobříš" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006376-e054ce1476/Dob%C5%99%C3%AD%C5%A1%20%E2%80%93%20z%C3%A1mek,%20park%20a%20okol%C3%AD2.jpg"/></p>
+<p><strong>Zámek je trojkřídlá patrová stavba s mansardovými střechami</strong>, na kterou navazuje francouzská zahrada s řadou soch od Ignáce Františka Platzera. Interiéry zámku nám nabízejí expozici 11 pokojů s výzdobou ve stylu pozdního baroka, rokoka a klasicismu. Vyniká Zrcadlový sál s bohatou štukovou výzdobou a freskami od Jana P. Molitora. Snadná dostupnost, rozlehlý zrcadlový sál (220 m2), udržovaný francouzský park a možnost ubytování přímo vybízejí k návštěvě zámku Dobříš.</p>
+<p><img alt="Zámek Dobříš" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071514-cb11bcc0b1/img00002.jpg"/></p>
+<p><strong>Zámecký francouzský park je rozvržen do pěti partií výškově odstupňovaných terasami a rampami.</strong> U zámku se rozkládá parter, pokrytý ornamentálním květinovým kobercem s fontánou a plastikami Hérakla. <strong>V</strong> anglickém parku Dobříšského zámku se také nachází tzv. Čertův most. Most dlouhý 36 metrů, vysoký 7,1 m a široký 6 metrů byl postaven ze strusky, neboli odpadu při zpracování železné rudy v nedaleké Staré Huti. </p>
+<p><img alt="Zámek Dobříš" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006372-c01e5c1184/Certuv most.jpg"/></p>
+<h2>Prohlídkové okruhy:</h2>
+<p><strong>I. OKRUH</strong></p>
+<p><strong><em>Zámecká expozice</em> - </strong>11 pokojů ve stylu rokoka a klasicismu (min. 5 osob, 50 minut).</p>
+<p><b><em>1/2 prohlídky zámecké expozice</em> - </b> (Délka prohlídky 30 minut, min. 2 osoby, max. 35 osob.)</p>
+<p><img alt="Zámek Dobříš" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130287-092990a242/z%C3%A1mek%20Dob%C5%99%C3%AD%C5%A1%201177%20-%20interier2.jpg"/></p>
+<p><strong>II. OKRUH</strong></p>
+<p><em><strong>Dobříšské přízraky </strong></em>- strašidelná podívaná nejen pro odvážné děti se zvukovou a světelnou kulisou (20 minut).</p>
+<p><img alt="Zámek Dobříš" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006383-262142719e/knihovna.jpg"/><br/>
+<br/>
+<strong>III. OKRUH</strong></p>
+<p><em><strong>Galerie JCM -</strong></em> rodová sbírka obrazů 18. a 19. století. (40 minut)
+ </p>
+<p><img alt="Zámek Dobříš" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006385-b0a17b19b6/panska_loznice.jpg"/></p>
+<p><em><strong>Doplňkové služby</strong></em></p>
+<p>Svatební obřady, ubytování, pronájem prostor, restaurace.</p>
+<p><strong>Zámecká restaurace: </strong>  Nabízí speciality české i mezinárodní kuchyně</p>
+<h3>Zámek Dobříš je otevřen celoročně následovně:</h3>
+<table>
+<tbody>
+<tr>
+<td><strong>Září - Červen     </strong></td>
+<td>Uterý - Neděle</td>
+<td><strong> 8.00 - 16.30</strong></td>
+</tr>
+<tr>
+<td><strong>Červenec - Srpen  </strong></td>
+<td>Pondělí - Neděle</td>
+<td><strong> 9.00 - 17.30</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>Anglický park</h3>
+<table>
+<tbody>
+<tr>
+<td><strong>duben – říjen</strong></td>
+<td><strong>7:00 – 21:00</strong></td>
+</tr>
+<tr>
+<td><strong>listopad – březen</strong></td>
+<td><strong>8:00 – 16:00</strong></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Zámek Dobříš" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130285-82de183d80/z%C3%A1mek%20Dob%C5%99%C3%AD%C5%A1%201166.jpg"/></p>
+<table>
+<tbody>
+<tr>
+<td colspan="2"><strong>I. OKRUH - Zámecká expozice (50 minut, min. 5 osob, max. 35 osob)</strong></td>
+<td colspan="2"> </td>
+</tr>
+<tr>
+<td colspan="2"><strong>Plné vstupné:             </strong></td>
+<td colspan="2"><strong>130 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2"><strong>Snížené vstupné:         </strong></td>
+<td colspan="2"><strong>80 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2"><strong>Rodinné vstupné:       </strong></td>
+<td colspan="2"><strong>340 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2"><strong>Cizojazyčný výklad:   </strong></td>
+<td colspan="2"><strong>190 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2"><strong>FOTO, VIDEO -- poplatek </strong></td>
+<td colspan="2"><strong>50 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2">
+			 </td>
+<td colspan="2"> </td>
+</tr>
+<tr>
+<td colspan="2"><strong>1/2 prohlídka zámecké expozice (30 minut, min. 2 osoby, max. 35 osob)</strong></td>
+<td colspan="2"> </td>
+</tr>
+<tr>
+<td colspan="2"><strong>Plné vstupné:               </strong></td>
+<td colspan="2"><strong>80 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2"><strong>Snížené vstupné:         </strong></td>
+<td colspan="2"><strong>50 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2"><strong>Rodinné vstupné:       </strong></td>
+<td colspan="2"><strong>210 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2"><strong>Cizojazyčný výklad:   </strong></td>
+<td colspan="2"><strong>130 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2">
+			 </td>
+<td colspan="2"> </td>
+</tr>
+<tr>
+<td colspan="2"><strong>II. OKRUH - Dobříšské přízraky (20 minut)</strong></td>
+<td colspan="2"> </td>
+</tr>
+<tr>
+<td colspan="2"><strong>Plné vstupné:               </strong></td>
+<td colspan="2"><strong>50 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2"><strong>Snížené vstupné:         </strong></td>
+<td colspan="2"><strong>30 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2"><strong>Rodinné vstupné:       </strong></td>
+<td colspan="2"><strong>130 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="2"> </td>
+</tr>
+<tr>
+<td colspan="2"><strong>III. OKRUH - Galerie JCM</strong></td>
+<td colspan="2"> </td>
+</tr>
+<tr>
+<td colspan="2"><strong>Jednotné vstupné:     </strong></td>
+<td colspan="2"><strong>40 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2">
+			 </td>
+<td colspan="2"> </td>
+</tr>
+<tr>
+<td colspan="2"><strong>FRANCOUZSKÝ PARK</strong></td>
+<td colspan="2"> </td>
+</tr>
+<tr>
+<td colspan="2"><strong>Jednotné vstupné:      </strong></td>
+<td colspan="2"><strong>25 Kč</strong></td>
+</tr>
+<tr>
+<td colspan="2"><strong>Rodinné vstupné:        </strong></td>
+<td colspan="2"><strong>75 Kč</strong></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Zámek Dobříš" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200130282-eddcaeed70/z%C3%A1mek%20Dob%C5%99%C3%AD%C5%A1%201122.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na</em></strong><strong><em> <a href="http://www.zamekdobris.cz/" rel="noopener" target="_blank">www.zamekdobris.cz</a></em></strong></p>
+<h2><strong>ADRESA:</strong></h2>
+<p><strong>ZÁMEK DOBŘÍŠ</strong></p>
+<p>Colloredo-Mannsfeld spol. s r. o.</p>
+<p>263 01     </p>
+<p>Dobříš č.p. 1</p>
+<table>
+<thead>
+<tr>
+<td>NÁZEV MÍSTA</td>
+<td>Zámek Dobříš</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/stredni-cechy-vylety/?mobileVersion=0">S</a><a href="https://www.tipnavylety.cz/kam-na-vylet/stredni-cechy-vylety/?mobileVersion=0">TŘEDNÍ ČECHY</a> - DOBŘÍŠ</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Colloredo-Mannsfeld spol. s r. o.</p>
+<p>263 01     </p>
+<p>Dobříš č.p. 1</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="http://www.zamekdobris.cz/" rel="noopener" target="_blank">www.zamekdobris.cz</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/zamky-fotogalerie-a-videa/?mobileVersion=0">Zámky a Panství</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Celoročně</strong>  OD 8 HODIN - DO  (16:30) 17:30 HODIN</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti  / Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(130 KČ/ 80 KČ / 80 KČ /340 KČ)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 318 521 240</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong><strong><a href="mailto:info@zamekdobris.cz">info@zamekdobris.cz</a> , </strong><strong><a href="mailto:prohlidky@zamekdobris.cz">prohlidky@zamekdobris.cz</a></strong></strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="DMdVfuvkm3g" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/DMdVfuvkm3g/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;zamek-dobris&quot;, &quot;lat&quot;: 49.78155, &quot;lng&quot;: 14.17857, &quot;t&quot;: &quot;Zámek Dobříš&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/stredni-cechy/zamek-dobris/index.html&quot;, &quot;r&quot;: &quot;Střední Čechy&quot;, &quot;c&quot;: &quot;h&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Colloredo-Mannsfeld spol. s r. o. 263 01 Dobříš č.p. 1</dd></div><div><dt>Telefon</dt><dd>+420 318 521 240</dd></div><div><dt>E-mail</dt><dd>info@zamekdobris.cz , prohlidky@zamekdobris.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.zamekdobris.cz/" rel="noopener" target="_blank">zamekdobris.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/stredni-cechy/skritkov-detska-herna/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200193044-6804d68fec/skritkov13.JPG" alt="Skřítkov dětská herna" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Skřítkov dětská herna</b><span class="small muted">Střední Čechy</span><span class="small muted">1 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/rozhledna-vesely-vrch-u-mokrska/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200004522-1036611305/Rozhledna Veselý vrch u Mokrska.JPG" alt="Rozhledna Veselý vrch u Mokrska" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Rozhledna Veselý vrch u Mokrska</b><span class="small muted">Střední Čechy</span><span class="small muted">12 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/jeskyne-konepruske-berounsko-a-horovicko-beroun/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200158338-8b8608c7fb/Jeskynní prostory.jpg" alt="Jeskyně Koněpruské" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Jeskyně Koněpruské</b><span class="small muted">Střední Čechy</span><span class="small muted">16 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/nalzovicky-zamek-ustav-socialni-pece-nalzovice/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200010541-0fe9c10e4d/zamek nazlovice.jpg" alt="Nalžovický zámek" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Nalžovický zámek</b><span class="small muted">Střední Čechy</span><span class="small muted">17 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

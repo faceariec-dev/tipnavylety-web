@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vyhlídkový silniční vláček Frymburk – Lipno nad Vltavou | Tipnavylety.cz</title>
+<meta name="description" content="Vydejte se dětmi na pohodovou projížďku turistickým výletním vláčkem, který jezdí podél lipenského jezera mezi městečkem Frymburk a Lipno nad Vltavou. Po cestě se budete kochat krásnými výhledy na jezero. Vláček jezdí v červnu o…">
+<meta property="og:title" content="Vyhlídkový silniční vláček Frymburk – Lipno nad Vltavou | Tipnavylety.cz">
+<meta property="og:description" content="Vydejte se dětmi na pohodovou projížďku turistickým výletním vláčkem, který jezdí podél lipenského jezera mezi městečkem Frymburk a Lipno nad Vltavou. Po cestě se budete kochat krásnými výhledy na jezero. Vláček jezdí v červnu o…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a> › Atrakce a zoo › Vyhlídkový silniční vláček Frymburk</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071767-9f596a052b/Výletní vláček Frymburk 7.jpg" data-lb data-alt="Vyhlídkový silniční vláček Frymburk"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071767-9f596a052b/Výletní vláček Frymburk 7.jpg" alt="Vyhlídkový silniční vláček Frymburk" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071778-162ec1728f/Výletní vláček Frymburk 7l.jpg" data-lb data-alt="Vyhlídkový silniční vláček Frymburk"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200071778-162ec1728f/Výletní vláček Frymburk 7l.jpg" alt="Vyhlídkový silniční vláček Frymburk" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071770-44a55459f1/vlacek frymburk 2l.jpg" data-lb data-alt="Vyhlídkový silniční vláček Frymburk"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200071770-44a55459f1/vlacek frymburk 2l.jpg" alt="Vyhlídkový silniční vláček Frymburk" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071771-02bac04a76/vlacek frymburk l.jpg" data-lb data-alt="Vyhlídkový silniční vláček Frymburk"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200071771-02bac04a76/vlacek frymburk l.jpg" alt="Vyhlídkový silniční vláček Frymburk" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071772-ddd28decc8/vlacek frymburk22l.jpg" data-lb data-alt="Vyhlídkový silniční vláček Frymburk"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200071772-ddd28decc8/vlacek frymburk22l.jpg" alt="Vyhlídkový silniční vláček Frymburk" loading="lazy"><span class="all">Všech 15 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071774-36ef637e89/Výletní vláček Frymburk 3l.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071775-e7eaee8e56/Výletní vláček Frymburk 4l.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071776-ae88faf838/Výletní vláček Frymburk 5l.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071777-6acef6bc8a/Výletní vláček Frymburk 6l.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071773-825f483403/vyhled z vlacku l.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071824-de845df7f3/vlacek frymburk m.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071772-ddd28decc8/vlacek%20frymburk22l.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071776-ae88faf838/V%C3%BDletn%C3%AD%20vl%C3%A1%C4%8Dek%20Frymburk%205l.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071775-e7eaee8e56/V%C3%BDletn%C3%AD%20vl%C3%A1%C4%8Dek%20Frymburk%204l.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071777-6acef6bc8a/V%C3%BDletn%C3%AD%20vl%C3%A1%C4%8Dek%20Frymburk%206l.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Vyhlídkový silniční vláček Frymburk – Lipno nad Vltavou</h1>
+<span class="muted">JD 2Trains Žižkova 231 373 41 Hluboká nad Vltavou</span></div>
+<div style="display:flex;gap:10px"><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=48.64896717299456,14.162164134984286" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Jižní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><h2>Vláček od roku 2017 bohužel nejezdí</h2>
+<p><strong>Vydejte se dětmi na pohodovou projížďku turistickým výletním vláčkem,</strong> který jezdí podél lipenského jezera mezi městečkem Frymburk a Lipno nad Vltavou. Po cestě se budete kochat krásnými výhledy na jezero. Vláček jezdí v červnu o víkendech a v červenci a srpnu pravidelně denně kromě pondělí kolem Lipna po silnici.</p>
+<p><img alt="Vyhlídkový silniční vláček Frymburk – Lipno nad Vltavou" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071772-ddd28decc8/vlacek%20frymburk22l.jpg"/></p>
+<p><br/>
+<strong>Trasa vede z Frymburka do Lipna nad Vltavou přímo kolem kempu Frymburk,</strong> lístek se kupuje ve vláčku, lze vystoupit i nastoupit na zastávkách po cestě. V Lipně můžete navštívit různé atrakce jako aquapark a wellness centrum ve Frymburku, výstava Lega „Kostkománie“, trampolíny waterpark, Active park Lipno se Stezku v korunách stromů, lanovku, a nemusíte řešit dopravu a parkování. Na trase zastavuje i na znamení přímo u kempu.</p>
+<p><img alt="Vyhlídkový silniční vláček Frymburk – Lipno nad Vltavou" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071776-ae88faf838/V%C3%BDletn%C3%AD%20vl%C3%A1%C4%8Dek%20Frymburk%205l.jpg"/></p>
+<p><strong>Vláček je uzavřený a plně ozvučený. </strong>Pokud jsou dobré klimatické podmínky, jezdí vláček i v zimě. Výletní vláček Vám zprostředkuje neopakovatelný pohled na historické památky, turistické zajímavosti a krásy jižních Čech pohodlně a s velkou dávkou zábavy.</p>
+<p>Ukázka obdobného vláčku z Litoměřic od firmy JD 2Trains</p>
+<h2>Zastávky</h2>
+<ul>
+<li>
+<p><strong>Frymburk: </strong>Wellness Hotel Frymburk, náměstí, potraviny u křižovatky, Hotel Kupec, Camping Frymburk</p>
+</li>
+<li>
+<p><strong>Lipno nad Vltavou: </strong>Sportarena Lipno - Kostkománie, Lipno Lake Resort</p>
+</li>
+</ul>
+<h3>Červen</h3>
+<ul>
+<li>Jízdní řád je platný v sobotu a neděli</li>
+</ul>
+<h3><strong>Červenec - srpen</strong></h3>
+<ul>
+<li>Jízdní řád je platný každý den mimo pondělí.</li>
+</ul>
+<h3><strong>Jízdní řád</strong></h3>
+<table>
+<tbody>
+<tr>
+<td><strong>Frymburk – odjezd</strong></td>
+<td><strong>Lipno nad Vlt. – odjezd</strong></td>
+</tr>
+<tr>
+<td><strong>10:00</strong></td>
+<td><strong>10:45</strong></td>
+</tr>
+<tr>
+<td><strong>13:15</strong></td>
+<td><strong>14:00</strong></td>
+</tr>
+<tr>
+<td><strong>17:00</strong></td>
+<td><strong>18:00</strong></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Vyhlídkový silniční vláček Frymburk – Lipno nad Vltavou" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071775-e7eaee8e56/V%C3%BDletn%C3%AD%20vl%C3%A1%C4%8Dek%20Frymburk%204l.jpg"/></p>
+<p><strong>V malebné krajině mezi městy Frymburk a Lipno nad Vltavou </strong></p>
+<p>zajišťujeme vyhlídkovou jízdu a přepravu osob naším výletním vláčkem.</p>
+<h3>Jízdné</h3>
+<table>
+<tbody>
+<tr>
+<td> </td>
+<td><strong>Jednosměrné</strong></td>
+<td><strong>Obousměrné</strong></td>
+</tr>
+<tr>
+<td><strong>Dospělí</strong></td>
+<td><strong>50Kč / 2€</strong></td>
+<td><strong>80Kč / 3€</strong></td>
+</tr>
+<tr>
+<td><strong>Děti</strong></td>
+<td><strong>30Kč / 1€</strong></td>
+<td><strong>50Kč / 2€</strong></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Vyhlídkový silniční vláček Frymburk – Lipno nad Vltavou" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200071777-6acef6bc8a/V%C3%BDletn%C3%AD%20vl%C3%A1%C4%8Dek%20Frymburk%206l.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na  </em>již neexistuje</strong></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Vláček Frymburk - Lipno nad Vltavou</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/jizni-cechy-vylety/?mobileVersion=0"><strong>Jižní Čechy</strong></a><strong> - Lipno nad Vltavou</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p><strong>JD 2Trains</strong></p>
+<p>Žižkova 231</p>
+<p>373 41 Hluboká nad Vltavou</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/zabavni-parky-a-atrakce-pro-deti-bobove-drahy-lanove-parky-vyletni-vlacky/?mobileVersion=0">Atrakce pro děti</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně</strong>  OD 10 HODIN - DO  18 HODIN - Letní sezona</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti / Obousměrné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(50 KČ/ 50 KČ / 30 KČ / 80 Kč)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong><a href="mailto:info@jd2trains.cz">info@jd2trains.cz</a></strong></p>
+</td>
+</tr>
+</tbody>
+</table></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;vyhlidkovy-silnicni-vlacek-frymburk-lipno-nad-vltavou&quot;, &quot;lat&quot;: 48.64897, &quot;lng&quot;: 14.16216, &quot;t&quot;: &quot;Vyhlídkový silniční vláček Frymburk&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/jizni-cechy/vyhlidkovy-silnicni-vlacek-frymburk-lipno-nad-vltavou/index.html&quot;, &quot;r&quot;: &quot;Jižní Čechy&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>JD 2Trains Žižkova 231 373 41 Hluboká nad Vltavou</dd></div><div><dt>E-mail</dt><dd>info@jd2trains.cz</dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/jizni-cechy/funspotlipno-adventure-golf-lipno-nad-vltavou/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200064245-2246623403/Fun spot Lipno9.jpg" alt="Funspotlipno Adventure golf" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Funspotlipno Adventure golf</b><span class="small muted">Jižní Čechy</span><span class="small muted">3 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-cechy/czech-repubrick-amenity-sport-arena-lipno-vystava-lega/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200236640-0144101443/211109_Evka__ Neuman_LEGO Lipno_small_00008.jpg" alt="Czech RepuBRICK" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Czech RepuBRICK</b><span class="small muted">Jižní Čechy</span><span class="small muted">3 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-cechy/bobova-draha-lipno-nad-vltavou-/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200055286-c91e4cb11c/bobova-draha lipno 5.jpg" alt="Bobová dráha Lipno nad Vltavou" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Bobová dráha Lipno nad Vltavou</b><span class="small muted">Jižní Čechy</span><span class="small muted">4 km</span></a><a class="item" href="../../../kam-na-vylet/jizni-cechy/rozhledna-a-zricenina-hradu-vitkuv-hradek-kamen/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200175744-e69f4e7990/vitkuv-hradek8.jpg" alt="Vítkův Hrádek" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Vítkův Hrádek</b><span class="small muted">Jižní Čechy</span><span class="small muted">4 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

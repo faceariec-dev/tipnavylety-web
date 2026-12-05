@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adventure Golf Říčky v Orlických horách | Tipnavylety.cz</title>
+<meta name="description" content="Adventure Golf Říčky leží v překrásné přírodě Orlických hor, v horském středisku Říčky v Orlických horách v zázemí rekreačního areálu Aparthotelu Pod Zakletým. Jedná se o první přírodní hřiště na adventure golf ve východních…">
+<meta property="og:title" content="Adventure Golf Říčky v Orlických horách | Tipnavylety.cz">
+<meta property="og:description" content="Adventure Golf Říčky leží v překrásné přírodě Orlických hor, v horském středisku Říčky v Orlických horách v zázemí rekreačního areálu Aparthotelu Pod Zakletým. Jedná se o první přírodní hřiště na adventure golf ve východních…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a> › Atrakce a zoo › Adventure Golf Říčky v Orlických horách</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200159536-20cb421c49/07a.jpg" data-lb data-alt="Adventure Golf Říčky v Orlických horách"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200159536-20cb421c49/07a.jpg" alt="Adventure Golf Říčky v Orlických horách" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032092-37a59389f6/07.jpg" data-lb data-alt="Adventure Golf Říčky v Orlických horách"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200032092-37a59389f6/07.jpg" alt="Adventure Golf Říčky v Orlických horách" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032088-f03ddf1d5f/01a.jpg" data-lb data-alt="Adventure Golf Říčky v Orlických horách"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200032088-f03ddf1d5f/01a.jpg" alt="Adventure Golf Říčky v Orlických horách" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032089-856f7875b6/02a.jpg" data-lb data-alt="Adventure Golf Říčky v Orlických horách"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200032089-856f7875b6/02a.jpg" alt="Adventure Golf Říčky v Orlických horách" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032090-3071732254/03a_recepce.jpg" data-lb data-alt="Adventure Golf Říčky v Orlických horách"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200032090-3071732254/03a_recepce.jpg" alt="Adventure Golf Říčky v Orlických horách" loading="lazy"><span class="all">Všech 10 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032091-a98f0ab3c0/04a.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032093-c5f6fc7eb0/07a.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032094-59d0d5aca1/08a.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032095-bbb7bbcb23/Adventure Golf Říčky.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032095-bbb7bbcb23/Adventure%20Golf%20%C5%98%C3%AD%C4%8Dky.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Adventure Golf Říčky v Orlických horách</h1>
+<span class="muted">Říčky v Orlických horách 254 517 61 Říčky v Orlických horách</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.adventuregolfricky.cz/" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.2082603566709,16.453683705106762" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Východní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Adventure Golf Říčky leží v překrásné přírodě Orlických hor, v horském středisku Říčky v Orlických horách</strong> v zázemí rekreačního areálu Aparthotelu Pod Zakletým. Jedná se o první přírodní hřiště na adventure golf ve východních Čechách, které díky své poloze vhodně propojuje zábavu s pobytem na čerstvém horském vzduchu.
+ </p>
+<p><img alt="Adventure Golf Říčky v Orlických horách" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032089-856f7875b6/02a.jpg"/></p>
+<p><strong>Součástí areálu je 18-ti jamkové hřiště na adventure golf, recepce s půjčovnou sportovních potřeb, včetně odpočívadel s lavičkami a stojanů na kola. </strong>Hřiště se nachází se ve strategické poloze turistických a cyklistických tras, v centru obce s veřejným parkovištěm a zastávkou autobusu (cyklobusu). Je proto ideální ve spojení s horskou turistikou a pro zpestření Vaší dovolené.
+	 </p>
+<p><img alt="Adventure Golf Říčky v Orlických horách" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032090-3071732254/03a_recepce.jpg"/></p>
+<h2>Co je to Adventure golf?</h2>
+<p><strong>Adventure golf je miniaturní verze klasického golfového hřiště, zmenšená do velikosti minigolfových drah, </strong>pokrytých umělou golfovou trávou. S minigolfem má ovšem společnou pouze velikost drah, neboť způsob hry je odlišný, příjemným způsobem však spojuje prvky obou sportů. Na rozdíl od minigolfu se může hráč pohybovat přímo po hřišti, i proto je adventure golf o mnoho reálnější a bližší golfu jako takovému, jen přitom nenachodíte tolik kilometrů. Adventure golf se díky malé velikosti hřiště někdy nazývá adventure minigolf. Snahou tvůrců hřišť pro adventure golf je co nejvíce se přiblížit přírodnímu terénu. Oproti minigolfu zde nenajdete klasické překážky, které brání míčku v cestě a znesnadňují jeho pohyb. <strong>Na drahách jsou umístěny různé terénní nerovnosti, předěly, vyvýšeniny, boule a dolíky, vodní překážky a písečné pasti,</strong> které se co nejvíce podobají skutečnému terénu, jenž musí hráči při klasickém golfu překonávat. Navíc se hraje na vysoce kvalitní umělé golfové trávě, tedy žádné šedivé dráhy a plastové překážky jako u minigolfu! Cílem hry je podobně jako u golfu dopravit míček ze startovací pozice v co nejmenším počtu úderů hole do jamky. Vítězem se stává hráč s nejmenším součtem úderů na všech jamkách.
+		 </p>
+<p><img alt="Adventure Golf Říčky v Orlických horách" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032092-37a59389f6/07.jpg"/></p>
+<p><strong>Své kořeny má adventure golf v Severní Americe, kde patří mezi jedny z nejoblíbenějších rekreačních i profesionálních sportů. </strong>Spojuje v sobě to nejzajímavější z golfu a minigolfu. Mohou ho hrát jednotlivci nebo skupiny hráčů všech věkových kategorií (senioři i rodiny s dětmi, děti od 3 let), začátečníci i profesionálové, je bezpečný a není náročný na fyzickou kondici, a je tedy ideální rekreační zábavou pro celou rodinu. I ti nejmladší nakonec míček vždy do jamky dopraví a poznají tak ničím nenahraditelný pocit vítězství!</p>
+<p><img alt="Adventure Golf Říčky v Orlických horách" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032091-a98f0ab3c0/04a.jpg"/></p>
+<h2>Co potřebujete ke hře?</h2>
+<p><strong>Vybavení pro adventure golf je podobné jako u golfu a minigolfu. </strong>Ke hře se používá golfový míček a golfové hole (puttery) nebo tzv. minigolfová kladívka. S sebou si však nemusíte brát prakticky nic kromě dobré nálady. Toto vybavení Vám ke hře půjčíme v areálu, zapůjčení hole a míčků je zahrnuto ve vstupném. Adventure golf mohou hrát i relativně malé děti. Pro pohodlnější hru je vhodná klasická sportovní obuv a příjemné oblečení, které Vás nebude omezovat v pohybu. Nemusíte platit žádné drahé členství v golfovém klubu, nepotřebujete speciální vybavení, ani nemusíte absolvovat výukové lekce s trenérem, tedy pokud nechcete adventure golf začít hrát závodně.</p>
+<blockquote>
+<p><strong>Nové hřiště pro adventure golf je otevřeno od května 2014. </strong><em><strong>Je pro Vás připraveno celkem 18 upravených drah s vysoce kvalitní umělou golfovou trávou, s řadou dekoračních prvků, vodních mostků a terénních překážek, doplněné odpočívadly s lavičkami a slunečníky.</strong></em></p>
+</blockquote>
+<p><strong>  něco málo o vesnici Říčky v Orlických horách</strong></p>
+<h2>Otevírací doba:</h2>
+<table>
+<tbody>
+<tr>
+<td><strong>DUBEN, ŘÍJEN</strong></td>
+<td><strong>So, Ne a svátky         </strong></td>
+<td><strong>10-18 hod.</strong></td>
+</tr>
+<tr>
+<td><strong>KVĚTEN, ČERVEN, ZÁŘÍ                 </strong></td>
+<td><strong>Pá</strong></td>
+<td><strong>13-19 hod.</strong></td>
+</tr>
+<tr>
+<td> </td>
+<td><strong>So, Ne a svátky</strong></td>
+<td><strong>10-19 hod.</strong></td>
+</tr>
+<tr>
+<td><strong>ČERVENEC, SRPEN </strong></td>
+<td><strong>Po-Ne</strong></td>
+<td><strong>10-20 hod.</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Vstupné:</h2>
+<table>
+<tbody>
+<tr>
+<td><strong>Dospělí</strong></td>
+<td><strong>   150,- Kč/hra</strong></td>
+</tr>
+<tr>
+<td><strong>Dítě 100-150 cm</strong></td>
+<td><strong>   100,- Kč/hra</strong></td>
+</tr>
+<tr>
+<td><strong>Dítě do 100 cm</strong></td>
+<td><strong>   zdarma</strong></td>
+</tr>
+<tr>
+<td><strong>Rodinné vstupné (2 dospělí a 2 děti do 150 cm)</strong></td>
+<td><strong>   450,- Kč/hra</strong></td>
+</tr>
+<tr>
+<td><strong>Vratná záloha na hůl a míček</strong></td>
+<td><strong>   200,- Kč</strong></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Adventure Golf Říčky v Orlických horách" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032095-bbb7bbcb23/Adventure%20Golf%20%C5%98%C3%AD%C4%8Dky.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na  </em></strong><a href="http://www.adventuregolfricky.cz/" rel="noopener" target="_blank">www.adventuregolfricky.cz</a></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Adventure Golf Říčky</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/vychodni-cechy-vylety/?mobileVersion=0">Východní Čechy</a> – <strong>Říčky v Orlických horách</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Říčky v Orlických horách 254</p>
+<p>517 61 Říčky v Orlických horách</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td>
+<p><a href="http://www.adventuregolfricky.cz/" rel="noopener" target="_blank">www.adventuregolfricky.cz</a> - není dostupná</p>
+</td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/zabavni-parky-a-atrakce-pro-deti-bobove-drahy-lanove-parky-vyletni-vlacky/?mobileVersion=0">Atrakce pro děti</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně </strong>OD 10 HODIN - DO (19h) 20 HODIN letni sezona</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Senioři / Děti 1-1,5 m / Deti do 1m)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(150 KČ/ 150 KČ / 110 Kč / zdarma)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>
+<p>+420 727 834 406</p>
+</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong><a href="mailto:info@adventuregolfricky.cz">info@adventuregolfricky.cz</a></strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="A4b5tmIIaVs" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/A4b5tmIIaVs/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;adventure-golf-ricky-v-orlickych-horach&quot;, &quot;lat&quot;: 50.20826, &quot;lng&quot;: 16.45368, &quot;t&quot;: &quot;Adventure Golf Říčky v Orlických horách&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/vychodni-cechy/adventure-golf-ricky-v-orlickych-horach/index.html&quot;, &quot;r&quot;: &quot;Východní Čechy&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Říčky v Orlických horách 254 517 61 Říčky v Orlických horách</dd></div><div><dt>Telefon</dt><dd>+420 727 834 406</dd></div><div><dt>E-mail</dt><dd>info@adventuregolfricky.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.adventuregolfricky.cz/" rel="noopener" target="_blank">adventuregolfricky.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/vychodni-cechy/hrad-litice-nad-orlici-zamberk/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200228126-3188531887/hrad litice-jizni-palac-s-vezi.jpg" alt="Hrad Litice nad Orlicí" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Hrad Litice nad Orlicí</b><span class="small muted">Východní Čechy</span><span class="small muted">15 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/projizdka-vlackem-pastvinackem-okolo-prehrady/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200204216-2b2652b266/Projížďka vláčkem Pastviňáčkem okolo přehrady5.jpg" alt="Projížďka vláčkem Pastviňáčkem okolo přehrady" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Projížďka vláčkem Pastviňáčkem okolo přehrady</b><span class="small muted">Východní Čechy</span><span class="small muted">17 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/zamek-castolovice/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200161703-3be563cdec/zamekaltan.jpg" alt="Zámek Častolovice" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Zámek Častolovice</b><span class="small muted">Východní Čechy</span><span class="small muted">21 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/stezka-v-oblacich-dolni-morava/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200082449-db6aedc64e/Stezka v oblacich1.jpg" alt="Stezka v oblacích" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Stezka v oblacích</b><span class="small muted">Východní Čechy</span><span class="small muted">27 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

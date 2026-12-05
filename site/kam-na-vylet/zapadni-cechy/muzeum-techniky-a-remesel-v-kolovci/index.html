@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muzeum techniky a řemesel v Kolovči | Tipnavylety.cz</title>
+<meta name="description" content="Muzeum techniky a řemesel s výstavní plochou 1000 m2 a více než 7500 exponáty patří mezi největší a nejobsáhlejší muzea svého druhu v Česku. V expozicích jsou zastoupena všechna tradiční řemesla a živnosti, které se nacházely na…">
+<meta property="og:title" content="Muzeum techniky a řemesel v Kolovči | Tipnavylety.cz">
+<meta property="og:description" content="Muzeum techniky a řemesel s výstavní plochou 1000 m2 a více než 7500 exponáty patří mezi největší a nejobsáhlejší muzea svého druhu v Česku. V expozicích jsou zastoupena všechna tradiční řemesla a živnosti, které se nacházely na…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a> › Jeskyně a muzea › Muzeum techniky a řemesel v Kolovči</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003059-9ed35a0c74/Koloveč - Muzeum techniky a řemesel.jpg" data-lb data-alt="Muzeum techniky a řemesel v Kolovči"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003059-9ed35a0c74/Koloveč - Muzeum techniky a řemesel.jpg" alt="Muzeum techniky a řemesel v Kolovči" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200003061-a6e58a8d20-public/Koloveč - Muzeum techniky a řemesel.jpg" data-lb data-alt="Muzeum techniky a řemesel v Kolovči"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200003061-a6e58a8d20-public/Koloveč - Muzeum techniky a řemesel.jpg" alt="Muzeum techniky a řemesel v Kolovči" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200131246-e16a6e2646-public/sam_1701.jpg" data-lb data-alt="Muzeum techniky a řemesel v Kolovči"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200131246-e16a6e2646-public/sam_1701.jpg" alt="Muzeum techniky a řemesel v Kolovči" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200131238-37749386f2-public/holicstvi-a-kadernictvi.jpg" data-lb data-alt="Muzeum techniky a řemesel v Kolovči"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200131238-37749386f2-public/holicstvi-a-kadernictvi.jpg" alt="Muzeum techniky a řemesel v Kolovči" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200131243-4f0cb50072-public/p1010130.jpg" data-lb data-alt="Muzeum techniky a řemesel v Kolovči"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200131243-4f0cb50072-public/p1010130.jpg" alt="Muzeum techniky a řemesel v Kolovči" loading="lazy"><span class="all">Všech 19 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200131240-daae7dba88-public/hrncirstvi.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200131244-7609e77035-public/p1010144.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200131242-190941a035-public/obchod.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200003063-a9c8eabbd7-public/muzeum_13_pasti.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200003064-5a6f95c49b-public/muzeum_14_kloboučnictví.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200003065-003b801d44-public/muzeum_expozicen hodin.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200003066-6d3946f2c2-public/muzeum-techniky-a-remesel-kolovec-interier-kolonialni-obchod.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200003067-c80a1c9fe0-public/muzeum-techniky-a-remesel-kolovec-interier-mlyn-na-baby.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200131239-9156c92507-public/hostinec.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200131241-a9950aa8e7-public/motorovy-kocar.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200131245-da1c3db15d-public/p1010145.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131243-4f0cb50072/p1010130.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003065-003b801d44/muzeum_expozicen%20hodin.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131238-37749386f2/holicstvi-a-kadernictvi.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Jeskyně a muzea</span><h1>Muzeum techniky a řemesel v Kolovči</h1>
+<span class="muted">Domažlická 1 345 43 Koloveč</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.muzeum-kolovec.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=49.48645542137835,13.107438247128204" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Západní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Jeskyně a muzea</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny · za každého počasí</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Muzeum techniky a řemesel s výstavní plochou 1000 m2 a více než 7500 exponáty</strong> patří mezi největší a nejobsáhlejší muzea svého druhu v Česku. V expozicích jsou zastoupena všechna tradiční řemesla a živnosti, které se nacházely na vesnici. V současnosti se v muzeu nachází 67 kompletních řemeslných dílen a živností a dalších dvanáct technických expozic.</p>
+<p><em>Expozice keramika</em></p>
+<p><img alt="Muzeum techniky a řemesel v Kolovči" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131243-4f0cb50072/p1010130.jpg"/></p>
+<p><strong>Návštěvníci mohou zhlédnout například tyto</strong> <strong>řemeslné dílny- řeznickou, pekařskou, cukrářskou, vlásenkářskou, bednářskou, sedlářskou, kloboučnickou, kartáčnickou, kamenickou, hřebenářskou, hodinářskou.</strong> Ze živností zaujme holičství a kadeřnictví, hostinec, koloniální obchod, řeznický obchod, tkalcovna i ordinace dentisty s laboratoří. Dále je k vidění expozice hodin a hracích strojů, kočárků a hraček, elektropřístrojů, zařízení kuchyně, pastí na zvířata,zpracování mléka i hasičskou zbrojnici.</p>
+<p>K zajímavostem patří i světoznámý kolovečský mlýn na přemílání starých bab na mladá děvčata. Součástí prohlídky je také stále vyrábějící hrnčířská dílna rodiny Volfů vyrábějící známou kolovečskou keramiku.</p>
+<p><em>Expozice hodiny</em></p>
+<p><img alt="Muzeum techniky a řemesel v Kolovči" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200003065-003b801d44/muzeum_expozicen%20hodin.jpg"/></p>
+<p><strong>Informace k muzeu a expozicím</strong></p>
+<ul>
+<li>
+<p>prohlídka s odborným výkladem</p>
+</li>
+<li>
+<p>kombinovaná forma prohlídky, kdy větší část expozic je s průvodcem a zbývající část si návštěvníci procházejí individuálně</p>
+</li>
+<li>
+<p>zhlédnutí krátkého filmu, který pojednává o vzniku a historii mlýna na přemílání bab na mladá děvčata</p>
+</li>
+<li>
+<p>součástí prohlídky je návštěva původní hrnčířské dílny rodiny Volfů</p>
+</li>
+<li>
+<p>pro objednané skupiny nad 10 osob ukázka práce na hrnčířském kruhu</p>
+</li>
+<li>
+<p>možnost nákupu z širokého sortimentu keramiky za výrobní ceny</p>
+</li>
+<li>
+<p>parkoviště pro automobily i autobusy 50 metrů od budovy muzea</p>
+</li>
+<li>
+<p>pro organizované a objednané výpravy nad 30 osob slevy na vstupném</p>
+</li>
+<li>
+<p>cykloturistům možnost uzamčení kol ve dvoře</p>
+</li>
+<li>
+<p>široká nabídka upomínkových předmětů (pohlednice, leporelo, turistické známky, magnetky)</p>
+</li>
+</ul>
+<p><strong>záři, říjen, březen – červen / denně 10:00(12) – 17:00 hodin</strong></p>
+<p><strong>červenec – srpen / denně 10:00 – 17:00 (19) hodin</strong></p>
+<p><strong>listopad – únor / po předchozí domluvě</strong></p>
+<table>
+<tbody>
+<tr>
+<td><strong>Vstupné základní:</strong></td>
+<td><strong>35 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>Vstupné snížené:</strong></td>
+<td><strong>20 Kč </strong>děti<strong>, 25 Kč</strong> studenti<strong>, 30 Kč </strong>důchodci</td>
+</tr>
+</tbody>
+</table>
+<p><em>Expozice kadeřnictví a holičství</em></p>
+<p><img alt="Muzeum techniky a řemesel v Kolovči" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131238-37749386f2/holicstvi-a-kadernictvi.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na</em></strong><a href="http://www.muzeum-kolovec.cz" rel="noopener" target="_blank">www.muzeum-kolovec.cz</a></p>
+<h2><strong>ADRESA:</strong></h2>
+<p><strong>Muzeum techniky a řemesel, Kolovečská keramika</strong></p>
+<p>Domažlická 1        </p>
+<p>345 43    Koloveč</p>
+<br/>
+<table>
+<thead>
+<tr>
+<td>NÁZEV MÍSTA</td>
+<td>Muzeum techniky a řemesel v Kolovči</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/zapadni-cechy-vylety/">ZÁPADNÍ ČECHY</a> - </strong>Koloveč</td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Domažlická 1       </p>
+<p>345 43    Koloveč</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><a href="http://www.muzeum-kolovec.cz" rel="noopener" target="_blank">www.muzeum-kolovec.cz</a></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/muzea-a-stale-expozice-fotogalerie-a-videa/">Muzea a expozice</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně</strong> OD 10 (12h) HODIN - DO  17 (19h) HODIN</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti / Senioři)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(35 KČ/ 25 KČ / 20 KČ /30 KČ)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td><strong>Tel.: </strong>+420 379 494 235       <strong> Mob.:</strong> +420 737 480 473</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td><strong><a href="mailto:info@muzeum-kolovec.cz">info@muzeum-kolovec.cz</a></strong></td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="Nm6FY8u3m-0" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/Nm6FY8u3m-0/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;muzeum-techniky-a-remesel-v-kolovci&quot;, &quot;lat&quot;: 49.48646, &quot;lng&quot;: 13.10744, &quot;t&quot;: &quot;Muzeum techniky a řemesel v Kolovči&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/zapadni-cechy/muzeum-techniky-a-remesel-v-kolovci/index.html&quot;, &quot;r&quot;: &quot;Západní Čechy&quot;, &quot;c&quot;: &quot;m&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Domažlická 1 345 43 Koloveč</dd></div><div><dt>Telefon</dt><dd>Tel.: +420 379 494 235 Mob.: +420 737 480 473</dd></div><div><dt>E-mail</dt><dd>info@muzeum-kolovec.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.muzeum-kolovec.cz" rel="noopener" target="_blank">muzeum-kolovec.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/zapadni-cechy/vodni-hrad-svihov/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200031437-f278ef3b48/Švihov-(1).JPG" alt="Vodní Hrad Švihov" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Vodní Hrad Švihov</b><span class="small muted">Západní Čechy</span><span class="small muted">13 km</span></a><a class="item" href="../../../kam-na-vylet/zapadni-cechy/muzeum-hracek-v-mecine-muzeum-skasovskeho-hrackarstvi/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200165199-0fa0a109a0/skašovská výroba hraček. Šumava.jpg" alt="Muzeum hraček v Mečíně" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Muzeum hraček v Mečíně</b><span class="small muted">Západní Čechy</span><span class="small muted">21 km</span></a><a class="item" href="../../../kam-na-vylet/zapadni-cechy/zamek-zinkovy-tajemstvi-zameckych-komnat/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200006072-59ac35aa47/20100329110350_mas-nepomucko-bulletin-2010-zinkovy-13.jpg" alt="Zámek Žinkovy" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Zámek Žinkovy</b><span class="small muted">Západní Čechy</span><span class="small muted">28 km</span></a><a class="item" href="../../../kam-na-vylet/zapadni-cechy/borsky-park-hriste-pro-deti/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200121353-ccc1dcdbc3/BORSKÝ PARK22.jpg" alt="Borský park" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Borský park</b><span class="small muted">Západní Čechy</span><span class="small muted">32 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

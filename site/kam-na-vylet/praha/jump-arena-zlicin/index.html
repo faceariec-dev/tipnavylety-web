@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jump Arena Zličín | Tipnavylety.cz</title>
+<meta name="description" content="Vynikající místo pro aktivní výlety, intenzivní cvičení pro Vaše tělo a nezapomenutelné oslavy narozenin. Chcete dětem, či dospělým vystrojit netradiční oslavu, na kterou nezapomenou? Nejen dárky, něco dobrého na zub, ale také…">
+<meta property="og:title" content="Jump Arena Zličín | Tipnavylety.cz">
+<meta property="og:description" content="Vynikající místo pro aktivní výlety, intenzivní cvičení pro Vaše tělo a nezapomenutelné oslavy narozenin. Chcete dětem, či dospělým vystrojit netradiční oslavu, na kterou nezapomenou? Nejen dárky, něco dobrého na zub, ale také…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/praha/index.html">Praha</a> › Atrakce a zoo › Jump Arena Zličín</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201646-d0f65d0f67/Jump Arena Zličín.jpg" data-lb data-alt="Jump Arena Zličín"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201646-d0f65d0f67/Jump Arena Zličín.jpg" alt="Jump Arena Zličín" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201679-ec502ec504/Jump Arena Zličín.jpg" data-lb data-alt="Jump Arena Zličín"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201679-ec502ec504/Jump Arena Zličín.jpg" alt="Jump Arena Zličín" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201680-802cb802cd/Jump Arena Zličín2.jpg" data-lb data-alt="Jump Arena Zličín"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201680-802cb802cd/Jump Arena Zličín2.jpg" alt="Jump Arena Zličín" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201674-ea247ea24a/DODGEBALL- VYBÍJENÁ Zličín.jpg" data-lb data-alt="Jump Arena Zličín"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201674-ea247ea24a/DODGEBALL- VYBÍJENÁ Zličín.jpg" alt="Jump Arena Zličín" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201694-bc4bfbc4c1/LIVING TABLE FOOTBALL Zličín.jpg" data-lb data-alt="Jump Arena Zličín"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201694-bc4bfbc4c1/LIVING TABLE FOOTBALL Zličín.jpg" alt="Jump Arena Zličín" loading="lazy"><span class="all">Všech 51 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201669-df83ddf83f/BASKETBALL Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201671-1937519379/BIG ROLL Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201682-1acfa1acfd/Jump Arena Zličín4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201670-8093780939/BATTLE BEAM Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201698-0dafe0db00/TOWER-PYRAMIDA Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201699-a72e9a72eb/TWISTLADDER Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201672-a9f99a9f9a/BIGAIRBAG Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201673-4382043821/BOUNCEBALL – KOULE Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201675-8dac58dac8/Free Jump Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201676-2363d2363f/GIANT ROLLER.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201677-cd25bcd25d/HIGH PERFORMANCE Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201678-6075160753/INTERACTIVE WALL Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201681-c7987c7989/Jump Arena Zličín3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201683-c20e2c20e5/JUmp Arena Zličin5.png" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201684-61b5261b54/Jump Arena Zličín6.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201685-b3282b3284/Jump Arena Zličín7.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201686-35ac935acb/Jump Arena Zličín8.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201687-9739297393/Jump Arena Zličín8¨12.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201688-4dc2d4dc2e/Jump Arena Zličín10.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201689-741b9741bb/Jump Arena Zličín11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201690-bd79cbd79e/Jump Arena Zličín13.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201691-1c8431c845/Jump Arena Zličín14.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201692-61b7861b7a/Jump Arena Zličín16.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201693-0ce8a0ce8d/Jump Arena Zličín18.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201695-408d4408d7/MOONWALK.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201696-cc4c4cc4c6/MOUSE TRAP Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200201697-670cf670d1/SLACKLINE Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201648-87f3c87f3d/Jump Arena Zličín2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201649-f252ff2531/Free Jump Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201650-0b0d10b0d4/DODGEBALL- VYBÍJENÁ Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201651-c8c5ac8c5b/BIGAIRBAG Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201652-4b0df4b0e0/BATTLE BEAM Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201687-9739297393/Jump%20Arena%20Zli%C4%8D%C3%ADn8%C2%A812.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201654-848e9848ec/TWISTLADDER Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201655-935a6935a8/LIVING TABLE FOOTBALL Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201656-1171d11720/TOWER-PYRAMIDA Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201657-6933569336/MOUSE TRAP Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201658-69d1569d18/BIG ROLL Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201659-8c01f8c021/BOUNCEBALL – KOULE Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201660-e6de4e6de6/BASKETBALL Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201661-214a8214ab/MOONWALK.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201662-15bab15bad/HIGH PERFORMANCE Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201663-0e4750e477/GIANT ROLLER.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201664-3568335686/INTERACTIVE WALL Zličín.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201666-1f39b1f39c/Jump Arena Zličín4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201667-1a9221a923/Jump Arena Zličín13.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Jump Arena Zličín</h1>
+<span class="muted">Ringhofferova 1 155 00 Zličín Praha 5</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="https://zlicin.jumppark.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.05487373020833,14.292137588391546" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Praha</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Vynikající místo pro aktivní výlety, intenzivní cvičení pro Vaše tělo </strong>a nezapomenutelné oslavy narozenin. Chcete dětem, či dospělým vystrojit netradiční oslavu, na kterou nezapomenou? Nejen dárky, něco dobrého na zub, ale také originální zábava? Nuda Vás nečeká! Jedna atrakce Vám nestačí? To je skvělé! Máte příležitost užít si svobodu v podobě skákání a dovádění bez ohledu na čas a množství.</p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201648-87f3c87f3d/Jump Arena Zličín2.jpg"/></p>
+<p><strong>Proč sedět v koutě, když i jako dospělí můžete být dětmi?</strong> Ukažte, co se ve Vás skrývá a dopřejte si chvíle s rodinou i přáteli v jiném světě. Legrace čeká! I Vaši zaměstnanci jsou jenom lidé, kteří potřebují vypnout a ukázat se v jiném světle. Pojďte se s kolektivem seznámit jinak, než je zvykem. Budete překvapeni!</p>
+<h2>Jednotlivé atrakce</h2>
+<p><strong>FREEJUMP</strong></p>
+<p><strong>Jestli Vám je jedna atrakce málo, tak zkuste si dát maraton všech atrakcí,</strong> které máte k dispozici. Od vybíjené, přes Slackline, až po koule. Máte na to jednu hodinu, abyste jí vyplnili smíchem, zábavou, pohybem a adrenalinem a nevynechali ani jeden ze zajímavých prvků. <strong>Dopřejte si pro sebe i rodinu skvělý den, díky kterému se budete rádi k atrakcím vracet. </strong>Skvělá příležitost na kolektivní akce z práce, ze školy nebo pro skupiny přátel. Jestli si chcete vyzkoušet něco, po čem jste vždy toužili, jako například nějaký opravdu dokonalý akrobatický kousek, tak jsou Vám k dispozici trenéři, kteří Vás ochotně do těchto tajů zasvětí a nějaké triky naučí. Tolik nekonečné zábavy baví dospělé i děti a jedná se o skvělý tip nejen na víkendové dovádění. Prověřte svoje síly a hlavně smysl pro humor. Neměli jste doposud ani tušení o tom, co všechno dokážete? Kdykoliv máte možnost si vše zopakovat.</p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201649-f252ff2531/Free Jump Zličín.jpg"/></p>
+<p><strong>DODGEBALL- VYBÍJENÁ</strong></p>
+<p><strong>Určitě znáte klasickou formu vybíjené, při které na předěleném hřišti stojí </strong>oproti sobě dva týmy hráčů a snaží se trefit míčem soupeře. V tomto případě je hra okořeněná ještě o skákací trampolíny, díky kterým se můžete odrážet a vyhýbat soupeřovým trefám míčem. <strong>Čím víc se vyhýbáte, čím víc trefíte, tím lépe. K dispozici jsou i nakloněné trampolíny, které k útokům a vyhýbání můžete také využít.</strong> Jak vy, tak soupeři se snaží vyhrát tím, že trefí, co nejvíce protihráčů, kteří následně z hry vypadnou. Skvělé je, když se sejdou dva týmy, které se vzájemně neznají. Vznikne opravdu skvělá hra plná zábavy, smíchu a nových přátelství. Při hře zapomenete na všechny běžné starosti a cítíte se, jako v jiném světě. Užijte si tuto zábavu i vy a zavzpomínejte na zlaté školní časy, kdy jste hráli v tělocvičně vybíjenou s kluky i s holkami.Nemáte partu, která by do toho s Vámi šla? Nevadí. Můžete se k někomu připojit, rádi Vás přijmou.</p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201650-0b0d10b0d4/DODGEBALL- VYBÍJENÁ Zličín.jpg"/></p>
+<p><strong>BIGAIRBAG</strong></p>
+<p><strong>Skvělá příležitost pro nadšence skákání z výšek, které se dá malinko srovnávat i s létáním.</strong> Akorát s tím malým rozdílem, že v tomto případě je pod Vámi připravený měkký dopad. Než však dopadnete, užijete si pocit stavu beztíže. Když tuto příležitost obejdete, připravíte se o skvělý zážitek, díky kterému se Vám otevřou nové možnosti, vzpomínky a příležitost zkusit něco zcela jiného a nového<strong>.</strong> Kdo jednou zkusí, vrací se znova.<strong> Odraz Vás vyhodí přímo do vzduchu a dává Vám možnost vyzkoušet si i nějaký pohyb před dopadem, akrobatický prvek.</strong> Nelétáte každý den, takže můžete za bezpečných podmínek zkoušet, co jen chcete, a na co se právě cítíte. Takový adrenalin vyplaví všechny bolesti i smutky a přinese pouze skvělé pocity a radost. Že Vám to jednou nestačilo? Jděte do toho znovu a věřte, že Vás to neomrzí. Okamžitě pochopíte, co se tolik na skákacích atrakcích líbí dětem. Teď rodina a přátelé nedostanou domů Vás.</p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201651-c8c5ac8c5b/BIGAIRBAG Zličín.jpg"/></p>
+<p><strong>BATTLE BEAM</strong></p>
+<p><strong>Jste pro každou legraci? Tak se pojďte pustit do boje se svým soupeřem</strong> na kladině a do rukou si vezměte molitanové palice. Možná jste něco podobného už viděli v televizi a určitě jste si to vždy chtěli vyzkoušet. Konečně máte příležitost si to splnit na vlastní kůži. Na pohled se zdá vše jednoduché, realita je však mnohem těžší. <strong>Udržet rovnováhu, balanc a nenechat se shodit od soupeře, dává pořádně zabrat.</strong> A nejen to. Od smíchu bude velice těžké se udržet, protože jde o atrakci opravdu zábavnou a vtipnou. I když je jasné, že vy to zvládnete, tak dopady jsou opravdu příjemné, protože padáte do jámy, která je vyplněná pěnovými kousky. Je víc, než pravděpodobné, že svoje síly si budou chtít mezi sebou změřit hlavně pánové. Předem berte na vědomí, že tady Vám nikdo nechce srazit ego, ale maximálně Vás, takže prohru berte s nadhledem a s humorem. Vše si můžete kdykoliv znovu zopakovat a zůstat nahoře vy.</p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201652-4b0df4b0e0/BATTLE BEAM Zličín.jpg"/></p>
+<p><strong>SLACKLINE</strong></p>
+<p>Ještě jste si nikdy nehráli na provazolezce? Tak se nenechte přemlouvat, protože právě máte skvělou možnost do toho jít. Žádné obavy. Nikdo Vám lano nepřiváže mezi dvě budovy ve městě a nenechá Vás spadnout na holou zem. <strong>Zůstanete v pohodlí a v teple arény a můžete si vyzkoušet po speciálním laně nejen chodit, ale rovnou i skákat. </strong>Dopad bude natolik měkký, že nakonec budete chtít padat pořád, protože pod Vámi je zajištěná pěnová jáma. Jde nejen o to přejít z jedné strany na druhou a zpět, ale hlavně o udržení rovnováhy, cvičení motoriky, udržení balance. Vhodné řádění pro děti i dospělé, co láká dcery a maminky, tatínky a syny soupeřit, kdo to zvládne nejlépe. Ale nenechá to chladnými ani kamarády a kamarádky ani vzájemné partnery. Po pár trénincích budete chodit po laně, jako praví profíci a ještě to budete učit i ostatní. Skvělá možnost, jak být na sebe hrdí a mít radost z toho, že jste se něco zase naučili.</p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201687-9739297393/Jump%20Arena%20Zli%C4%8D%C3%ADn8%C2%A812.jpg"/></p>
+<p><strong>TWISTLADDER</strong></p>
+<p><strong>Věřili byte, že žebřík není jenom na lezení nahoru a dolů?</strong> Jsou i jiné možnosti, jak se dá s takovým jednoduchým žebříkem zacházet. Dá se z něj vytvořit skvělá atrakce, po které nebudete lézt, ale ručkovat. Jak? Celkem jednoduše. <strong>Žebřík pověšený vodorovně ve vzduchu a vy na něm pouze visíte a držíte se rukama.</strong> V nich musí být natolik velká síla, abyste se udrželi na žebříku a ručkováním se dostali z jednoho konce na druhý a zase zpět. Žebřík je lanový a v případě, že byste se neudrželi a museli spadnout, tak dopad je opět do oblíbené pěnové jámy, díky které budete padat rádi. Když to nevyjde napoprvé, tak to přece není Váš poslední pokus. Na atrakci je skvělé právě to, že nikam neodejde a vy se k ní můžete zase vrátit. Oblíbená zkouška trpělivosti a síly dospělých i dětí. Dnes se dostanete aspoň do poloviny a zítra, až na samý konec. Anebo to zvládnete napoprvé a můžete si odškrtnout další úspěch.</p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201654-848e9848ec/TWISTLADDER Zličín.jpg"/></p>
+<p><strong>LIVING TABLE FOOTBALL</strong></p>
+<p><strong>Kdo by neznal známou míčovou hru fotbal?</strong> Kdo z Vás si neměl možnost, také zakopat? Asi málo, kdo z mužů, žen i dětí by řekl, že nikdy fotbal neviděli ani jej nezkoušeli. Když ne na zeleném hřišti, tak určitě aspoň ten stolní.<strong> Ale, co takhle opravdu živý, lidský a neobvyklý fotbálek?</strong> Že jste o něčem takovém ještě neslyšeli? Vy nejen uslyšíte a uvidíte, ale také si budete mít skvělou možnost jej zahrát. Jestli právě teď nevíte, co s časem, tak vezměte rodinu, přátelé, kolegy a pojďte to zkusit. Tým soupeřů nebude těžké v aréně najít, protože tady jdou pryč všechny zábrany a každý se chce, co nejvíce pobavit. Ale, o co vlastně jde? Princip hry je podobný, jako u toho stolního. Budete připevnění k tyčím a jediná možnost Vašeho pohybu bude jen do stran, jak je to i u toho stolního. Stanete se figurkami stolního fotbalu na nafukovacím hřišti. Kapacita je 10 hráčů. Cítíte to nadšení z hry? Tak rychle sem, ať nepřijdete o nezapomenutelný zápas!</p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201655-935a6935a8/LIVING TABLE FOOTBALL Zličín.jpg"/></p>
+<p><strong>TOWER-PYRAMIDA</strong></p>
+<p><strong>Měli jste již to štěstí a možnost zavítat do krajů, kde se to pyramidami jenom hemží? </strong>Jestli ne, tak nebuďte smutní. Nabízí se Vám totiž možnost jí nejen vidět, ale i rovnou zdolat. Je nám líto, že Vám nemůžeme nabídnout tu pravou exotickou pyramidu plnou chodeb, pokladů a mumií, ale zajisté Vás uspokojí i ta nafukovací. <strong>Vašim úkolem totiž bude, dostat se lezením, až na její samotný vrchol.</strong> Že to bude hračka? Budeme rádi, když nám to přijdete předvést a naučíte nějaké nové triky, jak jí překonat, i nás a ostatní. Navíc v tom nebudete sami, protože si můžete dát závod s jakýmkoliv soupeřem, kdo bude nahoře první! O to větší zábava a adrenalin to pro všechny zúčastněné bude. Případné pády nemusíte řešit, protože opět padáte do měkkého a příjemného podkladu. Když to nevyjde jednou, tak vy to určitě nevzdáte a pustíte se do toho znovu. Poznáte pyramidu z pohledu, jaký u těch pravých byste zřejmě nepoznali a neprožili.</p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201656-1171d11720/TOWER-PYRAMIDA Zličín.jpg"/></p>
+<p><strong>MOUSE TRAP</strong></p>
+<p><strong>Chtěli byste být myš, která se dostane do nastražené pasti? </strong>Tak takovou myší by asi nechtěl být nikdo. Ale vy si to můžete vyzkoušet zcela bezpečně a zábavně. Na gumové dráze Vás čeká závod ne o život, ale hra se soupeřem, kdo z Vás bude první v cíli.<strong> Pointou hry není pouze vyhrát a dosáhnout vytýčený směr a cíl, ale také se pořádně zabavit a nasmát.</strong> Vyzkoušet si něco nového na vlastní kůži a dokázat, co ve Vás opravdu je. Tolik pohybu a zábavy si opravdu jen tak neužijete, takže se nemusíte nechat hned chytit do pasti opravdové, ale té hrací, která Vám přinese úžasné zážitky, pobavení a chuť jít do toho znova. Můžete se pobavit se svými dětmi, které rády vidí svoje rodiče, jak se vrací do dětských let a jsou aspoň na chvíli, jako oni. Kdo si hraje, rozhodně nezlobí, a to neplatí jen u dětí, ale právě i u dospělých. Vstupte na dráhu a buďte na chvíli těmi sladkými dětmi. Jdete do toho?</p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201657-6933569336/MOUSE TRAP Zličín.jpg"/></p>
+<p><strong>BIG ROLL</strong></p>
+<p><strong>Není válec, jako válec, a u tohoto, který Vám nabízíme my</strong>, to platí dvounásobně. U této atrakce si zřejmě každý, kdo má děti, představí ten roztomilý váleček s obrázky, se kterým si Vaše děti hrály doma nebo na zahradě, ale rozhodně neměl, až takové rozměry, jako tento, který stojí před Vámi.<strong> Vašim úkolem je vrátit se tedy o desítky let zpět, vzít určitý počet kamarádů, kolegů, příbuzných a na válec se posadit.</strong> Vyzkoušíte si něco, co nemá obdoby a bude Vás to bavit. Budete totiž muset ve větším počtu sedících na válci, doskákat do cíle. A o tom, že to není jednoduché, se přesvědčíte na vlastní kůži. A kdyby jenom to. Bude těžké někam doskákat, když při prvním možném pokusu Vás chytne záchvat smíchu a nebudete moci pokračovat. A o to přece jde. Pořádně se odreagovat, zasmát do sytosti a jít domů plní nové a pozitivní energie. Líbí se Vám tato nabídka a zároveň pořádná výzva? Tak hurá parto do skákání!</p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201658-69d1569d18/BIG ROLL Zličín.jpg"/></p>
+<p><strong>BOUNCEBALL – KOULE</strong></p>
+<p>Chcete zdolat 4 obrovské koule? Opět úžasná atrakce, která doslova láká k tomu jí vyzkoušet. Součást mnoha televizních her, při kterých jste se určitě zvedali z křesla a křičeli, že byste to zvládli mnohem lépe, vždyť je to tak jednoduché! Tak již neseďte doma u televize a pojďte si tu jednoduchost vyzkoušet na živo. <strong>Vašim úkolem je se po koulích v řadě za sebou, dostat z jedné strany na druhou a můžete to následně zkusit i zpátky.</strong> V případě pádu nebude na Vás čekat studená voda ani bláto, či puding, ale měkká podestýlka z pěnových kousků. To bude padáníčko, co? Ale my věříme, že Vám se to nestane a nebude pro Vás problém koule překonat. Je to skvělá hra, která opět nejen vyzývá k soutěživosti, ale také k pořádné dávce smíchu a dobré nálady. Užijete si skvělé zážitky s rodinou i přáteli, na které budete ještě dlouho vzpomínat. Tak už jste na cestě? Koule už na Vás netrpělivě čekají a my se na Vás těšíme!</p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201659-8c01f8c021/BOUNCEBALL – KOULE Zličín.jpg"/></p>
+<p><strong>BASKETBALL</strong></p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201660-e6de4e6de6/BASKETBALL Zličín.jpg"/></p>
+<p><strong>MOONWALK</strong></p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201661-214a8214ab/MOONWALK.jpg"/></p>
+<p><strong>HIGH PERFORMANCE</strong></p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201662-15bab15bad/HIGH PERFORMANCE Zličín.jpg"/></p>
+<p><strong>GIANT ROLLER</strong></p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201663-0e4750e477/GIANT ROLLER.jpg"/></p>
+<p><strong>INTERACTIVE WALL ROLLER</strong></p>
+<p><strong>Prověřte si Vaše schopnosti  na naší interaktivní stěně.</strong> Vyzkoušet si můžete hry pro jednoho i pro více hráčů. Momentálně máme pro vás na výběr z  5 typů her.  Skvělá zábava pro děti i dospělé, lezce i nelezce. <strong> Pochytejte netopýry, zahrajte si climball nebo ochraňte Zemi před asteroidy, hlavně se bavte!</strong></p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201664-3568335686/INTERACTIVE WALL Zličín.jpg"/></p>
+<p><strong>OTEVŘENO CELOROČNĚ  DENNĚ   09:00-21:00</strong></p>
+<ul>
+<li>
+<p><strong>Pondělí , Středa - Pátek  10:00 - 21:00</strong></p>
+</li>
+<li>
+<p><strong>Úterý  12:00 - 21:00</strong></p>
+</li>
+<li>
+<p><strong>Sobota - Neděle  9:00 - 21:00</strong></p>
+</li>
+</ul>
+<p><strong>Ceny vstupného - SKÁKÁNÍ:</strong></p>
+<ul>
+<li>
+<p><em>Základní cena  </em><strong> Dospělí   259 Kč/hod    </strong></p>
+</li>
+<li>
+<p><strong>Studenti a děti </strong>  <em>  od 18 do 26 let nutný studentský průkaz </em>  <strong> 235 Kč/hod</strong></p>
+</li>
+<li>
+<p><strong>2. a další hodiny  </strong><em>zvýhodněná cena za druhou a další hodinu skákání</em> <strong>  199 Kč/hod</strong>            </p>
+</li>
+<li>
+<p><strong>Happy Hours </strong>  <strong>  Po-Pá od 10:00 - 13:00</strong><em>  mimo státní svátky </em>  <strong>199 Kč/hod</strong></p>
+</li>
+<li>
+<p><strong>SKUPINOVÉ SLEVY</strong>  <em> Skupinka 10 a více</em>     <strong>189 Kč os./hod</strong>              </p>
+</li>
+<li>
+<p><strong>Školy a kroužky     dohodou</strong></p>
+</li>
+</ul>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201666-1f39b1f39c/Jump Arena Zličín4.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na </em><strong><a href="https://zlicin.jumppark.cz" rel="noopener" target="_blank">zlicin.jumppark.cz</a></strong></strong></p>
+<p><img alt="Jump Arena Zličín" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200201667-1a9221a923/Jump Arena Zličín13.jpg"/></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>JUMP ARENA ZLIČÍN</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/praha-vylety/?mobileVersion=0">PRAHA</a> - Zličín</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Ringhofferova 1</p>
+<p>155 00 Zličín</p>
+<p>Praha 5</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><strong><a href="https://zlicin.jumppark.cz" rel="noopener" target="_blank">zlicin.jumppark.cz</a></strong></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/atrakce-pro-deti-zabavni-parky-a-sportovne-relaxacni-arealy-fotogalerie-a-videa/?mobileVersion=0">Zábavní parky a sportovní areály</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně</strong>  OD 09 (10 H) HODIN - DO 21 HODIN</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Dospělí / STUDENTI A DĚTI / SKUPINY  10 a více osob)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(259 KČ / 235 KČ /189 KČ - OSOBA)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td> Volejte 723 167 808</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong>zlicin@jumppark.cz</strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="JXr01W5gRYo" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/JXr01W5gRYo/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="t-M5VnJC_do" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/t-M5VnJC_do/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;jump-arena-zlicin&quot;, &quot;lat&quot;: 50.05487, &quot;lng&quot;: 14.29214, &quot;t&quot;: &quot;Jump Arena Zličín&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/praha/jump-arena-zlicin/index.html&quot;, &quot;r&quot;: &quot;Praha&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Ringhofferova 1 155 00 Zličín Praha 5</dd></div><div><dt>Telefon</dt><dd>Volejte 723 167 808</dd></div><div><dt>E-mail</dt><dd>zlicin@jumppark.cz</dd></div><div><dt>Web</dt><dd><a href="https://zlicin.jumppark.cz" rel="noopener" target="_blank">zlicin.jumppark.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/praha/beckiland-rodinne-zabavni-centrum-pro-deti/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200144280-a3646a45e1/Toboga uvod.jpg" alt="TOBOGA Fantasy" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>TOBOGA Fantasy</b><span class="small muted">Praha</span><span class="small muted">1 km</span></a><a class="item" href="../../../kam-na-vylet/praha/automuzeum-praga/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200153967-dbe0fdcdb2/IMG_2628.jpg" alt="Automuzeum Praga" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Automuzeum Praga</b><span class="small muted">Praha</span><span class="small muted">3 km</span></a><a class="item" href="../../../kam-na-vylet/praha/letohradek-a-obora-hvezda/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200242115-b005fb0061/letohradeka obora hvezda - 6 (1).jpg" alt="Letohrádek a Obora Hvězda" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Letohrádek a Obora Hvězda</b><span class="small muted">Praha</span><span class="small muted">4 km</span></a><a class="item" href="../../../kam-na-vylet/praha/muzeum-her-cibiens-corner/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200235452-d862dd862f/DSC08102ver.2.JPG" alt="Muzeum Her" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Muzeum Her</b><span class="small muted">Praha</span><span class="small muted">4 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archeopark Prášily | Tipnavylety.cz</title>
+<meta name="description" content="Archeopark Prášily je ukázkou života našich dávných předků, Keltů, z dob 6. – 1. století př. n. l. Můžeme si prohlédnout rekonstrukce keltských obydlí, které byly zrealizovány za pomoci odborných archeologů. Stavby byly provedeny…">
+<meta property="og:title" content="Archeopark Prášily | Tipnavylety.cz">
+<meta property="og:description" content="Archeopark Prášily je ukázkou života našich dávných předků, Keltů, z dob 6. – 1. století př. n. l. Můžeme si prohlédnout rekonstrukce keltských obydlí, které byly zrealizovány za pomoci odborných archeologů. Stavby byly provedeny…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a> › Atrakce a zoo › Archeopark Prášily</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131491-65939668d3/ARCHEOPARK PRASILY 11.jpg" data-lb data-alt="Archeopark Prášily"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131491-65939668d3/ARCHEOPARK PRASILY 11.jpg" alt="Archeopark Prášily" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131482-00d9f01d44/ARCHEOPARK PRASILY 25.JPG" data-lb data-alt="Archeopark Prášily"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200131482-00d9f01d44/ARCHEOPARK PRASILY 25.JPG" alt="Archeopark Prášily" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131490-20ea321e46/VSTUPNÍ BRÁNA.JPG" data-lb data-alt="Archeopark Prášily"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200131490-20ea321e46/VSTUPNÍ BRÁNA.JPG" alt="Archeopark Prášily" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131489-adaafaea4c/Přístřešek 3 - dřevník.jpg" data-lb data-alt="Archeopark Prášily"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200131489-adaafaea4c/Přístřešek 3 - dřevník.jpg" alt="Archeopark Prášily" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131488-37822387be/Přístřešek 1 - tkaní.jpg" data-lb data-alt="Archeopark Prášily"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200131488-37822387be/Přístřešek 1 - tkaní.jpg" alt="Archeopark Prášily" loading="lazy"><span class="all">Všech 27 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131487-afa1eb09b5/PRISTRESEK KERAMIKA.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131486-13632145d1/Panský dům.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001047-dc3a4dd345/archeopark_Prášily_1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131479-9e1809f11b/ARCHEOPARK PRASILY 21.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131478-28bc429b65/ARCHEOPARK PRASILY 20.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131477-a6180a7117/ARCHEOPARK PRASILY 18.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131480-158c416861/ARCHEOPARK PRASILY 22.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001048-576b258657/archeopark prasili.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001049-d4686d561b/Archeopark Prášily 2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001050-3d0d43e06e/Archeopark Prášily 3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131473-574f35849c/ARCHEOPARK PRASILY 1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131474-11f7312f17/ARCHEOPARK PRASILY 13.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131475-902f39129a/ARCHEOPARK PRASILY 16.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131476-2bb9e2cb44/ARCHEOPARK PRASILY 17.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131481-84ded85d8b/ARCHEOPARK PRASILY 24.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131483-71a077299d/ARCHEOPARK PRASILY 28.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131484-03848047e0/ARCHEOPARK PRASILY 30.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131485-8d7638e705/ARCHEOPARK PRASILY 131.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157349-cf2d9d0277/kocar_22.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001049-d4686d561b/Archeopark%20Pr%C3%A1%C5%A1ily%202.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157302-1514f160f4/kocar_22.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131482-00d9f01d44/ARCHEOPARK%20PRASILY%2025.JPG" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Archeopark Prášily</h1>
+<span class="muted">Prášily 111 34201</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.archeoparkprasily.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=49.10753923878942,13.380878540569816" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Západní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Archeopark Prášily je ukázkou života našich dávných předků, Keltů, z dob 6. – 1. století př. n. l.</strong> Můžeme si prohlédnout rekonstrukce keltských obydlí, které byly zrealizovány za pomoci odborných archeologů. Stavby byly provedeny jako věrné kopie s použitím stejných materiálů jako dřevěných hřebů a hovězí kůže. V Archeoparku Prášily byla zhotovena rekonstrukce roubeného srubu s kamennou zdí, bránou a obrannou věží. Dále je k vidění panský dům k pořádání hostin či rituálů, přístřešky na řemesla nebo pece sloužící k výpalu keramiky nebo k tavbě železa.</p>
+<p>¨</p>
+<p><img alt="Archeopark Prášily" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001049-d4686d561b/Archeopark%20Pr%C3%A1%C5%A1ily%202.jpg"/></p>
+<h3>Doplňkový program v Prášilech a okolí:  Vyjížďky a povídání o koních</h3>
+<p><strong>Pro skupiny je určen program povídání o koních ve stáji a výuka jízdy.</strong> Program trvá cca 1,5 hodiny a stojí 500,- Kč. Program se objednává v Informačním centru v Restauraci u Michala. Zájemci si mohou sjednat i individuální projížďku na koních po okolí.</p>
+<p><img alt="Archeopark Prášily" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157302-1514f160f4/kocar_22.jpg"/></p>
+<h2>Otevírací doba:</h2>
+<h2><strong>červenec až srpen:</strong> <strong>denně od 9 do 18 hodin</strong></h2>
+<p><em><strong>V ostatních měsících je prostor volně přístupný.</strong></em></p>
+<blockquote>
+<p><strong>V měsících květen, červen a září</strong> zde realizujeme výukové programy pro školy, při kterých se děti učí, jak žili naši předkové - jak si mleli mouku, razili mince, apod.</p>
+</blockquote>
+<h2>Vstupné:</h2>
+<table>
+<tbody>
+<tr>
+<td><strong>dospělí</strong></td>
+<td><strong>50,- Kč</strong></td>
+</tr>
+<tr>
+<td><strong>ostatní </strong></td>
+<td><strong>30,- Kč</strong></td>
+</tr>
+<tr>
+<td><strong>rodinné vstupné</strong></td>
+<td><strong>120,- Kč</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>(rodina jsou dva dospělí + jedno a více dětí)</em><br/>
+skupinové vstupné je od 20 osob vetně dětí a je poskytováno individuálně.</p>
+<p><img alt="Archeopark Prášily" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200131482-00d9f01d44/ARCHEOPARK%20PRASILY%2025.JPG"/></p>
+<p><strong><em>Archeopark Prášily nabízí výukové programy pro školy nebo se o víkendech pořádají ukázky řemesel, bojů, rituálů aj.</em></strong></p>
+<p><strong><em>Akuální a podrobnější informace na</em></strong><strong>  <a href="http://www.archeoparkprasily.cz" rel="noopener" target="_blank">www.archeoparkprasily.cz</a></strong></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>ARCHEOPARK PRÁŠILY</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/zapadni-cechy-vylety/?mobileVersion=0">ZÁPADNÍ ČECHY</a> - </strong><strong>Prášily</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Prášily 111       </p>
+<p>34201</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="http://www.archeoparkprasily.cz" rel="noopener" target="_blank">www.archeoparkprasily.cz</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/zahrady-fotogalerie-a-videa/?mobileVersion=0">Zoo, parky, skanzeny</a></strong></td>
+</tr>
+</tbody>
+</table></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;archeopark-prasily&quot;, &quot;lat&quot;: 49.10754, &quot;lng&quot;: 13.38088, &quot;t&quot;: &quot;Archeopark Prášily&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/zapadni-cechy/archeopark-prasily/index.html&quot;, &quot;r&quot;: &quot;Západní Čechy&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Prášily 111 34201</dd></div><div><dt>Web</dt><dd><a href="http://www.archeoparkprasily.cz" rel="noopener" target="_blank">archeoparkprasily.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/zapadni-cechy/cyklostezka-z-gerlovy-huti-pres-novou-hurku-a-prasily-do-srni-/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200001496-1e3dd1f37f/Cyklostezkou ze Srní do Prášil4.jpg" alt="Cyklostezka z Gerlovy Huti přes Novou Hůrku a Prášily do Srní" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Cyklostezka z Gerlovy Huti přes Novou Hůrku a Prášily do Srní</b><span class="small muted">Západní Čechy</span><span class="small muted">2 km</span></a><a class="item" href="../../../kam-na-vylet/zapadni-cechy/rozhledna-polednik/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200061035-c4519c6452/polednik17.jpg" alt="Rozhledna Poledník" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Rozhledna Poledník</b><span class="small muted">Západní Čechy</span><span class="small muted">5 km</span></a><a class="item" href="../../../kam-na-vylet/zapadni-cechy/muzeum-historickych-motocyklu-jizdnich-kol-a-nekolik-historickych-automobilu/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200165009-371b53815d/zelezna ruda moto6.JPG" alt="Muzeum historických motocyklů, jízdních kol a několik historických automobilů" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Muzeum historických motocyklů, jízdních kol a několik historických automobilů</b><span class="small muted">Západní Čechy</span><span class="small muted">11 km</span></a><a class="item" href="../../../kam-na-vylet/zapadni-cechy/muzeum-sumavy-susice-zapalky-mechanicky-betlem-a-sbirka-skla-bruno-schreibera/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200165488-bed08bfca3/sumava susice3.jpg" alt="Muzeum Šumavy Sušice" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Muzeum Šumavy Sušice</b><span class="small muted">Západní Čechy</span><span class="small muted">11 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

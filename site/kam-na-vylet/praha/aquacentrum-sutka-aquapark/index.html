@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquacentrum Šutka | Tipnavylety.cz</title>
+<meta name="description" content="Aquacentrum Šutka je nově otevřeným a zároveň jedním z nejmodernějších plaveckých areálů v Praze i celé České republice. Plavecký areál Šutka byl pro veřejnost otevřen v prosinci roku 2012 a dnes může svým návštěvníkům nabídnout…">
+<meta property="og:title" content="Aquacentrum Šutka | Tipnavylety.cz">
+<meta property="og:description" content="Aquacentrum Šutka je nově otevřeným a zároveň jedním z nejmodernějších plaveckých areálů v Praze i celé České republice. Plavecký areál Šutka byl pro veřejnost otevřen v prosinci roku 2012 a dnes může svým návštěvníkům nabídnout…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/praha/index.html">Praha</a> › Atrakce a zoo › Aquacentrum Šutka</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061794-2dfc32ff02/top-sutka-03.jpg" data-lb data-alt="Aquacentrum Šutka"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061794-2dfc32ff02/top-sutka-03.jpg" alt="Aquacentrum Šutka" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200199851-93d8093d81/sutka vchod.jpg" data-lb data-alt="Aquacentrum Šutka"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200199851-93d8093d81/sutka vchod.jpg" alt="Aquacentrum Šutka" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064894-7d1117f05b/Aquacentrum Sutka1111.jpg" data-lb data-alt="Aquacentrum Šutka"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064894-7d1117f05b/Aquacentrum Sutka1111.jpg" alt="Aquacentrum Šutka" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064889-1d4b01e44d/Aquacentrum Sutka - kryty bazen 50m.jpg" data-lb data-alt="Aquacentrum Šutka"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064889-1d4b01e44d/Aquacentrum Sutka - kryty bazen 50m.jpg" alt="Aquacentrum Šutka" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064881-a3206a4199/Aquacentrum Sutka - detsky bazen - tobogany.jpg" data-lb data-alt="Aquacentrum Šutka"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064881-a3206a4199/Aquacentrum Sutka - detsky bazen - tobogany.jpg" alt="Aquacentrum Šutka" loading="lazy"><span class="all">Všech 27 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064888-8b82f8c7d6/Aquacentrum Sutka - kryty bazen 50m start.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064887-f0f62f1f14/Aquacentrum Sutka - kryty bazen 50m 3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064895-07874097a4/Aquacentrum Šutka vířivka.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064896-903de9231c/Aquacentrum Šutka vířivka2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200152857-cd0f9ce087/sauna z ochlazovacim bazenkem.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200152859-42602435a4/solarium.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200152858-c1555c24ea/sauna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200152856-3e7d53f76a/para.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064882-3aa0f3b9b3/Aquacentrum Sutka - detsky bazen.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064883-bb46bbc410/Aquacentrum Sutka - detsky bazen2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064884-466e747693/Aquacentrum Sutka - detsky bazen3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064885-cb029cbfc5/Aquacentrum Sutka - detsky bazen4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064886-5da045e9ac/Aquacentrum Sutka - kryty bazen 50m - aquazorbing.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064890-9ea989fa41/Aquacentrum Sutka - relaxacni bazen.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064891-2206f23015/Aquacentrum Sutka - sauna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064892-8d1378e0cf/Aquacentrum Sutka - zazemi.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200064893-0d6420e5e5/Aquacentrum Sutka vstup.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061795-76611775a2/Aquacentrum Sutka1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200064895-07874097a4/Aquacentrum%20%C5%A0utka%20v%C3%AD%C5%99ivka.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200064883-bb46bbc410/Aquacentrum%20Sutka%20-%20detsky%20bazen2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200152858-c1555c24ea/sauna.jpg" data-lb hidden></a><a href="https://www.sutka.eu/upload/kc/images/welness/PAV_1528_1024x684.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Aquacentrum Šutka</h1>
+<span class="muted">Praha</span></div>
+<div style="display:flex;gap:10px"><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.125956287084975,14.436573082514279" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Praha</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny · za každého počasí</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Aquacentrum Šutka je nově otevřeným a zároveň jedním </strong>z nejmodernějších plaveckých areálů v Praze i celé České republice.Plavecký areál Šutka byl pro veřejnost otevřen v prosinci roku 2012 adnes může svým návštěvníkům nabídnout nejen <strong>padesátimetrový krytý bazén, ale též vířivku, divokou řeku, 2 tobogány, vodopád, relaxační bazén, dětské brouzdaliště i vodní bar s občerstvením.</strong> Pro milovníky wellness jsou v areálu k dispozici dvě finské sauny s venkovními ochlazovacími bazénky a dvě parní lázně.</p>
+<h2>AQUAPARK</h2>
+<p><strong>V areálu jsou</strong> připraveny naše <strong>dva velké tobogány (74 a 75 m) a další vodní atrakce,</strong> na kterých si užijete spousty legrace:</p>
+<ul>
+<li>
+<p><strong> Dva Velké tobogány (74 a 75 m) -</strong> Dva vnitřní uzavřené tobogány nabízející zábavu pro celou rodinu. Žlutý, mírnější tobogán, nabízí sjezd v délce 74 m, červený svižnější tobogán je dlouhý 72 m a nabízí světelné efekty i jízdu ve tmě.</p>
+</li>
+</ul>
+<img alt="Aquacentrum Šutka" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061795-76611775a2/Aquacentrum Sutka1.jpg"/>
+<ul>
+<li>
+<p><strong>Divoká řeka - </strong>Nechte se unášet proudem divoké řeky, která se obtáčí kolem vlnobití. Divoká řeka je pouštěna vždy v pravidelných intervalech.</p>
+</li>
+<li>
+<p><strong>    Dětské brouzdaliště (cca 20 cm „hloubka“) s prolézačkou - </strong>Pro naše nejmenší návštěvníky máme k dispozici brouzdaliště s teplotou vody 30,1 °C a hloubkou 20 cm. Děti si mohou užít zábavu v prolézačce nebo na krátké červené skluzavce určené pro ty nejmenší.</p>
+</li>
+<li>
+<p><strong>    Vířivka - </strong>Milovníci relaxace a teplé vody si přijdou na své v prostorné vířivce, která je součástí aquaparku. S teplotou vody 34 °C patří mezi velice oblíbená místa návštěvníků.</p>
+</li>
+</ul>
+<img alt="Aquacentrum Šutka" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200064895-07874097a4/Aquacentrum%20%C5%A0utka%20v%C3%AD%C5%99ivka.jpg"/>
+<ul>
+<li>
+<p><strong>    Relaxační bazén -</strong> Relaxační bazén se nachází v aquaparku přímo vedle vodního baru s občerstvením. Relaxační bazén slouží v dopoledních hodinách především k výuce dětí, které se s vodou teprve seznamují a svou hloubkou 120 cm a teplotou vody 28,8 °C je pro své účely zcela vyhovující.</p>
+</li>
+<li>
+<p><strong>    Skluzavka - </strong>Žlutá, červená a modrá skluzavka nabízejí 3 různé stupně zábavy se sklouznutím do vody. Žlutá a červená jsou i pro naše nejmenší návštěvníky v blízkosti brouzdaliště, modrá skluzavka je pro odvážné, kteří se nebojí náročnější jízdy a rychlého dojezdu na skluzavce se sklonem 55 %.</p>
+</li>
+</ul>
+<img alt="Aquacentrum Šutka" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200064883-bb46bbc410/Aquacentrum%20Sutka%20-%20detsky%20bazen2.jpg"/>
+<blockquote>
+<p><strong>Pro zpříjemnění pobytu v aquaparku je pro vás otevřený jak vodní bar tak i bar s občerstvením.</strong></p>
+</blockquote>
+<p><strong>Milovníkům wellness a saunování nabízíme každý měsíc jedno odpoledne plné saunových ceremoniálů </strong>v jedné z našich saun a beauty procedury v podobě příjemných peelingů v naší páře.</p>
+<p><img alt="Aquacentrum Šutka" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200152858-c1555c24ea/sauna.jpg"/></p>
+<h2>Wellness</h2>
+<p><strong>Wellness Aquacentra Šutka nabízí svým návštěvníkům dvě finské sauny s kapacitou 13 osob</strong> <strong>na jednu saunu </strong>a s venkovními ochlazovacími bazénky, které jsou doplněny o dvě relaxační místnosti. Sauny, společně s bazénky a relaxačními místnostmi, se nachází v 2. NP areálu, kde si na samostatné recepci wellness zapůjčíte také prostěradlo. Z hygienických důvodů je v prostorách wellness povoleno užívání pouze prostěradel Aquacentra Šutka, za něž je účtován poplatek 30 Kč.</p>
+<p><img alt="Aquacentrum Šutka" loading="lazy" src="https://www.sutka.eu/upload/kc/images/welness/PAV_1528_1024x684.jpg"/></p><div class="video"><button data-yt="tKskFyeQJ0A" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/tKskFyeQJ0A/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;aquacentrum-sutka-aquapark&quot;, &quot;lat&quot;: 50.12596, &quot;lng&quot;: 14.43657, &quot;t&quot;: &quot;Aquacentrum Šutka&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/praha/aquacentrum-sutka-aquapark/index.html&quot;, &quot;r&quot;: &quot;Praha&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/praha/botanicka-zahrada-hl-m-prahy-troja-fata-morgana-/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200010881-bc09cbd039/Botanická zahrada Praha Troja2.jpg" alt="Botanická zahrada hl. m. Prahy" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Botanická zahrada hl. m. Prahy</b><span class="small muted">Praha</span><span class="small muted">2 km</span></a><a class="item" href="../../../kam-na-vylet/praha/trojsky-zamek/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200006604-b0f5ab2e8f/Jižní průčelí zámku.jpg" alt="Trojský zámek" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Trojský zámek</b><span class="small muted">Praha</span><span class="small muted">2 km</span></a><a class="item" href="../../../kam-na-vylet/praha/zoo-morsky-svet-nejvetsi-morske-akvarium-v-cr/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200148319-1ba1a1c9b9/zoo morsky svet 4040.jpg" alt="ZOO Mořský svět" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>ZOO Mořský svět</b><span class="small muted">Praha</span><span class="small muted">2 km</span></a><a class="item" href="../../../kam-na-vylet/praha/zoologicka-zahrada-hl-m-prahy/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200014258-23a6124a12/vchod-do-zoo.jpg" alt="Zoologická zahrada hl. m. Prahy" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Zoologická zahrada hl. m. Prahy</b><span class="small muted">Praha</span><span class="small muted">2 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

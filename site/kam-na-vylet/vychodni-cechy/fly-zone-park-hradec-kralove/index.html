@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLY ZONE PARK - Hradec Králové | Tipnavylety.cz</title>
+<meta name="description" content="Fly Zone Park je zábavní cetrum v Hradci Králové. Nabízí celou škálu aktivit pro malé i dospělé. Přijďte se vyskákat na trampolínách, překonejte překážkovou dráhu, zažijte virtuální realitu a u toho si vychutnejte vynikající…">
+<meta property="og:title" content="FLY ZONE PARK - Hradec Králové | Tipnavylety.cz">
+<meta property="og:description" content="Fly Zone Park je zábavní cetrum v Hradci Králové. Nabízí celou škálu aktivit pro malé i dospělé. Přijďte se vyskákat na trampolínách, překonejte překážkovou dráhu, zažijte virtuální realitu a u toho si vychutnejte vynikající…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a> › Atrakce a zoo › FLY ZONE PARK</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198313-3675b3675d/Dodgeball a Larpgame.jpg" data-lb data-alt="FLY ZONE PARK"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198313-3675b3675d/Dodgeball a Larpgame.jpg" alt="FLY ZONE PARK" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198334-6f3126f313/Dodgeball a Larpgame.jpg" data-lb data-alt="FLY ZONE PARK"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200198334-6f3126f313/Dodgeball a Larpgame.jpg" alt="FLY ZONE PARK" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198331-c0c10c0c12/bistro.jpg" data-lb data-alt="FLY ZONE PARK"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200198331-c0c10c0c12/bistro.jpg" alt="FLY ZONE PARK" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198339-bff56bff58/Gladiátor.jpg" data-lb data-alt="FLY ZONE PARK"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200198339-bff56bff58/Gladiátor.jpg" alt="FLY ZONE PARK" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198337-d14d7d14d9/Fly Zone Park3.jpg" data-lb data-alt="FLY ZONE PARK"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200198337-d14d7d14d9/Fly Zone Park3.jpg" alt="FLY ZONE PARK" loading="lazy"><span class="all">Všech 46 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198342-86d3886d3b/Horolezecké stěny3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198359-4f4f74f4f9/Virtuální reality.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198347-0e95c0e95e/Ninja Warrior2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198357-1c0f81c0fa/Trampolínová aréna s basketbalovými koši.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198346-706e8706ea/Ninja Warrior.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198332-d6836d6838/Destky koutek.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198333-609c3609c5/Destky koutek2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198335-ecf0fecf12/Fly Zone Park.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198336-5f0f05f0f2/Fly Zone Park2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198338-a09efa09f0/Fly Zone Park4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198340-6c1d06c1d3/Horolezecké stěny.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198341-ca08bca08d/Horolezecké stěny2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198343-71ead71eaf/hra HOBITÍ NORA.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198344-6bde96bdec/kavarna 2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198345-7f0517f053/kavarna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198348-80c9e80ca0/Ninja Warrior3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198349-7b13a7b13b/Olympijská trampolína.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198350-076590765b/Olympijská trampolína2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198351-b1783b1785/Olympijská trampolína3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198352-3979e397a0/recepce.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198353-a7bf6a7bf8/Slack line (2).jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198354-64b5364b55/Slack line.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198355-11af711afa/Šatny a relax zóna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198356-720b1720b3/Šatny a relax zóna2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198358-88bec88bed/Twister.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198360-1051c1051e/Virtuální reality2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198361-99c5099c52/vstup.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198336-5f0f05f0f2/Fly%20Zone%20Park2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198325-5280d5280f/Trampolínová aréna s basketbalovými koši.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198317-365e8365ea/Horolezecké stěny3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198318-bb020bb022/Olympijská trampolína3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198319-1893218935/Virtuální reality.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198320-a24c2a24c6/Ninja Warrior2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198321-7354073543/Gladiátor.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198322-cffcccffce/Twister.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198323-7d4237d427/Destky koutek2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198362-7d4507d451/bistro.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198316-b8a7fb8a81/Fly Zone Park3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198326-a4602a4604/Šatny a relax zóna2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198315-bd4d2bd4d4/hra HOBITÍ NORA.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198330-e7d4de7d4f/Virtuální reality2.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>FLY ZONE PARK - Hradec Králové</h1>
+<span class="muted">OC Atrium Dukelská tř. 1713/7 500 02 Hradec Králové</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="https://www.fly-zone.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.213413335596314,15.81818835714561" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Východní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Fly Zone Park je zábavní cetrum v Hradci Králové. </strong>Nabízí celou škálu aktivit pro malé i dospělé. Přijďte se vyskákat na trampolínách, překonejte překážkovou dráhu, zažijte virtuální realitu a u toho si vychutnejte vynikající kávu. To vše a mnohem více zažijete ve Fly Zone Parku.</p>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198336-5f0f05f0f2/Fly%20Zone%20Park2.jpg"/></p>
+<p><strong>Náš park se nachází v 1. patře obchodního domu Atrium v Hradci Králové. </strong>Parkovat můžete přímo v obchodním domě, nebo k nám jezdí pravidelné linky MHD. Od Hlavního nádraží je obchodní centrum 5 minut pěšky.</p>
+<h2>Atrakce</h2>
+<p><strong>Trampolínová aréna s basketbalovými koši</strong></p>
+<p>Trampolínová aréna je sestavena z několika trampolín vedle sebe. Na ploše cca 1000 m2 se můžete vyskákat dle libosti, zkusit si zasmečovat na basketbalové koše, zahrát si s kamarády dodgeball či larp game, obdobu paintballu, při níž se používají luky a šípy s pěnovými hroty.</p>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198325-5280d5280f/Trampolínová aréna s basketbalovými koši.jpg"/></p>
+<p><strong>Horolezecké stěny</strong></p>
+<p>Umělá stěna je sportovní zařízení sloužící k tréninku skalního lezení (horolezectví). Umožňuje výcvik lezeckých technik, rozvoj specifických svalových skupin používaných při lezení a také nácvik jištění jednodélkových lezeckých cest. Desky nebo panely, často imitující povrch skály, bývají opatřeny sítí montážních otvorů, které umožňují variabilní uchycení chytů a stupů. Najdete u nás klasické i atypické horolezecké stěny. Díky sedákům všech velikostí může lézt opravdu každý. Stálá asistence naší obsluhy je samozřejmostí.</p>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198317-365e8365ea/Horolezecké stěny3.jpg"/></p>
+<p><strong>Olympijská trampolína</strong></p>
+<p>Na trampolínách se skákalo již ve středověku. Předchůdci dnes známých trampolín byla pružná prkna, díky nimž se lidé dostávali do značné výšky. První skutečnou trampolínu sestavil francouzský akrobat du Trampoline. Novodobá historie trampolín se začala psát okolo roku 1936. Během druhé světové války se trampolína používala pro výcvik pilotů a později k výcviku ve vesmírných agenturách. Olympijská trampolína je bezkonkurenční zábavou nejen pro náctileté. Vyzkoušejte skok či salta do pěnových kostek a jiné parkurové triky.</p>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198318-bb020bb022/Olympijská trampolína3.jpg"/></p>
+<p><strong>Virtuální reality</strong></p>
+<p>Virtuální realita je technologie umožňující uživateli být v simulovaném prostředí. Technologie virtuální reality vytvářejí iluzi skutečného světa (např. při výcviku boje, pilotování, lékařství), nebo fiktivního světa počítačových her. Jde o vytváření vizuálního, sluchového, hmatového či jiného zážitku dělající subjektivní dojem skutečnosti pomocí zobrazovacího zařízení počítače, speciální audiovizuální helmy, brýlí atd. Nabízíme tři místnosti s virtuální realitou a velký výběr her, které postupně doplňujeme. Od prťat až po dospěláky, každý si vybere!</p>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198319-1893218935/Virtuální reality.jpg"/></p>
+<p><strong>Ninja Warrior</strong></p>
+<p>Ninja warrior je důmyslně sestavená trasa skládající se z jednotlivých úseků, na které se překonávají nejrůznější překážky. Staň se na chvíli opravdovým ninjou a překonej všechny nástrahy. Zkus dosáhnout nejlepšího času, a porazit tak své kamarády.</p>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198320-a24c2a24c6/Ninja Warrior2.jpg"/></p>
+<p><strong>Gladiátor</strong></p>
+<p>Gladiátor patří mezi atrakce, které potěší zejména kluky. Gladiátor je kladina, na které se snaží soupeři navzájem shodit pomocí speciálních měkkých holí do měkkého dopadiště. Takže teď už jen kdo z koho?</p>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198321-7354073543/Gladiátor.jpg"/></p>
+<p><strong>Twister</strong></p>
+<p>Jedna z nejoblíbenějších atrakcí v centru. Dvě točící se ramena, přeskakování, podlézání, nikdy nekončící zábava!</p>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198322-cffcccffce/Twister.jpg"/></p>
+<p><strong>Dětský koutek</strong></p>
+<p>Pro ty nejmenší je k dispozici klasický dětský koutek se skluzavkou, balonky a průlezkami. Zatímco se Vaše děti baví, poseďte v klidu v naší kavárně. </p>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198323-7d4237d427/Destky koutek2.jpg"/></p>
+<p><strong>Nabízíme lahodnou kávu značky La Bohéme Café, pro těhotné či kojící maminky i bezkofeinovou káv</strong>u, mnoho druhů čajů, limonády z domácích sirupů značky GarLe a další nealko i alko nápoje. Slané i sladké občerstvení. Kompletní nabídka zde. bistru. Vstup pouze pro děti do deseti let. Prosíme rodiče, aby dohlíželi na své děti.</p>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198362-7d4507d451/bistro.jpg"/></p>
+<p><strong>Slack line</strong></p>
+<p>Slackline nebo také zkráceně slack je balancování, chození a skákání na popruhu upevněném mezi dvěma body. Na rozdíl od chození po provazu, není popruh na slackline natažený napevno, ale je více nebo méně pružný. Na „lajnách“ nízko nad zemí se dělají nejrůznější triky.</p>
+<p><strong>Dodgeball a Larpgame</strong></p>
+<p>Dodgeball je velmi zábavnou variantou vybíjené. Hraje se ve dvou týmech v prostoru trampolínové arény. Cílem je trefit soupeře a zároveň nebýt trefen. Vítězí tým, jehož hráč vydržel jako poslední. Perfektní jak pro děti, tak pro dospělé. Zábava zaručena! Larp game je obdoba paintballu jen s tím rozdílem, že se místo ze zbraní střílí pomocí luků a šípů s pěnovými hroty. Zasáhni soupeře a staň se vítězem.</p>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198316-b8a7fb8a81/Fly Zone Park3.jpg"/></p>
+<p><strong>Šatny a relax zóna</strong></p>
+<p>V našich prostorných rodinných šatnách si můžete uskladnit své oblečení a převléci se do sportovního. Skřínky jsou zamykatelné a zcela zdarma. Jsou hlídané kamerami a hned po ruce vedle relax zóny.</p>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198326-a4602a4604/Šatny a relax zóna2.jpg"/></p>
+<p><strong>Úniková hra Hobití Nora</strong></p>
+<p>Prožijte úžasnou chvíli při naší únikové hře Hobití nora. Vemte až 4 členy týmu a vydejte se do magického světa dávnozemě. Pro bližší informace navštivte stránky Únikové hry.</p>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198315-bd4d2bd4d4/hra HOBITÍ NORA.jpg"/></p>
+<h2>Otevírací doba:</h2>
+<ul>
+<li>
+<p><strong>Pondělí      9 – 18:30 hod</strong></p>
+</li>
+<li>
+<p><strong>Úterý         9 – 20 hod</strong></p>
+</li>
+<li>
+<p><strong>Středa       9 – 18:30 hod</strong></p>
+</li>
+<li>
+<p><strong>Čtvrtek      9 – 20 hod</strong></p>
+</li>
+<li>
+<p><strong>Pátek         9 – 20 hod</strong></p>
+</li>
+<li>
+<p><strong>Sobota       9 – 20 hod</strong></p>
+</li>
+<li>
+<p><strong>Neděle       9 – 20 hod</strong></p>
+</li>
+</ul>
+<p>¨</p>
+<h2>VŠEDNÍ DEN CENÍK:</h2>
+<ul>
+<li>
+<p>Hodinové vstupné –<em> do 16 hod</em>   <strong>69 Kč</strong></p>
+</li>
+<li>
+<p>Hodinové vstupné – <em>od 16 hod</em>  <strong> 79 Kč</strong></p>
+</li>
+<li>
+<p>Jednotlivé denní  <strong> 199 K</strong>č</p>
+</li>
+<li>
+<p>Rodinné denní    <strong>  599 Kč</strong></p>
+</li>
+<li>
+<p>Neskákající doprovod –<em>do 16h</em>  <strong> 35 Kč</strong></p>
+</li>
+<li>
+<p>Obdržíte navíc kupón na kávu.</p>
+</li>
+<li>
+<p>Neskákající doprovod – od 16h   <strong>49 Kč</strong></p>
+</li>
+<li>
+<p>Neskákající doprovod denní        <strong>99 Kč</strong></p>
+</li>
+</ul>
+<h2>VÍKEND CENÍK:</h2>
+<ul>
+<li>
+<p>Hodinové vstupné   <strong>99 Kč</strong></p>
+</li>
+<li>
+<p>Jednotlivé denní     <strong>250 Kč</strong></p>
+</li>
+<li>
+<p>Rodinné denní        <strong>799 Kč</strong></p>
+</li>
+<li>
+<p>Neskákající doprovod            <strong>69 Kč</strong></p>
+</li>
+<li>
+<p>Neskákající doprovod denní   <strong>179 Kč</strong></p>
+</li>
+</ul>
+<p><strong>PRONÁJMY Celých atrakcí:</strong></p>
+<ul>
+<li>
+<p>Olympijská trampolína   <strong>950 Kč/hod</strong></p>
+</li>
+<li>
+<p>Trampolínová aréna       <strong>1290 Kč/hod</strong></p>
+</li>
+</ul>
+<p><em>Uspořádejte s přáteli neuvěřitelné bitvy. Zahrajte si například Larp Game s luky a šípy, a nebo vybíjenou.</em></p>
+<p><strong>VR MÍSTNOSTI HTC vive, PS4 VR a auto simulátor:</strong></p>
+<ul>
+<li>
+<p>Jednotlivý pronájem místnosti    <strong>60 Kč/15 min</strong></p>
+</li>
+<li>
+<p><em>Možnost přikoupení po 15 minutách.</em></p>
+</li>
+<li>
+<p>Hodinový pronájem místnosti     <strong>240 Kč/hod</strong></p>
+</li>
+</ul>
+<p><img alt="FLY ZONE PARK - Hradec Králové" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200198330-e7d4de7d4f/Virtuální reality2.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na  <a href="https://www.fly-zone.cz" rel="noopener" target="_blank">www.fly-zone.cz</a></em></strong></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Fly Zone Park</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/vychodni-cechy-vylety/?mobileVersion=0">Východní Čechy</a> – Hradec Králové</td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>OC Atrium</p>
+<p>Dukelská tř. 1713/7</p>
+<p>500 02 Hradec Králové</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td>
+<p><strong><em><a href="https://www.fly-zone.cz" rel="noopener" target="_blank">www.fly-zone.cz</a></em></strong></p>
+</td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/atrakce-pro-deti-zabavni-parky-a-sportovne-relaxacni-arealy-fotogalerie-a-videa/?mobileVersion=0">Zábavní parky a sportovní areály</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně </strong>OD 10 HODIN - DO (18:30) 20 HODIN - <strong>Celoročně</strong></td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Jednotlivé/ Hodinové / Doprovod / Rodinné) - TRAMPOLÍNY</td>
+</tr>
+<tr>
+<td> </td>
+<td>(250 KČ/ 99 KČ / 179 Kč / 799 KČ) - víkendy</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 777 946 403</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong>info@fly-zone.cz</strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="Iy1TtQaKYrk" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/Iy1TtQaKYrk/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="Y7s3qx1d0cg" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/Y7s3qx1d0cg/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;fly-zone-park-hradec-kralove&quot;, &quot;lat&quot;: 50.21341, &quot;lng&quot;: 15.81819, &quot;t&quot;: &quot;FLY ZONE PARK&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/vychodni-cechy/fly-zone-park-hradec-kralove/index.html&quot;, &quot;r&quot;: &quot;Východní Čechy&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>OC Atrium Dukelská tř. 1713/7 500 02 Hradec Králové</dd></div><div><dt>Telefon</dt><dd>+420 777 946 403</dd></div><div><dt>E-mail</dt><dd>info@fly-zone.cz</dd></div><div><dt>Web</dt><dd><a href="https://www.fly-zone.cz" rel="noopener" target="_blank">fly-zone.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/vychodni-cechy/obri-akvarium-v-hradci-kralove-nejvetsi-sladkovodni-akvarium-v-cr/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200129052-61b5262aec/podvodni-tunel-obriho-akvaria-img_1152.jpg" alt="Obří Akvárium v Hradci Králové" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Obří Akvárium v Hradci Králové</b><span class="small muted">Východní Čechy</span><span class="small muted">1 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/letni-koupaliste-flosna-hradec-kralove/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200004597-1535b162fe/Letní koupaliště Flošna Hradec Králo3.jpg" alt="Letní koupaliště Flošna Hradec Králové" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Letní koupaliště Flošna Hradec Králové</b><span class="small muted">Východní Čechy</span><span class="small muted">2 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/zabavni-park-tongo-hradec-kralove/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200054803-f37a1004fb/Zábavní park Tongo Hradec Králové 3.JPG" alt="Zábavní park Tongo" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Zábavní park Tongo</b><span class="small muted">Východní Čechy</span><span class="small muted">3 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/digitalni-planetarium-a-hvezdarna-v-hradci-kralove/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200085345-66dde67d85/Digitální planetárium v Hradci Králové.jpg" alt="Digitální planetárium a hvězdárna v Hradci Králové" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Digitální planetárium a hvězdárna v Hradci Králové</b><span class="small muted">Východní Čechy</span><span class="small muted">4 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

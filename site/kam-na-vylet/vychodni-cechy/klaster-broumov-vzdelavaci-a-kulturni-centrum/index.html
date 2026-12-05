@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klášter Broumov - Vzdělávací a kulturní centrum | Tipnavylety.cz</title>
+<meta name="description" content="Broumovský klášter náleží Řádu svatého Benedikta. Pro svou architektonickou a kulturní hodnotu je od roku 1995 zapsán v seznamu národních kulturních památek České republiky. V prostorách národní kulturní památky je Vzdělávací a…">
+<meta property="og:title" content="Klášter Broumov - Vzdělávací a kulturní centrum | Tipnavylety.cz">
+<meta property="og:description" content="Broumovský klášter náleží Řádu svatého Benedikta. Pro svou architektonickou a kulturní hodnotu je od roku 1995 zapsán v seznamu národních kulturních památek České republiky. V prostorách národní kulturní památky je Vzdělávací a…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a> › Atrakce a zoo › Klášter Broumov</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085734-1b9951d8e0/Broumovský klášter22.jpg" data-lb data-alt="Klášter Broumov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085734-1b9951d8e0/Broumovský klášter22.jpg" alt="Klášter Broumov" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085753-d027dd121f/Broumovský klášter22.jpg" data-lb data-alt="Klášter Broumov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200085753-d027dd121f/Broumovský klášter22.jpg" alt="Klášter Broumov" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085750-183b41a2ee/Balustráda.jpg" data-lb data-alt="Klášter Broumov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200085750-183b41a2ee/Balustráda.jpg" alt="Klášter Broumov" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085787-b842eb93dc/Zahrada.jpg" data-lb data-alt="Klášter Broumov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200085787-b842eb93dc/Zahrada.jpg" alt="Klášter Broumov" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085788-3c79c3d745/Zahrada11.jpg" data-lb data-alt="Klášter Broumov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200085788-3c79c3d745/Zahrada11.jpg" alt="Klášter Broumov" loading="lazy"><span class="all">Všech 55 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085760-b9079ba019/klaster broumov1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085751-b3009b3fb3/Balustráda11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085752-48ae849a6c/Broumovský klášter.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085754-e3706e5638/Broumovský klášter222.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085766-9348f953cc/Klášterní zahrada, foto Petr Vrestiak.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085782-dab8ddbb42/Turinske platno.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085755-8b29f8c24a/Café Dientzenhofer.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085756-526985363e/Divadelní inscenace HRA-NIC-e o historii Broumovska.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085749-6dce36ec88/ArtCafé - klub přátel umění.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085757-032e004a15/galerie DUM.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085761-bd8c2be866/klaster broumov11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085758-b7162b8101/Hřbitovní kostelík Panny Marie.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085763-c1326c326a/Klášterem od sklepa po půdu22.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085764-4626148195/Klášterem od sklepa po půdu33.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085765-cd67bce61b/Klášterem od sklepa po půdu44.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085767-53acf5465c/knihovna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085768-e3962e490c/kostel sv. Vojtěcha.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085769-918d792878/Mnišská prohlídka.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085770-44650455e7/Mnišská prohlídka11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085771-b647bb7427/Nahlédněte do bohaté historie kláštera plné nejen uměleckých děl.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085772-1777618709/Noční prohlídky11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085773-7d0687e013/Noční prohlídky22.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085774-e622be71d4/Noční prohlídky33.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085775-60d4061ce2/Noční prohlídky44.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085776-17cdf18c7a/Noční prohlídky55.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085777-7b0c37c06e/Noční prohlídky66.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085778-f1916f28bb/Prohlídka s Lotrandem11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085779-a7f6fa8f19/Prohlídka s Lotrandem22.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085780-58db259d50/Prohlídky s Lotrandem pro malé i velké.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085781-09dfb0adab/sakristii.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085783-8084b817e3/Ubytování Dům hostů.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085784-3c8153d7ad/Vamberecké mumie.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085785-137ae1475d/Vamberecké mumie11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085786-0dbe30eb93/Vzdělávací programy pro děti.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085789-b99a4ba93a/Zahrada22.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085790-53e6054dff/Zahrada44.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085750-183b41a2ee/Balustr%C3%A1da.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085776-17cdf18c7a/No%C4%8Dn%C3%AD%20prohl%C3%ADdky55.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085737-0fe9a11dd2/Ubytování Dům hostů.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085739-b4ab8b67dc/Zahrada.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085735-3037f3131f/Turinske%20platno.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085738-f385901557/Klášterní zahrada, foto Petr Vrestiak.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085741-760f377095/sakristii.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085742-7e5a97f551/Prohlídka s Lotrandem22.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085743-c23acc32f0/Klášterem od sklepa po půdu33.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085744-1e13c2007a/Noční prohlídky44.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085745-b71b3b814e/Vamberecké mumie11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085784-3c8153d7ad/Vambereck%C3%A9%20mumie.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085747-72ac973a5c/Mnišská prohlídka11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085761-bd8c2be866/klaster%20broumov11.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Klášter Broumov - Vzdělávací a kulturní centrum</h1>
+<span class="muted">Klášterní 1 550 01 Broumov</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.klasterbroumov.cz/cs/" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.58666098361325,16.33138595093156" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Východní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Broumovský klášter náleží Řádu svatého Benedikta. Pro svou architektonickou a kulturní hodnotu je od roku 1995 zapsán</strong> v seznamu národních kulturních památek České republiky. V prostorách národní kulturní památky je Vzdělávací a kulturní centrum Klášter Broumov evropská kulturní instituce podněcující tvořivost, sebevědomí a toleranci.  Je pohostinným místem vzdělávání, umění, dialogu, setkávání a spolupráce. Inspiruje prohlídkou monumentální ukázky české barokní architektury stejně jako živým programem a kulturou. Inspiruje i svým současným příběhem a nechává v sobě „číst“ v duchu hesla: „Quæ sit sapientia, disce legendo!“, tedy: „Co je moudrost, uč se čtením!“.</p>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085750-183b41a2ee/Balustr%C3%A1da.jpg"/></p>
+<h2>Historie a Současnost</h2>
+<p><strong>Broumovský klášter s původně gotickým chrámem zasvěceným sv. Vojtěchu byl zbudován na místě původní tvrze v první polovině 14. století,</strong> počínaje rokem 1322. Význam Broumova velmi vzrostl v době husitských válek. Vzhledem k tomu, že Břevnovský klášter byl roku 1420 vypálen husity, opat Mikuláš II. se s několika řeholními bratry uchýlil do bezpečí opevněného Broumova. <strong>S sebou přinesli řadu cenných předmětů, klenotnici a s knihovnou i největší rukopisnou knihu světa, tzv. Codex gigas,</strong> jenž se od roku 1648 nachází jako válečná kořist ve Švédsku. Přesídlení opatů z Břevnova do Broumova mělo nesmírný význam pro kulturní a hospodářský rozvoj města i celého kraje.</p>
+<p><strong>V období tzv. katolické reformace po roce 1620 ovšem následovala řada opatů nesmírného významu,</strong> např. Tomáš Sartorius nebo Otmar Zinke. Nastala tak doba velkolepé stavební činnosti. Již za opata Sartoria v leech 1663–1669 se začal klášterní kostel přestavovat pod vedením italského stavebního mistra Martina Allia z Löwenthalu z gotické do barokní podoby. Dokončil jej opat Zinke, který toto dílo svěřil významným barokním architektům Kryštofovi Dientzenhoferovi a jeho synovi Kiliánu Ignáci. Ti také v letech 1727–1733 přestavěli hlavní objekt kláštera do dnešní podoby (konvent a prelatura),<strong> mírně proměněný opravami po dvou požárech ve druhé polovině 18. století.</strong> V době působení těchto dvou opatů dosáhl řád benediktinů podnikatelskou činností a organizací plátenické produkce několika set domácích tkalců velmi dobrého hospodářského postavení, které mu umožnilo nákladnou výstavbu klášterních objektů včetně tzv. broumovské skupiny kostelů.</p>
+<p><strong>Kilián Ignác Dientzenhofer je také autorem návrhů výzdoby vnitřních prostor kláštera, </strong>realizovaných vynikajícími umělci pražského baroka - štukatérem Bernardem Spinettim, freskařem Janem Karlem Kovářem či malířem Felixem A. Schefflerem. Interiéry opatství a konventu byly vyzdobeny mj. obrazy Petra Brandla. Oltářní obrazy v bočních kaplích kostela namaloval V. V. Reiner.</p>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085776-17cdf18c7a/No%C4%8Dn%C3%AD%20prohl%C3%ADdky55.jpg"/></p>
+<p><strong>V roce 1950 posloužil klášter jako internační tábor pro řeholníky,</strong> následně sem byly sestěhovány řeholnice různých řádů. Internované sestry zde žily za nelidských podmínek a byly nuceny pracovat v továrnách a v zemědělství v Broumově a okolí.[2] Ulehčení situace přinesl teprve rok 1968, kdy díky politickým změnám mohly sestry nastoupit službu v charitních domovech. Od roku 1974 sloužil hlavní objekt Státnímu ústřednímu archivu k uložení přísně střežených fondů, po roce 1980 začala příprava nedpovedené rekonstrukce. V Broumově zůstaly pouze sestry dominikánky, jež zde pekly hostie pro všechny farnosti v Čechách a na Moravě. V roce 1990 ale přesídlily do ženských klášterů na Moravě.</p>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085737-0fe9a11dd2/Ubytování Dům hostů.jpg"/></p>
+<p>Dům hostů</p>
+<p><strong>Po roce 1989 se břevnovští benediktini snažili opravit a osadit také broumovský klášter,</strong> z něhož vysídlili Městské muzeum. Faru však nadále vedl kněz řádu premonstrátů a jediný zdejší řádový příslušník, bratr Gereon, byl počítán mezi bratry laiky. V současné době nežije v klášteře žádný příslušník benediktinského řádu. Opatství je nadále administrováno z Břevnova (administrátorem je Prokop Siostrzonek). Komplex kláštera byl zařazen do Programu záchrany architektonického dědictví České republiky[5], neboť klášter byl po letech komunistické devastace ve zchátralém stavu. Klášter i jeho zahrada prošly v roce 2014 rozsáhlou revitalizací. Klášter je otevřen celoročně, sedm dní v týdnu, a nabízí jak tradiční, tak speciální prohlídky. V jeho prostorách nyní funguje Vzdělávací a kulturní centrum Klášter Broumov, které zde pořádá koncerty, hudebně-naučné večery, vědecké besedy, Univerzitu třetího věku, vernisáže v Galerii Dům a řadu dalších kulturních a vzdělávacích projektů. Od května 2015 klášter nabízí také nové ubytování Dům hostů.</p>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085739-b4ab8b67dc/Zahrada.jpg"/></p>
+<h2>Cenné exponáty</h2>
+<ul>
+<li>
+<p><strong>Knihovna čítající zhruba 17 000 svazků</strong> – patří mezi vzácně dochované klášterní knihovny v České republice. Bývala nicméně podstatně rozsáhlejší – tisíce knih byly zničeny za komunistického režimu.</p>
+</li>
+<li>
+<p><strong>Kopie Turínského plátna z roku 1651</strong> – byla nalezena v klášterním kostele nad kaplí sv. Kříže v dřevěné schránce za zlaceným štukovým věncem s nápisem Sancta Sindon v roce 1999. Plátno daroval turínský arcibiskup Julius Caesar Barbera pozdějšímu pražskému arcibiskupovi Matouši Ferdinandu Sobkovi z Bílenberka, který je pak daroval broumovskému klášteru. Na světě se nachází kolem 40 podobných kopií, broumovská je však jediná ve střední Evropě.</p>
+</li>
+</ul>
+Kopie Turínského plátna z roku 1651
+<img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085735-3037f3131f/Turinske%20platno.jpg"/>
+<ul>
+<li>
+<p><strong>Vamberecké mumie</strong> – v podzemí kláštera je jich uloženo 34. Pocházejí z krypty farního kostela ve Vamberku, do kláštera byly kvůli nevyhovujícím podmínkám původního úložiště převezeny v roce 2000. Jedná se především o mumie významných měšťanů převážně z 18. století, mezi něž patřila mj. zakladatelka vambereckého krajkářství, hraběnka belgického původu Magdaléna Grambová.</p>
+</li>
+</ul>
+<p>           Knihovna - 17 000 svazků</p>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085767-53acf5465c/knihovna.jpg"/></p>
+<h2>Klášterní zahrada</h2>
+<p><strong>Zahrada byla založena okolo roku 1676 za opata Sartoria.</strong> V přední části byla vybudována okrasná terasová zahrada v barokním italském stylu s pravidelnými geometrickými ornamenty. <strong>Za ní byla zřejmě zelinářská část a v zadní části byl později založen park s barokní kašnou.</strong> Její celková rozloha je přibližně 2,5 ha a jako součást kláštera je rovněž národní kulturní památkou. Zahrada a všechny její objekty (<strong>Kuchařův dům, Zahradníkův dům, Galerie Dům, kašna, Dřevník, funkční historický kuželník, vodárenská věž i Památník opata Jakuba Chmela)</strong> prošly v roce 2014 nákladnou revitalizací a úpravami. Zahrada s krásným výhledem na nedaleké Javoří hory, je veřejnosti volně a zdarma přístupná - každý den, od osmi do osmi.</p>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085738-f385901557/Klášterní zahrada, foto Petr Vrestiak.jpg"/></p>
+<h2>Prohlídkové okruhy</h2>
+<p><strong>1. Standardní prohlídkový okruh</strong></p>
+<p><strong>Návštěvníci prohlídkového okruhu uvidí refektář – bývalou klášterní jídelnu</strong><strong>– ve které se nachází vystavená kopie Turínského plátna,</strong> látky, do níž byl zabalený Ježíš Kristus po sejmutí z kříže, a tato kopie je jediná na sever od Alp. Následuje návštěva klášterní knihovny s mnoha vzácnými tisky a sakristie. Poslední místností, která je součástí prohlídky, je bohatě zdobený barokní kostel sv. Vojtěcha, v němž byla v roce 1999 objevena kopie Turínského plátna. Ke vstupence na základní prohlídkový okruh je možné dokoupit za zvýhodněnou cenu prohlídku Vambereckých mumií, které jsou uloženy v klášterním sklepení a jejich původ sahá do 17. a 18. století.</p>
+<p><strong>Uvidíte:</strong> <strong>refektář – knihovnu – sakristii – kostel sv. Vojtěcha</strong></p>
+<p><strong>Kdy:</strong> podle otevírací doby vždy v lichou hodinu</p>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085741-760f377095/sakristii.jpg"/></p>
+<p><strong>2. Prohlídka s Lotrandem</strong></p>
+<p><strong>V roli průvodce se při této speciální prohlídce objeví mladý loupežník Lotrando,</strong> který v broumovském klášteře studoval. Všechny vědomosti a zajímavosti, kterým se naučil, hodlá předat pozorným návštěvníkům. Během prohlídky na všechny čeká nejedno překvapení. Formou interaktivní a zábavné hodinové hry budou návštěvníci poznávat tajemný broumovský klášter a luštit tajenkový rébus. Pokud se všem podaří vyřešit historickou záhadu, obdrží od Lotranda jeden z deseti klíčů otvírající tzv. „Třináctou komnatu“. Tu bude moc navštívit každý, kdo nasbírá alespoň sedm z deseti klíčů na hradech a zámcích zapojených do projektu Otevřete 13. komnatu (hrad Grabštejn, Kost, Slezkoostravský hrad, zámek Loučeň, Děčín, Chlumec nad Cidlinou, Kačina, Kozel, Slatiňany).</p>
+<p><strong>Co uvidíte: kostel sv. Vojtěcha - sakristie - knihovna - refektář - Lotrandova komnata</strong></p>
+<p><strong>Kdy:</strong> SO/NE: 10.00; 14.00</p>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085742-7e5a97f551/Prohlídka s Lotrandem22.jpg"/></p>
+<p><strong>3. Klášterem od sklepa po půdu</strong></p>
+<p>Mimořádné prohlídky broumovského kláštera. Nenechte si ujít jedinečnou příležitost nahlédnout do míst, která jsou běžně nepřístupná. Při těchto prohlídkách uvidíte nejen historickou část kláštera, ale také rozsáhlé sklepní prostory, nově opravené prostory opatských sálů s výstavou Poklady z depozitářů, prostory 3. patra a nádhernou půdu. Kapacita prohlídky je omezená.</p>
+<p><strong>Kdy:</strong> speciálně vypsané termíny v kalendáři akcí</p>
+<p><strong>Rezervace vstupenek:</strong> <a href="mailto:prohlidky@broumovsko.cz">prohlidky@broumovsko.cz</a>, 734 443 161</p>
+<p><strong>Vstupné:</strong> Dospělí 170,-/Snížené 110,-</p>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085743-c23acc32f0/Klášterem od sklepa po půdu33.jpg"/></p>
+<p><strong>4. Noční prohlídky</strong></p>
+<p>Při nočních prohlídkách zažijete jedinečnou atmosféru za světla svíček a baterek. Průvodcem této prohlídky je benediktinský mnich a prohlídky jsou tematicky zaměřené na momenty života v klášteře. <strong>Noční prohlídky se konají většinou v červenci a srpnu, či při speciálních příležitostech. </strong>Aktuální informace v kalendáři akcí.</p>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085744-1e13c2007a/Noční prohlídky44.jpg"/></p>
+<p><strong>5. Vamberecké mumie</strong></p>
+<p><strong>V rozsáhlých sklepeních broumovského kláštera je uloženo celkem 34 mumií pocházejících z krypty farního kostela sv. Prokopa ve Vamberku. </strong>V polovině 80. let probíhaly v bezprostřední blízkosti kostela výkopové práce, při nichž došlo k porušení kanalizace, což mělo za následek zatékání odpadních vod do krypty. Vzhledem ke změně klimatických podmínek (především zvýšené vlhkosti) se řada mumií začala kazit, některé byly ve značném stádiu rozkladu a musely být pohřbené do země. Z původních přibližně 50 mumií se podařilo zachránit 34 a byly dočasně uloženy v depozitáři pobočky Okresního muzea Orlických hor ve Vamberku. Do broumovského kláštera byly převezeny v roce 2000.</p>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085745-b71b3b814e/Vamberecké mumie11.jpg"/></p>
+<p><strong>Nejstarší mumie pocházejí ze 17. století, avšak převážná část z 18. století.</strong> Jedná se především o mumie vambereckých měšťanů, kněží, varhaníků a dalších významných osobností. Mnoho zmínek o lidech, kteří jsou v rakvích pohřbeny, se nám nedochovalo. Jen u některých je přiložena cedulka se stručným životopisem, například: vamberecký farář Adam Damian Rozvoda, který zemřel 23. srpna 1774 „Kněz to zvláště zasloužilý, znamenitě čilý a horlivý, který působil ve Vamberku 33 let"; František Liška, syn varhaníka Jana Lišky a jeho manželky Anny, ..., zemřel 5. března 1750 ve věku 76 let.<strong> Jednou z nejvýznamnějších osobností, které byly do krypty pohřbeny, je zakladatelka vambereckého krajkářství Magdalena Grambová.</strong> Mezi dospělými leží rovněž dvě mumie dětí.</p>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085784-3c8153d7ad/Vambereck%C3%A9%20mumie.jpg"/></p>
+<p><strong>6. Mnišská prohlídka</strong></p>
+<p>Prohlídkový okruh je totožný se standardním prohlídkovým okruhem, touto prohlídkou ale provede všechny návštěvníky kostýmovaná postava. A protože jsme v klášteře, bude to benediktinský mnich. Na návštěvníky čekají zajímavé informace navíc o životě mnichů v klášteře.</p>
+<p><strong>Co uvidíte:</strong> <strong>refektář – knihovnu – sakristii – kostel sv. Vojtěcha</strong></p>
+<p><strong>Kdy:</strong> podle otevírací doby vždy v sudou hodinu</p>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085747-72ac973a5c/Mnišská prohlídka11.jpg"/></p>
+<p><strong>Areál broumovského kláštera je otevřen denně, prohlídky se konají po celý rok mimo předem vyhlášené dny.</strong></p>
+<h2><strong>LISTOPAD - BŘEZEN</strong></h2>
+<table>
+<tbody>
+<tr>
+<td></td>
+<td><strong>9:00</strong></td>
+<td><strong>10:00</strong></td>
+<td><strong>11:00</strong></td>
+<td><strong>12:00</strong></td>
+<td><strong>13:00</strong></td>
+<td><strong>14:00</strong></td>
+<td><strong>15:00</strong></td>
+<td><strong>16:00</strong></td>
+</tr>
+<tr>
+<td><strong>Pondělí</strong></td>
+<td><strong>-</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong>-</strong></td>
+</tr>
+<tr>
+<td><strong>Úterý</strong></td>
+<td><strong>-</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong>-</strong></td>
+</tr>
+<tr>
+<td><strong>Středa</strong></td>
+<td><strong>-</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong>-</strong></td>
+</tr>
+<tr>
+<td><strong>Čtvrtek</strong></td>
+<td><strong>-</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong>-</strong></td>
+</tr>
+<tr>
+<td><strong>Pátek</strong></td>
+<td><strong>-</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong>-</strong></td>
+</tr>
+<tr>
+<td><strong>Sobota</strong></td>
+<td><strong>-</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong>-</strong></td>
+</tr>
+<tr>
+<td><strong>Neděle</strong></td>
+<td><strong>-</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong>-</strong></td>
+</tr>
+</tbody>
+</table>
+<h2><strong>DUBEN - ŘÍJEN</strong></h2>
+<table>
+<tbody>
+<tr>
+<td></td>
+<td><strong>9:00</strong></td>
+<td><strong>10:00</strong></td>
+<td><strong>11:00</strong></td>
+<td><strong>12:00</strong></td>
+<td><strong>13:00</strong></td>
+<td><strong>14:00</strong></td>
+<td><strong>15:00</strong></td>
+<td><strong>16:00</strong></td>
+</tr>
+<tr>
+<td><strong>Pondělí</strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+</tr>
+<tr>
+<td><strong>Úterý</strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+</tr>
+<tr>
+<td><strong>Středa</strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+</tr>
+<tr>
+<td><strong>Čtvrtek</strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+</tr>
+<tr>
+<td><strong>Pátek</strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+</tr>
+<tr>
+<td><strong>Sobota</strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+</tr>
+<tr>
+<td><strong>Neděle</strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+<td><strong>X</strong></td>
+<td><strong><strong>X</strong></strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<tbody>
+<tr>
+<td><strong>X</strong></td>
+<td>V těchto dnech a časech se koná prohlídka zaměřená na život v klášteře</td>
+</tr>
+<tr>
+<td>-</td>
+<td>V těchto dnech a časech prohlídka neprobíhá         </td>
+</tr>
+<tr>
+<td>X</td>
+<td>V těchto dnech a časech se koná prohlídka zaměřená na otisky barokního umění   </td>
+</tr>
+</tbody>
+</table>
+<h2>ZÁKLADNÍ VSTUPNÉ -  Zaostřeno na BAROKO</h2>
+<table>
+<thead>
+<tr>
+<td colspan="3">
+<p>klášterní kostel, sakristie, knihovna, refektář s kopií Turínského plátna</p>
+</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dospělí</td>
+<td> </td>
+<td>120,- Kč</td>
+</tr>
+<tr>
+<td>Děti do 6 let</td>
+<td> </td>
+<td>30,- Kč</td>
+</tr>
+<tr>
+<td>Děti 6-15 let</td>
+<td> </td>
+<td>60,- Kč</td>
+</tr>
+<tr>
+<td>Studenti 15-26 let, ZPT</td>
+<td> </td>
+<td>85,- Kč</td>
+</tr>
+<tr>
+<td>Seniorské vstupné</td>
+<td> </td>
+<td>105,- Kč</td>
+</tr>
+<tr>
+<td>Rodinné vstupné</td>
+<td>2 dospělí, 2-3děti do 15 let</td>
+<td>280,- Kč</td>
+</tr>
+<tr>
+<td>Prohlídka mumií </td>
+<td> </td>
+<td>+25,- Kč</td>
+</tr>
+<tr>
+<td>Hřbitovní kostel</td>
+<td> </td>
+<td>35,- Kč</td>
+</tr>
+<tr>
+<td colspan="3">
+<p>KOSTÝMOVÁ PROHLÍDKA - ŽIVOT V KLÁŠTEŘE</p>
+<p>V doprovodu kostýmované postavy - benediktinského mnicha<br/>
+			Klášterní kostel, sakristie, knihovna, refektář s kopií Turínského plátna.
+			 </p>
+</td>
+</tr>
+<tr>
+<td>Dospělí</td>
+<td> </td>
+<td>120,- Kč</td>
+</tr>
+<tr>
+<td>Děti do 6 let</td>
+<td> </td>
+<td>30,- Kč</td>
+</tr>
+<tr>
+<td>Děti 6-15 let</td>
+<td> </td>
+<td>60,- Kč</td>
+</tr>
+<tr>
+<td>Studenti 15-26, ZTP</td>
+<td> </td>
+<td>85,- Kč</td>
+</tr>
+<tr>
+<td>Seniorské vstupné</td>
+<td> </td>
+<td>105,- Kč</td>
+</tr>
+<tr>
+<td>Rodinné vstupné</td>
+<td>2 dospělé osoby, 2-3 děti do 15 let</td>
+<td>280,- Kč</td>
+</tr>
+<tr>
+<td colspan="3">
+</td>
+</tr>
+<tr>
+<td colspan="3">
+<p>SKUPINOVÉ VSTUPNÉ</p>
+</td>
+</tr>
+<tr>
+<td>Turistické skupiny</td>
+<td>skupina min. 10 osob</td>
+<td>10% sleva</td>
+</tr>
+<tr>
+<td colspan="3">
+</td>
+</tr>
+<tr>
+<td colspan="3">
+<p>LOTRANDOVY PROHLÍDKY</p>
+</td>
+</tr>
+<tr>
+<td colspan="3" rowspan="1">
+<p>Zábavná prohlídka v doprovodu loupežnického synka Lotranda v rámci projektu Otevřte 13. komnatu. Po vyluštění křížovky získají návštěvníci  klíč od 13. komnaty.</p>
+</td>
+</tr>
+<tr>
+<td>Dospělí</td>
+<td> </td>
+<td>155,- Kč</td>
+</tr>
+<tr>
+<td>Děti</td>
+<td> </td>
+<td>105,- Kč</td>
+</tr>
+<tr>
+<td>
+</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>
+<p>NOČNÍ PROHLÍDKY</p>
+</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>Dospělí</td>
+<td> </td>
+<td>150,- Kč</td>
+</tr>
+<tr>
+<td>Snížené</td>
+<td> </td>
+<td>85,- Kč</td>
+</tr>
+<tr>
+<td>
+</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>
+<p>NOČNÍ HRANÉ PROHLÍDKY</p>
+</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>Dospělí</td>
+<td> </td>
+<td>170,- Kč</td>
+</tr>
+<tr>
+<td>Snížené</td>
+<td> </td>
+<td>110,- Kč</td>
+</tr>
+<tr>
+<td>
+</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>
+<p>HUDEBNÍ PROHLÍDKY</p>
+</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>Dospělí</td>
+<td> </td>
+<td>130,- Kč</td>
+</tr>
+<tr>
+<td>Snížené</td>
+<td> </td>
+<td>70,- Kč</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td>OSTATNÍ SLUŽBY</td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td colspan="2">Fotografování (bez použití blesku a stativu)</td>
+<td colspan="2">50,- Kč</td>
+</tr>
+<tr>
+<td colspan="2">Filmování (bez použití stativu a nasvícení)</td>
+<td colspan="2">100,- Kč</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Klášter Broumov - Vzdělávací a kulturní centrum" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200085761-bd8c2be866/klaster%20broumov11.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na  </em></strong><a href="http://www.klasterbroumov.cz/cs/" rel="noopener" target="_blank">www.klasterbroumov.cz/cs/</a></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>KLÁŠTER BROUMOV</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/vychodni-cechy-vylety/?mobileVersion=0">Východní Čechy</a> – <strong>Broumov</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Klášterní 1</p>
+<p>550 01 Broumov</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td>
+<p><a href="http://www.klasterbroumov.cz/cs/" rel="noopener" target="_blank">www.klasterbroumov.cz/cs/</a></p>
+</td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/zabavni-parky-a-atrakce-pro-deti-bobove-drahy-lanove-parky-vyletni-vlacky/?mobileVersion=0">Atrakce pro děti</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně </strong>OD 10 HODIN - DO 17 HODIN letni sezona</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Senioři / Studenti / Děti 6-15 LET / Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(120 KČ/ 105 KČ / 85 Kč / 60 Kč / 280 Kč)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>
+<p>+420 491 521 283</p>
+</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong>vkcb@broumovsko.cz</strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="3ek3ei5cXhc" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/3ek3ei5cXhc/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="mHB2Xm9PQ5w" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/mHB2Xm9PQ5w/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;klaster-broumov-vzdelavaci-a-kulturni-centrum&quot;, &quot;lat&quot;: 50.58666, &quot;lng&quot;: 16.33139, &quot;t&quot;: &quot;Klášter Broumov&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/vychodni-cechy/klaster-broumov-vzdelavaci-a-kulturni-centrum/index.html&quot;, &quot;r&quot;: &quot;Východní Čechy&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Klášterní 1 550 01 Broumov</dd></div><div><dt>Telefon</dt><dd>+420 491 521 283</dd></div><div><dt>E-mail</dt><dd>vkcb@broumovsko.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.klasterbroumov.cz/cs/" rel="noopener" target="_blank">klasterbroumov.cz/cs</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/vychodni-cechy/muzeum-a-pivovar-broumov-olivetin/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200010999-3538e36ee0/pivovar olivetin broumov6.jpg" alt="Muzeum a Pivovar Broumov-Olivětín" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Muzeum a Pivovar Broumov-Olivětín</b><span class="small muted">Východní Čechy</span><span class="small muted">2 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/centrum-walzel-fabrika-na-zazitky/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200204620-348293482a/centrum walzel14.jpg" alt="Centrum Walzel" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Centrum Walzel</b><span class="small muted">Východní Čechy</span><span class="small muted">8 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/rozhledna-na-capu/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200161094-c63d5c7372/cap.jpg" alt="Rozhledna na Čápu" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Rozhledna na Čápu</b><span class="small muted">Východní Čechy</span><span class="small muted">15 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/areal-mlade-buky-skipark-a-bobova-draha-berta/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200206644-96f4296f43/SJEZDOVKY A VLEKY7.jpg" alt="AREÁL MLADÉ BUKY" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>AREÁL MLADÉ BUKY</b><span class="small muted">Východní Čechy</span><span class="small muted">35 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

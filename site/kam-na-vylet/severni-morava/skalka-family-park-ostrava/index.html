@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AREÁL SKALKA FAMILY PARK OSTRAVA | Tipnavylety.cz</title>
+<meta name="description" content="Skalka family park je unikátním zábavním parkem a ideálním místem k trávení aktivního volného času i odpočinku pro rodiny s dětmi. Areál se nachází na okraji Ostrava přímo v srdci přírody.">
+<meta property="og:title" content="AREÁL SKALKA FAMILY PARK OSTRAVA | Tipnavylety.cz">
+<meta property="og:description" content="Skalka family park je unikátním zábavním parkem a ideálním místem k trávení aktivního volného času i odpočinku pro rodiny s dětmi. Areál se nachází na okraji Ostrava přímo v srdci přírody.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a> › Atrakce a zoo › AREÁL SKALKA FAMILY PARK OSTRAVA</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235575-2917d2917f/DSC_3798.jpg" data-lb data-alt="AREÁL SKALKA FAMILY PARK OSTRAVA"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235575-2917d2917f/DSC_3798.jpg" alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197541-bdecabdecc-public/Skalka family park ostrava4.jpg" data-lb data-alt="AREÁL SKALKA FAMILY PARK OSTRAVA"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197541-bdecabdecc-public/Skalka family park ostrava4.jpg" alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197546-5cdda5cddc-public/skalka spot.jpg" data-lb data-alt="AREÁL SKALKA FAMILY PARK OSTRAVA"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197546-5cdda5cddc-public/skalka spot.jpg" alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197528-ae90bae90d-public/Skákací hrad Labyrint.jpg" data-lb data-alt="AREÁL SKALKA FAMILY PARK OSTRAVA"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197528-ae90bae90d-public/Skákací hrad Labyrint.jpg" alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197514-c0267c026a-public/Autíčka2.jpg" data-lb data-alt="AREÁL SKALKA FAMILY PARK OSTRAVA"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197514-c0267c026a-public/Autíčka2.jpg" alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy"><span class="all">Všech 59 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197525-a4568a456a-public/mini zoo 2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197533-3ddc13ddc3-public/Skaláčkovy skluzavky.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197543-efc20efc22-public/Skalka family park ostrava13.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197537-2e42e2e430-public/Skalka family park ostrava trampoliny.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197548-aad9baad9d-public/skalka spot_Moment2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197520-f3291f3293-public/Koule.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197515-71f1c71f1f-public/brusle skalka.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197516-53b3953b3c-public/brusleni vecerni skalka.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197517-01b8b01b8e-public/brusleni vecerni skalka2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197518-0d8780d87a-public/Houpačky.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197531-816c2816c4-public/Skákací hrad zoo.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197529-615886158a-public/Skákací hrad Labyrint2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197519-e2356e2359-public/Kolotoč.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197521-517195171b-public/kozy.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197522-e5371e5374-public/Lodičky.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197526-915099150b-public/Mini Zoo.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197540-3664636648-public/Skalka family park ostrava2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197538-280b2280b4-public/Skalka family park ostrava trampoliny2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197530-a5e48a5e4b-public/Skákací hrad Metro.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197532-7699c7699e-public/Skaláčkovy průlezky.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197534-cbb94cbb95-public/Skalka family park bubliny.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197524-1a2151a216-public/Malá lezecká stěna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197535-8aaa58aaa7-public/Skalka family park mapa yoga.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197539-8a6e68a6e8-public/Skalka family park ostrava.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197542-5143351435-public/Skalka family park ostrava8.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197544-9e4a39e4a5-public/Skalka park vchod.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197545-6181261814-public/Skalka park zorbing.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197547-3f00b3f00d-public/skalka spot_Moment.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197549-15a6215a64-public/skalka spot_Moment3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197550-b9acbb9acd-public/skalka spot_Moment4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197551-cb0c8cb0ca-public/skalka-family-park-restaurace-terasa.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197552-b019cb019f-public/Trampolínové centrum.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197553-72a4e72a51-public/tubing.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197554-534f2534f4-public/Válec.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197555-d14bed14bf-public/velka lanová pyramida.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197556-cb538cb53a-public/winter-mapa zimnich atrakci.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197536-577ed577ef-public/Skalka family park mapa.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200197557-c51a8c51aa-public/Workout.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197540-3664636648/Skalka%20family%20park%20ostrava2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235623-1ff5e1ff60/DSC_5746.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235573-390f8390fa/DSC_0041-2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235576-4d3234d325/DSC_5124.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235577-ccf0accf0d/DSC_3826.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235574-360b6360b8/DSC_3536.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235578-69bf069bf2/DSC_4196.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235579-f3cc6f3cc8/DSC_0047-2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235580-2183721839/DSC_5727.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197501-a8f87a8f89/skalka spot_Moment4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197502-afc30afc31/skalka spot_Moment3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197503-43cc443cc5/brusleni vecerni skalka2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197504-0c7f10c7f3/Skalka family park ostrava trampoliny2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197506-38cd338cd5/skalka-family-park-restaurace-terasa.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197505-834ee834f0/Skalka family park ostrava13.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235666-af70caf70e/jídlo a pití.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>AREÁL SKALKA FAMILY PARK OSTRAVA</h1>
+<span class="muted">Vřesinská 907, 742 85 Vřesina</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.skalkaostrava.com" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=49.81971169655776,18.138224912959842" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Severní Morava</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Skalka family park je unikátním zábavním parkem a ideálním místem </strong>k trávení aktivního volného času i odpočinku pro rodiny s dětmi. Areál se nachází na okraji Ostrava přímo v srdci přírody.</p>
+<p><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197540-3664636648/Skalka%20family%20park%20ostrava2.jpg"/></p>
+<p><strong>V létě areál Skalky nabízí více než 40 zábavných atrakcí.</strong> Během teplých měsíců se děti vydovádějí na dětském hřišti s prolézačkami, lezeckou stěnou, malou a velkou lanovou pyramidou. Malí i velcí se zde zabaví na vodních atrakcích, kolotočích, tubingu nebo při hraní minigolfu. </p>
+<p><strong>Oblíbenou atrakcí zejména pro teenagery je virtuální realita.</strong> Nejen děti, ale i rodiče si užijí zábavné odpoledne při oblíbeném rýžování zlata nebo mohou s dětmi objevovat krásy pirátské zátoky s dominantou repliky pirátského korábu s názvem Skaláčkova Perla. Za nepříznivého počasí lze využít HOP arénu, která disponuje 16 trampolínami a oblíbený krytý autodrom. V prostorech areálu se nachází i horská dráha zvaná Dragon, kde si užijí adrenalinovou jízdu i dospělí. Pokud si lámete hlavu, jak se postarat o děti v období letních prázdnin? Skalka family park nabízí jedinečnou možnost letních příměstských táborů.</p>
+<p><strong>Během zimních měsíců si v areálu budete připadat jako na horách. </strong>Areál nabízí 2 sjezdovky o délce 350 metrů, dětský skipark a kopec s délkou přes 100 metrů s dětským pásem a vlekem. Krom klasických lyží a snowboardu mohou děti z kopce jezdit také na bobech či sáňkách. Pro začátečníky je připraven malý dětský svah, kde se naučí lyžovat každý malý nadšenec. Areál nabízí také zastřešené umělé chlazené kluziště, kde si mohou všichni zabruslit v jakémkoliv počasí. <br/>
+<br/>
+<img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235623-1ff5e1ff60/DSC_5746.jpg"/>
+ </p>
+<p><strong>Nahoře na svahu na vás čeká také připravený Skybar</strong>, kde se můžeme před sjezdem dolů občerstvit. Areál disponuje také půjčovnou lyží, bruslí a k dispozici jsou také lyžařské kurzy a lekce lyžování, bruslení a snowboardu. V areálu můžete celoročně navštívit také minizoo, která nabízí k vidění třeba lamy, klokany, muflony a další. <strong>Celkem je zde k vidění více než 100 druhů kontaktních zvířat,</strong> které si můžete pohladit či nakrmit. Součástí minizoo je také Skaláčkovo bludiště, kde se mohou ztratit nejen děti, ale také dospělí. Projdete se voliérou, z vyhlídky si prohlédnete pasoucí se kozy nebo vystoupáte na Stříbrnou věž s výhledem nejen na minizoo.</p>
+<img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235573-390f8390fa/DSC_0041-2.jpg"/>
+<p><strong>Atrakce:</strong></p>
+<ul>
+<li>
+<p><strong> Velká lanová pyramida</strong></p>
+</li>
+<li>
+<p><strong> Skluzavky</strong></p>
+</li>
+<li>
+<p><strong> Malá lanová pyramida</strong></p>
+</li>
+<li>
+<p><strong> Zipline</strong></p>
+</li>
+</ul>
+<p><strong><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235576-4d3234d325/DSC_5124.jpg"/></strong></p>
+<ul>
+<li>
+<p><strong>Vzduchové trampolíny</strong></p>
+</li>
+<li>
+<p><strong>Paleontologické naleziště</strong></p>
+</li>
+<li>
+<p><strong>Pirátská loď</strong></p>
+</li>
+<li>
+<p><strong>Aqua Zorbing</strong></p>
+</li>
+<li>
+<p><strong>Lodičky</strong></p>
+</li>
+</ul>
+<p><strong><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235577-ccf0accf0d/DSC_3826.jpg"/></strong></p>
+<ul>
+<li>
+<p><strong>Sněhové potěšení</strong></p>
+</li>
+<li>
+<p><strong>Jeskyně</strong></p>
+</li>
+<li>
+<p><strong>Vodní mlýnky</strong></p>
+</li>
+<li>
+<p><strong>Kolotoč hrnky</strong></p>
+</li>
+<li>
+<p><strong>Rýžování zlata</strong></p>
+</li>
+<li>
+<p><strong>Workout</strong></p>
+</li>
+</ul>
+<p><strong><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235574-360b6360b8/DSC_3536.jpg"/></strong></p>
+<ul>
+<li>
+<p><strong>Houpačky</strong></p>
+</li>
+<li>
+<p><strong>Virtuální realita</strong></p>
+</li>
+<li>
+<p><strong>HOP aréna</strong></p>
+</li>
+<li>
+<p><strong>Autíčka</strong></p>
+</li>
+<li>
+<p><strong>Skákací hrady</strong></p>
+</li>
+</ul>
+<p><strong><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235578-69bf069bf2/DSC_4196.jpg"/></strong></p>
+<ul>
+<li>
+<p><strong>Kolotoč manéžka</strong></p>
+</li>
+<li>
+<p><strong>Autodrom</strong></p>
+</li>
+<li>
+<p><strong>Dragon</strong></p>
+</li>
+<li>
+<p><strong>Minigolf</strong></p>
+</li>
+<li>
+<p><strong>Tubing</strong></p>
+</li>
+<li>
+<p><strong>Mini Zoo</strong></p>
+</li>
+</ul>
+<p><strong><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235579-f3cc6f3cc8/DSC_0047-2.jpg"/></strong></p>
+<ul>
+<li>
+<p><strong>Bludiště</strong></p>
+</li>
+<li>
+<p><strong>Skaláčkova jeskyně</strong></p>
+</li>
+<li>
+<p><strong>Stříbrná věž</strong></p>
+</li>
+<li>
+<p><strong>Lanový park</strong></p>
+</li>
+</ul>
+<p><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235580-2183721839/DSC_5727.jpg"/></p>
+<p><strong>Letní atrakce</strong></p>
+<p><strong>Areál Skalka nabízí celou řadu aktivit pro vaši rodinu.</strong> Vyniká zejména nabídkou atrakcí a zábavy pro děti jako jsou prolézačky, skluzavky, houpačky, trampolíny, autíčka, a další… kde Vaše děti ztratí pojem o čase a kde se bezpečně mohou vyřádit, zatímco vy máte prostor pro sebe a své přátele. Je tu pro Vás nově zrekonstruovaná restaurace a bistro s příjemným venkovním posezením na terasách, kde budete mít přehled o tom, jak se Vaše děti skvěle baví. Víme, jak utahat Vaše nejmenší. </p>
+<p><strong>Další akce a možnosti využití:</strong></p>
+<ul>
+<li>
+<p>Ohniště pro opékání špekáčků</p>
+</li>
+<li>
+<p>Organizované sportovní akce pro děti a konání dětských oslav</p>
+</li>
+<li>
+<p>Příměstské dětské tábory a workshopy</p>
+</li>
+<li>
+<p>Hudební akce a divadelní představení</p>
+</li>
+<li>
+<p>Gastronomické festivaly, piknikové víkendy</p>
+</li>
+<li>
+<p>Dětské dny a firemní večírky</p>
+</li>
+<li>
+<p>Stylové oslavy a svatby</p>
+</li>
+<li>
+<p>Tematické programy – přivítání jara, zahájení lyžování, srazy motoristů, autogramiády</p>
+</li>
+<li>
+<p>Vstup do areálu je zdarma pro dospělé a děti do 2 let.</p>
+</li>
+</ul>
+<p><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197501-a8f87a8f89/skalka spot_Moment4.jpg"/></p>
+<p><strong>Zimni atrakce:</strong></p>
+<p><strong>Skalka Family park je rodinný areál, který Vás přes zimu zahřeje</strong> nejednou z řady svých nabízených aktivit. Na dosah města Ostravy, v místě ekologického koridoru mezi lesem a poli, si můžete Vy a Vaše děti přijet zalyžovat, zabruslit nebo zabobovat. Zavítat k nám můžete přes den, ale i ve večerních hodinách.</p>
+<p><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197502-afc30afc31/skalka spot_Moment3.jpg"/></p>
+<p><strong>Lyže a brusle, to je základ naší nabídky.</strong> Pro začínající lyžaře a bruslaře máme připraveny výukové lyžařské školy s licencovanými trenéry. Každá lekce jde dobře znát, stačí jich pár a Vaše děti budou jezdit.</p>
+<p><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197503-43cc443cc5/brusleni vecerni skalka2.jpg"/></p>
+<p><strong>Náš zimní areál je vyhledávaný také díky skvělým službám </strong>a komfortu pro Váš celkový relax. Snadný dojezd, víkendový shuttle ze smyčky na Vřesině, bezproblémové parkování, wifi v areálu zdarma, půjčovna i servis všeho vybavení pro zimní radovánky, to je u nás samozřejmostí.</p>
+<p><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197504-0c7f10c7f3/Skalka family park ostrava trampoliny2.jpg"/></p>
+<p><strong>Hned z lyží si můžete zajít pro něco na zub a zahřátí do venkovního bistra.</strong> Větší hlad pak můžete zahnat v naší restauraci, kde vaříme v duchu tradiční kuchyně, za zvuku praskajícího dřeva v krbu.</p>
+<p><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197506-38cd338cd5/skalka-family-park-restaurace-terasa.jpg"/></p>
+<p><strong>Od listopadu do března je v provozu také osvětlené a ozvučené kluziště,</strong> plně připravené na výuku bruslařské školy s instruktory i na zkušené bruslaře. Jeho součástí jsou různé překážky a pro zápasy pro děti v hokeji pak měkké puky, hokejky a branky. Zkrátka zimní období si u nás užijete plnými doušky!</p>
+<ul>
+<li>
+<p><strong>01</strong> Bruslení</p>
+</li>
+<li>
+<p><strong>02</strong> Workout</p>
+</li>
+<li>
+<p><strong>03 </strong>Houpačka</p>
+</li>
+<li>
+<p><strong>04</strong> Horolezecká stěna u trampolín a skluzavek</p>
+</li>
+<li>
+<p><strong>05</strong> Sjezdovky</p>
+</li>
+<li>
+<p><strong>06</strong> Lezecké centrum – Lanáček</p>
+</li>
+<li>
+<p><strong>07</strong> Poma</p>
+</li>
+<li>
+<p><strong>08</strong> Lanová pyramida</p>
+</li>
+<li>
+<p><strong>09</strong> Skluzavkové centrum</p>
+</li>
+<li>
+<p><strong>10 </strong>Horolezecká stěna</p>
+</li>
+<li>
+<p><strong>11 </strong>Lanové centrum</p>
+</li>
+<li>
+<p><strong>12</strong> Pásový vlek</p>
+</li>
+<li>
+<p><strong>13</strong> Dětský skipark</p>
+</li>
+<li>
+<p><strong>14</strong> Zážitková tubingová dráha</p>
+</li>
+</ul>
+<p><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200197505-834ee834f0/Skalka family park ostrava13.jpg"/></p>
+<p><strong>Sněžné brusle SLED DOGS</strong></p>
+<p><strong>- Nově na Skalce možnost zapůjčení sněžných bruslí SLED DOGS! </strong></p>
+<p><strong>Výhody sněžných bruslí:</strong></p>
+<ul>
+<li>
+<p><strong>Pro začátečníky jednodušší než lyže</strong> (snadnější vstávání i ovládání)</p>
+</li>
+<li>
+<p>Bezpečnější na kolena (není taková zátěž)</p>
+</li>
+<li>
+<p>Super pro lidi, kteří neumí moc lyžovat, nebo jako zpestření jízdy na svahu</p>
+</li>
+<li>
+<p><strong>Skělé pro výuku lyžování</strong> (nepřekážejí a rychle na nich kamkoliv doběhnete)</p>
+</li>
+<li>
+<p>Možno využit i na ledové ploše, jako brusle</p>
+</li>
+<li>
+<p>Nemáte navíc lyže, obujete sled dogs a můžete fičet</p>
+</li>
+<li>
+<p>Užijete si spoustu zábavy i na malém kopci</p>
+</li>
+</ul>
+<p><strong>V roce 2022 pro vás chystáme tyto novinky, </strong>kterými budou například stezka v zoo, která povede ze Stříbrné věže do zvonice v bludišti, unikátní indiánská vesnice v oblacích s 18 domky a nový fotopoint s prehistorickým mamutem.</p>
+<p><strong><em>Akuální a podrobnější informace na</em></strong><strong><a href="http://www.skalkaostrava.com" rel="noopener" target="_blank">www.skalkaostrava.com</a></strong></p>
+<p><img alt="AREÁL SKALKA FAMILY PARK OSTRAVA" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200235666-af70caf70e/jídlo a pití.jpg"/></p>
+<h2><strong>ADRESA:</strong></h2>
+<p><strong>Skalka family park s.r.o.</strong></p>
+<p>Vřesinská 907, 742 85 Vřesina - Ostrava</p>
+<p>Plánujete narozeninovou oslavu, svatbu, dobrý oběd nebo obchodní schůzku?</p>
+<p>Rezervujte si místo u nás v restauraci, salonku a nebo v sále na tomto čísle:</p>
+<p>+420 599 520 840</p>
+<table>
+<thead>
+<tr>
+<td>NÁZEV MÍSTA</td>
+<td>Skalka Family Park Ostrava</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-morava-vylety/?mobileVersion=0">SEVERNÍ MORAVA</a> - <strong>Vřesina</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Vřesinská 907, 742 85 Vřesina</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="http://www.skalkaostrava.com" rel="noopener" target="_blank">www.skalkaostrava.com</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/atrakce-pro-deti-zabavni-parky-a-sportovne-relaxacni-arealy-fotogalerie-a-videa/?mobileVersion=0">Zábavní parky a sportovní areály</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td>
+<p>Atrakce   otevírací doba:</p>
+<ul>
+<li>
+<p>Pondělí - pátek  ZAVŘENO</p>
+</li>
+<li>
+<p>Sobota - neděle <strong>10:00-17:00</strong></p>
+</li>
+</ul>
+<p>Minizoo    otevírací doba:</p>
+<ul>
+<li>
+<p>Pondělí-neděle <strong>11:00-19:00 </strong></p>
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Dospělí / Studenti, ZTP / Děti/ Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(viz. jednotlivé atrakce výše)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 599 520 840 - rezervace</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p>i<strong>nfo@skalkaostrava.com</strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="Y78wB9-hiQY" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/Y78wB9-hiQY/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="C3X1Tkhm0vE" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/C3X1Tkhm0vE/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="4IyrzsfRIhc" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/4IyrzsfRIhc/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;skalka-family-park-ostrava&quot;, &quot;lat&quot;: 49.81971, &quot;lng&quot;: 18.13822, &quot;t&quot;: &quot;AREÁL SKALKA FAMILY PARK OSTRAVA&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/severni-morava/skalka-family-park-ostrava/index.html&quot;, &quot;r&quot;: &quot;Severní Morava&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Vřesinská 907, 742 85 Vřesina</dd></div><div><dt>Telefon</dt><dd>+420 599 520 840 - rezervace</dd></div><div><dt>E-mail</dt><dd>i nfo@skalkaostrava.com</dd></div><div><dt>Web</dt><dd><a href="http://www.skalkaostrava.com" rel="noopener" target="_blank">skalkaostrava.com</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/severni-morava/jojo-park-ostrava-zabreh-kryte-zabavni-centrum/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200149280-5b2405c1e1/Jojo Park herna ping pong.jpg" alt="Jojo Park" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Jojo Park</b><span class="small muted">Severní Morava</span><span class="small muted">7 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/fungolf-ostrava-adventure-golf-minigolf/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200187992-cd2cfce270/FUNGOLF Ostrava - Adventure golf 1.jpg" alt="FUNGOLF Ostrava" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>FUNGOLF Ostrava</b><span class="small muted">Severní Morava</span><span class="small muted">9 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/hop-jump-ostrava-nejvetsi-trampolinovy-park-na-4-patrech/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200201515-66ced66cef/HOBBY JUMP.jpg" alt="HOP JUMP OSTRAVA" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>HOP JUMP OSTRAVA</b><span class="small muted">Severní Morava</span><span class="small muted">10 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/zabavni-centrum-hornik/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200242759-a3109a310b/1539-1027.jpg" alt="Bang Bang Ostrava" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Bang Bang Ostrava</b><span class="small muted">Severní Morava</span><span class="small muted">11 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

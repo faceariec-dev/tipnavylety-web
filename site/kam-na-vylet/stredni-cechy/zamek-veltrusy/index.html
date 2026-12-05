@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zámek Veltrusy | Tipnavylety.cz</title>
+<meta name="description" content="Státní zámek Veltrusy, národní kulturní památka, se nachází v těsné blízkosti města Veltrusy, cca 25 km severně od Prahy. Zámek je ve správě Národního památkového ústavu. V objektu zámku probíhají rekonstrukční a restaurátorské…">
+<meta property="og:title" content="Zámek Veltrusy | Tipnavylety.cz">
+<meta property="og:description" content="Státní zámek Veltrusy, národní kulturní památka, se nachází v těsné blízkosti města Veltrusy, cca 25 km severně od Prahy. Zámek je ve správě Národního památkového ústavu. V objektu zámku probíhají rekonstrukční a restaurátorské…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a> › Hrady a zámky › Zámek Veltrusy</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061151-f07fdf26c2/zamek veltrusy11.jpg" data-lb data-alt="Zámek Veltrusy"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061151-f07fdf26c2/zamek veltrusy11.jpg" alt="Zámek Veltrusy" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061186-9b8289d75c/zamek veltrusy.jpg" data-lb data-alt="Zámek Veltrusy"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200061186-9b8289d75c/zamek veltrusy.jpg" alt="Zámek Veltrusy" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061158-7cd2c7dcdf/326195-svetik.jpg" data-lb data-alt="Zámek Veltrusy"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200061158-7cd2c7dcdf/326195-svetik.jpg" alt="Zámek Veltrusy" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061195-9dc3f9ebe0/zamek veltrusy11.jpg" data-lb data-alt="Zámek Veltrusy"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200061195-9dc3f9ebe0/zamek veltrusy11.jpg" alt="Zámek Veltrusy" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061169-ee056eefff/Malá výprava do velké historie zámeckého areálu.jpg" data-lb data-alt="Zámek Veltrusy"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200061169-ee056eefff/Malá výprava do velké historie zámeckého areálu.jpg" alt="Zámek Veltrusy" loading="lazy"><span class="all">Všech 54 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061170-a3e91a5dd1/Malá výprava do velké historie zámeckého areálu2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061182-f275700451/Veltrusy_zámek41.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061189-4fee351e18/zamek veltrusy4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061159-79e2b7add0/Dorský pavilon.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061160-d8d9fd9d47/hájovna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061161-bf50cc04aa/Chrám přátel venkova a zahrad.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061162-5dca15ec4e/interier 2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061163-d356fd3b1c/interier.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061164-5d2bf5e25f/interierAR.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061165-36133370d3/jaro v parku.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061166-f309e00d9d/krupna.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061167-bc3a6be2e5/Laudonův pavilon před povodní v roce 2002.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061168-4e7e65071d/Laudonův pavilon.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061171-46a2548963/mostnavsestudskezkratce.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061172-c3629c555d/okružní alej.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061173-976e79961c/osová alej.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061174-4b7f04d726/P6201788-800x600.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061175-ec06aed018/pavilon Marie Terezie.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061176-af1ebb111f/prohlidka na kole1.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061177-72ead73e59/prohlidka na kole2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061178-2cf372ee69/socha boha Marta.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061179-be1a8bf149/u domku zahradníka.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061180-5ea5560994/veltrusy_2_web-800x540.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061181-092c40b1f7/veltrusy_zamek.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061183-a79c9a8954/veltrusy2_73fa0d7d-2ff1-428e-a974-930dc554b699.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061184-e9493eb3c2/Z__mek_Veltrusy_JPG.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061185-c924ecb183/zákoutí v parku.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061187-51c1552bb6/zamek veltrusy2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061188-c5977c78ab/zamek veltrusy3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061190-f16c9f3594/zamek veltrusy5.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061191-c6146c807c/zamek veltrusy6.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061192-3e3253fc68/zamek veltrusy7.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061193-af000b0f3f/zamek veltrusy8.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061194-21bf722b82/zamek veltrusy9.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061196-3504636dd9/zamek036.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061197-d8f89daebd/Zámek-Veltrusy-(5).jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061198-557c15674a/Zámek-Veltrusy-(17).jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061199-7f71f806ca/Zámek-Veltrusy20.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061200-65b12679dc/zrcadleni.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061189-4fee351e18/zamek%20veltrusy4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061199-7f71f806ca/Z%C3%A1mek-Veltrusy20.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061152-21eed23e2c/interierAR.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061172-c3629c555d/okru%C5%BEn%C3%AD%20alej.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200236067-2086a2086c/D85_1469-2.jpeg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200236068-ed573ed575/D85_6082-1.jpeg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061182-f275700451/Veltrusy_z%C3%A1mek41.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200187290-10edd11e71/prohlidka na kole222.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200236112-b906db906f/kocary-01.jpeg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061198-557c15674a/Z%C3%A1mek-Veltrusy-(17).jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Hrady a zámky</span><h1>Zámek Veltrusy</h1>
+<span class="muted">Ostrov 59, 277 46 Veltrusy Česká republika</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.zamek-veltrusy.cz/" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.27809019230141,14.329296658199725" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Střední Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Hrady a zámky</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>všechny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><h2>Historie a současnost</h2>
+<p><strong>Státní zámek Veltrusy, národní kulturní památka, se nachází v těsné blízkosti města Veltrusy, </strong>cca 25 km severně od Prahy. Zámek je ve správě Národního památkového ústavu. <strong>V objektu zámku probíhají rekonstrukční a restaurátorské práce. Veřejnosti přístupný je rozsáhlý park.</strong>Zámek Veltrusy je významným dílem vrcholného baroka z 1. poloviny 18. století. Jeho autorem je významný pražský architekt italského původu Giovanni Battista Alliprandi. Stavitelem byl Václav Antonín Chotek (1674-1754), místodržící v Čechách, ve své době jediný žijící příslušník tohoto starého českého šlechtického rodu.</p>
+<p><img alt="Zámek Veltrusy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061158-7cd2c7dcdf/326195-svetik.jpg"/></p>
+<p><strong>Zámek je středem areálu, tzv. okrasného statku. </strong>Ke komplexu zámeckých budov patří i čestný dvůr, který je ze severní strany uzavřen řadou soch - alegorií měsíců a ročních období. Z druhé strany jej zakončuje sala terrena, ústřední vstupní místo do zámeckých interiérů, např. hlavního sálu, salónu Marie Terezie, zimní jídelny, knihovny, čínského salonu, mušlového pokoje a dalších prostor.<strong> Rozsáhlý třísethektarový park s drobnými empírovými, klasicistními a romantizujícími stavbami </strong>byl vytvořen na místě někdejšího lužního lesa, na ostrově tvořeném řekou Vltavou a uměle vybudovanými říčními kanály.</p>
+<p><img alt="Zámek Veltrusy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061189-4fee351e18/zamek%20veltrusy4.jpg"/></p>
+<p><strong>Veltruský zámek se právem pyšní překrásnou barokní a rokokovou architekturou,</strong> alegorickými sochami od Matyáše Brauna i jedním z nejkrásnějších a největších anglických parků v České republice. Tuhle kdysi letní rezidenci hraběcího rodu Chotků, z nějž pocházela i manželka následníka habsburského trůnu Františka Ferdinanda d'Este, Žofie Chotková, poctila svojí návštěvou rakouská císařovna Marie Terezie, když se tu pořádal první vzorkový veletrh na světě. Ne náhodou si tohle romantické místo oblíbili také čeští a zahraniční filmaři. Moc už se ale nemluví o tom, že si zámek ke svým zvrhlým záměrům vyhlédli také nacisté. Ti se však tím, co za jeho zdmi provozovali, také nechlubili.</p>
+<p><img alt="Zámek Veltrusy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061184-e9493eb3c2/Z__mek_Veltrusy_JPG.jpg"/></p>
+<p><strong>Zámek (původně pouhý letohrádek, později významně rozšířený) tvoří oválné jádro,</strong> k němuž radiálně přiléhají nižší křídla, uspořádaná do tvaru písmene X. Na severní straně k němu přiléhá čestný dvůr, který uzavírají alegorické sochy dvanácti měsíců a čtyř ročních období z dílny Matyáše Bernarda Brauna.</p>
+<p><img alt="Zámek Veltrusy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061199-7f71f806ca/Z%C3%A1mek-Veltrusy20.jpg"/></p>
+<p><strong>V interiérech převládá móda barokního a rokokového bydlení české šlechty na venkovském sídle.</strong> V přízemí zámku se nachází tzv. sala terrena a mimořádně zachovalé "Mušlové pokoje". V roce 1754 se uskutečnil v zámeckých a parkových prostorách první vzorkový veletrh na světě pod názvem Velký trh tovarů Království českého za účasti panovnice Marie Terezie a Františka Štěpána Lotrinského.</p>
+<p><img alt="Zámek Veltrusy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061174-4b7f04d726/P6201788-800x600.jpg"/></p>
+<p><strong>Až do roku 1945 byl zámek nepřetržitě v majetku Chotků z Chotkova a Vojnína.</strong> Posledními majiteli byli Karel a Livie. Ovšem pro kolaboraci s nacistickým Německem jim byl zámek i park zabrán a oni emigrovali do západního Německa. V 70. letech oba zemřeli a nezanechali po sobě žádné potomky. V současnosti zámek spravuje Národní památkový ústav.</p>
+<h2>Prohlídkové okruhy:</h2>
+<p><b>Aristokracie: začátek konce</b></p>
+<p>Nově otevřený okruh s průvodcem v severozápadním křídle zámku vás zavede do bytu posledních majitelů z období 19. a 20. století.</p>
+<ul>
+<li>
+<p><strong>Délka trvání:</strong> cca 45 minut</p>
+</li>
+<li>
+<p><strong>Skupina: </strong>max. 15 osob</p>
+</li>
+</ul>
+<p><img alt="Zámek Veltrusy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061152-21eed23e2c/interierAR.jpg"/></p>
+<p><strong>Cykloprohlídka s průvodcem</strong></p>
+<p>Unikátní komentovaná cykloprohlídka po zámeckém parku vás seznámí s architektonickými a přírodními zajímavostmi takřka celého areálu.<br/>
+<strong>Možnost zapůjčení jízdního kola</strong></p>
+<ul>
+<li>
+<p><strong>Délka trvání: </strong>cca 90 minut</p>
+</li>
+<li>
+<p><strong>Skupina: </strong>max. 15 osob</p>
+</li>
+</ul>
+<p><img alt="Zámek Veltrusy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061172-c3629c555d/okru%C5%BEn%C3%AD%20alej.jpg"/></p>
+<p><strong>Zlaté časy ve službách císařovny</strong></p>
+<p>Návštěvníci se přenesou do doby baroka, kdy Veltrusy prožívaly své nejslavnější období. Navštíví hlavní sál i Salon Marie Terezie, upomínající na návštěvu samotné císařovny na našem zámku. Součástí prohlídky jsou i soukromé komnaty paní hraběnky a jejích mladších dětí.</p>
+<ul>
+<li><strong>Délka trvání:</strong> cca 45 minut</li>
+</ul>
+<img alt="Zámek Veltrusy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200236067-2086a2086c/D85_1469-2.jpeg"/>
+<p><strong>Rodinný život pana hraběte</strong></p>
+<p>Tento okruh zavede návštěvníky do doby hraběte Jindřicha Chotka, jenž držel zámek v letech 1824-1865. Tehdy se Veltrusy staly hojně navštěvovaným letním sídlem jeho početné rodiny. Prohlídka ukáže především soukromé až intimní prostory zámku, jako je ložnice pana hraběte, a také pokoje jeho starších dětí. Zde se návštěvník dozví mimo jiné i o tom, jak probíhala výchova mladých šlechticů.</p>
+<ul>
+<li><strong>Délka trvání:</strong> cca 45 minut</li>
+</ul>
+<p><img alt="Zámek Veltrusy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200236068-ed573ed575/D85_6082-1.jpeg"/></p>
+<h2>Zámecké nádvoří</h2>
+<p><strong>otevírací doba se netýká prohlídek s průvodcem ani výstav</strong></p>
+<table>
+<thead>
+<tr>
+<td>
+<p>Okruhy</p>
+</td>
+<td>
+<p>1. Aristokracie: začátek konce</p>
+</td>
+<td>
+<p>2. Cykloprohlídka</p>
+</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>leden</p>
+</td>
+<td>
+<p>zavřeno</p>
+</td>
+<td>
+<p>zavřeno</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>únor</p>
+</td>
+<td>
+<p>vikendy</p>
+<p> 10:00 - 15:00</p>
+</td>
+<td>
+<p>zavřeno</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>březen</p>
+</td>
+<td>
+<p>vikendy</p>
+<p> 10:00 - 15:00</p>
+</td>
+<td>
+<p>zavřeno</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>duben</p>
+</td>
+<td>
+<p>vikendy</p>
+<p> 10:00 - 15:30</p>
+</td>
+<td>
+<p>zavřeno</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>květen</p>
+</td>
+<td>
+<p>vikendy</p>
+<p> 10:00 - 16:00</p>
+</td>
+<td>
+<p>vikendy</p>
+<p> 10:00 - 15:00</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>červen</p>
+</td>
+<td>
+<p>vikendy</p>
+<p> 10:00 - 16:30</p>
+</td>
+<td>
+<p>vikendy</p>
+<p> 10:00 - 15:00</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>červenec</p>
+</td>
+<td>
+<p>denně mimo po</p>
+<p> 10:00 - 17:00</p>
+</td>
+<td>
+<p>denně mimo po</p>
+<p> 10:00 - 15:00</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>srpen</p>
+</td>
+<td>
+<p>denně mimo po</p>
+<p> 10:00 - 17:00</p>
+</td>
+<td>
+<p>denně mimo po</p>
+<p> 10:00 - 15:00</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>září</p>
+</td>
+<td>
+<p>vikendy</p>
+<p> 10:00 - 16:30</p>
+</td>
+<td>
+<p>vikendy</p>
+<p> 10:00 - 15:00</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>říjen</p>
+</td>
+<td>
+<p>vikendy</p>
+<p> 10:00 - 15:30</p>
+</td>
+<td>
+<p>zavřeno</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>listopad</p>
+</td>
+<td>
+<p>vikendy</p>
+<p> 11:00 - 15:00</p>
+</td>
+<td>
+<p>zavřeno</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>prosinec</p>
+</td>
+<td>
+<p>vikendy</p>
+<p> 11:00 - 15:00</p>
+<p>do 18.12</p>
+</td>
+<td>
+<p>zavřeno</p>
+</td>
+</tr>
+</tbody>
+</table>
+<h2>Zámecký park</h2>
+<p><strong>Otevřen celoročně od úsvitu do soumraku. </strong></p>
+<em><strong>Přírodně krajinářský park z počátku 19. století,</strong> doplněný drobnými architekturami, daňčí oborou a malebnými zákoutími, láká celoročně k vycházkám a odpočinku. Parkem prochází mezinárodní cyklotrasa Praha- Drážďany.</em>
+<p><img alt="Zámek Veltrusy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061182-f275700451/Veltrusy_z%C3%A1mek41.jpg"/></p>
+<h2>Aristokracie: začátek konce</h2>
+<ul>
+<li>
+<p><strong>Plné           150,- Kč</strong></p>
+</li>
+<li>
+<p><strong>Snížené       120,- Kč</strong></p>
+</li>
+<li>
+<p><strong>Děti 6 - 17 let  </strong>  <strong>60,- Kč</strong></p>
+</li>
+<li>
+<p><strong>Děti do 5 let     zdarma</strong></p>
+</li>
+</ul>
+<h2>Cykloprohlídka</h2>
+<ul>
+<li>
+<p><strong>Plné             120,- Kč</strong></p>
+</li>
+<li>
+<p><strong>Snížené       100,- Kč</strong></p>
+</li>
+<li>
+<p><strong><strong>Děti 6 - 17 let  </strong>  <strong>50,- Kč</strong></strong></p>
+</li>
+<li><strong>Děti do 5 let     zdarma</strong></li>
+</ul>
+<img alt="Zámek Veltrusy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200187290-10edd11e71/prohlidka na kole222.jpg"/>
+<h2>Zlaté časy ve službách císařovny</h2>
+<ul>
+<li>
+<p><strong>Plné             180,- Kč</strong></p>
+</li>
+<li>
+<p><strong>Snížené       140,- Kč</strong></p>
+</li>
+<li>
+<p><strong>Děti 6 - 17 let   70,- Kč</strong></p>
+</li>
+</ul>
+<h2>Rodinný život pana hraběte</h2>
+<ul>
+<li>
+<p><strong>Plné             170,- Kč</strong></p>
+</li>
+<li>
+<p><strong>Snížené       140,- Kč</strong></p>
+</li>
+<li>
+<p><strong>Děti 6 - 17 let   70,- Kč</strong></p>
+</li>
+</ul>
+<p><img alt="Zámek Veltrusy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200236112-b906db906f/kocary-01.jpeg"/></p>
+<h2>Projížďka koňským povozem /červencová sleva/</h2>
+<p><em><strong>Pravidelná linka:</strong> hlavní brána ve Veltrusích - zámek /a zpět/:</em></p>
+<ul>
+<li>
+<p><strong>Plné                 80,- Kč</strong></p>
+</li>
+<li>
+<p><strong>Snížené           80,- Kč</strong></p>
+</li>
+<li>
+<p><strong>Děti do 6 let    80,- Kč</strong></p>
+</li>
+</ul>
+<p><strong><em>Akuální a podrobnější informace na</em></strong><strong><em> <a href="http://www.zamek-veltrusy.cz/" rel="noopener" target="_blank">www.zamek-veltrusy.cz</a></em></strong></p>
+<p><img alt="Zámek Veltrusy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200061198-557c15674a/Z%C3%A1mek-Veltrusy-(17).jpg"/></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Zámek Veltrusy</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/stredni-cechy-vylety/?mobileversion=0">STŘEDNÍ ČECHY</a> – <strong>Veltrusy</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Ostrov 59, 277 46 Veltrusy</p>
+<p>Česká republika</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><strong><a href="http://www.zamek-veltrusy.cz/" rel="noopener" target="_blank">www.zamek-veltrusy.cz</a></strong></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/zamky-fotogalerie-a-videa/?mobileVersion=0">Zámky a panství</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně</strong> OD 10 HODIN - DO  (15h) 17:00 HODIN letni sezona</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti do 6 let / Děti 6-18 let)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(150 KČ/ 120 KČ / zdarma / 60 KČ)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>
+<p>+420 315 781 146</p>
++420 778 716 537 - edukační centrum
+</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong>veltrusy@npu.cz</strong></p>
+</td>
+</tr>
+</tbody>
+</table><div class="video"><button data-yt="9PQwhS5ocu0" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/9PQwhS5ocu0/hqdefault.jpg)">▶ Přehrát video</button></div><div class="video"><button data-yt="BCJji3211eI" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/BCJji3211eI/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;zamek-veltrusy&quot;, &quot;lat&quot;: 50.27809, &quot;lng&quot;: 14.3293, &quot;t&quot;: &quot;Zámek Veltrusy&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/stredni-cechy/zamek-veltrusy/index.html&quot;, &quot;r&quot;: &quot;Střední Čechy&quot;, &quot;c&quot;: &quot;h&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Ostrov 59, 277 46 Veltrusy Česká republika</dd></div><div><dt>Telefon</dt><dd>+420 315 781 146 +420 778 716 537 - edukační centrum</dd></div><div><dt>E-mail</dt><dd>veltrusy@npu.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.zamek-veltrusy.cz/" rel="noopener" target="_blank">zamek-veltrusy.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/stredni-cechy/zoopark-zelcin/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200156717-ccd52cdcf0/foto77.jpg" alt="Zoopark Zelčín" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Zoopark Zelčín</b><span class="small muted">Střední Čechy</span><span class="small muted">9 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/zamek-melnik-a-vinne-sklepy-jiriho-lobkowicze/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200013968-48725496c7/melnik-dsc_8214_1.jpg" alt="Zámek Mělník" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Zámek Mělník</b><span class="small muted">Střední Čechy</span><span class="small muted">13 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/letni-koupaliste-a-bazen-melnik/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200060732-d6785d7711/koupaliste melnik2.jpg" alt="Letní Koupaliště a bazén Mělník" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Letní Koupaliště a bazén Mělník</b><span class="small muted">Střední Čechy</span><span class="small muted">14 km</span></a><a class="item" href="../../../kam-na-vylet/stredni-cechy/zoopark-zajezd-mala-rodinna-zoo-nedaleko-kladna/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200133913-8b49b8c436/Zoopark Zájezd3333.jpg" alt="Zoopark Zájezd" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Zoopark Zájezd</b><span class="small muted">Střední Čechy</span><span class="small muted">15 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

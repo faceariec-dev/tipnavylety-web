@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Městské Muzeum Rýmařov | Tipnavylety.cz</title>
+<meta name="description" content="Muzeum se nachází na Náměstí míru, 50 m od radnice. Městské muzeum v Rýmařově založil místní podnikatel a představitel města Wilhelm Ludwig (1853 - 1943) v roce 1901. Sbírky vzešly z darů obyvatel města a blízkého okolí, jakož i…">
+<meta property="og:title" content="Městské Muzeum Rýmařov | Tipnavylety.cz">
+<meta property="og:description" content="Muzeum se nachází na Náměstí míru, 50 m od radnice. Městské muzeum v Rýmařově založil místní podnikatel a představitel města Wilhelm Ludwig (1853 - 1943) v roce 1901. Sbírky vzešly z darů obyvatel města a blízkého okolí, jakož i…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a> › Jeskyně a muzea › Městské Muzeum Rýmařov</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200082068-290752a00d/rymarovmuzeumexponaty7.jpg" data-lb data-alt="Městské Muzeum Rýmařov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200082068-290752a00d/rymarovmuzeumexponaty7.jpg" alt="Městské Muzeum Rýmařov" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006564-b771eb86a6-public/rymarov muzeum.jpg" data-lb data-alt="Městské Muzeum Rýmařov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006564-b771eb86a6-public/rymarov muzeum.jpg" alt="Městské Muzeum Rýmařov" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006560-e382ae47c0-public/full_4316b7_rymarovmuzeumexponatyatomzuzka.jpg" data-lb data-alt="Městské Muzeum Rýmařov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006560-e382ae47c0-public/full_4316b7_rymarovmuzeumexponatyatomzuzka.jpg" alt="Městské Muzeum Rýmařov" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200157678-1f57a2050f-public/rymarov3 jesenicko.jpg" data-lb data-alt="Městské Muzeum Rýmařov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200157678-1f57a2050f-public/rymarov3 jesenicko.jpg" alt="Městské Muzeum Rýmařov" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006561-7533a762e8-public/Městské muzeum Rýmařov.jpg" data-lb data-alt="Městské Muzeum Rýmařov"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006561-7533a762e8-public/Městské muzeum Rýmařov.jpg" alt="Městské Muzeum Rýmařov" loading="lazy"><span class="all">Všech 23 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006559-31dec32d98-public/full_03d4c0_rymarovmuzeumexponaty7.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006557-1306414005-public/1667.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200157719-cd24ece1f2-public/rymarov3 omaty.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200157677-84e0f85db8-public/rymarov33.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006565-2c3d32d373-public/zbrane.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200006562-ea36beb2f3-public/Městské muzeum Rýmařov3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200157675-dd42bdf82e-public/rymarov3exterier.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006561-7533a762e8/M%C4%9Bstsk%C3%A9%20muzeum%20R%C3%BDma%C5%99ov.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006565-2c3d32d373/zbrane.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006564-b771eb86a6/rymarov%20muzeum.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157641-1dfc41ef67/rymarov3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006560-e382ae47c0/full_4316b7_rymarovmuzeumexponatyatomzuzka.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157672-7a7317b6c7/rymarov33.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157678-1f57a2050f/rymarov3%20jesenicko.jpg?rnd=3380295088470091" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157652-1ae731be08/rymarov3textil.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157653-2f74e306ea/rymarov3 dolovani.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157651-9a86f9b80b/rymarov3exterier.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157719-cd24ece1f2/rymarov3%20omaty.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Jeskyně a muzea</span><h1>Městské Muzeum Rýmařov</h1>
+<span class="muted">nám Míru 6 Rýmařov 79 501</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.muzeumrymarov.cz/" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=49.93156806016921,17.27250400179312" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Severní Morava</dd></div>
+<div><dt>Kategorie</dt><dd>Jeskyně a muzea</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>všechny · za každého počasí</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Muzeum se nachází na Náměstí míru, 50 m od radnice. Městské muzeum v Rýmařově založil místní podnikatel </strong>a představitel města Wilhelm Ludwig (1853 - 1943) v roce 1901. Sbírky vzešly z darů obyvatel města a blízkého okolí, jakož i z darů bohatých mecenášů a krajanů v cizině (např. Afrika, Amerika, Orient).</p>
+<p><img alt="Městské Muzeum Rýmařov" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006561-7533a762e8/M%C4%9Bstsk%C3%A9%20muzeum%20R%C3%BDma%C5%99ov.jpg"/></p>
+<p><strong>Základ sbírkového fondu Městského muzea Rýmařov tvoří výsledky geologického a archeologického výzkumu, sběry</strong> a hojné dary občanů města. V současné době nabízí muzeum řadu zajímavých expozic o Rýmařovsku: historie regionu od pravěku do 19. století, textilnictví, dobývání kovů, geologie jižního Jesenicka.<strong> V expozicích lze najít řadu unikátů, např. destičky na tavení zlata, keramiku z kaolinitu, zlatem tkaný církevní brokát. </strong>Součástí muzea je též Galerie Octopus, která vystavuje práce regionálních i předních českých výtvarníků, v menší míře též pořádá výstavy historické, přírodovědné či uměleckořemeslné. </p>
+<p><img alt="Městské Muzeum Rýmařov" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006565-2c3d32d373/zbrane.jpg"/></p>
+<p><strong>Krátkodobých výstav pořádá muzeum kolem 20 ročně</strong>. Od roku 2011 muzeum zpřístupňuje v letních měsících (květen – září) také skvostnou barokní kapli V Lipkách, ve které zaujmou především nádherné fresky. <strong>Nepravidelně probíhají prohlídky zámku v Janovicích nedaleko Rýmařova.</strong></p>
+<p><img alt="Městské Muzeum Rýmařov" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006564-b771eb86a6/rymarov%20muzeum.jpg"/></p>
+<p><strong>Výstavy a expozice</strong></p>
+<h2>Stálé expozice</h2>
+<p><strong>Stálé expozice Městského muzea Rýmařov představují historii města od 13. do 20. století, geologii jižního Jesenicka</strong> (část se nachází přímo v muzeu a část ve venkovní expozici v lokalitě Hrádek), textilnictví a dolování na Rýmařovsku. V galerii Octopus a galerii Pranýř, které náleží k muzeu, probíhá <strong>ročně kolem 20 výstav</strong> na jejichž tvorbě se podílí Městské muzeum Rýmařov a volné sdružení OCTOPUS.</p>
+<p> <img alt="Městské Muzeum Rýmařov" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157641-1dfc41ef67/rymarov3.jpg"/></p>
+<h2>Historie Rýmařova</h2>
+<strong>V prvním sále muzea si návštěvník může prohlédnout několik nálezů vztahujících se k době kamenné, bronzové a železné. </strong>Ty však povětšinou nepatří svou proveniencí k Rýmařovu, nýbrž pocházejí z různých částí severní Moravy. Nejstarším prokazatelně v Rýmařově nalezeným předmětem je římská mince z 1. století n. l. Ve stejné místnosti se představují návštěvníkům  také nálezy z tzv. předměstské osady. <strong>Tato část je přehledně rozdělena na předměty vztahující se k jednotlivým fázím osídlení - slovanské a pozdější německé.</strong>
+<img alt="Městské Muzeum Rýmařov" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200006560-e382ae47c0/full_4316b7_rymarovmuzeumexponatyatomzuzka.jpg"/>
+<strong>Historie Rýmařova pokračuje v dalším sále, kde jsou prezentovány nálezy z doby od založení města </strong>(70. léta 13. století) po 15. století. Mimo jiné jsou zde vitríny věnované počátkům města, rýmařovskému Hrádku, ale i nedalekému hradu Strálek.
+	Ve třetím sále se návštěvník může seznámit s obdobím renesance na Rýmařovsku. Většina exponátů se týká zámku v Janovicích a jsou nám představeni i tehdejší majitelé janovického panství - rod Hoffmannů z Grünbüchlu. <strong>Expozice dále pokračuje 18. a 19. stoletím v prostorách chodby.</strong>
+<br/>
+<br/>
+<img alt="Městské Muzeum Rýmařov" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157672-7a7317b6c7/rymarov33.jpg"/>
+<h2>Geologie jižního Jesenicka</h2>
+<p><strong>Předvádí pestrost nerostů, minerálů a hornin Jesenicka. Nově také přibyla vitrína s ukázkami prvo-, druho- a třetihorních schránek</strong> měkkýšů a zkamenělých otisků rostlin. Geologická expozice pokračuje volně přístupnou externí expozicí v lokalitě Hrádek nedaleko náměstí. </p>
+<p><img alt="Městské Muzeum Rýmařov" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157678-1f57a2050f/rymarov3%20jesenicko.jpg?rnd=3380295088470091"/></p>
+<h2>Textilnictví na Rýmařovsku</h2>
+<p><strong>V expozici je možno zhlédnout ukázku vzorů církevních hedvábných brokátů,</strong> prohlédnout si kněžské ornáty, část produkce Hedvy Rýmařov (dnes Hedva a. s.) a řadu nástrojů a strojů pro zpracování textilu a textilní suroviny. Návštěvník se seznámí s historií textilnictví na Rýmařovsku od jeho počátků v 18. stol. až k dnešním dnům.</p>
+<p><img alt="Městské Muzeum Rýmařov" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157652-1ae731be08/rymarov3textil.jpg"/></p>
+<h2>Dolování na Rýmařovsku</h2>
+<p><strong>V expozici jsou vystaveny nálezy od 14. do 20. století, například hornická kladívka, mlátky, kahany, vrtáky </strong>a celá řada dalších předmětů týkajících se dolování. Stěny zdobí erby okolních vsí a měst s důlní tématikou (např. Horní Město, Skály, Bruntál) a kopie ilustrací ke kapitolám o rýžování zlata z Agricolových Dvanácti knih o hornictví a hutnictví (originál knihy pochází z poloviny 16. století). <strong>Expozici uzavírá podrobná mapa okolí města Rýmařova, na které jsou vyznačena místa těžby kovů, které se zde dobývaly v průběhu 13. - 20. stol.</strong></p>
+<p><img alt="Městské Muzeum Rýmařov" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157653-2f74e306ea/rymarov3 dolovani.jpg"/></p>
+<h2>Externí expozice - expozice Hrádek</h2>
+<p><strong>Lokalita Hrádek, která se nachází nedaleko od nám. Míru v Rýmařově, je využívána jako externí součást geologické expozice Městského muzea Rýmařov</strong> a expozice představující historii tohoto místa. Již před rokem 1250 na tomto místě vzniklo opevněné správní centrum. Pod jeho ochranou pak bylo v 70. letech 13. století založeno město Rýmařov a <strong>Hrádek se stal po zbudování městských hradeb nejvýznamnějším strategickým místem</strong> jeho obrany. Na přelomu 13. a 14. století se zde tavilo zlato, později železná ruda. Od poloviny 14. století působila pevnost jako sídlo královského fojta, které však roku 1405 lehlo popelem a nebylo již obnoveno.</p>
+<p> <img alt="Městské Muzeum Rýmařov" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157651-9a86f9b80b/rymarov3exterier.jpg"/></p>
+<table>
+<tbody>
+<tr>
+<td><strong>Pondělí  a státní svátky</strong></td>
+<td><strong> zavřeno</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>Úterý - Pátek </strong></td>
+<td><strong>9 - 12 hod</strong></td>
+<td><strong>13 - 17 hod</strong></td>
+</tr>
+<tr>
+<td><strong>Sobota  </strong></td>
+<td><strong>9 - 12 hod</strong></td>
+<td><strong>13 - 16 hod</strong></td>
+</tr>
+<tr>
+<td><strong>Neděle </strong></td>
+<td> </td>
+<td><strong>13 - 16 hod</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<tbody>
+<tr>
+<td><strong>dospělí                                         </strong></td>
+<td><strong>30 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>studenti, děti do 15 let, důchodci     </strong></td>
+<td><strong>20 Kč</strong></td>
+</tr>
+<tr>
+<td><strong>hromadné vstupné (nad 5 osob)        </strong></td>
+<td><strong>10 Kč</strong></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Městské Muzeum Rýmařov" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200157719-cd24ece1f2/rymarov3%20omaty.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na </em></strong><a href="http://www.muzeumrymarov.cz/" rel="noopener" target="_blank">www.muzeumrymarov.cz</a></p>
+<h2><strong>Adresa:</strong></h2>
+<h3>Městské muzeum Rýmařov           </h3>
+<p>nám Míru 6</p>
+<p>Rýmařov 79 501</p>
+<table>
+<thead>
+<tr>
+<td>NÁZEV MÍSTA</td>
+<td>Městské muzeum Rýmařov</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-morava-vylety/?mobileVersion=0">SEVERNÍ MORAVA</a><strong> - Rýmařov</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>nám Míru 6</p>
+<p>Rýmařov 79 501</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><a href="http://www.muzeumrymarov.cz/" rel="noopener" target="_blank">www.muzeumrymarov.cz</a></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/muzea-a-stale-expozice-fotogalerie-a-videa/?mobileVersion=0">Muzea a expozice</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td><strong>Denně</strong> OD 10 HODIN - DO  (16h) 17 HODIN</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti do 1M / Hromadné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>(30 KČ/ 20 KČ / 20 KČ / 10KČ)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>+420 554 254 382</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><a href="mailto:muzeum@inforymarov.cz">muzeum@inforymarov.cz</a></p>
+</td>
+</tr>
+</tbody>
+</table></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;muzeum-rymarov&quot;, &quot;lat&quot;: 49.93157, &quot;lng&quot;: 17.2725, &quot;t&quot;: &quot;Městské Muzeum Rýmařov&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/severni-morava/muzeum-rymarov/index.html&quot;, &quot;r&quot;: &quot;Severní Morava&quot;, &quot;c&quot;: &quot;m&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>nám Míru 6 Rýmařov 79 501</dd></div><div><dt>Telefon</dt><dd>+420 554 254 382</dd></div><div><dt>E-mail</dt><dd>muzeum@inforymarov.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.muzeumrymarov.cz/" rel="noopener" target="_blank">muzeumrymarov.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/severni-morava/hrad-sovinec/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200204325-dedbcdedbe/hrad Sovinec2.jpg" alt="Hrad Sovinec" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Hrad Sovinec</b><span class="small muted">Severní Morava</span><span class="small muted">11 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/zamek-bruntal-muzejni-a-zamecka-expozice/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200003246-acf8dadf2f/MUZEUM A ZÁMEK BRUNTÁL (národní kulturní památka ).jpg" alt="Zámek Bruntál" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Zámek Bruntál</b><span class="small muted">Severní Morava</span><span class="small muted">15 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/pradedovo-detske-muzeum-v-bludove/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200141900-4070f416ac/Pradědovo dětské muzeum v Bludově25.jpg" alt="PRADĚDOVO DĚTSKÉ MUZEUM V BLUDOVĚ" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>PRADĚDOVO DĚTSKÉ MUZEUM V BLUDOVĚ</b><span class="small muted">Severní Morava</span><span class="small muted">25 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/bela-v-pohybu-bela-pod-pradedem-sportovne-zabavni-centrum/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200201050-37df837dfa/Bela v pohybu 3.jpg" alt="BĚLÁ V POHYBU" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>BĚLÁ V POHYBU</b><span class="small muted">Severní Morava</span><span class="small muted">30 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

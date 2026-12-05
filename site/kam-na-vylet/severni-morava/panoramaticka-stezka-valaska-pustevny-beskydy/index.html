@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panoramatická Stezka Valaška Pustevny - Beskydy | Tipnavylety.cz</title>
+<meta name="description" content="Stezku Valaška najdete pod vrcholem Tanečnica, nedaleko horní stanice lanové dráhy na Pustevnách. Nejvyšší patro vyhlídkové věže je ve výšce 1099 metrů nad mořem. a nabídne Krásné výhledy do širého okolí. Za dobrého počasí…">
+<meta property="og:title" content="Panoramatická Stezka Valaška Pustevny - Beskydy | Tipnavylety.cz">
+<meta property="og:description" content="Stezku Valaška najdete pod vrcholem Tanečnica, nedaleko horní stanice lanové dráhy na Pustevnách. Nejvyšší patro vyhlídkové věže je ve výšce 1099 metrů nad mořem. a nabídne Krásné výhledy do širého okolí. Za dobrého počasí…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a> › Atrakce a zoo › Panoramatická Stezka Valaška Pustevny</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200225199-7bc287bc2b/Stezka Valaska14.jpg" data-lb data-alt="Panoramatická Stezka Valaška Pustevny"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200225199-7bc287bc2b/Stezka Valaska14.jpg" alt="Panoramatická Stezka Valaška Pustevny" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225205-5780a5780d-public/Stezka Valaska2.jpg" data-lb data-alt="Panoramatická Stezka Valaška Pustevny"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225205-5780a5780d-public/Stezka Valaska2.jpg" alt="Panoramatická Stezka Valaška Pustevny" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225204-0b9d30b9d6-public/Stezka Valaska.jpg" data-lb data-alt="Panoramatická Stezka Valaška Pustevny"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225204-0b9d30b9d6-public/Stezka Valaska.jpg" alt="Panoramatická Stezka Valaška Pustevny" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225216-d7b4fd7b52-public/Stezka Valaska14.jpg" data-lb data-alt="Panoramatická Stezka Valaška Pustevny"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225216-d7b4fd7b52-public/Stezka Valaska14.jpg" alt="Panoramatická Stezka Valaška Pustevny" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225208-cca1acca1d-public/Stezka Valaska5.jpg" data-lb data-alt="Panoramatická Stezka Valaška Pustevny"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225208-cca1acca1d-public/Stezka Valaska5.jpg" alt="Panoramatická Stezka Valaška Pustevny" loading="lazy"><span class="all">Všech 29 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225206-f072bf072d-public/Stezka Valaska3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225207-5c94d5c94f-public/Stezka Valaska4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225212-e469ee46a0-public/Stezka Valaska10.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225209-f2323f2326-public/Stezka Valaska6.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225215-8b92c8b92e-public/Stezka Valaska13.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225210-4a9f74a9f9-public/Stezka Valaska7.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225211-ae772ae774-public/Stezka Valaska8.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225213-5ee235ee26-public/Stezka Valaska11.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225214-cc6dbcc6de-public/Stezka Valaska12.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225217-def3adef3d-public/Stezka Valaska15.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225218-99e0c99e0e-public/Stezka Valaska16.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225219-4022040222-public/Stezka Valaska17.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225220-0dcc90dccc-public/Stezka Valaska18.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225221-c692fc6931-public/Stezka Valaska20.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225222-1ed501ed53-public/Stezka Valaska21.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225223-5c2465c248-public/Stezka Valaska22.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225224-a6580a6583-public/Stezka Valaska23.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225225-e65e4e65e6-public/Stezka Valaska24.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225226-4665046653-public/Stezka Valaska25.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225227-849e3849e5-public/Stezka Valaska28.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200225228-e3bede3bef-public/Stezka Valaska30.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200225198-0e1210e124/Stezka Valaska2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200225200-3418334186/Stezka Valaska.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200225201-989ea989ed/Stezka Valaska10.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Panoramatická Stezka Valaška Pustevny - Beskydy</h1>
+<span class="muted">Severní Morava</span></div>
+<div style="display:flex;gap:10px"><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=49.49156485330677,18.266078741986476" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Severní Morava</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Stezku Valaška najdete pod vrcholem Tanečnica,</strong> nedaleko horní stanice lanové dráhy na Pustevnách. Nejvyšší patro vyhlídkové věže je ve výšce 1099 metrů nad mořem. a nabídne Krásné výhledy do širého okolí. Za dobrého počasí uvidíte nejen vrcholky Beskyd, ale také Jeseníky, Velkou Fatru, Považský Inovec či haldy v polském Rybniku.</p>
+<p><img alt="Panoramatická Stezka Valaška Pustevny - Beskydy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200225198-0e1210e124/Stezka Valaska2.jpg"/></p>
+<p><strong>Součástí stezky je jediný lanový chodník v ČR a nejdelší skywalk v Evropě. </strong>Kromě dalekého výhledu čekají na návštěvníky interaktivní a edukativní koutky s možností odpočinku. Děti se mohou těšit na trampolíny a třípatrové hřiště s průlezkami.</p>
+<p><strong>Informace o Stezka Valaška:</strong></p>
+<ul>
+<li>
+<p>celkem jsme odpracovali <strong>1 945 dní</strong></p>
+</li>
+<li>
+<p>výška v nejvyšším bodě od země<strong> 15,2 m</strong></p>
+</li>
+<li>
+<p>délka <strong>660 m</strong></p>
+</li>
+<li>
+<p>celková délka všech použitých dřevěných profilů -<strong> 15 935 m</strong></p>
+</li>
+<li>
+<p>počet vrutů, šroubů a jiných spojů je asi <strong>21 000 ks</strong></p>
+</li>
+<li>
+<p>délka vrtaných pilot <strong>1 120 m</strong></p>
+</li>
+</ul>
+<b><img alt="Panoramatická Stezka Valaška Pustevny - Beskydy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200225200-3418334186/Stezka Valaska.jpg"/></b>
+<p><strong>víte, že stezka není vidět z vesmíru:</strong></p>
+<ul>
+<li>
+<p>že hlemýžď zahradní ji překoná <strong>za dva a půl dne?</strong></p>
+</li>
+<li>
+<p>Usain Bolt za<strong> 37 sekund</strong></p>
+</li>
+<li>
+<p>gepard za<strong> 11 sekund</strong></p>
+</li>
+<li>
+<p>a Váš hlas za <strong>1 sekundu</strong></p>
+</li>
+</ul>
+<p><img alt="Panoramatická Stezka Valaška Pustevny - Beskydy" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200225201-989ea989ed/Stezka Valaska10.jpg"/></p><div class="video"><button data-yt="Z7mkkiRjs1k" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/Z7mkkiRjs1k/hqdefault.jpg)">▶ Přehrát video</button></div></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;panoramaticka-stezka-valaska-pustevny-beskydy&quot;, &quot;lat&quot;: 49.49156, &quot;lng&quot;: 18.26608, &quot;t&quot;: &quot;Panoramatická Stezka Valaška Pustevny&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/severni-morava/panoramaticka-stezka-valaska-pustevny-beskydy/index.html&quot;, &quot;r&quot;: &quot;Severní Morava&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/severni-morava/gibon-park-zabavni-centrum-roznov-pod-radhostem1/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200002211-5808559026/Gibon park Roznov po Radhostem - uvod.JPG" alt="Gibon park" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Gibon park</b><span class="small muted">Severní Morava</span><span class="small muted">8 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/jurkovicova-rozhledna-v-roznove-pod-radhostem-karluv-kopec/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200055343-9c7599e688/12_rozhledna.jpg" alt="Jurkovičova rozhledna" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Jurkovičova rozhledna</b><span class="small muted">Severní Morava</span><span class="small muted">8 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/vyletni-silnicni-vlacek-roznovacek-v-roznove-pod-radhostem/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200032984-d77d7d9715/283_roznovacek.jpg" alt="Výletní silniční vláček Rožnováček v Rožnově pod Radhoštěm" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Výletní silniční vláček Rožnováček v Rožnově pod Radhoštěm</b><span class="small muted">Severní Morava</span><span class="small muted">9 km</span></a><a class="item" href="../../../kam-na-vylet/severni-morava/detsky-letni-a-lyzarsky-park-na-bile-v-beskydech/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200197693-6066d6066f/Dětský letní park Na Bílé34.jpg" alt="Dětský letní a lyžařský park Na Bílé v Beskydech" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Dětský letní a lyžařský park Na Bílé v Beskydech</b><span class="small muted">Severní Morava</span><span class="small muted">15 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

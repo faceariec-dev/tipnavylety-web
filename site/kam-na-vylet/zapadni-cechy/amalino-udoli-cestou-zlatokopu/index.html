@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amálino údolí - cestou zlatokopů | Tipnavylety.cz</title>
+<meta name="description" content="Amálino údolí je přírodní rezervace vyhlášená 1. ledna 1994. Nachází se jihovýchodně od Kašperských Hor v CHKO Šumava. Pokrývá plochu 80,93 ha, z toho leží 77,35 ha v Plzeňském kraji (okres Klatovy) a 3,58 ha v Jihočeském kraji…">
+<meta property="og:title" content="Amálino údolí - cestou zlatokopů | Tipnavylety.cz">
+<meta property="og:description" content="Amálino údolí je přírodní rezervace vyhlášená 1. ledna 1994. Nachází se jihovýchodně od Kašperských Hor v CHKO Šumava. Pokrývá plochu 80,93 ha, z toho leží 77,35 ha v Plzeňském kraji (okres Klatovy) a 3,58 ha v Jihočeském kraji…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a> › Atrakce a zoo › Amálino údolí</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032246-b57ffb6799/Amalino údoli od řetenic_21164--resizecrop-c302x302[2].jpg" data-lb data-alt="Amálino údolí"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032246-b57ffb6799/Amalino údoli od řetenic_21164--resizecrop-c302x302[2].jpg" alt="Amálino údolí" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032251-8aa738ba1f/00003f600_604185Kašperské Hory - stezka Cestou zlatokopů.jpg" data-lb data-alt="Amálino údolí"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200032251-8aa738ba1f/00003f600_604185Kašperské Hory - stezka Cestou zlatokopů.jpg" alt="Amálino údolí" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032253-aec17afbc9/Amalino údoli od řetenic_21164--resizecrop-c302x302[2].jpg" data-lb data-alt="Amálino údolí"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200032253-aec17afbc9/Amalino údoli od řetenic_21164--resizecrop-c302x302[2].jpg" alt="Amálino údolí" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032254-599745a924/amalino-udoli.jpg" data-lb data-alt="Amálino údolí"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200032254-599745a924/amalino-udoli.jpg" alt="Amálino údolí" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032255-0b0610c001/amalino-udoli1.jpg" data-lb data-alt="Amálino údolí"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200032255-0b0610c001/amalino-udoli1.jpg" alt="Amálino údolí" loading="lazy"><span class="all">Všech 13 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032256-aeb96afb43/Pohled směřujeme i na Amálino údolí,.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032252-07db308d51/Amálino údolí - vycházkový okruh v délce 6 km, výlet na celé odpoledne • Za bizony - 8 km, pěší výlet na celé odpoledne.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032257-765b07755f/Údolí Zlatého potoka se jmenuje Amálino a je přírodní rezervací. Stejně jako jeho skalnaté svahy.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032258-247d825774/zlaty-potok---amalka(1).jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032256-aeb96afb43/Pohled%20sm%C4%9B%C5%99ujeme%20i%20na%20Am%C3%A1lino%20%C3%BAdol%C3%AD,.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032249-efc65f0c1a/zlaty-potok---amalka(1).jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032251-8aa738ba1f/00003f600_604185Ka%C5%A1persk%C3%A9%20Hory%20-%20stezka%20Cestou%20zlatokop%C5%AF.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032248-401f241182/Údolí Zlatého potoka se jmenuje Amálino a je přírodní rezervací. Stejně jako jeho skalnaté svahy.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Amálino údolí - cestou zlatokopů</h1>
+<span class="muted">Správa Národního parku a CHKO Šumava Kašperské hory - Nicov</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.sumava.cz/objekt_az/2315-amalino-udoli/" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=49.12761697601347,13.593139079296204" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Západní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Amálino údolí je přírodní rezervace vyhlášená 1. ledna 1994. Nachází se jihovýchodně od Kašperských Hor v CHKO Šumava.</strong> Pokrývá plochu 80,93 ha, z toho leží 77,35 ha v Plzeňském kraji (okres Klatovy) a 3,58 ha v Jihočeském kraji (okres Prachatice). Území rezervace má nesymetrický a členitý tvar, velká část těsně obklopuje Zlatý potok, který rezervací protéká hlubokým údolím směrem od východu na západ. Rezervace je místem výskytu významných druhů, jsou zde rozptýleny biotopy skalisek, mokřadů, stromových skupin a pramenišť.</p>
+<p><img alt="Amálino údolí - cestou zlatokopů" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032256-aeb96afb43/Pohled%20sm%C4%9B%C5%99ujeme%20i%20na%20Am%C3%A1lino%20%C3%BAdol%C3%AD,.jpg"/></p>
+<p><strong>Rezervací prochází naučné stezky Cestou zlatokopů a Stezka strážců hranice.</strong> V okolí <strong>Zlatého potoka</strong> jsou k vidění pozůstatky dřívějšího rýžování a dolování zlata (štoly atd.). V některých štolách se vyskytují netopýři a ve štole Kristina se nachází seismická stanice. Ta zde byla zprovozněna v roce 1961 a zaznamenává ročně až 4000 zemětřesení v různých částech planety.</p>
+<p>     <img alt="Amálino údolí - cestou zlatokopů" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032249-efc65f0c1a/zlaty-potok---amalka(1).jpg"/></p>
+<p><strong>Podle pověstí sídlili ve skalách vlevo skalní skřítkové a ochraňovali pstruhy ve vodě Zlatého potoka.</strong> Dětem můžete vyprávět i pověst o lesních skřítcích, kteří si stavěli svá obydlí v lese pod kořeny stromů /jistě tam nějaké otvory najdou i dnes/ a chudým lidem, co sbírali šišky často proměnili nějakou ve zlato.</p>
+<p><img alt="Amálino údolí - cestou zlatokopů" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032251-8aa738ba1f/00003f600_604185Ka%C5%A1persk%C3%A9%20Hory%20-%20stezka%20Cestou%20zlatokop%C5%AF.jpg"/></p>
+<h2>Cestou Zlatokopů - naučná stezka</h2>
+<ul>
+<li>
+<p><strong>Naučná stezka</strong> – zelené značení</p>
+</li>
+<li>
+<p><strong>Délka trasy:</strong> 7,5 km, cca 2,5 h</p>
+</li>
+<li>
+<p><strong>Převýšení:</strong> 200 m</p>
+</li>
+<li>
+<p><strong>Povrch:</strong> asfalt, lesní cesty a pěšiny</p>
+</li>
+</ul>
+<p><strong>Naučná stezka do Amálina údolí vás provede jádrem nejvýznamnějšího zlatonosného revíru předhusitských Čech</strong> s četnými památkami dolování od 14. do 20.století. Stezka je doplněna informačními panely.</p>
+<p><strong>Zajímavosti:</strong> stopy hlubinného i povrchového dolování – <strong>šachty, štoly a pinky;</strong> mlýnské kameny ze zlatorudných mlýnů u jižní stěny kostela sv.Markéty; zbytky středověké úpravny zlaté rudy na jihovýchodním okraji Kašperských Hor.</p>
+<p><img alt="Amálino údolí - cestou zlatokopů" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032248-401f241182/Údolí Zlatého potoka se jmenuje Amálino a je přírodní rezervací. Stejně jako jeho skalnaté svahy.jpg"/></p>
+<p><strong>Putování začne na náměstí od prvního informačního panelu u kostela, odtud se vydáte po červené turistické značce</strong> kolem poutního kostela Panny Marie Sněžné do údolí Zlatého potoka, zvaného také Amálino údolí. Tato cesta byla součástí tzv. Zlaté stezky, obchodní komunikace spojující Kašperské hory s bavorským Pasovem. Vybudována byla na popud císaře Karla IV. v letech 1356 až 1366. Nevozilo se po ní zlato, jak by se někomu mohlo zdát, ale především sůl.</p>
+<p><img alt="Amálino údolí - cestou zlatokopů" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200032254-599745a924/amalino-udoli.jpg"/></p>
+<p><strong><em>Akuální a podrobnější informace na</em></strong><a href="http://www.sumava.cz/objekt_az/2315-amalino-udoli/" rel="noopener" target="_blank">www.sumava.cz/objekt_az/2315-amalino-udoli/</a></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Amálino údolí</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/zapadni-cechy-vylety/?mobileVersion=0">ZÁPADNÍ ČECHY</a> - Kašperské hory</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Správa Národního parku a CHKO Šumava</p>
+<p>Kašperské hory - Nicov    </p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td>
+<p><strong><a href="http://www.sumava.cz/objekt_az/2315-amalino-udoli/" rel="noopener" target="_blank">www.sumava.cz/objekt_az/2315-amalino-udoli/</a></strong></p>
+</td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/zahrady-fotogalerie-a-videa/?mobileVersion=0">Zoo, parky, skanzeny</a></strong></td>
+</tr>
+</tbody>
+</table></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;amalino-udoli-cestou-zlatokopu&quot;, &quot;lat&quot;: 49.12762, &quot;lng&quot;: 13.59314, &quot;t&quot;: &quot;Amálino údolí&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/zapadni-cechy/amalino-udoli-cestou-zlatokopu/index.html&quot;, &quot;r&quot;: &quot;Západní Čechy&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Správa Národního parku a CHKO Šumava Kašperské hory - Nicov</dd></div><div><dt>Web</dt><dd><a href="http://www.sumava.cz/objekt_az/2315-amalino-udoli/" rel="noopener" target="_blank">sumava.cz/objekt_az/2315-amalino-udoli</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/zapadni-cechy/muzeum-motocyklu-s-expozici-ceske-hracky-a-pivovarnictvi/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200165432-bbea3bce3a/moto kasperske hory.jpg" alt="Muzeum motocyklů s expozicí české hračky a pivovarnictví" loading="lazy"></span><span class="label">Jeskyně a muzea</span><b>Muzeum motocyklů s expozicí české hračky a pivovarnictví</b><span class="small muted">Západní Čechy</span><span class="small muted">3 km</span></a><a class="item" href="../../../kam-na-vylet/zapadni-cechy/hrad-kasperk/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200057174-b6b98b7b37/Hrad Kašperk.jpg" alt="Hrad Kašperk" loading="lazy"></span><span class="label">Hrady a zámky</span><b>Hrad Kašperk</b><span class="small muted">Západní Čechy</span><span class="small muted">5 km</span></a><a class="item" href="../../../kam-na-vylet/zapadni-cechy/outdoorove-centrum-offpark-v-susici/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200171683-5e8be5f861/offpark susice uvod.jpg" alt="Outdoorové centrum Offpark v Sušici" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Outdoorové centrum Offpark v Sušici</b><span class="small muted">Západní Čechy</span><span class="small muted">12 km</span></a><a class="item" href="../../../kam-na-vylet/zapadni-cechy/cyklostezka-z-gerlovy-huti-pres-novou-hurku-a-prasily-do-srni-/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200001496-1e3dd1f37f/Cyklostezkou ze Srní do Prášil4.jpg" alt="Cyklostezka z Gerlovy Huti přes Novou Hůrku a Prášily do Srní" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Cyklostezka z Gerlovy Huti přes Novou Hůrku a Prášily do Srní</b><span class="small muted">Západní Čechy</span><span class="small muted">13 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

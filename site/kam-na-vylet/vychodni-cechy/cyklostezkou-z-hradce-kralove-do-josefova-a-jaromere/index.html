@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyklostezkou z Hradce Králové do Josefova a Jaroměře | Tipnavylety.cz</title>
+<meta name="description" content="Na severním okraji Hradce Králové nasednete na kolo nebo nazujete in-line brusle a za chvíli jste ve Smiřicích, v Josefově nebo na Kuksu. Cyklostezka spojující krajské město s těmito lokalitami se otevírá. Souběžně pokračují…">
+<meta property="og:title" content="Cyklostezkou z Hradce Králové do Josefova a Jaroměře | Tipnavylety.cz">
+<meta property="og:description" content="Na severním okraji Hradce Králové nasednete na kolo nebo nazujete in-line brusle a za chvíli jste ve Smiřicích, v Josefově nebo na Kuksu. Cyklostezka spojující krajské město s těmito lokalitami se otevírá. Souběžně pokračují…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li class="on"><a href="../../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../../kam-na-vylet/praha/index.html">Praha</a><a href="../../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li><a href="../../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../../index.html">Úvod</a> › <a href="../../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a> › Atrakce a zoo › Cyklostezkou z Hradce Králové do Josefova a Jaroměře</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200000869-b0014b0faf/cyklostezka z hradce do jaroměre.jpg" data-lb data-alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200000869-b0014b0faf/cyklostezka z hradce do jaroměre.jpg" alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001022-0c94e0d8e2/cyklostezka z hradce do jaroměre.jpg" data-lb data-alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200001022-0c94e0d8e2/cyklostezka z hradce do jaroměre.jpg" alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001023-d7af6d8a90/cyklostezka-cyklistika-kolari-kolo-vylet-hradec-smirice-jaromer-josefov-kuks1.jpg" data-lb data-alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200001023-d7af6d8a90/cyklostezka-cyklistika-kolari-kolo-vylet-hradec-smirice-jaromer-josefov-kuks1.jpg" alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001026-9fe05a0da8/stezka z hradce smirice jaromer 2.JPG" data-lb data-alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200001026-9fe05a0da8/stezka z hradce smirice jaromer 2.JPG" alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200159923-142f115287/Cyklostezkou z Hradce Králové do Josefova a Jaroměře33.jpeg" data-lb data-alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200159923-142f115287/Cyklostezkou z Hradce Králové do Josefova a Jaroměře33.jpeg" alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře" loading="lazy"><span class="all">Všech 8 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001026-9fe05a0da8/stezka%20z%20hradce%20smirice%20jaromer%202.JPG" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200000870-25a7126a14/stezka z hradce smirice jaromer.jpeg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200159923-142f115287/Cyklostezkou%20z%20Hradce%20Kr%C3%A1lov%C3%A9%20do%20Josefova%20a%20Jarom%C4%9B%C5%99e33.jpeg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Atrakce a zoo</span><h1>Cyklostezkou z Hradce Králové do Josefova a Jaroměře</h1>
+<span class="muted">Stezka mezi Hradcem Králové a Kuksem</span></div>
+<div style="display:flex;gap:10px"><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.28076,15.868676" rel="noopener" target="_blank">Navigovat</a></div></div>
+<dl class="facts">
+<div><dt>Kraj</dt><dd>Východní Čechy</dd></div>
+<div><dt>Kategorie</dt><dd>Atrakce a zoo</dd></div>
+<div><dt>Otevírací doba a vstupné</dt><dd><a href="#info" style="color:var(--green)">v textu níže ↓</a></dd></div>
+<div><dt>Vhodné pro</dt><dd>děti, rodiny</dd></div></dl>
+<div class="dbody"><article class="article" id="info"><p><strong>Na severním okraji Hradce Králové nasednete na kolo nebo nazujete in-line brusle </strong>a za chvíli jste ve Smiřicích, v Josefově nebo na Kuksu. Cyklostezka spojující krajské město s těmito lokalitami se otevírá. Souběžně pokračují práce na chystané stavbě cyklostezky mezi Hradcem a Pardubicemi.</p>
+<p><img alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001023-d7af6d8a90/cyklostezka-cyklistika-kolari-kolo-vylet-hradec-smirice-jaromer-josefov-kuks1.jpg"/></p>
+<p><strong>Stezka mezi Hradcem Králové a Kuksem, která slouží cyklistům, bruslařům i pěším a v zimě ji určitě využijí také lyžaři, je dlouhá 26 kilometrů. </strong>Dvacet kilometrů stezky její autoři od loňského června nově postavili, na zbytku trasy využili stávajících komunikací. Na dvou místech, kde chybí rovný zpevněný povrch, však mohou mít problémy bruslaři. <em>„Například mezi Lochenicemi a Smiřicemi, kde se veřejnost mylně domnívá, že jsme tam zapomněli asi na 500 metrů polní cesty, která však není v naší působnosti. Má ji rekonstruovat Státní pozemkový fond,“</em> vysvětlil Luboš Tuzar, předseda správní rady obecně prospěšné společnosti Královéhradecká labská, která stezku vybudovala.</p>
+<p><img alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200001026-9fe05a0da8/stezka%20z%20hradce%20smirice%20jaromer%202.JPG"/></p>
+<p><strong>S dalším omezením musí bruslaři počítat na 700 metrů dlouhém úseku v Josefově, </strong>kde památkáři nepovolili postavit zpevněnou cestu. Od budovy muzea v centru Hradce Králové se zájemci dostanou na kole ke kamennému mostu na Pláckách, odkud stezka vede po levém břehu do Předměřic a dále po pravém břehu řeky do Lochenic. Stezka poté míří přes Smiřice, Černožice a Josefov do cílového místa, takže výletníci mohou cestou navštívit například věhlasnou zámeckou kapli ve Smiřicích, pevnost v Josefově nebo hospital v Kuksu.</p>
+<p><img alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200000870-25a7126a14/stezka z hradce smirice jaromer.jpeg"/></p>
+<h2>Sjízdnost pro in-line: Stezka je sjízdná i pro in-line bruslaře s výjimkou těchto částí: </h2>
+<ul>
+<li>
+<p>úsek mezi Lochenicemi a Smiřicemi v délce 300 m – nezpevněná polní cesta (bude rekonstruována);</p>
+</li>
+<li>
+<p>úsek v Jaroměři u tenisových kurtů v délce 700 m – štěrkový povrch (aplikován z důvodu ochranného pásma pevnosti Josefov);</p>
+</li>
+<li>
+<p>úsek v Jaroměři u krematoria v délce 50 m – štěrkový povrch.</p>
+</li>
+</ul>
+<p><img alt="Cyklostezkou z Hradce Králové do Josefova a Jaroměře" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200159923-142f115287/Cyklostezkou%20z%20Hradce%20Kr%C3%A1lov%C3%A9%20do%20Josefova%20a%20Jarom%C4%9B%C5%99e33.jpeg"/></p>
+<table>
+<thead>
+<tr>
+<td><strong>NÁZEV MÍSTA</strong></td>
+<td><strong>Cyklostezka Hradec Králové - Jaroměř</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><a href="https://www.tipnavylety.cz/kam-na-vylet/vychodni-cechy-vylety/?mobileVersion=0">Východní Čechy</a><strong> - Hradec Králové</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Stezka mezi Hradcem Králové a Kuksem</p>
+</td>
+</tr>
+<tr>
+<td><strong>TRASA:</strong></td>
+<td>
+<p><strong>26 km</strong> - slouží <strong>cyklistům</strong>, <strong>bruslařům</strong></p>
+<p>i pěším a v zimě ji určitě využijí také <strong>lyžaři,</strong></p>
+</td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/products/cyklotrasy-a-cyklostezky-fotogalerie-a-videa/?mobileVersion=0">Cyklostezky</a></strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>OTEVÍRACÍ DOBA:</strong></td>
+<td>Celoročně otevřeno</td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td>(Základní / Studenti, Senioři / Děti do 1M / Rodinné)</td>
+</tr>
+<tr>
+<td> </td>
+<td>Zdarma</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://maps.google.cz/maps?f=d&amp;source=embed&amp;saddr=Smetanovo+n%C3%A1b%C5%99e%C5%BE%C3%AD,+Hradec+Kr%C3%A1lov%C3%A9&amp;daddr=Pl%C3%A1cky,+Hradec+Kr%C3%A1lov%C3%A9+to:P%C5%99edm%C4%9B%C5%99ice+nad+Labem+to:Lochenice+to:Smi%C5%99ice+to:%C4%8Cerno%C5%BEice+to:Josefov,+Jarom%C4%9B%C5%99&amp;hl=cs&amp;geocode=Fd07_gId1n7xACnLKLK6KCsMRzGsMeC1EtlGaw%3BFQFy_gIdXmjxACkLCtwR3SoMRzGeSDL5pHvz3g%3BFcbZ_gIdkFPxACnzKbBShCoMRzEBfn0C2jh2Qg%3BFXkX_wIdjWTxACnjDwPdMYAORzECOc1gDCvlzQ%3BFYOD_wId-RTyACldU4KoXoAORzFw3xVmD68ABA%3BFSjN_wId8TfyAClB0-ql6oAORzGg3BRmD68ABA%3BFWMdAAMdqhfzACnzpMg_430ORzGQObbZEa8ACg&amp;aq=&amp;sll=50.280564,15.868378&amp;sspn=0.249231,0.441513&amp;gl=cz&amp;brcurrent=5,0,0&amp;mra=ls&amp;ie=UTF8&amp;t=m&amp;ll=50.28076,15.868676&amp;spn=0.135647,0.124818" rel="noopener" target="_blank">Zvětšit mapu</a></p></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;cyklostezkou-z-hradce-kralove-do-josefova-a-jaromere&quot;, &quot;lat&quot;: 50.28076, &quot;lng&quot;: 15.86868, &quot;t&quot;: &quot;Cyklostezkou z Hradce Králové do Josefova a Jaroměře&quot;, &quot;u&quot;: &quot;../../../kam-na-vylet/vychodni-cechy/cyklostezkou-z-hradce-kralove-do-josefova-a-jaromere/index.html&quot;, &quot;r&quot;: &quot;Východní Čechy&quot;, &quot;c&quot;: &quot;a&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Stezka mezi Hradcem Králové a Kuksem</dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div><section class="sec band"><div class="wrap"><div class="sec-head"><h2>V okolí</h2></div>
+<div class="grid"><a class="item" href="../../../kam-na-vylet/vychodni-cechy/fly-zone-park-hradec-kralove/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200198313-3675b3675d/Dodgeball a Larpgame.jpg" alt="FLY ZONE PARK" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>FLY ZONE PARK</b><span class="small muted">Východní Čechy</span><span class="small muted">8 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/letni-koupaliste-flosna-hradec-kralove/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200004597-1535b162fe/Letní koupaliště Flošna Hradec Králo3.jpg" alt="Letní koupaliště Flošna Hradec Králové" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Letní koupaliště Flošna Hradec Králové</b><span class="small muted">Východní Čechy</span><span class="small muted">9 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/obri-akvarium-v-hradci-kralove-nejvetsi-sladkovodni-akvarium-v-cr/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200129052-61b5262aec/podvodni-tunel-obriho-akvaria-img_1152.jpg" alt="Obří Akvárium v Hradci Králové" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Obří Akvárium v Hradci Králové</b><span class="small muted">Východní Čechy</span><span class="small muted">9 km</span></a><a class="item" href="../../../kam-na-vylet/vychodni-cechy/zabavni-park-tongo-hradec-kralove/index.html"><span class="img"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/system_preview_detail_200054803-f37a1004fb/Zábavní park Tongo Hradec Králové 3.JPG" alt="Zábavní park Tongo" loading="lazy"></span><span class="label">Atrakce a zoo</span><b>Zábavní park Tongo</b><span class="small muted">Východní Čechy</span><span class="small muted">11 km</span></a></div></div></section></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../../ubytovani/index.html">Ubytování po ČR</a><a href="../../../dovolena/index.html">Dovolená</a><a href="../../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>

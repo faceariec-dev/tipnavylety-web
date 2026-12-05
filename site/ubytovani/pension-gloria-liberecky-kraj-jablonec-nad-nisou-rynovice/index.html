@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pension Gloria - Liberecký kraj - Jablonec nad Nisou - Rýnovice | Tipnavylety.cz</title>
+<meta name="description" content="Pension GLORIA*** je rodinný pension v chráněné krajinné oblasti Jizerských hor, na okraji města Jablonce nad Nisou, známého výrobou skla a bižuterie. Okolí pensionu nabízí bezpočet výletů pro pěší turistiku, cykloturistiku,…">
+<meta property="og:title" content="Pension Gloria - Liberecký kraj - Jablonec nad Nisou - Rýnovice | Tipnavylety.cz">
+<meta property="og:description" content="Pension GLORIA*** je rodinný pension v chráněné krajinné oblasti Jizerských hor, na okraji města Jablonce nad Nisou, známého výrobou skla a bižuterie. Okolí pensionu nabízí bezpočet výletů pro pěší turistiku, cykloturistiku,…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="../../assets/app.js"></script>
+</head>
+<body>
+<header class="site-head">
+ <div class="wrap">
+  <a class="logo" href="../../index.html">tipnavýlety<span>.cz</span></a>
+  <ul class="nav">
+   <li><a href="../../kam-na-vylet/index.html">Kam pojedete? ▾</a><div class="drop"><a href="../../kam-na-vylet/praha/index.html">Praha</a><a href="../../kam-na-vylet/stredni-cechy/index.html">Střední Čechy</a><a href="../../kam-na-vylet/jizni-cechy/index.html">Jižní Čechy</a><a href="../../kam-na-vylet/zapadni-cechy/index.html">Západní Čechy</a><a href="../../kam-na-vylet/severni-cechy/index.html">Severní Čechy</a><a href="../../kam-na-vylet/vychodni-cechy/index.html">Východní Čechy</a><a href="../../kam-na-vylet/jizni-morava/index.html">Jižní Morava</a><a href="../../kam-na-vylet/severni-morava/index.html">Severní Morava</a></div></li>
+   <li><a href="../../co-delat/index.html">Co chcete dělat? ▾</a><div class="drop"><a href="../../co-delat/hrady-a-zamky/index.html">Hrady a zámky</a><a href="../../co-delat/rozhledny/index.html">Rozhledny</a><a href="../../co-delat/zoo-a-parky/index.html">Zoo, farmy a zahrady</a><a href="../../co-delat/aquaparky-a-lazne/index.html">Aquaparky a lázně</a><a href="../../co-delat/atrakce-pro-deti/index.html">Zábavní parky a atrakce</a><a href="../../co-delat/jeskyne/index.html">Jeskyně a podzemí</a><a href="../../co-delat/muzea-a-vystavy/index.html">Muzea a výstavy</a><a href="../../co-delat/cyklo/index.html">Cyklovýlety a stezky</a></div></li>
+   <li class="on"><a href="../../ubytovani/index.html">Ubytování</a></li>
+   <li><a href="../../dovolena/index.html">Dovolená</a></li>
+  </ul>
+  <form class="search" action="../../hledat/index.html" method="get" role="search">
+   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+   <label class="sr" for="q">Hledat</label><input id="q" name="q" placeholder="Hledat místo, hrad, aquapark…">
+  </form>
+  <a class="maplink" href="../../mapa/index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Na mapě</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1F1C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<main>
+<div class="wrap"><nav class="crumbs"><a href="../../index.html">Úvod</a> › <a href="../../ubytovani/index.html">Ubytování</a> › Pension Gloria</nav><div class="gallery"><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224812-9a2259a227/Pension Gloria uvod.jpeg" data-lb data-alt="Pension Gloria"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224812-9a2259a227/Pension Gloria uvod.jpeg" alt="Pension Gloria" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224866-3fbc93fbcc-public/Pension Gloria uvod.jpeg" data-lb data-alt="Pension Gloria"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224866-3fbc93fbcc-public/Pension Gloria uvod.jpeg" alt="Pension Gloria" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224795-ac690ac692-public/Pension Gloria.jpg" data-lb data-alt="Pension Gloria"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224795-ac690ac692-public/Pension Gloria.jpg" alt="Pension Gloria" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224796-148dc148de-public/Pension Gloria2.jpg" data-lb data-alt="Pension Gloria"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224796-148dc148de-public/Pension Gloria2.jpg" alt="Pension Gloria" loading="lazy"></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224797-a94aaa94ad-public/Pension Gloria3.jpg" data-lb data-alt="Pension Gloria"><img src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224797-a94aaa94ad-public/Pension Gloria3.jpg" alt="Pension Gloria" loading="lazy"><span class="all">Všech 17 fotek</span></a></div><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224794-4914e49150-public/Pension Gloria restaurace.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224798-075590755b-public/Pension Gloria4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224799-7aba17aba4-public/Pension Gloria5.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224800-f0841f0844-public/Pension Gloria6.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224801-643ee643f1-public/Pension Gloria7.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/small_200224802-b216ab216c-public/Pension Gloria8.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224787-2b3ed2b3ef/Pension Gloria2.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224789-40c6340c65/Pension Gloria3.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224790-0acec0acef/Pension Gloria4.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224791-3edcd3edcf/Pension Gloria8.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224793-cd6a5cd6a7/Pension Gloria restaurace.jpg" data-lb hidden></a><a href="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224792-b3b16b3b19/Pension Gloria7.jpg" data-lb hidden></a>
+<div class="dhead"><div><span class="label">Ubytování</span><h1>Pension Gloria - Liberecký kraj - Jablonec nad Nisou - Rýnovice</h1>
+<span class="muted">Želivského 37 466 05 Jablonec nad Nisou 5 - Rýnovice</span></div>
+<div style="display:flex;gap:10px"><a class="btn" href="http://www.pension-gloria.cz" rel="noopener" target="_blank">Oficiální web</a><a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=50.743237898781345,15.15509206469403" rel="noopener" target="_blank">Navigovat</a></div></div>
+
+<div class="dbody"><article class="article" id="info"><h2>Pension Gloria - ubytování v Jablonci n. Nisou</h2>
+<p><strong>Pension GLORIA*** je rodinný pension </strong>v chráněné krajinné oblasti Jizerských hor, na okraji města Jablonce nad Nisou, známého výrobou skla a bižuterie. Okolí pensionu nabízí bezpočet výletů pro pěší turistiku, cykloturistiku, vodní sporty a koupání v jablonecké přehradě, vzdálené cca 1,5 km od pensionu. </p>
+<p><img alt="6. Pension Gloria - Liberecký kraj - Jablonec nad Nisou - Rýnovice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224787-2b3ed2b3ef/Pension Gloria2.jpg"/></p>
+<p><strong>U pensionu se nachází autobusové spojení, které Vás dopraví do 5km </strong>vzdáleného Bedřichova, střediska zimních sportů, kde mohou milovníci běžkařských tratí využít Jizerské magistrály známé také ze závodu " Jizerská 50". Po této magistrále je možno projet celé Jizerské hory směrem na Harrachov a dále do Krkonoš.V tomto středisku se nachází 8 vleků, osvětlené sjezdovky i s umělým zasněžením.</p>
+<p><img alt="6. Pension Gloria - Liberecký kraj - Jablonec nad Nisou - Rýnovice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224789-40c6340c65/Pension Gloria3.jpg"/></p>
+<h2>Co Vám můžeme nabídnout?    </h2>
+<table>
+<tbody>
+<tr>
+<td><strong>Ubytování</strong></td>
+<td>v pokojích 1 až 3 lůžkových se sociálním zařízením a balkonem. Pokoje jsou bezdrátově připojeny k internetu. Hostům je k dispozici společenská místnost.<br/>
+				Ceny jsou smluvní a pohybují se od 300,- Kč do 500,-Kč za osobu a noc, podle délky pobytu a počtu osob.<br/>
+				V ceně ubytování není zahrnuta snídaně v ceně 80,-Kč/os.</td>
+</tr>
+<tr>
+<td><strong>Snídaně</strong></td>
+<td>jsou podávány v salonku v přízemí pensionu. V létě možné posezení na zahradní terase.</td>
+</tr>
+<tr>
+<td><strong>Parkování</strong></td>
+<td>je zdarma v prostorách oplocené zahrady pensionu-elektronicky zabezpečeno. Možnost parkování i nákladního automobilu</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="6. Pension Gloria - Liberecký kraj - Jablonec nad Nisou - Rýnovice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224790-0acec0acef/Pension Gloria4.jpg"/></p>
+<h2>Zábava a sport    </h2>
+<p><strong>V Liberci (10 km) můžete navštívit rozsáhlou ZOO,</strong> zrekonstruovanou a rozšířenou botanickou zahradu a zábavný areál BABYLON s unikátním aquaparkem (soustava bazénů, tabogány, sauny, vířivky....), lunaparkem (pouťové atrakce, rodeo, stimulátory, videohry, bowling, laser game....), obchodním městečkem.</p>
+<p><img alt="6. Pension Gloria - Liberecký kraj - Jablonec nad Nisou - Rýnovice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224791-3edcd3edcf/Pension Gloria8.jpg"/></p>
+<p><strong>Také můžete navštívit bary, restauracemi, diskotékami aj. </strong>Doménou Liberce je známý Ještěd, kam se lze dopravit v létě i v zimě lanovkou. V Jizerských horách nacházíme jeden z nejkrásnějších lyžařských běžeckých areálů v Čechách.</p>
+<p><img alt="6. Pension Gloria - Liberecký kraj - Jablonec nad Nisou - Rýnovice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224793-cd6a5cd6a7/Pension Gloria restaurace.jpg"/></p>
+<h2>Ceník ubytování</h2>
+<p><strong>Ceny</strong> jsou smluvní a pohybují se <strong>od 300,- Kč do 500,-Kč za osobu a noc,</strong> podle délky pobytu a počtu osob.</p>
+<ul>
+<li><strong><em>V ceně ubytování není zahrnuta snídaně v ceně 80,-Kč/os.</em></strong></li>
+</ul>
+<p><img alt="6. Pension Gloria - Liberecký kraj - Jablonec nad Nisou - Rýnovice" loading="lazy" src="https://5ac99d7762.clvaw-cdnwnd.com/705a1a1df90c4fa411183b028bf14b43/200224792-b3b16b3b19/Pension Gloria7.jpg"/></p>
+<h2>Kontakty a informace</h2>
+<table>
+<thead>
+<tr>
+<td>NÁZEV MÍSTA</td>
+<td>Pension Gloria - Jablonec nad Nisou</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>REGION:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-cechy-vylety/?mobileVersion=0">S</a><a href="https://www.tipnavylety.cz/kam-na-vylet/severni-cechy-vylety/?mobileVersion=0">EVERNÍ ČECHY</a></strong> – <strong>Jablonec nad Nisou</strong></td>
+</tr>
+<tr>
+<td><strong>ADRESA:</strong></td>
+<td>
+<p>Želivského 37<br/>
+			466 05 Jablonec nad Nisou 5 - Rýnovice</p>
+</td>
+</tr>
+<tr>
+<td><strong>WEB MÍSTA:</strong></td>
+<td><a href="http://www.pension-gloria.cz" rel="noopener" target="_blank">www.pension-gloria.cz</a></td>
+</tr>
+<tr>
+<td><strong>KATEGORIE:</strong></td>
+<td><strong><a href="https://www.tipnavylety.cz/ubytovani-po-cr-penziony-hotely-residence-a-apartmany/?mobileVersion=0">Ubytování po ČR</a></strong><strong> - </strong><strong>Pensiony</strong></td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>POZNÁMKA:</strong></td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>CENÍK:</strong></td>
+<td><strong>Cena ubytování:</strong> 300 - 500,- Kč/den</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>TELEFON:</strong></td>
+<td>
+<p>Informace a rezervace na tel.čísle:</p>
+<p>+420 736 64 25 19</p>
+</td>
+</tr>
+<tr>
+<td><strong>E-MAIL:</strong></td>
+<td>
+<p><strong>info@1pg.cz</strong></p>
+</td>
+</tr>
+</tbody>
+</table></article>
+<aside class="aside"><div class="minimap" data-map="[{&quot;id&quot;: &quot;pension-gloria-liberecky-kraj-jablonec-nad-nisou-rynovice&quot;, &quot;lat&quot;: 50.74324, &quot;lng&quot;: 15.15509, &quot;t&quot;: &quot;Pension Gloria&quot;, &quot;u&quot;: &quot;../../ubytovani/pension-gloria-liberecky-kraj-jablonec-nad-nisou-rynovice/index.html&quot;, &quot;r&quot;: &quot;&quot;, &quot;c&quot;: &quot;u&quot;}]"></div><dl class="dl"><div><dt>Adresa</dt><dd>Želivského 37 466 05 Jablonec nad Nisou 5 - Rýnovice</dd></div><div><dt>Telefon</dt><dd>Informace a rezervace na tel.čísle: +420 736 64 25 19</dd></div><div><dt>E-mail</dt><dd>info@1pg.cz</dd></div><div><dt>Web</dt><dd><a href="http://www.pension-gloria.cz" rel="noopener" target="_blank">pension-gloria.cz</a></dd></div></dl>
+<p class="note">Údaje převzaty ze starého webu. Před cestou ověřte aktuální otevírací dobu a ceny na oficiálním webu.</p></aside></div></div></main>
+<footer class="foot"><div class="wrap">
+ <a class="logo" href="../../index.html" style="color:#fff">tipnavýlety.cz</a>
+ <nav aria-label="Patička"><a href="../../kam-na-vylet/index.html">Kam na výlet</a><a href="../../ubytovani/index.html">Ubytování po ČR</a><a href="../../dovolena/index.html">Dovolená</a><a href="../../kontakt/index.html">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
+</div></footer>
+</body></html>
