@@ -1,0 +1,4960 @@
+[
+ {
+  "slug": "aquacentrum-sutka-aquapark",
+  "title": "Aquacentrum Šutka",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "aquapark-a-koupaliste-barrandov-aquadream",
+  "title": "Aquapark a koupaliště Barrandov – AquaDream",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "aquapark-cestlice-nejvetsi-aquapark-ve-stredni-evrope-aquapalace-praha",
+  "title": "Aquapark Čestlice - největší ve střední Evropě - Aquapalace Praha",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "areal-v-greyhound-park-motol-motokary-zavodni-slapadla-dostihy-chrtu",
+  "title": "Areál Greyhound Park Motol - motokáry, závodní šlapadla a dostihy chrtů",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "areal-malesicky-park",
+  "title": "Areál Malešický park",
+  "web": "http://www.malesickypark.eu",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "areal-seberak-na-rybniku-vyrostou-luxusni-hausboty",
+  "title": "Areál Šeberák - na rybníku vyrostou luxusní Hausbóty",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "bobova-draha-a-lanovy-park-prosek",
+  "title": "Bobová dráha Prosek",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "botanicka-zahrada-hl-m-prahy-troja-fata-morgana-",
+  "title": "Botanická zahrada hl. m. Prahy - Troja (Fata Morgana)",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "botanicka-zahrada-uk-praha-venkovni-a-sklenikova-expozice",
+  "title": "Botanická zahrada UK Praha – venkovní a skleníková expozice",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "detsky-vlacek-cesky-lvicek-na-slovanskem-ostrove",
+  "title": "Dětský vláček - Český lvíček na Slovanském ostrově",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "dinopark-vylet-do-prehistorie-na-strese-galerie-harfy",
+  "title": "Dinopark – Výlet do prehistorie na střeše Galerie Harfy",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "flyprague-prohlidka-historickeho-centra-prahy-z-vysky-",
+  "title": "FlyPrague - Prohlídka historického centra Prahy z výšky",
+  "web": "https://vrunion.squarespace.com",
+  "status": 404,
+  "final": "https://vrunion.squarespace.com/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "fotbalgolf-modrany",
+  "title": "FOTBALGOLF MODŘANY",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "funpark-zirafa-cestlice",
+  "title": "FunPark Žirafa - Čestlice",
+  "web": "http://www.funparkzirafa.cz/",
+  "status": 200,
+  "final": "https://www.funparkzirafa.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "herna-avatar-ve-virtualni-realite-praha",
+  "title": "Herna Avatar ve virtuální realitě, Praha",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "hop-arena-nejvetsi-trampolinove-centrum",
+  "title": "HOP ARENA – největší trampolínové centrum",
+  "web": "https://www.hoparena.cz",
+  "status": 200,
+  "final": "https://hoparena.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://hoparena.cz/cenik/"
+  ]
+ },
+ {
+  "slug": "jump-arena-zlicin",
+  "title": "Jump Arena Zličín",
+  "web": "https://zlicin.jumppark.cz",
+  "status": 200,
+  "final": "https://zlicin.jumppark.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://zlicin.jumppark.cz/cs/cenik/"
+  ]
+ },
+ {
+  "slug": "jump-jump-jump-retail-park-sterboholy",
+  "title": "Jump Jump Jump - Retail Park ŠTĚRBOHOLY",
+  "web": "https://www.jumpjumpjump.cz",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "jump-park-jarov",
+  "title": "JUMP PARK JAROV",
+  "web": "https://jarov.jumppark.cz",
+  "status": 200,
+  "final": "https://jarov.jumppark.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://jarov.jumppark.cz/cs/cenik/"
+  ]
+ },
+ {
+  "slug": "junior-park-nabidne-v-praze-novy-rozmer-rodinne-zabavy",
+  "title": "JUNIOR PARK nabídne v Praze nový rozměr rodinné zábavy",
+  "web": "http://www.juniorpark.cz",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "koala-cafe-koala-bar-hostivar-zabavni-centrum-pro-deti",
+  "title": "KOALA CAFÉ - Hostivař - zábavní centrum pro děti",
+  "web": "http://www.koalacafe.cz",
+  "status": 200,
+  "final": "http://www.koalacafe.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.koalacafe.cz/ON-LINE-objednavka.html"
+  ]
+ },
+ {
+  "slug": "koupaliste-hostivarska-prehrada",
+  "title": "Koupaliště Hostivařská přehrada - vodní nádrž Hostivař",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "lanove-centrum-proud-praha",
+  "title": "Lanové centrum PROUD Praha",
+  "web": "http://www.lanovecentrum.cz",
+  "status": 200,
+  "final": "https://www.lanovecentrum.cz/cs/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "lokal-blok-lezecke-steny-smichov",
+  "title": "LOKAL BLOK - LEZECKÉ STĚNY - Smíchov",
+  "web": "http://HTTP://WWW.LOKALBLOK.CZ",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "milicovsky-dvur-s-domacimi-zviraty-minizoo-milicov",
+  "title": "Milíčovský dvůr s domácími zvířaty – Minizoo Milíčov",
+  "web": "http://www.mamou-stylove.cz/",
+  "status": 200,
+  "final": "https://mamou-stylove.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "minigolf-butovice",
+  "title": "Minigolf Butovice - indoor minigolf",
+  "web": "http://www.minigolfbutovice.cz/",
+  "status": 200,
+  "final": "https://minigolfbutovice.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "papilonia-motyli-dum-praha-vypravte-se-s-nami-za-exotickym-dobrodruzstvim",
+  "title": "PAPILONIA - MOTÝLÍ DŮM PRAHA",
+  "web": "http://www.papilonia.cz",
+  "status": 200,
+  "final": "https://papilonia.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "prague-golf-and-games-prvni-black-light-adventure-minigolf-v-praze-stolni-hry-a-unikove-hry",
+  "title": "Prague Golf and Games - První black light adventure minigolf v Praze, stolní hry a únikové hry",
+  "web": "http://www.praguegolfandgames.com",
+  "status": 200,
+  "final": "https://www.praguegolfandgames.com/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "prirodni-park-divoka-sarka",
+  "title": "Přírodní park Divoká Šárka",
+  "web": "http://www.praguecityline.cz/",
+  "status": 200,
+  "final": "https://www.praguecityline.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "rc-arena-praha-zavodni-draha-a-tankove-bojiste",
+  "title": "RC Aréna Praha - závodní dráha a tankové bojiště",
+  "web": "http://www.rc-arena.cz",
+  "status": 200,
+  "final": "http://www.rc-arena.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "beckiland-rodinne-zabavni-centrum-pro-deti",
+  "title": "TOBOGA Fantasy – rodinné zábavní centrum pro děti",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "toulcuv-dvur-ekologicke-centrum-a-farma",
+  "title": "Toulcův dvůr - ekologické centrum a farma",
+  "web": "http://www.toulcuvdvur.cz",
+  "status": 200,
+  "final": "http://toulcuvdvur.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://toulcuvdvur.cz/stranka/14-infocentrum-a-obchudek-td",
+   "http://toulcuvdvur.cz/stranka/1971-vstupne",
+   "http://toulcuvdvur.cz/stranka/4792-letni-oteviraci-doba-arealu"
+  ]
+ },
+ {
+  "slug": "verejne-zimni-brusleni-hriste-na-frantisku",
+  "title": "Veřejné zimní bruslení - hřiště Na Františku",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "verejne-zimni-brusleni-klluziste-v-galerii-harfa",
+  "title": "Veřejné zimní bruslení - klluziště v Galerii Harfa",
+  "web": "http://www.galerieharfa.cz/cs/#/detail_zabava/pre-arena-2/",
+  "status": 404,
+  "final": "https://galerieharfa.cz/cs/#/detail_zabava/pre-arena-2/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "verejne-zimni-brusleni-ledova-plocha-gutovka",
+  "title": "Veřejné zimní bruslení - Ledová plocha Gutovka - Areál volného času Gutovka",
+  "web": "http://www.gutovka.cz/",
+  "status": 200,
+  "final": "https://gutovka.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "zoo-morsky-svet-nejvetsi-morske-akvarium-v-cr",
+  "title": "ZOO Mořský svět - největší mořské akvárium V ČR",
+  "web": "http://www.morskysvet.cz/",
+  "status": 200,
+  "final": "http://morskysvet.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://morskysvet.cz/cenik/"
+  ]
+ },
+ {
+  "slug": "zookoutek-mala-chuchle",
+  "title": "Zookoutek Malá Chuchle - Kousek české divočiny v pražské metropoli",
+  "web": "http://www.lhmp.cz/stanice/lesni-zookoutky/zookoutek-mala-chuchle/",
+  "status": 200,
+  "final": "https://lesypraha.cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://lesypraha.cz/o-nas/informace-dle-zakona-c-106-1999-sb/",
+   "https://lesypraha.cz/o-nas/"
+  ]
+ },
+ {
+  "slug": "zoologicka-zahrada-hl-m-prahy",
+  "title": "Zoologická zahrada hl. m. Prahy",
+  "web": "http://eshop.zoopraha.cz/vstupenky/jednorazove-vstupne.html",
+  "status": 404,
+  "final": "https://eshop.zoopraha.cz/vstupenky/jednorazove-vstupne.html",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "zrcadlove-bludiste-na-petrine",
+  "title": "Zrcadlové bludiště na Petříně",
+  "web": "http://www.petrinska-rozhledna.cz",
+  "status": 200,
+  "final": "https://turistickamapa.cz/petrinska-rozhledna-petrin/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "chodovska-vodni-tvrz-jizni-mesto",
+  "title": "Chodovská vodní tvrz (hrad) - Jižní město",
+  "web": "http://www.chodovskatvrz.cz/",
+  "status": 200,
+  "final": "https://kulturnijiznimesto.cz",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://kulturnijiznimesto.cz/programy/setkani-s-petrem-naroznym/",
+   "https://kulturnijiznimesto.cz/chodovska-tvrz/",
+   "https://kulturnijiznimesto.cz/kc-zahrada/"
+  ]
+ },
+ {
+  "slug": "chvalsky-zamek-cerny-most-chvaly",
+  "title": "Chvalský zámek - Černý most - Chvaly",
+  "web": "http://www.chvalskyzamek.cz/",
+  "status": 200,
+  "final": "https://chvalskyzamek.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://chvalskyzamek.cz/kontakty-informace",
+   "https://chvalskyzamek.cz/kontakty-informace/",
+   "https://chvalskyzamek.cz/cenik/"
+  ]
+ },
+ {
+  "slug": "letohradek-a-obora-hvezda",
+  "title": "Letohrádek a Obora Hvězda",
+  "web": "http://www.pamatniknarodnihopisemnictvi.cz",
+  "status": 200,
+  "final": "https://www.muzeumliteratury.cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.muzeumliteratury.cz/pro-navstevniky",
+   "https://www.muzeumliteratury.cz/oteviraci-doba-a-vstupne",
+   "https://www.muzeumliteratury.cz/informace-v-ceskem-znakovem-jazyce"
+  ]
+ },
+ {
+  "slug": "petrinska-rozhledna-praha-1-mala-strana",
+  "title": "Petřínská rozhledna - napodobenina Eiffelovy věže v Paříži",
+  "web": "http://www.panoramika.cz/firma/petrinska-rozhledna/10020/",
+  "status": 200,
+  "final": "https://coinmate.io/cs?affiliate=VUZkUlVURlNYME5yVDNGVlprOWhVbE5JYTJSNVFRPT0&clickid=wgm04i16so9vfu6n3q7o32b4_f90034fa-216c-474c-97fb-6d970d5ff4be",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "pruhonicky-zamek-a-park",
+  "title": "Průhonický zámek a park",
+  "web": "http://www.praguecityline.cz/wp-content/gallery/zabava-pruhonicky-park/pruhonicky-zamek110927_001.jpg",
+  "status": 200,
+  "final": "https://www.praguecityline.cz/wp-content/gallery/zabava-pruhonicky-park/pruhonicky-zamek110927_001.jpg",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "rozhledna-tower-park-praha-zizkovsky-vysilac-v-praze",
+  "title": "Rozhledna - Tower Park Praha - Žižkovský vysílač v Praze",
+  "web": "http://www.towerpark.cz",
+  "status": 200,
+  "final": "https://towerpark.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "rozhledna-cibulka-v-praze-kosirich",
+  "title": "Rozhledna Cibulka v Praze-Košířích",
+  "web": "http://cs.wikipedia.org/wiki/1822",
+  "status": 429,
+  "final": "https://cs.wikipedia.org/wiki/1822",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "rozhledna-obora-v-zoo-praha",
+  "title": "Rozhledna Obora v ZOO Praha",
+  "web": "https://www.zoopraha.cz/aktualne/ostatni-clanky/11211-vyjadreni-k-rozhledne-obora",
+  "status": 200,
+  "final": "https://www.zoopraha.cz/aktualne/ostatni-clanky/11211-vyjadreni-k-rozhledne-obora",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zoopraha.cz/navsteva/oteviraci-doba",
+   "https://www.zoopraha.cz/navsteva/vstupne",
+   "https://www.zoopraha.cz/navsteva/pro-navstevniky-s-hendikepem"
+  ]
+ },
+ {
+  "slug": "trojsky-zamek",
+  "title": "Trojský zámek - barokní stavba",
+  "web": "http://www.ghmp.cz/zamek-troja/",
+  "status": 429,
+  "final": "https://www.ghmp.cz/artoteka/zamek-troja/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "vysehrad-pevnost-tajemne-misto-z-baji-a-povesti",
+  "title": "Vyšehrad (pevnost) - tajemné místo z bájí a pověstí",
+  "web": "http://www.praha-vysehrad.cz",
+  "status": 200,
+  "final": "https://praha-vysehrad.cz/cs/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://praha-vysehrad.cz/cs/prohlidky/",
+   "https://praha-vysehrad.cz/cs/aktualne/vysehradsky-svarak-za-pulku/",
+   "https://praha-vysehrad.cz/cs/aktualne/novorocni-darek-pro-prazany:338/"
+  ]
+ },
+ {
+  "slug": "zamek-ctenice",
+  "title": "Zámek Ctěnice",
+  "web": "https://www.prague.eu/cs/objekt/mista/503/muzeum-mesta-prahy-zamecky-areal-ctenice",
+  "status": 200,
+  "final": "https://prague.eu/cs/objevujte/muzeum-mesta-prahy-zamecky-areal-ctenice/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://prague.eu/cs/informace/",
+   "https://prague.eu/cs/prakticke-informace/",
+   "https://prague.eu/cs/oficialni-turisticke-informace/"
+  ]
+ },
+ {
+  "slug": "apple-museum-unikatni-soukroma-sbirka",
+  "title": "Apple museum - Unikátní soukromá sbírka",
+  "web": "http://www.applemuseum.com",
+  "status": 200,
+  "final": "http://www.applemuseum.com/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "atlantis-center-dum-zazitku-matematicko-fyzikalni-interaktivni-expozice",
+  "title": "Atlantis Center - Dům zážitků - matematicko-fyzikální interaktivní expozice",
+  "web": "http://www.atlantiscenter.cz/",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "automuzeum-praga",
+  "title": "Automuzeum Praga",
+  "web": "http://automuseumpraga.cz",
+  "status": 200,
+  "final": "https://automuseumpraga.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "ceske-muzeum-hudby-v-kostele-sv-mari-magdaleny",
+  "title": "České muzeum hudby - v kostele sv. Máří Magdaleny - N.Muzeum",
+  "web": "http://www.nm.cz/Hlavni-strana/Navstivte-nas/Ceske-muzeum-hudby.html",
+  "status": 404,
+  "final": "https://www.nm.cz/Hlavni-strana/Navstivte-nas/Ceske-muzeum-hudby.html",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.nm.cz/navstivte-nas/oteviraci-doba",
+   "https://www.nm.cz/muzeum-online/virtualni-prohlidky",
+   "https://www.nm.cz/navstivte-nas/objekty/vsechny-oteviraci-doby"
+  ]
+ },
+ {
+  "slug": "choco-story-muzeum-cokolady",
+  "title": "Choco-Story - muzeum čokolády",
+  "web": "http://www.choco-story-praha.cz",
+  "status": 200,
+  "final": "https://www.choco-story-praha.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.choco-story-praha.cz/co-uvidite-v-muzeu",
+   "https://www.choco-story-praha.cz/pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "czech-repubrick-lego-vystava-ceskych-pamatek",
+  "title": "CZECH REPUBRICK - Lego výstava českých památek",
+  "web": "https://www.czechrepubrick.cz",
+  "status": 200,
+  "final": "https://www.czechrepubrick.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "dum-vlacku-modely-zeleznic-od-petriny-2-patro-stanice-metra-linky-a",
+  "title": "DŮM VLÁČKŮ - modely železnic - OD Petřiny 2.patro – stanice metra linky A",
+  "web": "http://www.dumvlacku.cz",
+  "status": 200,
+  "final": "https://coinmate.io/cs?affiliate=VUZkUlVURlNYME5yVDNGVlprOWhVbE5JYTJSNVFRPT0&clickid=wvqede59gsjg6u6njjj8eq9g_f90034fa-216c-474c-97fb-6d970d5ff4be",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "galerie-panenek-dollsland-v-praze-nejvetsi-stala-vystava-panenek-a-auticek",
+  "title": "Galerie panenek DollsLand v Praze - největší výstava panenek a autíček",
+  "web": "http://www.dollsland.eu",
+  "status": 200,
+  "final": "https://www.dollsland.eu/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "kralovstvi-zeleznic-expozice-a-prodejna",
+  "title": "KRÁLOVSTVÍ ŽELEZNIC - EXPOZICE A PRODEJNA",
+  "web": "http://www.kralovstvi-zeleznic.cz",
+  "status": 200,
+  "final": "https://www.kralovstvi-zeleznic.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.kralovstvi-zeleznic.cz/vstupne/"
+  ]
+ },
+ {
+  "slug": "mullerova-vila-narodni-kulturni-pamatka",
+  "title": "Müllerova vila - národní kulturní památka",
+  "web": "http://muzeumprahy.cz/1094-mullerova-vila/",
+  "status": 200,
+  "final": "https://www.muzeumprahy.cz/objekty/mullerova-vila-5",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.muzeumprahy.cz/o-nas-dalsi-informace/",
+   "https://www.muzeumprahy.cz/o-nas-informace-pro-media/",
+   "https://www.muzeumprahy.cz/o-nas-informace-pro-media-tiskove-zpravy/"
+  ]
+ },
+ {
+  "slug": "muzeum-alchymie-speculum-alchemiae-nejtajemnejsi-dum-v-praze",
+  "title": "Muzeum alchymie - Speculum Alchemiae - nejtajemnější dům v Praze!",
+  "web": "http://www.alchemiae.cz",
+  "status": 200,
+  "final": "http://www.alchemiae.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.alchemiae.cz/cs/kontakty-a-informace"
+  ]
+ },
+ {
+  "slug": "muzeum-her-cibiens-corner",
+  "title": "Muzeum Her - Cibienś Corner - OC Šestka",
+  "web": "http://www.muzeumher.cz",
+  "status": 200,
+  "final": "https://muzeumher.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "muzeum-karla-zemana-kouzla-filmoveho-maga",
+  "title": "Muzeum Karla Zemana - kouzla filmového mága",
+  "web": "http://www.muzeumkarlazemana.cz",
+  "status": 200,
+  "final": "https://muzeumkarlazemana.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://muzeumkarlazemana.cz/mkz/pro-navstevniky-se-sluchovym-postizenim/",
+   "https://muzeumkarlazemana.cz/komentovane-prohlidky/",
+   "https://muzeumkarlazemana.cz/kontakt-vstupne/partneri/"
+  ]
+ },
+ {
+  "slug": "muzeum-mhd",
+  "title": "Muzeum MHD - V tramvajové vozovně v Praze-Střešovicích",
+  "web": "http://www.dpp.cz/muzeum-mhd",
+  "status": 200,
+  "final": "https://www.dpp.cz/zabava-a-zazitky/historie-dpp/muzeum-mhd",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.dpp.cz/jizdne/cenik-jizdneho",
+   "https://www.dpp.cz/cestovani",
+   "https://www.dpp.cz/spolecnost/o-spolecnosti/povinne-zverejnovane-informace"
+  ]
+ },
+ {
+  "slug": "narodni-technicke-muzeum-v-praze",
+  "title": "Národní technické muzeum v Praze",
+  "web": "http://www.ntm.cz/",
+  "status": 200,
+  "final": "https://www.ntm.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.ntm.cz/pro-navstevniky",
+   "https://www.ntm.cz/pro-navstevniky/prehled-vstupneho",
+   "https://www.ntm.cz/pro-navstevniky/oteviraci-doba"
+  ]
+ },
+ {
+  "slug": "narodni-zemedelske-muzeum-letna",
+  "title": "Národní zemědělské muzeum - Letná",
+  "web": "http://www.nzm.cz/praha/",
+  "status": 200,
+  "final": "https://www.nzm.cz/navstivte-nas/nase-muzea/nzm-praha",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.nzm.cz/navstivte-nas/oteviraci-doba",
+   "https://www.nzm.cz/navstivte-nas/virtualni-prohlidky",
+   "https://www.nzm.cz/navstivte-nas/oteviraci-doba/darkova-vstupenka"
+  ]
+ },
+ {
+  "slug": "postovni-muzeum-praha",
+  "title": "Poštovní muzeum Praha - v tzv. Vávrově domě",
+  "web": "http://www.postovnimuzeum.cz/",
+  "status": 200,
+  "final": "https://www.postovnimuzeum.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.postovnimuzeum.cz/pro-navstevniky3",
+   "https://www.postovnimuzeum.cz/pro-navstevniky/vstupne",
+   "https://www.postovnimuzeum.cz/pro-navstevniky/uzitecne-informace3"
+  ]
+ },
+ {
+  "slug": "soukrome-muzeum-lega-praha",
+  "title": "Soukromé muzeum Lega Praha - muzeum kostek",
+  "web": "http://www.muzeumlega.cz/",
+  "status": 200,
+  "final": "https://museumofbricks.cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://museumofbricks.cz/faq/"
+  ]
+ },
+ {
+  "slug": "stara-cistirna-ekotechnicke-museum",
+  "title": "Stará čistírna - Ekotechnické museum",
+  "web": "http://www.staracistirna.cz",
+  "status": 200,
+  "final": "https://staracistirna.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://staracistirna.cz/prohlidky-stare-cistirny-v-bubenci/",
+   "https://staracistirna.cz/poptavkovy-formular-new/"
+  ]
+ },
+ {
+  "slug": "adventure-golf-u-milina",
+  "title": "ADVENTURE GOLF U MILÍNA",
+  "web": "https://www.adventuregolf-milin.cz",
+  "status": 200,
+  "final": "https://www.adventuregolf-milin.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.adventuregolf-milin.cz/wp-content/uploads/2016/04/infographic.jpg",
+   "https://www.adventuregolf-milin.cz/info@adventuregolf-milin.cz"
+  ]
+ },
+ {
+  "slug": "bludiste-a-labyrinty-na-zamku-loucen",
+  "title": "Bludiště a labyrinty na zámku Loučeň",
+  "web": "http://www.zamekloucen.cz/",
+  "status": 200,
+  "final": "https://www.zamekloucen.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamekloucen.cz/zamek",
+   "https://www.zamekloucen.cz/cenik-oteviraci-doba-zamek",
+   "https://www.zamekloucen.cz/prohlidky"
+  ]
+ },
+ {
+  "slug": "cinibulkova-stezka-a-lakave-skalni-labyrinty",
+  "title": "Cinibulkova stezka a lákavé skalní labyrinty",
+  "web": "http://www.stezky.info/naucnestezky/ns-cinibulkova.htm",
+  "status": 200,
+  "final": "https://www.stezky.info/naucne-stezky-stredni-cechy/naucne-stezky-okres-melnik/ns-cinibulkova.htm",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.stezky.info/",
+   "https://www.stezky.info/ns/naucne-stezky-praha",
+   "https://www.stezky.info/ns/naucne-stezky-stredni-cechy"
+  ]
+ },
+ {
+  "slug": "zabavni-duhovy-park",
+  "title": "Duhový Park - dětský sportovně-zážitkový areál pro děti od 2 let",
+  "web": "http://www.duhovypark.cz/",
+  "status": 200,
+  "final": "https://duhovypark.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "ekovlackem-z-benesova-do-konopiste",
+  "title": "Ekovláčkem z Benešova do Konopiště",
+  "web": "http://www.ekovlacekbenesov.cz",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "farma-blanik-zabavni-park-pro-deti",
+  "title": "Farma Blaník - zábavní park pro děti",
+  "web": "http://www.farmablanik.cz",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "farma-park-sobehrdy",
+  "title": "Farma Park Soběhrdy",
+  "web": "http://www.farmapark.eu",
+  "status": 403,
+  "final": "https://www.farmapark.eu/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "fistron-park-zookoutek-zviratkov",
+  "title": "Fištrón park – Zookoutek Zvířátkov",
+  "web": "http://www.spolek-fistron.cz",
+  "status": 200,
+  "final": "http://www.spolek-fistron.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "webhosting",
+  "info_pages": []
+ },
+ {
+  "slug": "heroland-zeme-her",
+  "title": "Heroland - Země her",
+  "web": "https://www.heroland.cz/",
+  "status": 200,
+  "final": "https://www.heroland.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.heroland.cz/vstupne",
+   "https://www.heroland.cz/kontakt",
+   "https://www.heroland.cz/informace-o-zpracovani-osobnich-udaju"
+  ]
+ },
+ {
+  "slug": "letni-koupaliste-a-bazen-melnik",
+  "title": "Letní Koupaliště a bazén Mělník",
+  "web": "http://www.bazen-melnik.cz",
+  "status": 200,
+  "final": "https://www.bazen-melnik.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.bazen-melnik.cz/oteviraci-doba/",
+   "https://www.bazen-melnik.cz/cenik/"
+  ]
+ },
+ {
+  "slug": "medvedarium-beroun",
+  "title": "Medvědárium Beroun",
+  "web": "https://www.mesto-beroun.cz/pro-turisty/tipy-na-volny-cas/medvedarium-0_551.html",
+  "status": 200,
+  "final": "https://www.mesto-beroun.cz/pro-turisty/tipy-na-volny-cas/medvedarium-0_551.html",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.mesto-beroun.cz/mesto-a-urad/povinne-informace/",
+   "https://www.mesto-beroun.cz/mesto-a-urad/povinne-informace/poskytnute-informace-podle-zakona-c-106-1999-sb/",
+   "https://www.mesto-beroun.cz/mesto-a-urad/povinne-informace/eticka-linka/"
+  ]
+ },
+ {
+  "slug": "skritkov-detska-herna",
+  "title": "Skřítkov dětská herna",
+  "web": "https://www.skritkov.cz/index.php",
+  "status": 200,
+  "final": "https://skritkov.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://skritkov.cz/pravidla-pro-navstevniky/",
+   "https://skritkov.cz/cenik-vstupneho/",
+   "https://skritkov.cz/informace-k-oslavam/"
+  ]
+ },
+ {
+  "slug": "tipsport-laguna-beroun-aquapark-beroun",
+  "title": "Tipsport laguna Beroun - Aquapark Beroun",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "vodni-dum-u-vodni-nadrze-svihov",
+  "title": "Vodní dům u vodní nádrže Švihov",
+  "web": "https://www.vodni-dum.cz",
+  "status": 200,
+  "final": "https://www.csopvlasim.cz/vodni-dum",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.csopvlasim.cz/vodni-dum/vstupne-navstevni-doba",
+   "https://www.csopvlasim.cz/pronajem-prostor-ve-vodnim-dome"
+  ]
+ },
+ {
+  "slug": "vodni-svet-kolin-aquapark",
+  "title": "Vodní svět Kolín - Aquapark a Letní Plovárna",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "zabavni-park-detsky-raj-na-zamku-berchtold",
+  "title": "Zábavní park a Sportcentrum - DĚTSKÝ RÁJ na zámku Berchtold",
+  "web": "https://zamekberchtold.cz/o-zamku/detsky-raj/",
+  "status": 200,
+  "final": "https://zamekberchtold.cz/detsky-raj/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://zamekberchtold.cz/prohlidky-historie-zamku/",
+   "https://zamekberchtold.cz/sportcentrum/cenik/",
+   "https://zamekberchtold.cz/kontakty-2/"
+  ]
+ },
+ {
+  "slug": "zabavni-park-mirakulum-milovice",
+  "title": "Zábavní park MIRAKULUM, Milovice",
+  "web": "http://www.mirakulum.cz/",
+  "status": 401,
+  "final": "http://www.mirakulum.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "zoo-chleby-zoo-plna-zazitku",
+  "title": "Zoo Chleby - zoo plná zážitků",
+  "web": "http://www.zoochleby.cz",
+  "status": 200,
+  "final": "https://www.zoochleby.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zoochleby.cz/oteviraci-doba-a-ceny",
+   "https://www.zoochleby.cz/info-pro-skupiny",
+   "https://www.zoochleby.cz/komentovane-prohlidky"
+  ]
+ },
+ {
+  "slug": "zoopark-zajezd-mala-rodinna-zoo-nedaleko-kladna",
+  "title": "Zoopark Zájezd - malá rodinná Zoo nedaleko Kladna",
+  "web": "http://zoopark-zajezd.cz",
+  "status": 200,
+  "final": "http://www.zoopark-zajezd.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zoopark-zajezd.cz/oteviraci-doba/",
+   "https://www.zoopark-zajezd.cz/vstupne/"
+  ]
+ },
+ {
+  "slug": "zoopark-zelcin",
+  "title": "Zoopark Zelčín",
+  "web": "http://www.zooparkzelcin.cz/",
+  "status": 200,
+  "final": "https://www.zooparkzelcin.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zooparkzelcin.cz/oteviraci-doba",
+   "https://www.zooparkzelcin.cz/cenik",
+   "https://www.zooparkzelcin.cz/ochrana-osobnich-udaju"
+  ]
+ },
+ {
+  "slug": "zrcadlovy-labyrint-v-prizemi-divadla-pavla-koziska",
+  "title": "Zrcadlový labyrint v přízemi Divadla Pavla Kožíška",
+  "web": "http://www.zrcadlovylabyrint.cz",
+  "status": 200,
+  "final": "https://zrcadlovylabyrint.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://zrcadlovylabyrint.cz/vstupne/",
+   "https://zrcadlovylabyrint.cz/oteviraci-doba/"
+  ]
+ },
+ {
+  "slug": "hrad-cesky-sternberk",
+  "title": "Hrad Český Šternberk",
+  "web": "http://www.hradceskysternberk.cz/",
+  "status": 200,
+  "final": "https://hradceskysternberk.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://hradceskysternberk.cz/oteviracidoba.html",
+   "https://hradceskysternberk.cz/vstupne.html",
+   "https://hradceskysternberk.cz/prohlidky.html"
+  ]
+ },
+ {
+  "slug": "hrad-houska",
+  "title": "Hrad Houska",
+  "web": "https://www.hradhouska.cz/",
+  "status": 200,
+  "final": "https://hradhouska.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "hrad-karlstejn-narodni-kulturni-pamatka-nkp",
+  "title": "Hrad Karlštejn - národní kulturní památka",
+  "web": "https://www.hrad-karlstejn.cz/cs",
+  "status": 200,
+  "final": "https://www.hrad-karlstejn.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hrad-karlstejn.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.hrad-karlstejn.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.hrad-karlstejn.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "hrad-kokorin-romanticka-hradni-zricenina",
+  "title": "Hrad Kokořín - romantická hradní zřícenina",
+  "web": "http://www.hrad-kokorin.cz",
+  "status": 200,
+  "final": "https://hrad-kokorin.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://hrad-kokorin.cz/cenik/"
+  ]
+ },
+ {
+  "slug": "hrad-krakovec-zricenina-pusobiste-mistra-jana-husa",
+  "title": "Hrad Krakovec - zřícenina - působiště mistra Jana Husa",
+  "web": "http://www.hrad-krakovec.cz/",
+  "status": 200,
+  "final": "http://www.hrad-krakovec.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.hrad-krakovec.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.hrad-krakovec.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.hrad-krakovec.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "hrad-krivoklat-narodni-kulturni-pamatka",
+  "title": "Hrad Křivoklát - národní kulturní památka",
+  "web": "https://www.hrad-krivoklat.cz/cs",
+  "status": 200,
+  "final": "https://www.hrad-krivoklat.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hrad-krivoklat.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.hrad-krivoklat.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.hrad-krivoklat.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "jenstejn-vodni-hrad-a-zricenina",
+  "title": "Jenštejn – vodní hrad a zřícenina",
+  "web": "http://jenstejn.muzeumbrandys.cz/cz/",
+  "status": "error",
+  "error": "SSLError"
+ },
+ {
+  "slug": "nalzovicky-zamek-ustav-socialni-pece-nalzovice",
+  "title": "Nalžovický zámek - Ústav sociální péče Nalžovice",
+  "web": "http://domov-nalzovice.cz",
+  "status": 200,
+  "final": "https://www.domov-nalzovice.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.domov-nalzovice.cz/informace-pro-zajemce-o-sluzbu/"
+  ]
+ },
+ {
+  "slug": "rozhledna-na-senecke-hore-u-pavlikova",
+  "title": "Rozhledna na Senecké hoře u Pavlíkova",
+  "web": "http://www.pavlikov.cz/titulni-strana/navstivte/rozhledna/",
+  "status": 200,
+  "final": "https://www.pavlikov.cz/pro-turisty/rozhledna/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.pavlikov.cz/aktualne/hlaseni-rozhlasu-munipolis/mobilni-aplikace-munipolis-informace-pro-obcany/",
+   "https://www.pavlikov.cz/urad-mestyse/povinne-informace/",
+   "https://www.pavlikov.cz/urad-mestyse/informace-o-zpracovani-osobnich-udaju/"
+  ]
+ },
+ {
+  "slug": "rozhledna-velky-blanik",
+  "title": "Rozhledna Velký Blaník",
+  "web": "http://www.lounovicepodblanikem.cz/rozhledna/",
+  "status": 200,
+  "final": "https://www.lounovicepodblanikem.cz/rozhledna/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.lounovicepodblanikem.cz/urad-mestyse/povinne-informace/",
+   "https://www.lounovicepodblanikem.cz/farni-urad/zakladni-informace/",
+   "https://www.lounovicepodblanikem.cz/infocentrum/"
+  ]
+ },
+ {
+  "slug": "rozhledna-vesely-vrch-u-mokrska",
+  "title": "Rozhledna Veselý vrch u Mokrska",
+  "web": "http://www.chotilsko.cz/rozhledna-na-veselem-vrchu/d-17577",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "zamek-bela-pod-bezdezem-mlada-boleslav",
+  "title": "Zámek Bělá pod Bezdězem - Mladá Boleslav",
+  "web": "http://www.mkzbela.cz/zamek/",
+  "status": 403,
+  "final": "http://www.mkzbela.cz/zamek/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "cisarsky-a-kralovsky-zamek-brandys-nad-labem-",
+  "title": "Zámek Brandýs nad Labem - sídlo císařů a králů",
+  "web": "http://www.brandyszamek.cz/",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "zamek-breznice",
+  "title": "Zámek Březnice (Příbram) - národní kulturní památka",
+  "web": "http://www.zamek-breznice.cz/",
+  "status": 200,
+  "final": "http://www.zamek-breznice.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zamek-breznice.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.zamek-breznice.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.zamek-breznice.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-dobris",
+  "title": "Zámek Dobříš",
+  "web": "http://www.zamekdobris.cz/",
+  "status": 200,
+  "final": "https://www.zamekdobris.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamekdobris.cz/oteviraci-doba/",
+   "https://www.zamekdobris.cz/vstupne/",
+   "https://www.zamekdobris.cz/svatby/"
+  ]
+ },
+ {
+  "slug": "zamek-jemniste",
+  "title": "Zámek Jemniště",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "zamek-konopiste-narodni-kulturni-pamatka",
+  "title": "Zámek Konopiště - národní kulturní památka",
+  "web": "http://www.zamek-konopiste.cz/",
+  "status": 200,
+  "final": "https://www.zamek-konopiste.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamek-konopiste.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.zamek-konopiste.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.zamek-konopiste.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-melnik-a-vinne-sklepy-jiriho-lobkowicze",
+  "title": "Zámek Mělník - Jiří Lobkowicz",
+  "web": "http://www.lobkowicz-melnik.cz/",
+  "status": 200,
+  "final": "https://lobkowicz-melnik.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "zamek-veltrusy",
+  "title": "Zámek Veltrusy",
+  "web": "http://www.zamek-veltrusy.cz/",
+  "status": 200,
+  "final": "http://www.zamek-veltrusy.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zamek-veltrusy.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.zamek-veltrusy.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.zamek-veltrusy.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-zleby-zhmotneni-vsech-pohadek",
+  "title": "Zámek ŽLEBY - zhmotnění všech pohádek",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "arcade-hry-nejvetsi-retro-arkadova-herna-a-muzeum-ve-stredni-evrope",
+  "title": "ARCADE HRY - Legendární videoherna a muzeum arkádových automatů",
+  "web": "https://www.arcadehry.cz",
+  "status": 200,
+  "final": "https://www.arcadehry.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.arcadehry.cz/?page=260",
+   "https://www.arcadehry.cz/stranky/kontakt/rady-pro-prijezd",
+   "https://www.arcadehry.cz/?htmlRenderer-openingDays-from=2026-12-14&htmlRenderer-openingDays-to=2027-01-31&do=htmlRenderer-openingDays-generateMonth"
+  ]
+ },
+ {
+  "slug": "cd-muzeum-luzna-u-rakovnika-nejvetsi-zeleznicni-muzeum-v-cr",
+  "title": "ČD muzeum Lužná u Rakovníka - největší železniční muzeum v ČR",
+  "web": "http://www.cdmuzeum.cz/muzeum/exponaty/-6757/",
+  "status": "error",
+  "error": "ConnectTimeout"
+ },
+ {
+  "slug": "jeskyne-konepruske-berounsko-a-horovicko-beroun",
+  "title": "Jeskyně Koněpruské - Berounsko a Hořovicko – Beroun",
+  "web": "https://www.caves.cz/jeskyne/konepruske-jeskyne",
+  "status": 404,
+  "final": "https://www.caves.cz/jeskyne/konepruske-jeskyne",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": [
+   "https://www.caves.cz/sluzby-a-nabidky/oteviraci-doba-jeskyni",
+   "https://www.caves.cz/system/files?file=2026-11/SJCR_cenik2026_cz_4Q_0.pdf",
+   "https://www.caves.cz/sprava-jeskyni-cr/o-nas"
+  ]
+ },
+ {
+  "slug": "muzeum-ceskeho-venkova-zamek-kacina-",
+  "title": "Muzeum českého venkova - Zámek Kačina - NZM Kačina",
+  "web": "http://www.nzm.cz/kacina/",
+  "status": 200,
+  "final": "https://www.nzm.cz/navstivte-nas/nase-muzea/nzm-kacina",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.nzm.cz/navstivte-nas/oteviraci-doba",
+   "https://www.nzm.cz/navstivte-nas/virtualni-prohlidky",
+   "https://www.nzm.cz/navstivte-nas/oteviraci-doba/darkova-vstupenka"
+  ]
+ },
+ {
+  "slug": "muzeum-hracek-na-zamku-benatky-nad-jizerou",
+  "title": "Muzeum hraček na zámku Benátky nad Jizerou",
+  "web": "http://muzeumhracek.webpark.cz/",
+  "status": 401,
+  "final": "http://muzeumhracek.webpark.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "muzeum-moto-veteranu-v-pavlikove-u-rakovnika-muzeum-splneny-sen",
+  "title": "Muzeum moto veteránů v Pavlíkově u Rakovníka - Muzeum Splněný sen - Veerán klub Pavlíkov",
+  "web": "http://www.moto-veterani.cz",
+  "status": 200,
+  "final": "https://moto-veterani.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://moto-veterani.cz/?page_id=17"
+  ]
+ },
+ {
+  "slug": "muzeum-lidovych-kroju-knezeves-z-cech-moravy-slezska-a-slovenska",
+  "title": "Muzeum Ostrov lidových krojů",
+  "web": "https://www.muzeumkroju.cz/",
+  "status": 200,
+  "final": "https://www.muzeumkroju.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.muzeumkroju.cz/vstupne"
+  ]
+ },
+ {
+  "slug": "narodni-zemedelske-muzeum-caslav",
+  "title": "Národní zemědělské muzeum - Čáslav",
+  "web": "http://www.nzm.cz/caslav/",
+  "status": 200,
+  "final": "https://www.nzm.cz/navstivte-nas/nase-muzea/nzm-caslav",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.nzm.cz/navstivte-nas/oteviraci-doba",
+   "https://www.nzm.cz/navstivte-nas/virtualni-prohlidky",
+   "https://www.nzm.cz/navstivte-nas/oteviraci-doba/darkova-vstupenka"
+  ]
+ },
+ {
+  "slug": "aquapark-tabor",
+  "title": "Aquapark Tábor",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "bobova-draha-lipno-nad-vltavou-",
+  "title": "Bobová dráha Lipno nad Vltavou",
+  "web": "http://www.slideland.cz/",
+  "status": 200,
+  "final": "http://www.slideland.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.slideland.cz/cenik/",
+   "http://www.slideland.cz/oteviraci-doba/"
+  ]
+ },
+ {
+  "slug": "funpark-panda",
+  "title": "FUNPARK PANDA",
+  "web": "http://www.funparkpanda.cz",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "funspotlipno-adventure-golf-lipno-nad-vltavou",
+  "title": "Funspotlipno Adventure golf - Lipno nad Vltavou",
+  "web": "http://www.funspotlipno.cz/",
+  "status": 200,
+  "final": "https://www.funspotlipno.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.funspotlipno.cz/adventure-golf/cenik",
+   "https://www.funspotlipno.cz/adventure-golf/oteviraci-doba",
+   "https://www.funspotlipno.cz/oteviraci-doba"
+  ]
+ },
+ {
+  "slug": "hopsarium-zabavni-park-v-ceskych-budejovicich",
+  "title": "Hopsárium - zábavní park v Českých Budějovicích",
+  "web": "http://www.hopsarium.cz",
+  "status": 200,
+  "final": "https://www.hopsarium.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hopsarium.cz/ceske-budejovice",
+   "https://www.hopsarium.cz/lipno",
+   "https://www.hopsarium.cz/decin"
+  ]
+ },
+ {
+  "slug": "houbovy-park-rosec",
+  "title": "Houbový Park Roseč",
+  "web": "http://www.houbovypark.cz",
+  "status": 200,
+  "final": "http://www.houbovypark.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "housuv-mlyn-zazitkovy-husitsky-skanzen-v-tabore",
+  "title": "Housův filmový mlýn – zážitkový husitský skanzen v Táboře",
+  "web": "http://www.housuvmlyn.cz/",
+  "status": 200,
+  "final": "https://www.housuvmlyn.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "kolobezky-cesky-krumlov-klet",
+  "title": "Koloběžky Český Krumlov - Kleť",
+  "web": "http://www.kolobezky-krumlov.cz",
+  "status": 200,
+  "final": "https://kolobezky-klet.cz/cs",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://kolobezky-klet.cz/cs/cenik",
+   "https://kolobezky-klet.cz/cs/pravni-informace"
+  ]
+ },
+ {
+  "slug": "lazne-trebon-komplex-aurora-a-bertiny-lazne",
+  "title": "Lázně Třeboň - Komplex Aurora a Bertiny Lázně",
+  "web": "http://www.aurora.cz/",
+  "status": 200,
+  "final": "https://www.laznetrebon.cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.laznetrebon.cz/news/133/47/Slatinna-koupel-s-masazi-v-novem",
+   "https://www.laznetrebon.cz/cz/pobyty",
+   "https://www.laznetrebon.cz/news/133/47/SKVeLy-DaREK-Slatinna-koupel-s-masazi"
+  ]
+ },
+ {
+  "slug": "medvedi-prikop-na-zamku-cesky-krumlov-i-nadvori-zamku",
+  "title": "Medvědí příkop na zámku Český Krumlov - I. nádvoří zámku",
+  "web": "http://www.zamek-ceskykrumlov.eu",
+  "status": 200,
+  "final": "https://www.zamek-ceskykrumlov.eu/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "cyklistickou-naucnou-stezkou-okolo-trebone",
+  "title": "Naučnou stezkou Okolo Třeboně - cyklotrasa",
+  "web": "http://www.trebonsko.cz/rybnik-svet",
+  "status": 200,
+  "final": "https://www.trebonsko.cz/rybnik-svet",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.trebonsko.cz/kategorie/infocentra/",
+   "https://www.trebonsko.cz/zamek-trebon-aktualni-oteviraci-doba"
+  ]
+ },
+ {
+  "slug": "pohadkova-kovarna-selibov",
+  "title": "Pohádková kovárna Selibov",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "pohadkovy-dum-v-telci",
+  "title": "Pohádkový dům v Telči",
+  "web": "http://www.telcsky-dum.cz/",
+  "status": 200,
+  "final": "https://www.telcsky-dum.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.telcsky-dum.cz/cenik"
+  ]
+ },
+ {
+  "slug": "sportovne-relaxacni-areal-hluboka-nad-vltavou",
+  "title": "Sportovně relaxační areál - Hluboká nad Vltavou",
+  "web": "http://www.areal-hluboka.cz/",
+  "status": 200,
+  "final": "https://www.parkhluboka.cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.parkhluboka.cz/cenik-a-oteviraci-doba"
+  ]
+ },
+ {
+  "slug": "stezka-korunami-stromu-lipno",
+  "title": "Stezka korunami stromů Lipno",
+  "web": "http://www.stezkakorunamistromu.cz/",
+  "status": 200,
+  "final": "https://www.stezkakorunamistromu.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "velbloudi-raj-zahostice",
+  "title": "Velbloudí Ráj Záhostice",
+  "web": "http://www.velbloudi.cz",
+  "status": 200,
+  "final": "https://velbloudi.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "vyhlidkovy-silnicni-vlacek-frymburk-lipno-nad-vltavou",
+  "title": "Vyhlídkový silniční vláček Frymburk – Lipno nad Vltavou",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "zazitkovy-park-zemeraj-kovarov",
+  "title": "Zážitkový park Zeměráj - Kovářov",
+  "web": "http://www.zemeraj.cz/",
+  "status": 200,
+  "final": "https://www.zemeraj.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zemeraj.cz/vstupne/",
+   "https://www.zemeraj.cz/otviraci-doba/"
+  ]
+ },
+ {
+  "slug": "zoo-dvorec-u-borovan-park-exotickych-zvirat",
+  "title": "Zoo Dvorec u Borovan - park exotických zvířat",
+  "web": "http://www.zoodvorec.cz",
+  "status": "error",
+  "error": "ConnectTimeout"
+ },
+ {
+  "slug": "zoo-ohrada-hluboka-nad-vltavou",
+  "title": "ZOO Ohrada Hluboká nad Vltavou",
+  "web": "http://www.zoohluboka.cz/",
+  "status": 200,
+  "final": "https://zoohluboka.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://zoohluboka.cz/oteviraci-doba",
+   "https://zoohluboka.cz/vstupne",
+   "https://zoohluboka.cz/vecerni-komentovane-prohlidky"
+  ]
+ },
+ {
+  "slug": "zoo-protivin-krokodyli-zoologicka-zahrada",
+  "title": "ZOO Protivín - krokodýlí zoologická zahrada",
+  "web": "http://www.krokodylizoo.cz",
+  "status": 200,
+  "final": "https://krokodylizoo.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://krokodylizoo.cz/category/informace/",
+   "https://krokodylizoo.cz/oteviraci-doba-vstupne/"
+  ]
+ },
+ {
+  "slug": "zoopark-na-hradecku-horni-pena",
+  "title": "Zoopark Na Hrádečku - Horní Pěna",
+  "web": "http://www.zoonahradecku.cz",
+  "status": 200,
+  "final": "https://zoonahradecku.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://zoonahradecku.cz/zazitky/komentovane-prohlidky-a-komentovana-krmeni/",
+   "https://zoonahradecku.cz/zazitky/nocni-prohlidky-rezervace-terminu/",
+   "https://zoonahradecku.cz/zpracovani-cookies/"
+  ]
+ },
+ {
+  "slug": "hrad-divci-kamen",
+  "title": "Hrad Dívčí Kámen",
+  "web": "http://www.divcikamen.cz",
+  "status": 200,
+  "final": "https://www.divcikamen.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.divcikamen.cz/pro-navstevniky/navstevni-doba-a-vstupne/",
+   "https://www.divcikamen.cz/kontakty-1/kontaktni-informace/"
+  ]
+ },
+ {
+  "slug": "hrad-rozmberk-nad-vltavou-narodni-kulturni-pamatka",
+  "title": "Hrad Rožmberk nad Vltavou - národní kulturní památka",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "panstvi-bechyne-zamek",
+  "title": "Panství Bechyně - zámek",
+  "web": "http://www.panstvi-bechyne.cz/zamek/",
+  "status": 200,
+  "final": "https://zamek-bechyne.cz",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://zamek-bechyne.cz/prohlidky",
+   "https://zamek-bechyne.cz/prohlidky/o-zamku",
+   "https://zamek-bechyne.cz/prohlidky/cenik-prohlidek"
+  ]
+ },
+ {
+  "slug": "statni-hrad-a-zamek-cesky-krumlov-pamatka-unesco",
+  "title": "Státní hrad a zámek Český Krumlov, památka UNESCO",
+  "web": "https://zamek-ceskykrumlov.cz/cs",
+  "status": 200,
+  "final": "https://zamek-ceskykrumlov.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://zamek-ceskykrumlov.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://zamek-ceskykrumlov.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://zamek-ceskykrumlov.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "statni-hrad-landstejn",
+  "title": "Státní hrad Landštejn",
+  "web": "https://www.hrad-landstejn.cz/cs",
+  "status": 200,
+  "final": "https://www.hrad-landstejn.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hrad-landstejn.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.hrad-landstejn.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.hrad-landstejn.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "statni-hrad-nove-hrady",
+  "title": "Státní hrad Nové Hrady",
+  "web": "https://www.hrad-novehrady.cz/",
+  "status": 200,
+  "final": "https://www.hrad-novehrady.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hrad-novehrady.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.hrad-novehrady.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.hrad-novehrady.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "statni-zamek-trebon-perla-v-okveti-vodni-ruze",
+  "title": "Státní zámek Třeboň - perla v okvětí vodní růže",
+  "web": "https://www.zamek-trebon.cz/cs",
+  "status": 200,
+  "final": "https://www.zamek-trebon.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamek-trebon.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.zamek-trebon.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.zamek-trebon.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "rozhledna-a-zricenina-hradu-vitkuv-hradek-kamen",
+  "title": "Vítkův Hrádek - Kámen",
+  "web": "http://www.vitkuvhradek.eu",
+  "status": 200,
+  "final": "https://www.vitkuvhradek.eu/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.vitkuvhradek.eu/cenik/"
+  ]
+ },
+ {
+  "slug": "vodni-zamek-blatna-strakonicko",
+  "title": "Vodní Zámek Blatná - Strakonicko",
+  "web": "http://www.zamek-blatna.cz",
+  "status": 200,
+  "final": "https://www.zamek-blatna.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamek-blatna.cz/visit",
+   "https://www.zamek-blatna.cz/guided-tours",
+   "https://www.zamek-blatna.cz/events/svetelny-park-na-zamku-blatna-zahrada-plna-prekvapeni"
+  ]
+ },
+ {
+  "slug": "zamek-cervena-lhota-pohadkovy-zamek",
+  "title": "Zámek Červená Lhota - pohádkový zámek",
+  "web": "https://www.zamek-cervenalhota.cz/cs",
+  "status": 200,
+  "final": "https://www.zamek-cervenalhota.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamek-cervenalhota.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.zamek-cervenalhota.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.zamek-cervenalhota.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-dacice-narodni-kulturni-pamatka",
+  "title": "Zámek Dačice - národní kulturní památka",
+  "web": "https://zamek-dacice.cz/cs",
+  "status": 200,
+  "final": "https://zamek-dacice.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://zamek-dacice.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://zamek-dacice.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://zamek-dacice.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-hluboka-nad-vltavou",
+  "title": "Zámek Hluboká nad Vltavou",
+  "web": "https://www.zamek-hluboka.cz/cs",
+  "status": 200,
+  "final": "https://www.zamek-hluboka.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamek-hluboka.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.zamek-hluboka.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.zamek-hluboka.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-lnare-a-muzeum-kocky",
+  "title": "Zámek Lnáře a muzeum kočky",
+  "web": "https://zameklnare.cz/",
+  "status": 200,
+  "final": "https://zameklnare.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://zameklnare.cz/prohlidky/",
+   "https://zameklnare.cz/prohlidky/prohlidkove-trasy/",
+   "https://zameklnare.cz/ubytovani/cenik-ubytovani/"
+  ]
+ },
+ {
+  "slug": "zricenina-hradu-choustnik-hrad-dvou-panu",
+  "title": "Zřícenina hradu Choustník – hrad dvou pánů",
+  "web": "https://www.obec-choustnik.cz/zivot-v-obci/hrad-choustnik/",
+  "status": 200,
+  "final": "https://www.obec-choustnik.cz/zivot-v-obci/hrad-choustnik/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.obec-choustnik.cz/urad/povinne-informace/",
+   "https://www.obec-choustnik.cz/urad/10699-sb/zadosti-o-informace/",
+   "https://www.obec-choustnik.cz/urad/10699-sb/sazebnik-uhrad-za-poskytovani-informaci/"
+  ]
+ },
+ {
+  "slug": "zricenina-kozi-hradek",
+  "title": "Zřícenina Kozí Hrádek",
+  "web": "https://www.visittabor.eu/vylet/kozi-hradek",
+  "status": 200,
+  "final": "https://www.visittabor.eu/vylet/kozi-hradek",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.visittabor.eu/cdn-cgi/l/email-protection",
+   "https://www.visittabor.eu/infocentrum",
+   "https://www.visittabor.eu/dalsi-prakticke-informace"
+  ]
+ },
+ {
+  "slug": "chynovska-jeskyne-dolni-luznice-taborsko",
+  "title": "Chýnovská jeskyně - Dolní Lužnice - Táborsko",
+  "web": "https://www.caves.cz/jeskyne/chynovska-jeskyne",
+  "status": 200,
+  "final": "https://chynovska.caves.cz",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://chynovska.caves.cz/sluzby-a-nabidky/oteviraci-doba-jeskyni",
+   "https://chynovska.caves.cz/system/files?file=2026-11/SJCR_cenik2026_cz_4Q_0.pdf",
+   "https://chynovska.caves.cz/oteviraci-doba"
+  ]
+ },
+ {
+  "slug": "czech-repubrick-amenity-sport-arena-lipno-vystava-lega",
+  "title": "Czech RepuBRICK - Amenity Sport Arena Lipno - Výstava lega",
+  "web": "https://www.czechrepubrick.cz",
+  "status": 200,
+  "final": "https://www.czechrepubrick.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "dum-prirody-trebonska",
+  "title": "Dům přírody Třeboňska",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "jihoceske-motocyklove-museum-hostalek",
+  "title": "JIHOČESKÉ MOTOCYKLOVÉ MUSEUM - Hošťálek",
+  "web": "https://www.motomuseum-hostalek.cz",
+  "status": 200,
+  "final": "https://www.motomuseum-hostalek.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.motomuseum-hostalek.cz/index.php?nav=01&t=last_edit_all&art=1&grhead=&id_group=&t_source=base_info"
+  ]
+ },
+ {
+  "slug": "kovarna-a-loutkarske-muzeum-v-zaluzi",
+  "title": "Kovárna a loutkařské muzeum v Záluží",
+  "web": "http://www.kovarnazaluzi.cz",
+  "status": 200,
+  "final": "http://www.kovarnazaluzi.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "This domain",
+  "info_pages": []
+ },
+ {
+  "slug": "muzeum-papirovych-betlemu-v-zabrdi-u-husince",
+  "title": "Muzeum papírových betlémů v Zábrdí u Husince",
+  "web": "http://Web: http://www.papirove-betlemy.cz/",
+  "status": "error",
+  "error": "InvalidURL"
+ },
+ {
+  "slug": "muzeum-cokolady-a-marcipanu-tabor",
+  "title": "Muzeum čokolády a marcipánu Tábor",
+  "web": "http://www.cokomuzeum.cz/",
+  "status": 200,
+  "final": "https://www.cokomuzeum.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.cokomuzeum.cz/cz/muzeum/vstupne-on-line-vstupenky",
+   "https://www.cokomuzeum.cz/cz/muzeum/oteviraci-doba",
+   "https://www.cokomuzeum.cz/muzeum/historie/historie-kakaa"
+  ]
+ },
+ {
+  "slug": "muzeum-historickych-vozidel-stara-zemedelska-technika-a-selska-jizba-v-porezanech-u-tyna-nad-vltavou",
+  "title": "Muzeum historických vozidel, stará zemědělská technika a selská jizba v Pořežanech u Týna nad Vltavou",
+  "web": "http://muzeum.wz.cz",
+  "status": 200,
+  "final": "http://muzeum.wz.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "muzeum-hracek-v-kamenici-pod-lipou-muzeum-pro-vsechny-smysly",
+  "title": "Muzeum hraček na zámku Kamenice pod Lipou - Muzeum pro všechny smysly",
+  "web": "http://www.muzeumvsemismysly.cz/",
+  "status": 200,
+  "final": "http://www.muzeumvsemismysly.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "muzeum-roubenka-v-rimove",
+  "title": "Muzeum Roubenka V Římově - vláčky",
+  "web": "https://www.rimov.cz",
+  "status": 200,
+  "final": "https://www.rimov.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.rimov.cz/obec/odpadove-hospodarstvi-informace/",
+   "https://www.rimov.cz/obec/odpadove-hospodarstvi-informace/obecne-zavazna-vyhlaska-obce-rimov/",
+   "https://www.rimov.cz/obec/odpadove-hospodarstvi-informace/svozove-plany-pro-rok-2026/"
+  ]
+ },
+ {
+  "slug": "muzeum-strasidel-pelhrimov-galerie-m-dum-purkrabsky",
+  "title": "Muzeum strašidel Pelhřimov - Galerie M - Dům purkrabský",
+  "web": "http://www.pelhrimovsko.cz/strasidla/",
+  "status": 200,
+  "final": "http://www.pelhrimovsko.cz/strasidla/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "nzm-ohrada-muzeum-lesnictvi-myslivosti-a-rybarstvi-hluboka-nad-vltavou",
+  "title": "NZM Ohrada - muzeum lesnictví, myslivosti a rybářství - Hluboká nad Vltavou - Zámek Ohrada",
+  "web": "http://www.nzm.cz/ohrada/",
+  "status": 200,
+  "final": "https://www.nzm.cz/navstivte-nas/nase-muzea/nzm-ohrada",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.nzm.cz/navstivte-nas/oteviraci-doba",
+   "https://www.nzm.cz/navstivte-nas/virtualni-prohlidky",
+   "https://www.nzm.cz/navstivte-nas/oteviraci-doba/darkova-vstupenka"
+  ]
+ },
+ {
+  "slug": "pohadkovy-dum-muzeum-loutek-cesky-krumlov",
+  "title": "Pohádkový dům - muzeum loutek - Český Krumlov",
+  "web": "http://www.krumlovskainspirace.cz",
+  "status": 200,
+  "final": "https://www.krumlovskainspirace.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "prachenske-muzeum-v-pisku",
+  "title": "Prácheňské muzeum v Písku",
+  "web": "http://www.prachenskemuzeum.cz",
+  "status": 200,
+  "final": "https://www.prachenskemuzeum.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.prachenskemuzeum.cz/oteviraci-doba-a-vstupne",
+   "https://www.prachenskemuzeum.cz/knihovna"
+  ]
+ },
+ {
+  "slug": "provaznicke-muzeum-v-destne-u-jindrichova-hradce",
+  "title": "Provaznické muzeum v Deštné u Jindřichova Hradce",
+  "web": "http://www.provaznickemuzeum.destna.cz/",
+  "status": 200,
+  "final": "https://www.destna.cz/muzea/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.destna.cz/mesto/narizeni-cenik-sluzeb-rady-mesta-smernice/",
+   "https://www.destna.cz/mestsky-urad/povinne-informace/",
+   "https://www.destna.cz/mestsky-urad/kontaktni-informace/"
+  ]
+ },
+ {
+  "slug": "amalino-udoli-cestou-zlatokopu",
+  "title": "Amálino údolí - cestou zlatokopů",
+  "web": "http://www.sumava.cz/objekt_az/2315-amalino-udoli/",
+  "status": 200,
+  "final": "http://www.sumava.cz/rozcestnik/priroda/prirodni-krasy-ukazy/amalino-udoli/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.sumava.cz/rozcestnik/priroda/pocasi-snih/holidayinfo-kasperske-hory/",
+   "http://www.sumava.cz/rozcestnik/instituce/infocentra/infocentrum-kasperske-hory/",
+   "http://www.sumava.cz/rozcestnik/instituce/infocentra/infocentrum-np-kasperske-hory/"
+  ]
+ },
+ {
+  "slug": "archeopark-prasily",
+  "title": "Archeopark Prášily",
+  "web": "http://www.archeoparkprasily.cz",
+  "status": 200,
+  "final": "http://www.archeoparkprasily.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "borsky-park-hriste-pro-deti",
+  "title": "Borský park - Nejnavštěvovanější park v jižní části Plzně",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "cyklostezka-z-gerlovy-huti-pres-novou-hurku-a-prasily-do-srni-",
+  "title": "Cyklostezka z Gerlovy Huti přes Novou Hůrku a Prášily do Srní",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "frantiskovy-lazne-centrum-relaxace-a-zdravi",
+  "title": "Františkovy Lázně - centrum relaxace a zdraví",
+  "web": "http://www.franzensbad.cz/",
+  "status": 429,
+  "final": "https://frantiskovylazne.cz/de/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "marianske-lazne-mesto-lazenskych-parku",
+  "title": "Mariánské Lázně - město lázeňských parků",
+  "web": "http://www.marianskelazne.cz/",
+  "status": 200,
+  "final": "https://www.marianskelazne.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.marianskelazne.cz/o-meste/virtualni-prohlidka/",
+   "https://www.marianskelazne.cz/prohlidky/",
+   "https://www.marianskelazne.cz/o-nas/turisticke-informacni-centrum-marianske-lazne/"
+  ]
+ },
+ {
+  "slug": "miniaturpark-boheminium-v-marianskych-laznich",
+  "title": "Miniaturpark Boheminium v Mariánských Lázních",
+  "web": "http://www.boheminium.cz/",
+  "status": 200,
+  "final": "https://www.boheminium.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.boheminium.cz/marianske-lazne/",
+   "https://www.boheminium.cz/marianske-lazne/vstupenky/",
+   "https://www.boheminium.cz/akce-marianske-lazne/blog/dotaznik-pro-navstevniky/"
+  ]
+ },
+ {
+  "slug": "outdoorove-centrum-offpark-v-susici",
+  "title": "Outdoorové centrum Offpark v Sušici",
+  "web": "http://www.offpark.cz",
+  "status": 200,
+  "final": "https://www.offpark.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.offpark.cz/lanovy-park-prasily/",
+   "https://www.offpark.cz/terenni-kolobezky/",
+   "https://www.offpark.cz/detsky-lanovy-park-prasily/"
+  ]
+ },
+ {
+  "slug": "pohadkova-zeme-brcalnik-hojsova-straz",
+  "title": "Pohádková země Brčálník - Hojsova Stráž",
+  "web": "http://www.pohadka-brcalnik.cz",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "prirodni-areal-detsky-raj-svatosky",
+  "title": "Přírodní Areál Dětský Ráj SVATOŠKY",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "sovinec-v-borovych-ladach-sovi-voliery",
+  "title": "Sovinec v Borových Ladách - Soví voliéry",
+  "web": "http://www.npsumava.cz/cz/1387/sekce/sovi-voliery/",
+  "status": 200,
+  "final": "https://www.npsumava.cz/navstivte-sumavu/navstevnicka-centra/sovi-voliery/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.npsumava.cz/sprava-np/predpisy-a-poskytovani-informaci/",
+   "https://www.npsumava.cz/sprava-np/ceniky/",
+   "https://www.npsumava.cz/zakladni-informace-o-pristupnosti-budovy-pro-osoby-se-zdravotnim-postizenim-sovi-voliery/"
+  ]
+ },
+ {
+  "slug": "zabavni-park-pyramida-nepomuk",
+  "title": "Zábavní park Pyramida - Nepomuk",
+  "web": "https://www.nepomuk.cz/turista/mista/zabavny-park-nepomuk/",
+  "status": 404,
+  "final": "https://www.nepomuk.cz/turista/mista/zabavny-park-nepomuk/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": []
+ },
+ {
+  "slug": "zoo-a-fantasy-golf-plasy",
+  "title": "ZOO a Fantasy Golf Plasy",
+  "web": "http://www.zooplasy.cz/",
+  "status": 200,
+  "final": "https://www.zooplasy.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "doubi-hrad-a-zamek-vanocni-dum1",
+  "title": "Doubí – hrad a zámek - Vánoční dům",
+  "web": "http://www.vanocnidum.cz/",
+  "status": 200,
+  "final": "https://www.vanocnidum.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.vanocnidum.cz/vstupne-a-provozni-doba/"
+  ]
+ },
+ {
+  "slug": "zamek-zbiroh",
+  "title": "Hrad a Zámek Zbiroh - Zámek tří císařů",
+  "web": "http://www.zbiroh.com",
+  "status": 200,
+  "final": "https://www.zbiroh.com/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zbiroh.com/prohlidkove-okruhy",
+   "https://www.zbiroh.com/oteviraci-doba",
+   "https://www.zbiroh.com/pokoje-a-apartmany"
+  ]
+ },
+ {
+  "slug": "hrad-kasperk",
+  "title": "Hrad Kašperk",
+  "web": "http://www.kasperk.cz/",
+  "status": 200,
+  "final": "https://www.kasperk.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.kasperk.cz/o-kasperku/virtualni-prohlidka",
+   "https://www.kasperk.cz/pro-navstevniky",
+   "https://www.kasperk.cz/pro-navstevniky/navstevni-doba"
+  ]
+ },
+ {
+  "slug": "hrad-loket-kralovsky-kamenny-hrad",
+  "title": "Hrad Loket - královský kamenný hrad",
+  "web": "https://www.hradloket.cz",
+  "status": 200,
+  "final": "https://www.hradloket.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hradloket.cz/pokladna/",
+   "https://www.hradloket.cz/kulturni-akce/vanocni-trhy-na-hrade-loket-224"
+  ]
+ },
+ {
+  "slug": "hrad-vildstejn",
+  "title": "HRAD VILDŠTEJN ve Skalné",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "rozhledna-goethova-vyhlidka-karlovy-vary",
+  "title": "Rozhledna Goethova vyhlídka - Karlovy Vary",
+  "web": "https://www.karlovyvary.cz/cs/rozhledna-goethova-vyhlidka",
+  "status": 403,
+  "final": "https://www.karlovyvary.cz/cs/rozhledna-goethova-vyhlidka",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "rozhledna-polednik",
+  "title": "Rozhledna Poledník",
+  "web": "http://www.npsumava.cz/cz/1482/sekce/kudy-na-polednik/",
+  "status": 200,
+  "final": "https://www.npsumava.cz/vylet/k-prasilskemu-jezeru-a-na-polednik/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.npsumava.cz/sprava-np/predpisy-a-poskytovani-informaci/",
+   "https://www.npsumava.cz/sprava-np/ceniky/",
+   "https://www.npsumava.cz/vystraha/prehled-aktualnich-uzavirek/"
+  ]
+ },
+ {
+  "slug": "hrad-a-zamek-velhartice-narodni-kulturni-pamatka",
+  "title": "Státní hrad a zámek Velhartice - národní kulturní památka",
+  "web": "http://www.hrad-velhartice.cz/",
+  "status": 200,
+  "final": "http://www.hrad-velhartice.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.hrad-velhartice.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.hrad-velhartice.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.hrad-velhartice.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "statni-hrad-rabi-narodni-kulturni-pamatka",
+  "title": "Státní hrad Rabí - národní kulturní památka",
+  "web": "https://www.hrad-rabi.cz/cs",
+  "status": 200,
+  "final": "https://www.hrad-rabi.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hrad-rabi.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.hrad-rabi.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.hrad-rabi.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "vodni-hrad-svihov",
+  "title": "Vodní Hrad Švihov",
+  "web": "https://hrad-svihov.cz/cs",
+  "status": 200,
+  "final": "https://hrad-svihov.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://hrad-svihov.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://hrad-svihov.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://hrad-svihov.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-becov-nad-teplou-karlovy-vary",
+  "title": "Zámek Bečov nad Teplou - Karlovy Vary",
+  "web": "https://www.zamek-becov.cz/cs",
+  "status": 200,
+  "final": "https://www.zamek-becov.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamek-becov.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.zamek-becov.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.zamek-becov.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-bezdruzice-muzeum-sklarske-umelecke-tvorby-",
+  "title": "Zámek Bezdružice",
+  "web": "http://www.zamek-bezdruzice.cz/",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "zamek-bor-u-tachova-puvodne-goticky-vodni-hrad",
+  "title": "Zámek Bor U Tachova - původně gotický vodní hrad",
+  "web": "http://www.zamekbor.cz/",
+  "status": 200,
+  "final": "https://www.zamekbor.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamekbor.cz/pro-navstevniky",
+   "https://www.zamekbor.cz/pro-navstevniky/navstevni-doba",
+   "https://www.zamekbor.cz/pro-navstevniky/okruhy-a-vstupne"
+  ]
+ },
+ {
+  "slug": "zamek-zinkovy-tajemstvi-zameckych-komnat",
+  "title": "Zámek Žinkovy - tajemství zámeckých komnat",
+  "web": "https://www.zinkovy.cz/mestys/turistika/zamek-zinkovy/",
+  "status": 200,
+  "final": "https://www.zinkovy.cz/mestys/turistika/zamek-zinkovy/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zinkovy.cz/mestys/informace-o-mestysu/",
+   "https://www.zinkovy.cz/mestys/informace-o-mestysu/historie/",
+   "https://www.zinkovy.cz/mestys/informace-o-mestysu/soucasnost/"
+  ]
+ },
+ {
+  "slug": "hornicke-muzeum-krasno",
+  "title": "Hornické muzeum Krásno (areál cínového dolu Vilém)",
+  "web": "http://www.omks.cz",
+  "status": 200,
+  "final": "http://www.omks.cz/main.php",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "muzeum-historickych-motocyklu-jizdnich-kol-a-nekolik-historickych-automobilu",
+  "title": "Muzeum historických motocyklů, jízdních kol a několik historických automobilů - Železná Ruda",
+  "web": "http://www.historicke-moto.cz/",
+  "status": 200,
+  "final": "https://www.historicke-moto.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "muzeum-historickych-motocyklu-a-expozice-hracek-becov-nad-teplou",
+  "title": "Muzeum historických motocyklů a expozice hraček Bečov nad Teplou",
+  "web": "http://www.historicke-moto.cz/",
+  "status": 200,
+  "final": "https://www.historicke-moto.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "muzeum-hracek-v-mecine-muzeum-skasovskeho-hrackarstvi",
+  "title": "Muzeum hraček v Mečíně - muzeum Skašovského hračkářství",
+  "web": "http://www.mecin.cz",
+  "status": 200,
+  "final": "https://www.mecin.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.mecin.cz/mesto/turisticke-informace/turistum/",
+   "https://www.mecin.cz/urad/povinne-informace/",
+   "https://www.mecin.cz/urad/povinne-informace/verejnopravni-smlouvy-dle-zakona-250-2000-sb/"
+  ]
+ },
+ {
+  "slug": "muzeum-motocyklu-s-expozici-ceske-hracky-a-pivovarnictvi",
+  "title": "Muzeum motocyklů s expozicí české hračky a pivovarnictví",
+  "web": "http://www.historicke-moto.cz/",
+  "status": 200,
+  "final": "https://www.historicke-moto.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "muzeum-sumavy-susice-zapalky-mechanicky-betlem-a-sbirka-skla-bruno-schreibera",
+  "title": "Muzeum Šumavy Sušice - zápalky, mechanický betlém a sbírka skla Bruno Schreibera",
+  "web": "http://muzeum.sumava.net/",
+  "status": 200,
+  "final": "https://www.muzeumsumavy.cz/muzeumsumavy/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.muzeumsumavy.cz/muzeumsumavy/susice-oteviracidoba.asp",
+   "https://www.muzeumsumavy.cz/muzeumsumavy/kasperskehory-oteviracidoba.asp",
+   "https://www.muzeumsumavy.cz/muzeumsumavy/zeleznaruda-oteviracidoba.asp"
+  ]
+ },
+ {
+  "slug": "muzeum-techniky-a-remesel-v-kolovci",
+  "title": "Muzeum techniky a řemesel v Kolovči",
+  "web": "http://www.muzeum-kolovec.cz",
+  "status": 200,
+  "final": "https://www.muzeum-kolovec.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "techmania-interaktivni-technicke-muzeum-v-plzni",
+  "title": "Techmania – interaktivní technické muzeum v Plzni",
+  "web": "http://www.techmania.cz/",
+  "status": 200,
+  "final": "https://techmania.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://techmania.cz/prakticke-informace/",
+   "https://techmania.cz/prakticke-informace/vstupne/",
+   "https://techmania.cz/prakticke-informace/oteviraci-doba/"
+  ]
+ },
+ {
+  "slug": "aquapark-klasterec-nad-ohri",
+  "title": "Aquapark Klášterec nad Ohří",
+  "web": "http://www.aquaparkklasterec.cz/",
+  "status": 403,
+  "final": "http://www.aquaparkklasterec.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "archeologicky-skanzen-brezno-u-loun",
+  "title": "Archeologický skanzen Březno u Loun",
+  "web": "http://www.muzeumlouny.cz/",
+  "status": 200,
+  "final": "https://www.muzeumlouny.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.muzeumlouny.cz/informace-pro-stavebniky",
+   "https://www.muzeumlouny.cz/cenik-12360",
+   "https://www.muzeumlouny.cz/povinne-zverejnovane-informace-13606"
+  ]
+ },
+ {
+  "slug": "areal-stastna-zeme-prirodni-zabavni-park",
+  "title": "Areál Štastná Země - přírodní zábavní park",
+  "web": "http://www.stastnazeme.cz",
+  "status": 200,
+  "final": "https://www.stastnazeme.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "bobove-drahy-happyworld-spindleruv-mlyn-a-harrachov",
+  "title": "Bobové dráhy HappyWorld Špindlerův Mlýn a Harrachov",
+  "web": "http://www.bobovka.cz/",
+  "status": 200,
+  "final": "https://www.bobovka.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "centrum-babylon-liberec-lunapark-a-aquapark-",
+  "title": "Centrum Babylon Liberec - Lunapark a Aquapark",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "cyklostezka-ohre-5-etapa-louny-libochovice-litomerice",
+  "title": "Cyklostezka Ohře - část 5. etapy Louny – Libochovice – Litoměřice",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "cyklostezka-z-ceske-lipy-do-kamenickeho-senova",
+  "title": "Cyklostezka z České Lípy do Kamenického Šenova",
+  "web": "http://cs.wikipedia.org/wiki/Kamenick%C3%BD_%C5%A0enov",
+  "status": 429,
+  "final": "https://cs.wikipedia.org/wiki/Kamenick%C3%BD_%C5%A0enov",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "detsky-park-kabinka-cerna-hora-janske-lazne",
+  "title": "Dětský park Kabinka - Černá Hora - Jánské Lázně",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "dinopark-plaza-liberec",
+  "title": "DinoPark Plaza Liberec",
+  "web": "http://www.dinopark.cz",
+  "status": 200,
+  "final": "https://www.dinopark.cz/cz",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.dinopark.cz/cz/novinky/vanocni-darky-z-dinoparku",
+   "https://www.dinopark.cz/cz/novinky/adventni-sleva-v-dinoparku-liberec",
+   "https://www.dinopark.cz/cz/novinky/dinosauri-rozlouceni-s-letosni-sezonou"
+  ]
+ },
+ {
+  "slug": "herni-krajina-pecka-pec-pod-snezkou",
+  "title": "Herní krajina Pecka - Pec pod sněžkou",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "iq-park-science-center-liberec1",
+  "title": "IQ park science center, Liberec",
+  "web": "http://www.iqlandia.cz/cz/iqpark",
+  "status": 404,
+  "final": "https://iqlandia.cz/cz/iqpark",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": [
+   "https://iqlandia.cz/iqlandia",
+   "https://iqlandia.cz/iqpark",
+   "https://iqlandia.cz/iqfablab"
+  ]
+ },
+ {
+  "slug": "prvni-volnocasovy-ekopark-liberec",
+  "title": "První volnočasový EKOPark Liberec",
+  "web": "http://www.ekoparkliberec.cz",
+  "status": 200,
+  "final": "https://ekoparkliberec.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://ekoparkliberec.cz/verejnost",
+   "https://ekoparkliberec.cz/skolni-vylet-do-ekoparku"
+  ]
+ },
+ {
+  "slug": "sportovne-rekreacni-areal-vrchbela-volnocasovy-areal",
+  "title": "Sportovně-rekreační areál Vrchbělá - Volnočasový areál",
+  "web": "http://www.in-line-vrchbela.cz",
+  "status": 200,
+  "final": "https://www.in-line-vrchbela.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "zoo-decin",
+  "title": "ZOO Děčín",
+  "web": "http://www.zoodecin.cz/",
+  "status": 200,
+  "final": "http://www.zoodecin.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zoodecin.cz/?p=clanky/oteviraci-doba",
+   "http://www.zoodecin.cz/?p=clanky/vstupne_1"
+  ]
+ },
+ {
+  "slug": "zoo-liberec",
+  "title": "Zoo Liberec",
+  "web": "http://www.zooliberec.cz/cz",
+  "status": 401,
+  "final": "http://www.zooliberec.cz/cz",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "zoopark-chomutov-nejvetsi-zoo-v-cr",
+  "title": "Zoopark Chomutov - největší zoo v ČR",
+  "web": "http://www.zoopark.cz/images/stories/lokalka_amalka.jpg",
+  "status": 404,
+  "final": "https://zoopark.cz/images/stories/lokalka_amalka.jpg",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "hrad-bezdez-ceska-lipa-zricenina",
+  "title": "Hrad Bezděz (Česká Lípa) - zřícenina",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "hrad-grabstejn",
+  "title": "Hrad Grabštejn",
+  "web": "http://www.hrad-grabstejn.cz/",
+  "status": 200,
+  "final": "http://www.hrad-grabstejn.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.hrad-grabstejn.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.hrad-grabstejn.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.hrad-grabstejn.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "hrad-valdstejn",
+  "title": "Hrad Valdštejn",
+  "web": "http://www.hrad-valdstejn.cz/",
+  "status": "error",
+  "error": "ReadTimeout"
+ },
+ {
+  "slug": "pravcicka-brana-a-zamecek-sokoli-hnizdo-vyhlidka",
+  "title": "Pravčická brána a zámeček Sokolí hnízdo - vyhlídka",
+  "web": "http://www.pbrana.cz/",
+  "status": 200,
+  "final": "https://pbrana.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "rozhledna-jedlova-v-luzickych-horach",
+  "title": "Rozhledna Jedlová u Jiřetína v Lužických horách",
+  "web": "http://www.jedlova.cz/cs/restaurace",
+  "status": 404,
+  "final": "http://www.jedlova.cz/cs/restaurace",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "rozhledna-jested-hotel-a-restaurace-nad-oblaky",
+  "title": "Rozhledna Ještěd - Vysílač a hotel i restaurace nad oblaky",
+  "web": "http://www.jestedliberec.cz",
+  "status": "error",
+  "error": "ReadTimeout"
+ },
+ {
+  "slug": "rozhledna-stepanka-korenov",
+  "title": "Rozhledna Štěpánka - Kořenov",
+  "web": "http://www.jizerkyprovas.cz/cs-stepanka",
+  "status": 404,
+  "final": "https://www.jizerkyprovas.cz/cs-stepanka",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": [
+   "https://www.jizerkyprovas.cz/?page=informacni-centrum",
+   "https://www.jizerkyprovas.cz/cs-stepanka?page=informacni-centrum",
+   "https://www.jizerkyprovas.cz/cs-stepanka?page=pravidla-uzivani-cookies"
+  ]
+ },
+ {
+  "slug": "rozhledna-studenec-u-ceske-kamenice",
+  "title": "Rozhledna Studenec u České Kamenice",
+  "web": "http://www.rozhlednastudenec.cz",
+  "status": 200,
+  "final": "http://www.rozhlednastudenec.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.rozhlednastudenec.cz/oteviraci_doba.html",
+   "http://www.rozhlednastudenec.cz/10let_studenec.html"
+  ]
+ },
+ {
+  "slug": "rozhledna-velky-chlum-u-decina",
+  "title": "Rozhledna Velký Chlum u Děčína",
+  "web": "https://www.region-ceskesvycarsko.cz/rozhledny-vyhlidky/velky-chlum/",
+  "status": 200,
+  "final": "https://www.region-ceskesvycarsko.cz/rozhledny-vyhlidky/velky-chlum/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "shillerova-rozhledna-kryry",
+  "title": "Shillerova rozhledna - Kryry",
+  "web": "http://www.kryry.cz/schillerova-rozhledna/",
+  "status": 200,
+  "final": "https://www.kryry.cz/mesto/schillerova-rozhledna/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.kryry.cz/data/virtualni_prohlidka/index.htm",
+   "https://www.kryry.cz/urad/povinne-informace/",
+   "https://www.kryry.cz/kontakty/kulturni-dum-kryry/cenik-pronajmu-kd/"
+  ]
+ },
+ {
+  "slug": "statni-zamek-lemberk",
+  "title": "Státní zámek Lemberk",
+  "web": "http://www.zamek-lemberk.cz",
+  "status": 200,
+  "final": "http://www.zamek-lemberk.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zamek-lemberk.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.zamek-lemberk.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.zamek-lemberk.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "vodni-hrad-budyne-nad-ohri-a-jandovo-muzeum",
+  "title": "Vodní Hrad Budyně nad Ohří a Jandovo muzeum",
+  "web": "https://www.budyne.cz/mesto/turistika-sp-1700712294/vodni-hrad-a-jandovo-muzeum",
+  "status": 200,
+  "final": "https://www.budyne.cz/mesto/turistika-sp-1700712294/vodni-hrad-a-jandovo-muzeum",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.budyne.cz/urad/povinne-zverejnovane-informace",
+   "https://www.budyne.cz/urad/povinne-zverejnovane-informace/povinne-zverejnovane-informace",
+   "https://www.budyne.cz/urad/povinne-zverejnovane-informace/3-organizacni-struktura"
+  ]
+ },
+ {
+  "slug": "zamek-benesov-nad-ploucnici-severni-cechy",
+  "title": "Zámek Benešov nad Ploučnicí",
+  "web": "https://www.zamek-benesov.cz/cs",
+  "status": 200,
+  "final": "https://www.zamek-benesov.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamek-benesov.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.zamek-benesov.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.zamek-benesov.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-decin-a-ruzova-zahrada-",
+  "title": "Zámek Děčín a Růžová zahrada",
+  "web": "http://cs.wikipedia.org/wiki/Tunel",
+  "status": 429,
+  "final": "https://cs.wikipedia.org/wiki/Tunel",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "zamek-frydlant-komplex-gotickeho-hradu-a-renesancniho-zamku",
+  "title": "Zámek Frýdlant - komplex gotického hradu a renesančního zámku",
+  "web": "http://www.zamek-frydlant.cz",
+  "status": 200,
+  "final": "http://www.zamek-frydlant.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zamek-frydlant.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.zamek-frydlant.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.zamek-frydlant.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-jezeri-se-strasidelnym-sklepenim",
+  "title": "Zámek Jezeří se strašidelným sklepením",
+  "web": "http://www.zamek-jezeri.cz/",
+  "status": 200,
+  "final": "http://www.zamek-jezeri.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zamek-jezeri.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.zamek-jezeri.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.zamek-jezeri.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-klasterec-nad-ohri",
+  "title": "Zámek Klášterec nad Ohří",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "zamek-ploskovice-narodni-kulturni-pamatka",
+  "title": "Zámek Ploskovice - národní kulturní památka",
+  "web": "http://www.zamek-ploskovice.cz/",
+  "status": 200,
+  "final": "http://www.zamek-ploskovice.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zamek-ploskovice.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.zamek-ploskovice.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.zamek-ploskovice.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-zakupy-obklopeny-anglickym-parkem",
+  "title": "Zámek Zákupy obklopený anglickým parkem",
+  "web": "http://www.zamek-zakupy.cz",
+  "status": 200,
+  "final": "http://www.zamek-zakupy.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zamek-zakupy.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.zamek-zakupy.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.zamek-zakupy.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "expozice-centrum-textilniho-tisku-ceska-lipa",
+  "title": "Expozice Centrum textilního tisku, Česká Lípa",
+  "web": "http://www.lipy.cz/web/index.php?page=uvod",
+  "status": 404,
+  "final": "https://www.cl-kultura.cz/vodni-hrad-lipy/web/?page=uvod",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "expozice-zeleznicniho-modelarstvi-zamek-trmice",
+  "title": "Expozice železničního modelářství - zámek Trmice",
+  "web": "http://www.masinky.tk/",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "haidl-a-syn-repliky-historickeho-skla-lesni-sklo",
+  "title": "Haidl a syn - repliky historického skla - lesní sklo",
+  "web": "http://www.haidl-syn.cz/15011b.htm",
+  "status": 404,
+  "final": "https://www.sklarnasvojkov.cz/15011b.htm",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": []
+ },
+ {
+  "slug": "hasicske-historicke-muzeum-novy-oldrichov1",
+  "title": "Hasičské historické muzeum Nový Oldřichov",
+  "web": "http://www.sdhnovyoldrichov.cz",
+  "status": 200,
+  "final": "https://www.sdhnovyoldrichov.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "muzeum-betlemu-krystofovo-udoli-",
+  "title": "Muzeum betlémů - Kryštofovo údolí",
+  "web": "http://www.orloj-betlemy-chaloupka.cz/",
+  "status": 200,
+  "final": "http://www.orloj-betlemy-chaloupka.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "aquapark-a-hotel-spindleruv-mlyn",
+  "title": "Aquapark a hotel Špindlerův Mlýn",
+  "web": "http://www.aquaparkspindl.cz",
+  "status": 200,
+  "final": "https://www.resortspindl.cz/cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.resortspindl.cz/cz/wellness/prakticke-informace/",
+   "https://www.resortspindl.cz/cz/wellness/oteviraci-doba-a-cenik/",
+   "https://www.resortspindl.cz/cz/aquapark/prakticke-informace/"
+  ]
+ },
+ {
+  "slug": "adventure-golf-ricky-v-orlickych-horach",
+  "title": "Adventure Golf Říčky v Orlických horách",
+  "web": "http://www.adventuregolfricky.cz/",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "aquapark-maskova-zahrada-sportovne-rekreacni-areal-turnov",
+  "title": "Aquapark Maškova zahrada - sportovně rekreační areál Turnov",
+  "web": "http://www.maskova-zahrada.cz/",
+  "status": 403,
+  "final": "http://www.maskova-zahrada.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "areal-mlade-buky-skipark-a-bobova-draha-berta",
+  "title": "AREÁL MLADÉ BUKY – SKIPARK A BOBOVÁ DRÁHA BERTA",
+  "web": "https://www.areal-mladebuky.cz",
+  "status": 200,
+  "final": "https://mladebuky.cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://mladebuky.cz/lyzarske-centrum-ski-buky",
+   "https://mladebuky.cz/lyzarska-skola-school-buky",
+   "https://mladebuky.cz/bobova-draha-bobovka-buky"
+  ]
+ },
+ {
+  "slug": "babiccin-dvorecek-liciborice",
+  "title": "Babiččin dvoreček Licibořice",
+  "web": "http://www.dvorecek-liciborice.cz/",
+  "status": 200,
+  "final": "https://dvorecek-liciborice.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "centrum-eden-bystrice-nad-pernstejnem",
+  "title": "Centrum EDEN v Bystřici nad Pernštejnem - ráj zábavy a poznání",
+  "web": "http://www.centrumeden.cz/",
+  "status": 200,
+  "final": "https://www.edencentrum.cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.edencentrum.cz/pro-navstevniky",
+   "https://www.edencentrum.cz/kontakt"
+  ]
+ },
+ {
+  "slug": "centrum-walzel-fabrika-na-zazitky",
+  "title": "Centrum Walzel - Fabrika na zážitky - Střelnice, Lukostřelba, Bowling",
+  "web": "https://www.walzel.cz",
+  "status": 200,
+  "final": "https://www.walzel.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.walzel.cz/vizualizace-budovy",
+   "https://www.walzel.cz/cs/new/view/1707"
+  ]
+ },
+ {
+  "slug": "cyklostezka-z-ceske-skalice-na-kuks-za-matyasem-bernardem-braunem",
+  "title": "Cyklostezka - Z České Skalice na Kuks za Matyášem Bernardem Braunem",
+  "web": "http://www.ceskaskalice.cz",
+  "status": 200,
+  "final": "https://www.ceskaskalice.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.ceskaskalice.cz/prakticke-info/skolni-jidelna/",
+   "https://www.ceskaskalice.cz/urad/informace/kontakty/",
+   "https://www.ceskaskalice.cz/urad/informace/e-podatelna/"
+  ]
+ },
+ {
+  "slug": "cyklostezka-pribyslav-sazava1",
+  "title": "Cyklostezka Přibyslav–Sázava",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "cyklostezkou-z-hradce-kralove-do-josefova-a-jaromere",
+  "title": "Cyklostezkou z Hradce Králové do Josefova a Jaroměře",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "digitalni-planetarium-a-hvezdarna-v-hradci-kralove",
+  "title": "Digitální planetárium a hvězdárna v Hradci Králové",
+  "web": "https://hkpoint.cz/cs/kalendar-akci/4799-podvecerni-program",
+  "status": 200,
+  "final": "https://hkpoint.cz/cs/kalendar-akci/4799-podvecerni-program",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://hkpoint.cz/cs/kalendar-akci/3-prohlidky/1"
+  ]
+ },
+ {
+  "slug": "vychodni-cechy-kralovehradecky-kraj-fajnpark-chlumec-nad-cidlinou-zabavni-park",
+  "title": "FAJNPARK Chlumec nad Cidlinou - zábavní park v srdci Polabské nížiny",
+  "web": "http://www.fajnpark.cz/",
+  "status": 200,
+  "final": "https://www.fajnpark.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.fajnpark.cz/oteviraci-doba/",
+   "https://www.fajnpark.cz/vstupne/"
+  ]
+ },
+ {
+  "slug": "fly-zone-park-hradec-kralove",
+  "title": "FLY ZONE PARK - Hradec Králové",
+  "web": "https://www.fly-zone.cz",
+  "status": 200,
+  "final": "https://www.fly-zone.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.fly-zone.cz/cenik",
+   "https://www.fly-zone.cz/clanky/atrakce/4",
+   "https://www.fly-zone.cz/oslavy"
+  ]
+ },
+ {
+  "slug": "fotbalpark-litomysl-fotbalgolf",
+  "title": "FotbalPark Litomyšl - FotbalGolf",
+  "web": "http://www.fotbalparklitomysl.cz",
+  "status": 200,
+  "final": "https://www.fotbalparklitomysl.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.fotbalparklitomysl.cz/cz/s2106/c2293-Cenik"
+  ]
+ },
+ {
+  "slug": "klaster-broumov-vzdelavaci-a-kulturni-centrum",
+  "title": "Klášter Broumov - Vzdělávací a kulturní centrum",
+  "web": "http://www.klasterbroumov.cz/cs/",
+  "status": 404,
+  "final": "https://www.klasterbroumov.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "lanovy-park-podhura-chrudim",
+  "title": "Lanový park Podhůra - Chrudim",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "letni-koupaliste-flosna-hradec-kralove",
+  "title": "Letní koupaliště Flošna Hradec Králové",
+  "web": "http://www.snhk.cz/flosna/",
+  "status": 200,
+  "final": "https://www.snhk.cz/flosna/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.snhk.cz/pages/cookies/info.aspx?Lang=cs",
+   "https://www.snhk.cz/kontaktni-informace/sidlo-organizace",
+   "http://www.snhk.cz/virtualni-prohlidky/KOUPALISTE%20FLOSNA/Detsky%20bazen/detsky_bazen.html"
+  ]
+ },
+ {
+  "slug": "mladejovska-uzkokolejka-a-muzeum",
+  "title": "Mladějovská úzkokolejka a muzeum",
+  "web": "http://www.mladejov.cz/uvodni-stranka",
+  "status": 200,
+  "final": "https://www.mladejov.cz/uvodni-stranka",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.mladejov.cz/oteviraci-doba-muzea"
+  ]
+ },
+ {
+  "slug": "obri-akvarium-v-hradci-kralove-nejvetsi-sladkovodni-akvarium-v-cr",
+  "title": "Obří Akvárium v Hradci Králové - Největší sladkovodní akvárium v ČR",
+  "web": "http://www.obriakvarium.cz/nase-ryby",
+  "status": 404,
+  "final": "http://www.obriakvarium.cz/nase-ryby",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "pansky-dvur-telc-volnocasove-centrum",
+  "title": "Panský Dvůr Telč - volnočasové centrum",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "pohadkova-rise-fabula-kamenice-nad-lipou-zabavni-park",
+  "title": "Pohádková říše Fábula – Kamenice nad Lipou – zábavní park",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "pohadkova-vesnicka-podlesicko-pohadkove-ubytovani1",
+  "title": "Pohádková vesnička Podlesíčko - pohádkové ubytování",
+  "web": "http://www.pohadkova-vesnicka.cz/ubytovani/snehurka-1.html",
+  "status": 200,
+  "final": "https://www.hotelpodlesi.cz/cz/snehurka-k1.html",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hotelpodlesi.cz/cz/cenik.html"
+  ]
+ },
+ {
+  "slug": "prirodni-bludiste-a-zelene-divadlo-nove-hrady",
+  "title": "Přírodní bludiště a Zelené divadlo Nové Hrady",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "projizdka-vlackem-pastvinackem-okolo-prehrady",
+  "title": "Projížďka vláčkem Pastviňáčkem okolo přehrady",
+  "web": "https://www.prehrada-pastviny.cz",
+  "status": 200,
+  "final": "https://prehrada-pastviny.cz/cs/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://prehrada-pastviny.cz/cs/historie-prehrady-pastviny/",
+   "https://prehrada-pastviny.cz/cs/obec-pastviny-turisticke-informacni-centrum",
+   "https://prehrada-pastviny.cz/cs/ubytovani"
+  ]
+ },
+ {
+  "slug": "relaxpark-pec-bobova-draha-a-prolezacky-lemurie",
+  "title": "RelaxPark Pec - bobová dráha a prolézačky Lemurie",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "rodinny-park-robinson-jihlava",
+  "title": "Rodinný park Robinson Jihlava",
+  "web": "https://www.robinsonjihlava.cz",
+  "status": 200,
+  "final": "https://robinsonjihlava.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://robinsonjihlava.cz/cenik",
+   "https://robinsonjihlava.cz/zabavni-park/nase-nabidka",
+   "https://robinsonjihlava.cz/zabavni-park/virtualni-prohlidka"
+  ]
+ },
+ {
+  "slug": "salon-express-vagon-polnicka-detsky-zabavni-areal",
+  "title": "SALÓN EXPRES VAGÓN POLNIČKA - zábavní areál",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "stezka-v-oblacich-dolni-morava",
+  "title": "Stezka v oblacích - Dolní Morava",
+  "web": "http://www.dolnimorava.cz/aktuality-provozni-doby/",
+  "status": 200,
+  "final": "https://www.dolnimorava.cz/provozni-doby",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.dolnimorava.cz/info",
+   "https://www.dolnimorava.cz/ceniky-zima"
+  ]
+ },
+ {
+  "slug": "strasidelne-bludiste-jihlava",
+  "title": "Strašidelné bludiště Jihlava",
+  "web": "http://www.strasidelnebludiste.cz/",
+  "status": 200,
+  "final": "https://www.strasidelnebludiste.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "strasidelny-zamek-draxmoor",
+  "title": "Strašidelný zámek DraXmoor",
+  "web": "http://strasidelny-zamek.sikland.cz/",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "zabavni-park-tongo-hradec-kralove",
+  "title": "Zábavní park Tongo - Hradec Králové",
+  "web": "http://www.tongohradec.cz/",
+  "status": 200,
+  "final": "https://www.toboga.cz/hradec/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.toboga.cz/hradec/informace/partneri",
+   "https://www.toboga.cz/hradec/informace/oteviraci-doba",
+   "https://www.toboga.cz/hradec/informace/vstupne"
+  ]
+ },
+ {
+  "slug": "zoo-dvur-kralove-nad-labem",
+  "title": "ZOO Dvůr Králové nad Labem",
+  "web": "http://www.hoteltime.cz/public3/?idhotel=242269288",
+  "status": 404,
+  "final": "http://www.hoteltime.cz/public3/?idhotel=242269288",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "zoo-jihlava-zoo-5-kontinentu",
+  "title": "ZOO Jihlava - zoo 5 kontinentů",
+  "web": "http://www.zoojihlava.cz",
+  "status": 200,
+  "final": "https://zoojihlava.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://zoojihlava.cz/dulezite-informace/",
+   "https://zoojihlava.cz/pruvodce-prohlidka/",
+   "https://zoojihlava.cz/informace-k-podavani-oznameni/"
+  ]
+ },
+ {
+  "slug": "hrad-frydstejn-zricenina",
+  "title": "Hrad Frýdštejn - zřícenina",
+  "web": "http://www.frydstejn.cz/",
+  "status": 200,
+  "final": "https://www.frydstejn.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.frydstejn.cz/pro-navstevniky/oteviraci-doba/",
+   "https://www.frydstejn.cz/pro-navstevniky/vstupne/"
+  ]
+ },
+ {
+  "slug": "hrad-kost",
+  "title": "Hrad Kost",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "hrad-kuneticka-hora",
+  "title": "Hrad Kunětická Hora",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "hrad-litice-nad-orlici-zamberk",
+  "title": "Hrad Litice nad Orlicí - Žamberk",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "rozhledna-na-capu",
+  "title": "Rozhledna na Čápu",
+  "web": "http://rozhledny.webzdarma.cz/cap.htm",
+  "status": 200,
+  "final": "https://rozhledny.webzdarma.cz/cap.htm",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "rozhledna-strazny-vrch-na-hrebecskem-hrbetu",
+  "title": "Rozhledna Strážný vrch na Hřebečském hřbetu",
+  "web": "http://rozhledny.webzdarma.cz/hrebec.htm",
+  "status": 200,
+  "final": "https://rozhledny.webzdarma.cz/hrebec.htm",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "statni-hrad-lipnice-kamenny-strazce-posazavi",
+  "title": "Státní hrad Lipnice - kamenný strážce Posázaví",
+  "web": "https://www.hrad-lipnice.cz/cs",
+  "status": 200,
+  "final": "https://www.hrad-lipnice.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hrad-lipnice.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.hrad-lipnice.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.hrad-lipnice.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "statni-hrad-trosky",
+  "title": "Státní Hrad Trosky - NKP",
+  "web": "https://www.hrad-trosky.cz/cs",
+  "status": 200,
+  "final": "https://www.hrad-trosky.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hrad-trosky.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.hrad-trosky.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.hrad-trosky.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "statni-zamek-telc-klenot-renesancni-architektury",
+  "title": "Státní zámek Telč - klenot renesanční architektury",
+  "web": "https://www.zamek-telc.cz/cs",
+  "status": 200,
+  "final": "https://www.zamek-telc.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamek-telc.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.zamek-telc.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.zamek-telc.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-bystre-u-policky",
+  "title": "Zámek Bystré u Poličky - domov pro osoby s mentálním postižením",
+  "web": "https://pamatkovykatalog.cz/zamek-19914785",
+  "status": 200,
+  "final": "https://pamatkovykatalog.cz/zamek-19914785",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "zamek-castolovice",
+  "title": "Zámek Častolovice - Rychnov nad Kněžnou",
+  "web": "http://www.zamek-castolovice.cz/",
+  "status": 429,
+  "final": "https://www.zamek-castolovice.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "zamek-choltice-pohadkovy-zamek",
+  "title": "Zámek Choltice - pohádkový zámek , Music Club a restaurace",
+  "web": "http://www.zamek-choltice.cz/",
+  "status": 200,
+  "final": "https://www.zamek-choltice.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamek-choltice.cz/oteviraci-doba-a-vstupne/",
+   "https://www.zamek-choltice.cz/prohlidkove-okruhy/"
+  ]
+ },
+ {
+  "slug": "zamek-detenice",
+  "title": "Zámek Dětenice",
+  "web": "http://www.zamekdetenice.cz/",
+  "status": 200,
+  "final": "https://www.zamekdetenice.cz/barokni-zamek/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamekdetenice.cz/barokni-zamek/prohlidky-zamku/",
+   "https://www.zamekdetenice.cz/gdpr/"
+  ]
+ },
+ {
+  "slug": "zamek-hruba-skala-",
+  "title": "ZÁMEK HRUBÁ SKÁLA",
+  "web": "http://www.hrubaskala.cz",
+  "status": 200,
+  "final": "https://turistickamapa.cz/hruboskalsko/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "zamek-hruby-rohozec",
+  "title": "Zámek Hrubý Rohozec",
+  "web": "https://zamek-hrubyrohozec.cz/cs",
+  "status": 200,
+  "final": "https://zamek-hrubyrohozec.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://zamek-hrubyrohozec.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://zamek-hrubyrohozec.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://zamek-hrubyrohozec.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-sychrov-z-pohadky-zlatovlaska-nkp",
+  "title": "Zámek Sychrov - z pohádky Zlatovláska - NKP",
+  "web": "http://www.zamek-sychrov.cz",
+  "status": 200,
+  "final": "http://www.zamek-sychrov.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zamek-sychrov.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.zamek-sychrov.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.zamek-sychrov.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-vlasim-a-muzeum-podblanicka",
+  "title": "Zámek Vlašim a Muzeum Podblanicka",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "zamek-zdar-nad-sazavou-muzeum-nove-generace",
+  "title": "Zámek Ždár nad Sázavou – Muzeum nové generace",
+  "web": "http://www.zamekzdar.cz/",
+  "status": 200,
+  "final": "https://zamekzdar.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://zamekzdar.cz/zazitky/tam-a-zpatky-klasterem-a-zamkem/",
+   "https://zamekzdar.cz/udalost/klaster-a-zamek-v-jinem-svetle/",
+   "https://zamekzdar.cz/tipy/turisticke-informacni-centrum/"
+  ]
+ },
+ {
+  "slug": "bozkovske-dolomitove-jeskyne-krkonose-zapad-bozkov",
+  "title": "Bozkovské Dolomitové jeskyně - Krkonoše - západ – Bozkov",
+  "web": "https://www.caves.cz/jeskyne/bozkovske-dolomitove-jeskyne",
+  "status": 404,
+  "final": "https://www.caves.cz/jeskyne/bozkovske-dolomitove-jeskyne",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": [
+   "https://www.caves.cz/sluzby-a-nabidky/oteviraci-doba-jeskyni",
+   "https://www.caves.cz/system/files?file=2026-11/SJCR_cenik2026_cz_4Q_0.pdf",
+   "https://www.caves.cz/sprava-jeskyni-cr/o-nas"
+  ]
+ },
+ {
+  "slug": "ceske-farmaceuticke-muzeum-hospital-kuks",
+  "title": "České farmaceutické muzeum - Hospital Kuks",
+  "web": "http://www.ceska-apatyka.cz/kouzlo-apatyky/clanek-2",
+  "status": 200,
+  "final": "https://www.ceska-apatyka.cz/403.html",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "muzeum-a-pivovar-broumov-olivetin",
+  "title": "Muzeum a Pivovar Broumov-Olivětín",
+  "web": "http://www.pivovarbroumov.cz",
+  "status": 200,
+  "final": "https://www.pivovarbroumov.cz/cs/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.pivovarbroumov.cz/cs/o-pivovaru/prohlidka-pivovaru-a-muzea",
+   "https://www.pivovarbroumov.cz/cs/muzeum",
+   "https://www.pivovarbroumov.cz/cs/aktuality"
+  ]
+ },
+ {
+  "slug": "muzeum-motokol-a-galerie-klobouku-nove-hrady",
+  "title": "Muzeum motokol a Galerie Klobouků Nové Hrady",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "regionalni-muzeum-vysoke-myto",
+  "title": "Regionální muzeum ve Vysokém Mýtě",
+  "web": "http://muzeum-myto.cz/",
+  "status": 200,
+  "final": "http://www.muzeum-myto.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.muzeum-myto.cz/cs/oteviraci-doba-a-vstupne",
+   "http://www.muzeum-myto.cz/cs/udalosti/detail/svatecni-oteviraci-doba"
+  ]
+ },
+ {
+  "slug": "trebechovicke-muzeum-betlemu",
+  "title": "Třebechovické muzeum Betlémů",
+  "web": "http://www.betlem.cz/cs/",
+  "status": 200,
+  "final": "https://betlem.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://betlem.cz/3d-prohlidka"
+  ]
+ },
+ {
+  "slug": "archeopark-pavlov-historicke-muzeum",
+  "title": "Archeopark Pavlov - Historické muzeum",
+  "web": "http://www.archeoparkpavlov.cz",
+  "status": 200,
+  "final": "https://www.archeoparkpavlov.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.archeoparkpavlov.cz/virtualni-prohlidka/t1222",
+   "https://www.archeoparkpavlov.cz/prohlidky-a-dalsi-sluzby/t1481",
+   "https://www.archeoparkpavlov.cz/videoprohlidky/t1352"
+  ]
+ },
+ {
+  "slug": "galaxie-zlin-kryte-zabavni-centrum1",
+  "title": "Galaxie Zlín - kryté zábavní centrum",
+  "web": "http://www.galaxiezlin.cz/akce",
+  "status": 200,
+  "final": "https://www.toboga.cz/zlin/akce",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.toboga.cz/zlin/informace/caste-dotazy",
+   "https://www.toboga.cz/zlin/informace/partneri",
+   "https://www.toboga.cz/zlin/informace/oteviraci-doba"
+  ]
+ },
+ {
+  "slug": "hvezdarna-a-planetarium-brno",
+  "title": "Hvězdárna a planetárium Brno",
+  "web": "http://www.hvezdarna.cz/program",
+  "status": 200,
+  "final": "https://www.hvezdarna.cz",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hvezdarna.cz/prakticke-informace/",
+   "https://www.hvezdarna.cz/prakticke-informace/o-nas/",
+   "https://www.hvezdarna.cz/prakticke-informace/v-zornem-poli/"
+  ]
+ },
+ {
+  "slug": "kovozoo-stare-mesto-jedina-kovova-zoo-v-evrope",
+  "title": "KOVOZOO Staré Město - jediná kovová zoo v Evropě",
+  "web": "http://www.kovozoo.cz",
+  "status": 200,
+  "final": "https://www.kovozoo.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.kovozoo.cz/pro-navstevniky/",
+   "https://www.kovozoo.cz/oteviraci-doba-a-cenik/",
+   "https://www.kovozoo.cz/pro-navstevniky/darkove-poukazy/"
+  ]
+ },
+ {
+  "slug": "lamacentrum-hady-lami-farma",
+  "title": "Lamacentrum Hády - lamí farma",
+  "web": "http://www.lamacentrum.cz/",
+  "status": 200,
+  "final": "https://www.lamacentrum.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.lamacentrum.cz/oteviraci-doba-a-vstupne",
+   "https://www.lamacentrum.cz/oteviraci-doba-a-vstupne?idm=18"
+  ]
+ },
+ {
+  "slug": "merlinuv-detsky-svet-zabavni-park-pro-deti",
+  "title": "Merlinův dětský svět - zábávní park pro děti",
+  "web": "http://www.merlinskinderwelt.com/cs/",
+  "status": 200,
+  "final": "https://www.merlinuvdetskysvet.cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.merlinuvdetskysvet.cz/pro-navstevniky/",
+   "https://www.merlinuvdetskysvet.cz/cenik-tokenu/",
+   "https://www.merlinuvdetskysvet.cz/oteviraci-doba/"
+  ]
+ },
+ {
+  "slug": "papousci-zoologicka-zahrada",
+  "title": "Papouščí zoologická zahrada",
+  "web": "http://www.papouscizoo.cz",
+  "status": 200,
+  "final": "https://www.papouscizoo.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.papouscizoo.cz/tym",
+   "https://www.papouscizoo.cz/adopce-a-sponzorstvi/cenik-adopce",
+   "https://www.papouscizoo.cz/navstivte-nas/oteviraci-doba-a-vstupne"
+  ]
+ },
+ {
+  "slug": "piveckuv-lesopark-ve-slavicine",
+  "title": "Pivečkův lesopark ve Slavičíně",
+  "web": "http://www.mesto-slavicin.cz",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "prohlidka-znojma-turistickym-vlackem",
+  "title": "Prohlídka Znojma turistickým vláčkem",
+  "web": "http://www.zds-psota.cz/index.php/vyhlidkovy-turisticky-vlacek",
+  "status": 429,
+  "final": "https://www.zds-psota.cz/index.php/vyhlidkovy-turisticky-vlacek",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "pstrosi-farma-doubravice",
+  "title": "Pštrosí farma Doubravice",
+  "web": "http://www.pstrosifarmadoubravice.cz",
+  "status": 200,
+  "final": "https://www.pstrosifarmadoubravice.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "skanzen-straznice-muzeum-vesnice-jihovychodni-moravy-",
+  "title": "Skanzen Strážnice – Muzeum vesnice jihovýchodní Moravy",
+  "web": "http://www.skanzenstraznice.cz/areal/vstupni-budova-do-arealu",
+  "status": 200,
+  "final": "https://www.skanzenstraznice.cz/areal/vstupni-budova-do-arealu/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.skanzenstraznice.cz/zazitky/prohlidka-s-fanoskem/",
+   "https://www.skanzenstraznice.cz/oteviraci-doba-a-cenik/"
+  ]
+ },
+ {
+  "slug": "sport-park-rybnicek",
+  "title": "Sport Park Rybníček",
+  "web": "http://www.sportparkrybnicek.cz",
+  "status": 200,
+  "final": "https://www.sportparkrybnicek.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.sportparkrybnicek.cz/71-cenik.htm",
+   "https://www.sportparkrybnicek.cz/oteviraci-doba.htm",
+   "https://www.sportparkrybnicek.cz/cenik.htm"
+  ]
+ },
+ {
+  "slug": "vrunoff-park-dostatek-zabavy-pro-celou-rodinu",
+  "title": "Vrunoff Park - doSTATEK zábavy pro celou rodinu",
+  "web": "http://www.vrunoffpark.cz",
+  "status": 200,
+  "final": "https://www.vrunoffpark.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.vrunoffpark.cz/cenik/",
+   "https://www.vrunoffpark.cz/oteviraci-doba/",
+   "https://www.vrunoffpark.cz/kopie-z-oteviraci-doba/"
+  ]
+ },
+ {
+  "slug": "western-park-boskovice",
+  "title": "Western park Boskovice",
+  "web": "http://westernove-mestecko.cz",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "zoo-zlin-lesna",
+  "title": "ZOO a zámek Zlín-Lešná",
+  "web": "http://www.zoozlin.eu/",
+  "status": 200,
+  "final": "https://www.zoozlin.eu/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zoozlin.eu/otviraci-doba",
+   "https://www.zoozlin.eu/vstupne",
+   "https://www.zoozlin.eu/otviraci-doba-zamek"
+  ]
+ },
+ {
+  "slug": "zoo-hodonin",
+  "title": "ZOO Hodonín",
+  "web": "http://www.zoo-hodonin.cz",
+  "status": 200,
+  "final": "http://www.zoo-hodonin.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zoo-hodonin.cz/navsteva/oteviraci-doba/",
+   "https://www.zoo-hodonin.cz/navsteva/oteviraci-doba/",
+   "https://www.zoo-hodonin.cz/navsteva/vstupne/"
+  ]
+ },
+ {
+  "slug": "zookoutek-a-arrboretum-smelcovna-boskovice",
+  "title": "Zookoutek a Arboretum Šmelcovna Boskovice",
+  "web": "http://www.smelcovna.cz",
+  "status": 200,
+  "final": "http://www.smelcovna.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "zoopark-vyskov-brnany-pres-500-zvirat-ve-125-druzich",
+  "title": "Zoopark Vyškov - Brňany - přes 500 zvířat ve 125 druzích",
+  "web": "https://www.zoo-vyskov.cz",
+  "status": 200,
+  "final": "https://www.zoo-vyskov.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zoo-vyskov.cz/vstupne-a-oteviraci-doba",
+   "https://www.zoo-vyskov.cz/zakladni-informace",
+   "https://www.zoo-vyskov.cz/basic-informations-for-visitors"
+  ]
+ },
+ {
+  "slug": "burianova-rozhledna-na-kopci-milenka",
+  "title": "Burianova rozhledna na kopci Milenka",
+  "web": "http://www.rudka.cz",
+  "status": 200,
+  "final": "http://www.rudka.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.rudka.cz/accessibility-info",
+   "http://www.rudka.cz/contact-info"
+  ]
+ },
+ {
+  "slug": "divci-hrady-devicky-pavlov",
+  "title": "Dívčí hrady (Děvičky) - Pavlov",
+  "web": "https://www.jizni-morava.cz/cz/pamatky/o70442-zricenina-divci-hrady-devicky-v-pavlove",
+  "status": 200,
+  "final": "https://www.jizni-morava.cz/cz/zazitky/o70442-zricenina-divci-hrady-devicky-v-pavlove",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "hrad-bitov-znojmo",
+  "title": "Hrad Bítov - Znojmo",
+  "web": "https://www.hrad-bitov.cz/cs",
+  "status": 200,
+  "final": "https://www.hrad-bitov.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hrad-bitov.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.hrad-bitov.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.hrad-bitov.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "hrad-boskovice-blansko",
+  "title": "Hrad Boskovice - Blansko",
+  "web": "http://www.hradboskovice.cz/",
+  "status": 200,
+  "final": "http://www.hradboskovice.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.hradboskovice.cz/informace-pro-navstevniky",
+   "http://www.hradboskovice.cz/oteviraci-doba"
+  ]
+ },
+ {
+  "slug": "krizova-cesta-na-svaty-kopecek-vyhlidka",
+  "title": "Křížová cesta na Svatý kopeček (Vyhlídka)",
+  "web": "http://www.mikulov.cz/",
+  "status": 200,
+  "final": "https://www.mikulov.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.mikulov.cz/multimedia/virtualni-prohlidky/"
+  ]
+ },
+ {
+  "slug": "rozhledna-babi-lom-u-lelekovic",
+  "title": "ROZHLEDNA BABÍ LOM U LELEKOVIC",
+  "web": "http://www.na-rozhledny.cz/babi-lom",
+  "status": 200,
+  "final": "http://www.na-rozhledny.cz/babi-lom",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "rozhledna-na-podluzi-u-noveho-poddvorova1",
+  "title": "Rozhledna „Na Podluží“ u Nového Poddvorova",
+  "web": "http://rozhledny.webzdarma.cz/podluzi.htm",
+  "status": 200,
+  "final": "https://rozhledny.webzdarma.cz/podluzi.htm",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "statni-hrad-pernstejn",
+  "title": "Státní hrad Pernštejn",
+  "web": "https://www.hrad-pernstejn.cz/cs",
+  "status": 200,
+  "final": "https://www.hrad-pernstejn.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hrad-pernstejn.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.hrad-pernstejn.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.hrad-pernstejn.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "statni-zamek-lysice-narodni-kulturni-pamatka",
+  "title": "Státní Zámek Lysice - národní kulturní památka",
+  "web": "https://www.zamek-lysice.cz/cs",
+  "status": 200,
+  "final": "https://www.zamek-lysice.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamek-lysice.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.zamek-lysice.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.zamek-lysice.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-a-regionalni-muzeum-mikulov",
+  "title": "Zámek a regionální muzeum Mikulov",
+  "web": "http://www.rmm.cz",
+  "status": 200,
+  "final": "https://www.rmm.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.rmm.cz/czech/vstupne.html"
+  ]
+ },
+ {
+  "slug": "zamek-boskovice-blansko",
+  "title": "Zámek Boskovice - Blansko",
+  "web": "http://www.zamekboskovice.cz/",
+  "status": 200,
+  "final": "http://www.zamekboskovice.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zamekboskovice.cz/provozni-doba-a-cenik"
+  ]
+ },
+ {
+  "slug": "zamek-buchlovice",
+  "title": "Zámek Buchlovice",
+  "web": "http://www.zamek-buchlovice.cz/",
+  "status": 200,
+  "final": "http://www.zamek-buchlovice.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zamek-buchlovice.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.zamek-buchlovice.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.zamek-buchlovice.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-bucovice-vyskov",
+  "title": "Zámek Bučovice - Vyškov",
+  "web": "http://www.zamek-bucovice.cz/",
+  "status": 200,
+  "final": "http://www.zamek-bucovice.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zamek-bucovice.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.zamek-bucovice.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.zamek-bucovice.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-kunstat-kolebka-sjednocene-evropy",
+  "title": "Zámek Kunštát - kolébka sjednocené Evropy",
+  "web": "https://www.zamek-kunstat.cz",
+  "status": 200,
+  "final": "https://www.zamek-kunstat.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamek-kunstat.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.zamek-kunstat.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.zamek-kunstat.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-lednice",
+  "title": "Zámek Lednice - památka UNESCO",
+  "web": "http://www.dailymotion.com/video/xhl16y_lednice-castle-great-attractions-lednice-czech-republic_travel",
+  "status": 200,
+  "final": "https://www.dailymotion.com/video/xhl16y",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "statni-zamek-rajec-nad-svitavou",
+  "title": "Zámek Rájec nad Svitavou",
+  "web": "https://www.zamek-rajec.cz/cs",
+  "status": 200,
+  "final": "https://www.zamek-rajec.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamek-rajec.cz/cs/informace-pro-navstevniky/kontakt",
+   "https://www.zamek-rajec.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "https://www.zamek-rajec.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zricenina-a-rozhledna-kozi-hradek-mikulov",
+  "title": "Zřícenina a rozhledna Kozí hrádek Mikulov",
+  "web": "http://www.mikulov.cz",
+  "status": 200,
+  "final": "https://www.mikulov.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.mikulov.cz/multimedia/virtualni-prohlidky/"
+  ]
+ },
+ {
+  "slug": "dum-prirody-moravskeho-krasu",
+  "title": "Dům Přírody Moravského Krasu",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "jeskyne-balcarka-ostrov-u-macochy",
+  "title": "Jeskyně Balcarka – Ostrov u Macochy",
+  "web": "https://www.caves.cz/jeskyne/jeskyne-balcarka",
+  "status": 404,
+  "final": "https://www.caves.cz/jeskyne/jeskyne-balcarka",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": [
+   "https://www.caves.cz/sluzby-a-nabidky/oteviraci-doba-jeskyni",
+   "https://www.caves.cz/system/files?file=2026-11/SJCR_cenik2026_cz_4Q_0.pdf",
+   "https://www.caves.cz/sprava-jeskyni-cr/o-nas"
+  ]
+ },
+ {
+  "slug": "jeskyne-blanickych-rytiru",
+  "title": "Jeskyně Blanických rytířů",
+  "web": "http://www.rudka.cz",
+  "status": 200,
+  "final": "http://www.rudka.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.rudka.cz/accessibility-info",
+   "http://www.rudka.cz/contact-info"
+  ]
+ },
+ {
+  "slug": "jeskyne-vypustek-moravsky-kras-a-okoli-krtiny",
+  "title": "Jeskyně Výpustek - Moravský kras a okolí - Křtiny",
+  "web": "https://www.caves.cz/jeskyne/jeskyne-vypustek",
+  "status": 404,
+  "final": "https://www.caves.cz/jeskyne/jeskyne-vypustek",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": [
+   "https://www.caves.cz/sluzby-a-nabidky/oteviraci-doba-jeskyni",
+   "https://www.caves.cz/system/files?file=2026-11/SJCR_cenik2026_cz_4Q_0.pdf",
+   "https://www.caves.cz/sprava-jeskyni-cr/o-nas"
+  ]
+ },
+ {
+  "slug": "katerinska-jeskyne-moravsky-kras-a-okoli",
+  "title": "Kateřinská jeskyně - Moravský kras a okolí",
+  "web": "https://www.caves.cz/jeskyne/katerinska-jeskyne",
+  "status": 404,
+  "final": "https://www.caves.cz/jeskyne/katerinska-jeskyne",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": [
+   "https://www.caves.cz/sluzby-a-nabidky/oteviraci-doba-jeskyni",
+   "https://www.caves.cz/system/files?file=2026-11/SJCR_cenik2026_cz_4Q_0.pdf",
+   "https://www.caves.cz/sprava-jeskyni-cr/o-nas"
+  ]
+ },
+ {
+  "slug": "muzeum-hracek-hulin-soukroma-sbirka-hracek1",
+  "title": "Muzeum hraček Hulín - soukromá sbírka hraček",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "olesnicke-muzeum-strasidel",
+  "title": "Olešnické muzeum strašidel",
+  "web": "http://www.olesnice.cz/olesnicke-muzeum-strasidel",
+  "status": 404,
+  "final": "https://www.olesnice.cz/olesnicke-muzeum-strasidel",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": []
+ },
+ {
+  "slug": "propast-macocha-horni-a-dolni-mustek",
+  "title": "Propast Macocha - Horní a Dolní můstek",
+  "web": "http://www.propast-macocha.cz",
+  "status": "error",
+  "error": "SSLError"
+ },
+ {
+  "slug": "punkevni-jeskyne-blansko1",
+  "title": "Punkevní Jeskyně - Blansko",
+  "web": "https://www.caves.cz/jeskyne/punkevni-jeskyne",
+  "status": 404,
+  "final": "https://www.caves.cz/jeskyne/punkevni-jeskyne",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": [
+   "https://www.caves.cz/sluzby-a-nabidky/oteviraci-doba-jeskyni",
+   "https://www.caves.cz/system/files?file=2026-11/SJCR_cenik2026_cz_4Q_0.pdf",
+   "https://www.caves.cz/sprava-jeskyni-cr/o-nas"
+  ]
+ },
+ {
+  "slug": "vida-science-centrum-brno-vedecky-zabavni-park",
+  "title": "VIDA! Science Centrum - Brno - vědecký zábavní park",
+  "web": "https://www.vida.cz",
+  "status": 200,
+  "final": "https://vida.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://vida.cz/info/rekonstrukce-detskeho-science-centra",
+   "https://vida.cz/info/vstup90kc",
+   "https://vida.cz/info/projekty"
+  ]
+ },
+ {
+  "slug": "areal-miniuni-svet-miniatur-ostrava",
+  "title": "Areál Miniuni - svět miniatur Ostrava",
+  "web": "http://miniuni.cerna-louka.cz",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "adrenalin-park-jeseniky-ceska-ves-zabavni-park",
+  "title": "Adrenalin park Jeseníky - Česká Ves - zábavní park",
+  "web": "http://www.adrenalin-park.cz/",
+  "status": 200,
+  "final": "https://adrenalin-park.cz/cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://adrenalin-park.cz/cz/informace/",
+   "https://adrenalin-park.cz/cz/informace/7-provozni-doba.html",
+   "https://adrenalin-park.cz/cz/informace/5-kde-nas-najdete.html"
+  ]
+ },
+ {
+  "slug": "aqua-terra-mini-zoo-stramberk-sladkovodni-akvarium",
+  "title": "AQUA TERRA - Mini Zoo Štramberk - sladkovodní akvárium",
+  "web": "http://www.mini-zo-stramberk.cz",
+  "status": 200,
+  "final": "https://mini-zoo-stramberk.webnode.cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://mini-zoo-stramberk.webnode.cz/cenik/"
+  ]
+ },
+ {
+  "slug": "skalka-family-park-ostrava",
+  "title": "AREÁL SKALKA FAMILY PARK OSTRAVA",
+  "web": "http://www.skalkaostrava.com",
+  "status": 200,
+  "final": "https://www.skalkaostrava.cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.skalkaostrava.cz/oteviraci-doba/",
+   "https://www.skalkaostrava.cz/cenik-a-vstupenky/",
+   "https://www.skalkaostrava.cz/cenik"
+  ]
+ },
+ {
+  "slug": "zabavni-centrum-hornik",
+  "title": "Bang Bang Ostrava - Laser Game a Pixel Game",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "bela-v-pohybu-bela-pod-pradedem-sportovne-zabavni-centrum",
+  "title": "BĚLÁ V POHYBU - Bělá pod Pradědem - sportovně zábavní centrum",
+  "web": "https://www.belavpohybu.cz",
+  "status": 200,
+  "final": "https://www.belavpohybu.cz/cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.belavpohybu.cz/cz/zabavni-centrum/cenik.html",
+   "https://www.belavpohybu.cz/cz/zabavni-centrum/14-biatlon.html",
+   "https://www.belavpohybu.cz/virtual-tour/belapp.html"
+  ]
+ },
+ {
+  "slug": "bobova-draha-v-mostech-u-jablunkova-",
+  "title": "BOBOVÁ DRÁHA V MOSTECH U JABLUNKOVA",
+  "web": "http://www.skimosty.cz/index.php?option=com_content&view=article&id=8&Itemid=13&lang=cs",
+  "status": 429,
+  "final": "https://www.skimosty.cz/index.php?option=com_content&view=article&id=8&Itemid=13&lang=cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "botanicka-zahrada-a-rozarium-olomouc",
+  "title": "Botanická zahrada a Rozárium Olomouc",
+  "web": "http://www.flora-ol.cz",
+  "status": 200,
+  "final": "https://www.flora-ol.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.flora-ol.cz/info-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "severni-morava-cyklostezka-becva-velke-karlovice-tovacov-3-useky-152-6-km",
+  "title": "Cyklostezka Bečva - Velké Karlovice - Tovačov - 3 úseky - 152,6 km",
+  "web": "http://cyklostezkabecva.com",
+  "status": 200,
+  "final": "http://cyklo-becva.eu/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": "webhosting",
+  "info_pages": []
+ },
+ {
+  "slug": "detsky-park-razulak-velke-karlovice",
+  "title": "DĚTSKÉ HŘIŠTĚ RAZULÁK VELKÉ KARLOVICE - RESORT VALACHY",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "detsky-letni-a-lyzarsky-park-na-bile-v-beskydech",
+  "title": "Dětský letní a lyžařský park Na Bílé v Beskydech",
+  "web": "https://www.nabile.cz",
+  "status": 200,
+  "final": "https://www.nabile.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.nabile.cz/infocentrum/",
+   "https://www.nabile.cz/cenik-sluzeb/",
+   "https://www.nabile.cz/oteviraci-doba/"
+  ]
+ },
+ {
+  "slug": "detsky-svet-floria-kromeriz-zabavni-park",
+  "title": "Dětský svět Floria - Kroměříž - zábavní park",
+  "web": "http://www.detskysvetkromeriz.cz",
+  "status": 200,
+  "final": "https://www.detskysvetkromeriz.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.detskysvetkromeriz.cz/cenik-a-podminky-vstupu-",
+   "https://www.detskysvetkromeriz.cz/kontakt-a-oteviraci-doba",
+   "https://www.detskysvetkromeriz.cz/akce/2026-01-30-vytvarne-dilnicky-"
+  ]
+ },
+ {
+  "slug": "dinopark-ostrava",
+  "title": "DINOPARK OSTRAVA",
+  "web": "http://www.dinopark.cz",
+  "status": 200,
+  "final": "https://www.dinopark.cz/cz",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.dinopark.cz/cz/novinky/vanocni-darky-z-dinoparku",
+   "https://www.dinopark.cz/cz/novinky/adventni-sleva-v-dinoparku-liberec",
+   "https://www.dinopark.cz/cz/novinky/dinosauri-rozlouceni-s-letosni-sezonou"
+  ]
+ },
+ {
+  "slug": "divadlo-loutek-ostrava",
+  "title": "Divadlo loutek Ostrava",
+  "web": "http://www.dlo-ostrava.cz/",
+  "status": 200,
+  "final": "https://www.divadloloutek.cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.divadloloutek.cz/pro-skoly/",
+   "https://www.divadloloutek.cz/vstupenky/"
+  ]
+ },
+ {
+  "slug": "fungolf-ostrava-adventure-golf-minigolf",
+  "title": "FUNGOLF Ostrava - Adventure golf (minigolf)",
+  "web": "http://www.fungolf.cz",
+  "status": 200,
+  "final": "https://fungolf.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "gibon-park-zabavni-centrum-roznov-pod-radhostem1",
+  "title": "Gibon park - zábavní centrum - Rožnov pod Radhoštěm",
+  "web": "http://www.gibon-park.cz/",
+  "status": 200,
+  "final": "https://gibon-park.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://gibon-park.cz/kontakt",
+   "https://gibon-park.cz/cenik",
+   "https://gibon-park.cz/restaurace"
+  ]
+ },
+ {
+  "slug": "hobbypark-bohuminske-sportovni-centrum-bospor",
+  "title": "HOBBYPARK - Bohumínské sportovní centrum BOSPOR",
+  "web": "https://www.bospor.info",
+  "status": "error",
+  "error": "ConnectTimeout"
+ },
+ {
+  "slug": "hop-jump-ostrava-nejvetsi-trampolinovy-park-na-4-patrech",
+  "title": "HOP JUMP OSTRAVA - největší trampolínový park na 4 patrech!",
+  "web": "http://www.hopjump.cz",
+  "status": 200,
+  "final": "https://www.hopjump.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.hopjump.cz/cenik-hopjump/",
+   "https://www.hopjump.cz/cenik"
+  ]
+ },
+ {
+  "slug": "hvezdarna-valasske-mezirici",
+  "title": "Hvězdárna Valašské Meziříčí",
+  "web": "http://www.astrovm.cz/cz/o-nas/novinky/s-rodinnym-pasem-na-hvezdarnu.html",
+  "status": 200,
+  "final": "https://www.astrovm.cz/cz/o-nas/novinky/s-rodinnym-pasem-na-hvezdarnu.html",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.astrovm.cz/cz/pro-navstevniky.html"
+  ]
+ },
+ {
+  "slug": "jojo-park-ostrava-zabreh-kryte-zabavni-centrum",
+  "title": "Jojo Park - Ostrava-Zábřeh - kryté zábavní centrum - Kaufland 1. patro",
+  "web": "http://www.jojopark.cz/cenik/",
+  "status": 404,
+  "final": "http://jojopark.cz/cenik/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://jojopark.cz/home/"
+  ]
+ },
+ {
+  "slug": "jumping-academy-olomouc",
+  "title": "Jumping Academy Olomouc",
+  "web": "https://jumpacademy.cz/gymnastika-krouzek-olomouc/",
+  "status": 200,
+  "final": "https://jumpacademy.cz/gymnastika-krouzek-olomouc/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://jumpacademy.cz/detske-narozeninove-oslavy-a-party-napady-olomouc/",
+   "https://jumpacademy.cz/olomouc/cenik/"
+  ]
+ },
+ {
+  "slug": "laser-arena-ostrava-marianske-hory",
+  "title": "Laser Arena Ostrava - Mariánské hory",
+  "web": "http://www.laserarenaostrava.cz",
+  "status": 429,
+  "final": "https://www.laserarenaostrava.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "outdoor-centrum-helfstyn-lanove-centrum",
+  "title": "Outdoor centrum Helfštýn – Lanové centrum",
+  "web": "http://www.bludiste-helfstyn.cz",
+  "status": 200,
+  "final": "https://www.bludiste-helfstyn.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.bludiste-helfstyn.cz/cenik/",
+   "https://www.bludiste-helfstyn.cz/oteviraci-doba/"
+  ]
+ },
+ {
+  "slug": "panoramaticka-stezka-valaska-pustevny-beskydy",
+  "title": "Panoramatická Stezka Valaška Pustevny - Beskydy",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "park-her-a-balneopark-i-areal-volneho-casu-priessnitzovy-lecebne-lazne",
+  "title": "Park Her a BalneoPark i Areál volného času - Priessnitzovy lázně",
+  "web": "http://www.priessnitz.cz",
+  "status": 200,
+  "final": "https://www.priessnitz.cz/cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.priessnitz.cz/cz/lecba-a-indikace/69-prispevkova-lazenska-pece-cenik-2025.html",
+   "https://www.priessnitz.cz/cz/lecba-a-indikace/44-prispevkova-lazenska-pece-cenik-2026.html",
+   "https://www.priessnitz.cz/cz/volny-cas/14-predhradi-informacni-prostor.html"
+  ]
+ },
+ {
+  "slug": "park-sportu-hruba-voda-bobova-draha-lukostrelba-trampoliny-minigolf",
+  "title": "PARK SPORTU Hrubá Voda – Bobová dráha, lukostřelba, Trampolíny, minigolf",
+  "web": "http://www.hrubavoda.cz",
+  "status": 200,
+  "final": "https://resorthrubavoda.cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://resorthrubavoda.cz/cenik-zimni/",
+   "https://resorthrubavoda.cz/cenik-leto/",
+   "https://resorthrubavoda.cz/provozni-doba/"
+  ]
+ },
+ {
+  "slug": "pohadkovy-sklep-strasidel-ostrava",
+  "title": "Pohádkový sklep strašidel Ostrava",
+  "web": "http://www.cerna-louka.cz/",
+  "status": 200,
+  "final": "https://www.cerna-louka.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.cerna-louka.cz/cz/pronajem/"
+  ]
+ },
+ {
+  "slug": "ski-areal-hlubocky-bobova-draha-jizda-humerem-lukostrelba",
+  "title": "SKI AREÁL HLUBOČKY – Bobová dráha, Jízda Hummerem, Lukostřelba",
+  "web": "https://www.skiarealhlubocky.cz",
+  "status": 200,
+  "final": "https://skiarealhlubocky.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://skiarealhlubocky.cz/cenikzima/",
+   "https://skiarealhlubocky.cz/bobovkainfo/",
+   "https://skiarealhlubocky.cz/cenikbobovka/"
+  ]
+ },
+ {
+  "slug": "svet-her-a-poznani-vrtule-krasno-nad-becvou-valasske-mezirici",
+  "title": "Svět her a poznání Vrtule - Krásno nad Bečvou - Valašské Meziříčí",
+  "web": "http://www.zlatesipy.cz/vrtule",
+  "status": 200,
+  "final": "https://zlatesipy.tomici.cz",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://zlatesipy.tomici.cz/clanky/vanocka-info-k-akci-11-13-12/",
+   "https://zlatesipy.tomici.cz/clanky/druzinova-akce-medvedu-info/"
+  ]
+ },
+ {
+  "slug": "tropic-hukvaldy-exoticke-rostliny-a-zvirata-zoo",
+  "title": "Tropic Hukvaldy - exotické rostliny a zvířata - Zoo",
+  "web": "http://www.tropichukvaldy.cz/oteviraci-doba",
+  "status": 200,
+  "final": "http://www.tropichukvaldy.cz/oteviraci-doba/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.tropichukvaldy.cz/oteviraci-doba/",
+   "https://www.tropichukvaldy.cz/vstupne/",
+   "https://www.tropichukvaldy.cz/oteviraci-doba"
+  ]
+ },
+ {
+  "slug": "vyletni-silnicni-vlacek-roznovacek-v-roznove-pod-radhostem",
+  "title": "Výletní silniční vláček Rožnováček v Rožnově pod Radhoštěm",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "zoo-olomouc-svaty-kopecek",
+  "title": "ZOO Olomouc - Svatý Kopeček",
+  "web": "http://cs.wikipedia.org/wiki/Medv%C4%9Bd_baribal",
+  "status": 200,
+  "final": "https://cs.wikipedia.org/wiki/Medv%C4%9Bd_baribal",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://cs.wikipedia.org/w/index.php?title=Medv%C4%9Bd_baribal&action=info",
+   "https://cs.wikipedia.org/wiki/Global_Biodiversity_Information_Facility",
+   "https://cs.wikipedia.org/wiki/Integrated_Taxonomic_Information_System"
+  ]
+ },
+ {
+  "slug": "zoo-zahrada-ostrava",
+  "title": "ZOO zahrada Ostrava",
+  "web": "http://www.zoo-ostrava.cz/cz/prochazka-po-zoo/interaktivni-mapa-zoologicka/16-africka-zvirata.html",
+  "status": 403,
+  "final": "http://www.zoo-ostrava.cz/cz/prochazka-po-zoo/interaktivni-mapa-zoologicka/16-africka-zvirata.html",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "hrad-helfstyn-tyn-nad-becvou",
+  "title": "Hrad Helfštýn - Týn nad Bečvou",
+  "web": "http://www.helfstyn.cz",
+  "status": 200,
+  "final": "https://helfstyn.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://helfstyn.cz/navstivte-nas/oteviraci-doba",
+   "https://helfstyn.cz/pro-navstevniky-se-zdravotnim-postizenim",
+   "https://helfstyn.cz/navstivte-nas/vstupenky"
+  ]
+ },
+ {
+  "slug": "hrad-sovinec",
+  "title": "Hrad Sovinec",
+  "web": "https://www.mubr.cz/sovinec",
+  "status": 200,
+  "final": "https://www.mubr.cz/sovinec",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.mubr.cz/sovinec/navstivte-nas"
+  ]
+ },
+ {
+  "slug": "jurkovicova-rozhledna-v-roznove-pod-radhostem-karluv-kopec",
+  "title": "Jurkovičova rozhledna - Rožnov pod Radhoštěm (Karlův kopec)",
+  "web": "http://www.roznov.cz/jurkovicova-rozhledna/ds-1271",
+  "status": "error",
+  "error": "ReadTimeout"
+ },
+ {
+  "slug": "pohadkovy-hrad-bouzov",
+  "title": "Pohádkový hrad Bouzov",
+  "web": "http://www.hrad-bouzov.cz/",
+  "status": 200,
+  "final": "http://www.hrad-bouzov.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.hrad-bouzov.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.hrad-bouzov.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.hrad-bouzov.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-bruntal-muzejni-a-zamecka-expozice",
+  "title": "Zámek Bruntál - muzejní a zámecká expozice",
+  "web": "https://www.mubr.cz/",
+  "status": 200,
+  "final": "https://www.mubr.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.mubr.cz/o-nas/dokumenty-a-informace"
+  ]
+ },
+ {
+  "slug": "zamek-cechy-pod-kosirem-prostejov",
+  "title": "Zámek Čechy pod Kosířem - Prostějov",
+  "web": "http://www.zamekcechy.cz/",
+  "status": 200,
+  "final": "https://www.zamekcechy.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamekcechy.cz/filmova-expozice-jana-a-zdenka-sverakovych",
+   "https://www.zamekcechy.cz/download/171/Informace o bezbariérovosti objektu zámku.pdf"
+  ]
+ },
+ {
+  "slug": "zamek-frystat-v-karvine-barokni-lovecky-zamek",
+  "title": "Zámek Fryštát v Karviné - empírový sídelní zámek",
+  "web": "http://www.zamek-frystat.cz",
+  "status": 200,
+  "final": "https://www.zamek-frystat.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zamek-frystat.cz/index.php/prohlidky-zamku-aktualni-opatreni-od-1-srpna/",
+   "https://www.zamek-frystat.cz/index.php/navstevni-doba/",
+   "https://www.zamek-frystat.cz/index.php/stale-prohlidky/vstupne/"
+  ]
+ },
+ {
+  "slug": "zamek-hradec-nad-moravici",
+  "title": "Zámek Hradec nad Moravicí",
+  "web": "http://www.zamek-hradec.cz",
+  "status": 200,
+  "final": "http://www.zamek-hradec.cz/cs",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.zamek-hradec.cz/cs/informace-pro-navstevniky/kontakt",
+   "http://www.zamek-hradec.cz/cs/informace-pro-navstevniky/navstevni-doba",
+   "http://www.zamek-hradec.cz/cs/informace-pro-navstevniky"
+  ]
+ },
+ {
+  "slug": "zamek-linhartovy",
+  "title": "Zámek Linhartovy",
+  "web": "http://www.zameklinhartovy.cz/",
+  "status": 200,
+  "final": "https://www.zameklinhartovy.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.zameklinhartovy.cz/zamek-linhartovy/vstupne-a-oteviraci-doba/",
+   "https://www.zameklinhartovy.cz/kontakt/kontaktni-informace/",
+   "https://www.zameklinhartovy.cz/zamek-linhartovy/aktuality/zamek-linhartovy-ovladla-strasidla-navstevniky-cekaly-tajemne-komnaty-desive-sklepeni-i-ohnostroj-496cs.html"
+  ]
+ },
+ {
+  "slug": "dum-prirody-litovelskeho-pomoravi",
+  "title": "Dům přírody Litovelského Pomoraví",
+  "web": "",
+  "status": "no_web"
+ },
+ {
+  "slug": "javoricske-jeskyne-slavetin-u-litovle",
+  "title": "Javoříčské jeskyně – Slavětín u Litovle",
+  "web": "https://www.caves.cz/jeskyne/javoricske-jeskyne",
+  "status": 404,
+  "final": "https://www.caves.cz/jeskyne/javoricske-jeskyne",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": [
+   "https://www.caves.cz/sluzby-a-nabidky/oteviraci-doba-jeskyni",
+   "https://www.caves.cz/system/files?file=2026-11/SJCR_cenik2026_cz_4Q_0.pdf",
+   "https://www.caves.cz/sprava-jeskyni-cr/o-nas"
+  ]
+ },
+ {
+  "slug": "jeskyne-na-pomezi-severni-morava-a-slezsko-hruby-jesenik-a-rychlebske-hory-lipova-lazne",
+  "title": "Jeskyně Na Pomezí - Severní Morava a Slezsko - Hrubý Jeseník a Rychlebské hory – Lipová Lázně",
+  "web": "https://www.caves.cz/jeskyne/jeskyne-na-pomezi",
+  "status": 404,
+  "final": "https://www.caves.cz/jeskyne/jeskyne-na-pomezi",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": [
+   "https://www.caves.cz/sluzby-a-nabidky/oteviraci-doba-jeskyni",
+   "https://www.caves.cz/system/files?file=2026-11/SJCR_cenik2026_cz_4Q_0.pdf",
+   "https://www.caves.cz/sprava-jeskyni-cr/o-nas"
+  ]
+ },
+ {
+  "slug": "jeskyne-na-spicaku-severni-morava-a-slezsko-",
+  "title": "Jeskyně Na Špičáku - Severní Morava a Slezsko",
+  "web": "https://www.caves.cz/jeskyne/jeskyne-na-spicaku",
+  "status": 404,
+  "final": "https://www.caves.cz/jeskyne/jeskyne-na-spicaku",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": [
+   "https://www.caves.cz/sluzby-a-nabidky/oteviraci-doba-jeskyni",
+   "https://www.caves.cz/system/files?file=2026-11/SJCR_cenik2026_cz_4Q_0.pdf",
+   "https://www.caves.cz/sprava-jeskyni-cr/o-nas"
+  ]
+ },
+ {
+  "slug": "muzeum-rymarov",
+  "title": "Městské Muzeum Rýmařov",
+  "web": "http://www.muzeumrymarov.cz/",
+  "status": 200,
+  "final": "https://www.muzeumrymarov.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.muzeumrymarov.cz/muzeum/3d-virtualni-prohlidka-muzeum",
+   "https://www.muzeumrymarov.cz/muzeum/dokumenty/informacni-memorandum-gdpr",
+   "https://www.muzeumrymarov.cz/ic"
+  ]
+ },
+ {
+  "slug": "mladecske-jeskyne-ritualni-pohrebiste-kromanonskkeho-cloveka",
+  "title": "Mladečské jeskyně - rituální pohřebiště kromaňonskkého člověka",
+  "web": "https://www.caves.cz/jeskyne/mladecske-jeskyne",
+  "status": 200,
+  "final": "https://mladecske.caves.cz/",
+  "moved": true,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://mladecske.caves.cz/sluzby-a-nabidky/oteviraci-doba-jeskyni",
+   "https://mladecske.caves.cz/system/files?file=2026-11/SJCR_cenik2026_cz_4Q_0.pdf",
+   "https://mladecske.caves.cz/oteviraci-doba"
+  ]
+ },
+ {
+  "slug": "muzeum-historickych-kocaru-cechy-pod-kosirem",
+  "title": "Muzeum historických kočárů - Čechy pod Kosířem",
+  "web": "http://www.historickekocary.cz/",
+  "status": 200,
+  "final": "https://www.historickekocary.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.historickekocary.cz/kontakt/"
+  ]
+ },
+ {
+  "slug": "muzeum-hracek-ostrava",
+  "title": "Muzeum hraček Ostrava",
+  "web": "http://www.muzeumhracekostrava.cz",
+  "status": 429,
+  "final": "http://www.muzeumhracekostrava.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "muzeum-valasskych-strasidel-valasske-mezirici",
+  "title": "Muzeum valašských strašidel Valašské Meziříčí",
+  "web": "http://www.domecekvalmez.cz",
+  "status": 200,
+  "final": "https://domecekvalmez.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "pevnost-poznani-dotknete-se-vedy-interaktivni-muzeum",
+  "title": "Pevnost Poznání – Dotkněte se vědy - Interaktivní muzeum",
+  "web": "https://www.pevnostpoznani.cz",
+  "status": 200,
+  "final": "https://www.pevnostpoznani.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.pevnostpoznani.cz/kontakt/"
+  ]
+ },
+ {
+  "slug": "pradedovo-detske-muzeum-v-bludove",
+  "title": "PRADĚDOVO DĚTSKÉ MUZEUM V BLUDOVĚ",
+  "web": "http://www.pradedovomuzeum.cz",
+  "status": 429,
+  "final": "https://www.pradedovomuzeum.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "slezske-zemske-muzeum-6-expozicnich-arealu-ve-slezsku",
+  "title": "Slezské zemské muzeum - 6 expozičních areálů ve Slezsku",
+  "web": "http://www.szm.cz/rubrika/8/expozicni-arealy/historicka-vystavni-budova-opava.html",
+  "status": 200,
+  "final": "https://www.szm.cz/rubrika/8/expozicni-arealy/historicka-vystavni-budova-opava.html",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.szm.cz/udalost/1324/malovani-banek.html",
+   "https://www.szm.cz/udalost/1325/carovna-armenie.html",
+   "https://www.szm.cz/udalost/1326/adventni-koncert-radostna-zvest.html"
+  ]
+ },
+ {
+  "slug": "zbrasovske-aragonitove-jeskyne-",
+  "title": "Zbrašovské aragonitové jeskyně",
+  "web": "https://www.caves.cz/jeskyne/zbrasovske-aragonitove-jeskyne",
+  "status": 404,
+  "final": "https://www.caves.cz/jeskyne/zbrasovske-aragonitove-jeskyne",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": "Stránka nenalezena",
+  "info_pages": [
+   "https://www.caves.cz/sluzby-a-nabidky/oteviraci-doba-jeskyni",
+   "https://www.caves.cz/system/files?file=2026-11/SJCR_cenik2026_cz_4Q_0.pdf",
+   "https://www.caves.cz/sprava-jeskyni-cr/o-nas"
+  ]
+ },
+ {
+  "slug": "pension-eliska-liberecky-kraj-harrachov",
+  "title": "1. Pension ELIŠKA - Liberecký kraj - Harrachov",
+  "web": "http://harrachov.pensioneliska.cz",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "pension-tip-liberecky-kraj-liberec",
+  "title": "2. Pension TIP - Liberecký kraj - Liberec",
+  "web": "https://www.pensiontip.cz",
+  "status": 200,
+  "final": "https://www.pensiontip.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.pensiontip.cz/cz/Cenik_Penzion_TIP-Ubytovani_Liberec.php"
+  ]
+ },
+ {
+  "slug": "pension-aktiv-liberecky-kraj-vysoke-nad-jizerou",
+  "title": "3. Pension AKTIV - Liberecký Kraj - Vysoké nad Jizerou",
+  "web": "http://www.penzion-aktiv.cz",
+  "status": 200,
+  "final": "https://www.penzion-aktiv.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.penzion-aktiv.cz/cenik"
+  ]
+ },
+ {
+  "slug": "pension-dafi-liberecky-kraj-jested-liberec",
+  "title": "4. Pension DAFI - Liberecký kraj - Ještěd - Liberec",
+  "web": "http://www.pension-dafi.cz/",
+  "status": 404,
+  "final": "https://pension-dafi.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "pension-loktuse-liberecky-kraj-turnov",
+  "title": "5. Pension Loktuše - Liberecký Kraj - Turnov",
+  "web": "http://www.penzionloktuse.cz",
+  "status": 200,
+  "final": "http://www.penzionloktuse.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "http://www.penzionloktuse.cz/cz/cenik.html"
+  ]
+ },
+ {
+  "slug": "pension-gloria-liberecky-kraj-jablonec-nad-nisou-rynovice",
+  "title": "6. Pension Gloria - Liberecký kraj - Jablonec nad Nisou - Rýnovice",
+  "web": "http://www.pension-gloria.cz",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "pension-astra-liberecky-kraj-liberec-krasna-studanka",
+  "title": "7. Pension ASTRA - Liberecký kraj - Liberec - Krásná Studánka",
+  "web": "http://www.pensionastra.cz/",
+  "status": "error",
+  "error": "ConnectionError"
+ },
+ {
+  "slug": "pension-apartmany-podkuvka-liberecky-kraj-jizerske-hory-korenov-horni-polubny",
+  "title": "8. Pension APARTMÁNY PODKŮVKA - Liberecký kraj - Jizerské Hory - Kořenov - Horní Polubný",
+  "web": "http://www.podkuvka.cz",
+  "status": 200,
+  "final": "https://www.podkuvka.cz/cs/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.podkuvka.cz/cs/cenik"
+  ]
+ },
+ {
+  "slug": "penzion-ivanka",
+  "title": "9. Penzion IVANKA - Liberecký kraj - Roudnice nad Jizerou",
+  "web": "http://www.penzion-ivanka.cz",
+  "status": 200,
+  "final": "https://penzion-ivanka.cz/cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://penzion-ivanka.cz/cz/rezervace"
+  ]
+ },
+ {
+  "slug": "pension-podlesi-liberecky-kraj-jablonec-nad-nisou",
+  "title": "10. Pension Podlesí - Liberecký kraj - Jablonec nad Nisou",
+  "web": "http://www.pension-podlesi.cz",
+  "status": 200,
+  "final": "https://www.pension-podlesi.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": []
+ },
+ {
+  "slug": "apartman-rokytka-snowhouse-liberecky-kraj-rokytnice-nad-jizerou",
+  "title": "11. Apartmán Rokytka Snowhouse - Liberecký kraj - Rokytnice nad Jizerou",
+  "web": "http://www.rokytkasnowhouse.cz",
+  "status": 200,
+  "final": "https://www.rokytkasnowhouse.cz/",
+  "moved": false,
+  "closed_hint": null,
+  "parked_hint": null,
+  "info_pages": [
+   "https://www.rokytkasnowhouse.cz/cenik/",
+   "https://www.rokytkasnowhouse.cz/rezervace"
+  ]
+ }
+]
