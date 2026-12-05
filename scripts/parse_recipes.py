@@ -25,6 +25,26 @@ CATEGORY_NAMES = {
 }
 
 
+NONRECIPE = re.compile(r"fotogalerie|foto |photography|cestopis|restaurace|hrad|tvrz|zámk|skanzen|zoo,|"
+                       r"amazing|vyhlídka|přehrada|knihovn|vápenka|panská skála|kamzíci|pražírna|dangerous", re.I)
+GUESS = [
+    ("Koktejly", r"koktejl|kokteil|drink|likér|punč|limonád|smoothie|lady|kava|káva|čaj\b|mojito|grog"),
+    ("Vánoční cukroví", r"cukroví|vánoč|linecké|vanilkov|rohlíčky|perníčk|pracičk|kokosky|vosí hnízd|rumové kuličky|věneč"),
+    ("Polévky", r"polévk|polevk|vývar|gulášovka|kulajd|zelňačk|česnečk|boršč|bramborač"),
+    ("Saláty", r"salát"),
+    ("Těstoviny", r"těstovin|špaget|lasagn|nudl|penne|gnocchi|rizot"),
+    ("Ryby", r"ryb|losos|kapr|pstruh|amur|treska|tuňák|filé|krevet"),
+    ("Luštěniny", r"čočk|fazol|hrách|hrachov|cizrn"),
+    ("Na grilu", r"gril|pljeskavic|ćevap|čevap|špíz"),
+    ("Drůbeží maso", r"kuř|krůt|kachn|husa|husí|drůbež"),
+    ("Bramborová jídla", r"brambor|bramboráky|knedl|halušk|šišk"),
+    ("Dezerty a dorty", r"dort|koláč|buchta|buchty|štrúdl|štrudl|řez|muffin|sušenk|perník|bábovk|cheesecake|tiramisu|"
+                        r"dezert|krém|pudink|palačink|lívan|vdolk|záviny|roláda|cupcake|zmrzlin|napoleon|větrník|"
+                        r"šlehačk|jablk|tvaroh"),
+    ("Vegetariánská jídla", r"zeleninov|cuketa|cuket|lilek|houb|sýr|vegetar|špenát|dýně|dýňov"),
+]
+
+
 def heading_text(el):
     """Text, pokud prvek funguje jako nadpis (h2/h3, nebo krátký tučný odstavec)."""
     if el.name in ("h2", "h3"):
@@ -92,23 +112,44 @@ def structure(html):
 
 def main():
     m = json.load(open("recepty/manifest.json", encoding="utf-8"))
-    out = []
+    out, skipped, seen = [], [], set()
     for r in m["recipes"]:
+        if r["url"] in seen: continue
+        seen.add(r["url"])
         if not r.get("raw"): continue
         html = gzip.open(f"recepty/raw/{r['raw']}.html.gz").read().decode("utf-8", "replace")
         d = parse_detail(html, r["url"])
         intro, groups, steps, tips, source = structure(d["html"])
         pics = ([d["lead"]] if d.get("lead") else []) + [g for g in d["gallery"] if g != d.get("lead")] + \
                [i for i in d["images"] if i not in d["gallery"] and i != d.get("lead")]
+        tags = [t for t in d["tags"] if t.strip().upper() != d["title"].strip().upper()]
+        cats = [CATEGORY_NAMES.get(c.split("/")[0], c) for c in r["categories"]
+                if not c.startswith(("productscbm", "recepty"))]
+        for t in tags:
+            base = re.split(r"\s+[-–]\s+", t)[0].strip()
+            if base and base not in cats and (base in CATEGORY_NAMES.values() or " - " in t):
+                cats.append(base)
+        n_ing = sum(len(g["items"]) for g in groups)
+        if (NONRECIPE.search(d["title"] + " " + " ".join(tags)) and n_ing < 3) or (n_ing < 2 and not steps):
+            skipped.append(d["title"]); continue
+        cats = [c for c in cats if c in CATEGORY_NAMES.values()]
+        if not cats:
+            low = d["title"].lower()
+            for cat, pat in GUESS:
+                if re.search(pat, low):
+                    cats = [cat]; break
+            else:
+                cats = ["Hlavní jídla"]
         out.append({
             "title": d["title"], "slug": d["slug"], "old_url": r["url"],
-            "categories": [CATEGORY_NAMES.get(c.split("/")[0], c) for c in r["categories"]],
-            "tags": d["tags"], "intro": "\n\n".join(intro), "ingredients": groups, "steps": steps,
+            "categories": cats, "tags": tags, "intro": "\n\n".join(intro), "ingredients": groups, "steps": steps,
             "tips": tips, "source": source, "images": pics, "videos": d["videos"], "html": d["html"],
             "parsed_ok": bool(groups and steps),
         })
     json.dump(out, open("recepty/recepty.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     ok = sum(r["parsed_ok"] for r in out)
+    json.dump(skipped, open("recepty/vynechane-stranky.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("vynecháno (nejsou recepty):", len(skipped))
     print(f"receptů: {len(out)}, s ingrediencemi i postupem: {ok}, fotek: {sum(len(r['images']) for r in out)}")
 
 
