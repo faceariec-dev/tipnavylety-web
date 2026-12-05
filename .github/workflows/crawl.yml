@@ -25,6 +25,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add data $(test -d recepty && echo recepty)
           git commit -m "Stažený obsah starého webu (crawl)" || echo "Beze změn"
           git push
