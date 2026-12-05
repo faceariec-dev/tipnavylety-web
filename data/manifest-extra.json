@@ -1,0 +1,471 @@
+{
+ "listing_pages": [
+  "https://www.tipnavylety.cz/ubytovani-po-cr/",
+  "https://www.tipnavylety.cz/ubytovani-po-cr-penziony-hotely-residence-a-apartmany/",
+  "https://www.tipnavylety.cz/ubytovani-po-cr/newscbm_460064/10/",
+  "https://www.tipnavylety.cz/ubytovani-po-cr/productscbm_28133/25/",
+  "https://www.tipnavylety.cz/ubytovani-po-cr-penziony-hotely-residence-a-apartmany/productscbm_520875/10/",
+  "https://www.tipnavylety.cz/ubytovani-po-cr-penziony-hotely-residence-a-apartmany/newscbm_450245/10/"
+ ],
+ "stays": [
+  {
+   "url": "https://www.tipnavylety.cz/products/pension-eliska-liberecky-kraj-harrachov/",
+   "raw": "314076a446cdfcb5"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/pension-tip-liberecky-kraj-liberec/",
+   "raw": "1e49ca0d2e6b6772"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/pension-aktiv-liberecky-kraj-vysoke-nad-jizerou/",
+   "raw": "313e1546be0cafd2"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/pension-dafi-liberecky-kraj-jested-liberec/",
+   "raw": "c2b5cb5268aae362"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/pension-loktuse-liberecky-kraj-turnov/",
+   "raw": "3e301f527a49d067"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/pension-gloria-liberecky-kraj-jablonec-nad-nisou-rynovice/",
+   "raw": "da33fc2f8c231275"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/pension-astra-liberecky-kraj-liberec-krasna-studanka/",
+   "raw": "f567c18e71b9471f"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/pension-apartmany-podkuvka-liberecky-kraj-jizerske-hory-korenov-horni-polubny/",
+   "raw": "25152f43ace1e696"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/penzion-ivanka/",
+   "raw": "ff4cb31a63c66e10"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/pension-podlesi-liberecky-kraj-jablonec-nad-nisou/",
+   "raw": "e6c41cbc7ddb57e4"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/apartman-rokytka-snowhouse-liberecky-kraj-rokytnice-nad-jizerou/",
+   "raw": "2ad48f3626ff533b"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/pension-dita-kralovehradecky-kraj-adrspach-teplice-nad-metuji/",
+   "raw": null
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/spanelske-ptacky-s-ryzi/",
+   "raw": "029cb9566a1e1a9f"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/zeleninove-leco-z-trouby/",
+   "raw": "8c9ef8301abfb0a3"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/smazeny-syr/",
+   "raw": "69a8aa9cdc956279"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/cuketove-halusky-s-cibulkou-a-uzenym-masem/",
+   "raw": "d51504503be6222b"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/mlete-koule-v-houbove-omacce/",
+   "raw": "7cbcecc1bc566295"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/salamovo-syrovy-spiz-s-bramborovou-kasi/",
+   "raw": "074a1f19f7d47b6b"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/masove-kulicky-s-koprem-na-mrkvi-a-rapikatem-celeru/",
+   "raw": "ce2d2ccc29a15b67"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/ondras-peceny-v-troube/",
+   "raw": "9cba3b70be4033e6"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/tvaruzkove-placicky1/",
+   "raw": "4017677b9f1914d2"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/dvoji-houbovka/",
+   "raw": "ee1936de9248b284"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/zelenina-v-omacce-s-jogurtem/",
+   "raw": "da8c8d5175fd7b34"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/smazak-smazeny-syr/",
+   "raw": "db9c041e87062d3c"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/syrovy-kolac-a-la-pizza/",
+   "raw": "070845cde60d6a44"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/plnene-kloboucky-mletym-masem-s-bramborovou-kasi/",
+   "raw": "b0cbd3b49568ab9d"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/omacka-z-klouzku-s-hrnkovymi-knedliky/",
+   "raw": "4649869ad0f1a8ed"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/lehce-pikantni-gulas-z-bedel/",
+   "raw": "877ea0868851b0c8"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/mrkvova-omacka-s-kousky-uzeneho-kurete/",
+   "raw": "6699c93a04d8f478"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/zeleninove-leco-s-vajickem-a-klobaskou1/",
+   "raw": "69291766f16dfc65"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/tvaruzkovi-rarasci/",
+   "raw": "9a3ca92202f72d15"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/rychle-rizecky-ze-syru-a-rohliku/",
+   "raw": "e9a3301ab46ba8da"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/jezci-z-mleteho-masa-a-letni-bramborovy-salat-s-okurkou/",
+   "raw": "e77845b7d6415334"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/hovezi-s-rajskou-omackou-a-testovinami/",
+   "raw": "76121698add01ca2"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/slaninove-valecky-pecene-na-porkovych-bramborach/",
+   "raw": "e2b56d3af2a9b591"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/smetanove-kysane-zeli/",
+   "raw": "f5350e2705cff71c"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/srnci-hrbet-4slim/",
+   "raw": "1f2b2d84db042ca8"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/kvetakove-placicky/",
+   "raw": "234a957c07c6149e"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/kvetakove-placicky-s-cervenou-cockou-cibulkou-mrkvi-zahustene-cizrnovou-moukou/",
+   "raw": "2fb7437d446ef931"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/zeleninove-karbanatky-se-stouchanym-bramborem-pecene-na-ceskem-ghicku/",
+   "raw": "c3f5fa9ded116300"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/cuketove-krokety-s-bramborovou-kasi/",
+   "raw": "a80a96e94f923706"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/zeleninove-placky-mickey/",
+   "raw": "dd9f7d4375a25a54"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/zeleninove-karbanatky-se-stouchanym-bramborem-a-zelny-salat-s-cervenou-repou/",
+   "raw": "313932548d762f0b"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/placky-z-cervene-quinoy-dyne-cukety-a-porku/",
+   "raw": "e2202f8ae7867fe5"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/brokolice-cuketa-porek-v-pare-se-spenatem-na-cibulce-cesnekem-a-amarantem/",
+   "raw": "ecb1ed83bd2f2f17"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/jahlove-babovicky-se-zeleninou/",
+   "raw": "7e75d1ec0b31189a"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/zelne-placky-s-cuketou-hraskou-a-pohankovou-moukou/",
+   "raw": "bd40d2b9989b8f50"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/zapecena-brokolice-s-quinoou-cibulkou-bramborem-porkem-s-maha-a-grilovacim-korenim/",
+   "raw": "001f84cd62f322ea"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/jasminova-ryze-lilek-zampiony-porek-bambusove-vyhonky/",
+   "raw": "5ff7753e3d587cb7"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/zapeceny-celozrnny-kuskus-s-cuketou-rajcaty-a-uzenym-tofu/",
+   "raw": "f82455483c70f328"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/peceny-gulas-ze-seitanu-a-hlivy-s-noky-z-ovesnych-vlocek/",
+   "raw": "2a25143ded0cd4fc"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/seitan-na-chilli-kari-a-zazvoru/",
+   "raw": "92119b368d93fe6d"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/zampionova-omacka-s-bramborovym-knedlikem/",
+   "raw": "b53e5676ca8891fd"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/cuketove-livance-plnene-smetanovou-nadivkou/",
+   "raw": "3cb19e21e28247f1"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/mixit-vegansky-eintopf/",
+   "raw": "f4ec55cf8c5fc797"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/zapecene-brambory-s-ruzickovou-kapustou-a-rajcaty/",
+   "raw": "99580b8d2992e351"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/ryzove-nudle-s-klicky/",
+   "raw": "8af0e2066232988b"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/livance-s-boruvkami-s-roztopenou-jahodovou-dreni-a-agave-sirupem/",
+   "raw": "f2eb77486d4847c8"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/pohanka-s-kysanym-zelim-susenymi-houbami-a-uzenym-tempehem/",
+   "raw": "514d5fa5b79588b9"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/arasidova-ryze-s-grilovanou-zeleninou-a-tempehovou-slaninkou/",
+   "raw": "2a04b1ba18e08967"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/tempeh-s-cibulovou-omackou/",
+   "raw": "e41ef48462020702"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/pecene-sojove-platky-s-cervenym-zelim-a-bramborovou-kasi/",
+   "raw": "5ace814ae2cb54fe"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/brokolice-a-zampiony-v-kokosovem-mleku-se-spagetami/",
+   "raw": "073a92cb5958b334"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/uzeny-tempeh-a-cizrna-na-cibuli-bramborova-kase/",
+   "raw": "eb13984d826582ff"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/sojove-platky-na-s-testovinami/",
+   "raw": "055d7d1daa032636"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/ryzove-nudle-na-kari-s-arasidy/",
+   "raw": "58912365e7c361cf"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/salat-z-quinoi-a-avokada/",
+   "raw": "6fa50498aedf543c"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/cizrna-na-paprice/",
+   "raw": "b3dcb5a767d8d252"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/spagety-s-cizrnou-a-spenatem/",
+   "raw": "9e545aac6d39351f"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/polevka-s-medvedim-cesnekem/",
+   "raw": "84aa3cf29210b163"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/cervene-zeli-s-repou/",
+   "raw": "7f7663f65b349553"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/cervena-repa-se-slanym-syrem-a-orechami/",
+   "raw": "1443fbc8789e2810"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/cuketovy-nakyp-/",
+   "raw": "777549942787fd0f"
+  },
+  {
+   "url": "https://www.tipnavylety.cz/products/brokolice-se-syrovou-omackou/",
+   "raw": "5ade78ec5fbba043"
+  }
+ ],
+ "saved": {
+  "https://www.tipnavylety.cz/ubytovani-po-cr/": "e512cbe44896e0ed",
+  "https://www.tipnavylety.cz/ubytovani-po-cr-penziony-hotely-residence-a-apartmany/": "2b83d14129f0c59c",
+  "https://www.tipnavylety.cz/ubytovani-po-cr/newscbm_460064/10/": "ee438212c059f637",
+  "https://www.tipnavylety.cz/ubytovani-po-cr/productscbm_28133/25/": "7df235f47a025417",
+  "https://www.tipnavylety.cz/ubytovani-po-cr-penziony-hotely-residence-a-apartmany/productscbm_520875/10/": "f00eee0a7af69d0b",
+  "https://www.tipnavylety.cz/ubytovani-po-cr-penziony-hotely-residence-a-apartmany/newscbm_450245/10/": "d61d40b1d7f02927",
+  "https://www.tipnavylety.cz/products/pension-eliska-liberecky-kraj-harrachov/": "314076a446cdfcb5",
+  "https://www.tipnavylety.cz/products/pension-tip-liberecky-kraj-liberec/": "1e49ca0d2e6b6772",
+  "https://www.tipnavylety.cz/products/pension-aktiv-liberecky-kraj-vysoke-nad-jizerou/": "313e1546be0cafd2",
+  "https://www.tipnavylety.cz/products/pension-dafi-liberecky-kraj-jested-liberec/": "c2b5cb5268aae362",
+  "https://www.tipnavylety.cz/products/pension-loktuse-liberecky-kraj-turnov/": "3e301f527a49d067",
+  "https://www.tipnavylety.cz/products/pension-gloria-liberecky-kraj-jablonec-nad-nisou-rynovice/": "da33fc2f8c231275",
+  "https://www.tipnavylety.cz/products/pension-astra-liberecky-kraj-liberec-krasna-studanka/": "f567c18e71b9471f",
+  "https://www.tipnavylety.cz/products/pension-apartmany-podkuvka-liberecky-kraj-jizerske-hory-korenov-horni-polubny/": "25152f43ace1e696",
+  "https://www.tipnavylety.cz/products/penzion-ivanka/": "ff4cb31a63c66e10",
+  "https://www.tipnavylety.cz/products/pension-podlesi-liberecky-kraj-jablonec-nad-nisou/": "e6c41cbc7ddb57e4",
+  "https://www.tipnavylety.cz/products/apartman-rokytka-snowhouse-liberecky-kraj-rokytnice-nad-jizerou/": "2ad48f3626ff533b",
+  "https://www.tipnavylety.cz/products/spanelske-ptacky-s-ryzi/": "029cb9566a1e1a9f",
+  "https://www.tipnavylety.cz/products/zeleninove-leco-z-trouby/": "8c9ef8301abfb0a3",
+  "https://www.tipnavylety.cz/products/smazeny-syr/": "69a8aa9cdc956279",
+  "https://www.tipnavylety.cz/products/cuketove-halusky-s-cibulkou-a-uzenym-masem/": "d51504503be6222b",
+  "https://www.tipnavylety.cz/products/mlete-koule-v-houbove-omacce/": "7cbcecc1bc566295",
+  "https://www.tipnavylety.cz/products/salamovo-syrovy-spiz-s-bramborovou-kasi/": "074a1f19f7d47b6b",
+  "https://www.tipnavylety.cz/products/masove-kulicky-s-koprem-na-mrkvi-a-rapikatem-celeru/": "ce2d2ccc29a15b67",
+  "https://www.tipnavylety.cz/products/ondras-peceny-v-troube/": "9cba3b70be4033e6",
+  "https://www.tipnavylety.cz/products/tvaruzkove-placicky1/": "4017677b9f1914d2",
+  "https://www.tipnavylety.cz/products/dvoji-houbovka/": "ee1936de9248b284",
+  "https://www.tipnavylety.cz/products/zelenina-v-omacce-s-jogurtem/": "da8c8d5175fd7b34",
+  "https://www.tipnavylety.cz/products/smazak-smazeny-syr/": "db9c041e87062d3c",
+  "https://www.tipnavylety.cz/products/syrovy-kolac-a-la-pizza/": "070845cde60d6a44",
+  "https://www.tipnavylety.cz/products/plnene-kloboucky-mletym-masem-s-bramborovou-kasi/": "b0cbd3b49568ab9d",
+  "https://www.tipnavylety.cz/products/omacka-z-klouzku-s-hrnkovymi-knedliky/": "4649869ad0f1a8ed",
+  "https://www.tipnavylety.cz/products/lehce-pikantni-gulas-z-bedel/": "877ea0868851b0c8",
+  "https://www.tipnavylety.cz/products/mrkvova-omacka-s-kousky-uzeneho-kurete/": "6699c93a04d8f478",
+  "https://www.tipnavylety.cz/products/zeleninove-leco-s-vajickem-a-klobaskou1/": "69291766f16dfc65",
+  "https://www.tipnavylety.cz/products/tvaruzkovi-rarasci/": "9a3ca92202f72d15",
+  "https://www.tipnavylety.cz/products/rychle-rizecky-ze-syru-a-rohliku/": "e9a3301ab46ba8da",
+  "https://www.tipnavylety.cz/products/jezci-z-mleteho-masa-a-letni-bramborovy-salat-s-okurkou/": "e77845b7d6415334",
+  "https://www.tipnavylety.cz/products/hovezi-s-rajskou-omackou-a-testovinami/": "76121698add01ca2",
+  "https://www.tipnavylety.cz/products/slaninove-valecky-pecene-na-porkovych-bramborach/": "e2b56d3af2a9b591",
+  "https://www.tipnavylety.cz/products/smetanove-kysane-zeli/": "f5350e2705cff71c",
+  "https://www.tipnavylety.cz/products/srnci-hrbet-4slim/": "1f2b2d84db042ca8",
+  "https://www.tipnavylety.cz/products/kvetakove-placicky/": "234a957c07c6149e",
+  "https://www.tipnavylety.cz/products/kvetakove-placicky-s-cervenou-cockou-cibulkou-mrkvi-zahustene-cizrnovou-moukou/": "2fb7437d446ef931",
+  "https://www.tipnavylety.cz/products/zeleninove-karbanatky-se-stouchanym-bramborem-pecene-na-ceskem-ghicku/": "c3f5fa9ded116300",
+  "https://www.tipnavylety.cz/products/cuketove-krokety-s-bramborovou-kasi/": "a80a96e94f923706",
+  "https://www.tipnavylety.cz/products/zeleninove-placky-mickey/": "dd9f7d4375a25a54",
+  "https://www.tipnavylety.cz/products/zeleninove-karbanatky-se-stouchanym-bramborem-a-zelny-salat-s-cervenou-repou/": "313932548d762f0b",
+  "https://www.tipnavylety.cz/products/placky-z-cervene-quinoy-dyne-cukety-a-porku/": "e2202f8ae7867fe5",
+  "https://www.tipnavylety.cz/products/brokolice-cuketa-porek-v-pare-se-spenatem-na-cibulce-cesnekem-a-amarantem/": "ecb1ed83bd2f2f17",
+  "https://www.tipnavylety.cz/products/jahlove-babovicky-se-zeleninou/": "7e75d1ec0b31189a",
+  "https://www.tipnavylety.cz/products/zelne-placky-s-cuketou-hraskou-a-pohankovou-moukou/": "bd40d2b9989b8f50",
+  "https://www.tipnavylety.cz/products/zapecena-brokolice-s-quinoou-cibulkou-bramborem-porkem-s-maha-a-grilovacim-korenim/": "001f84cd62f322ea",
+  "https://www.tipnavylety.cz/products/jasminova-ryze-lilek-zampiony-porek-bambusove-vyhonky/": "5ff7753e3d587cb7",
+  "https://www.tipnavylety.cz/products/zapeceny-celozrnny-kuskus-s-cuketou-rajcaty-a-uzenym-tofu/": "f82455483c70f328",
+  "https://www.tipnavylety.cz/products/peceny-gulas-ze-seitanu-a-hlivy-s-noky-z-ovesnych-vlocek/": "2a25143ded0cd4fc",
+  "https://www.tipnavylety.cz/products/seitan-na-chilli-kari-a-zazvoru/": "92119b368d93fe6d",
+  "https://www.tipnavylety.cz/products/zampionova-omacka-s-bramborovym-knedlikem/": "b53e5676ca8891fd",
+  "https://www.tipnavylety.cz/products/cuketove-livance-plnene-smetanovou-nadivkou/": "3cb19e21e28247f1",
+  "https://www.tipnavylety.cz/products/mixit-vegansky-eintopf/": "f4ec55cf8c5fc797",
+  "https://www.tipnavylety.cz/products/zapecene-brambory-s-ruzickovou-kapustou-a-rajcaty/": "99580b8d2992e351",
+  "https://www.tipnavylety.cz/products/ryzove-nudle-s-klicky/": "8af0e2066232988b",
+  "https://www.tipnavylety.cz/products/livance-s-boruvkami-s-roztopenou-jahodovou-dreni-a-agave-sirupem/": "f2eb77486d4847c8",
+  "https://www.tipnavylety.cz/products/pohanka-s-kysanym-zelim-susenymi-houbami-a-uzenym-tempehem/": "514d5fa5b79588b9",
+  "https://www.tipnavylety.cz/products/arasidova-ryze-s-grilovanou-zeleninou-a-tempehovou-slaninkou/": "2a04b1ba18e08967",
+  "https://www.tipnavylety.cz/products/tempeh-s-cibulovou-omackou/": "e41ef48462020702",
+  "https://www.tipnavylety.cz/products/pecene-sojove-platky-s-cervenym-zelim-a-bramborovou-kasi/": "5ace814ae2cb54fe",
+  "https://www.tipnavylety.cz/products/brokolice-a-zampiony-v-kokosovem-mleku-se-spagetami/": "073a92cb5958b334",
+  "https://www.tipnavylety.cz/products/uzeny-tempeh-a-cizrna-na-cibuli-bramborova-kase/": "eb13984d826582ff",
+  "https://www.tipnavylety.cz/products/sojove-platky-na-s-testovinami/": "055d7d1daa032636",
+  "https://www.tipnavylety.cz/products/ryzove-nudle-na-kari-s-arasidy/": "58912365e7c361cf",
+  "https://www.tipnavylety.cz/products/salat-z-quinoi-a-avokada/": "6fa50498aedf543c",
+  "https://www.tipnavylety.cz/products/cizrna-na-paprice/": "b3dcb5a767d8d252",
+  "https://www.tipnavylety.cz/products/spagety-s-cizrnou-a-spenatem/": "9e545aac6d39351f",
+  "https://www.tipnavylety.cz/products/polevka-s-medvedim-cesnekem/": "84aa3cf29210b163",
+  "https://www.tipnavylety.cz/products/cervene-zeli-s-repou/": "7f7663f65b349553",
+  "https://www.tipnavylety.cz/products/cervena-repa-se-slanym-syrem-a-orechami/": "1443fbc8789e2810",
+  "https://www.tipnavylety.cz/products/cuketovy-nakyp-/": "777549942787fd0f",
+  "https://www.tipnavylety.cz/products/brokolice-se-syrovou-omackou/": "5ade78ec5fbba043"
+ },
+ "report": {
+  "https://www.tipnavylety.cz/ubytovani-po-cr/": 200,
+  "https://www.tipnavylety.cz/ubytovani-po-cr-penziony-hotely-residence-a-apartmany/": 200,
+  "https://www.tipnavylety.cz/ubytovani-po-cr/newscbm_460064/10/": 200,
+  "https://www.tipnavylety.cz/ubytovani-po-cr/productscbm_28133/25/": 200,
+  "https://www.tipnavylety.cz/ubytovani-po-cr-penziony-hotely-residence-a-apartmany/productscbm_520875/10/": 200,
+  "https://www.tipnavylety.cz/ubytovani-po-cr-penziony-hotely-residence-a-apartmany/newscbm_450245/10/": 200,
+  "https://www.tipnavylety.cz/products/pension-eliska-liberecky-kraj-harrachov/": 200,
+  "https://www.tipnavylety.cz/products/pension-tip-liberecky-kraj-liberec/": 200,
+  "https://www.tipnavylety.cz/products/pension-aktiv-liberecky-kraj-vysoke-nad-jizerou/": 200,
+  "https://www.tipnavylety.cz/products/pension-dafi-liberecky-kraj-jested-liberec/": 200,
+  "https://www.tipnavylety.cz/products/pension-loktuse-liberecky-kraj-turnov/": 200,
+  "https://www.tipnavylety.cz/products/pension-gloria-liberecky-kraj-jablonec-nad-nisou-rynovice/": 200,
+  "https://www.tipnavylety.cz/products/pension-astra-liberecky-kraj-liberec-krasna-studanka/": 200,
+  "https://www.tipnavylety.cz/products/pension-apartmany-podkuvka-liberecky-kraj-jizerske-hory-korenov-horni-polubny/": 200,
+  "https://www.tipnavylety.cz/products/penzion-ivanka/": 200,
+  "https://www.tipnavylety.cz/products/pension-podlesi-liberecky-kraj-jablonec-nad-nisou/": 200,
+  "https://www.tipnavylety.cz/products/apartman-rokytka-snowhouse-liberecky-kraj-rokytnice-nad-jizerou/": 200,
+  "https://www.tipnavylety.cz/products/pension-dita-kralovehradecky-kraj-adrspach-teplice-nad-metuji/": 404,
+  "https://www.tipnavylety.cz/products/spanelske-ptacky-s-ryzi/": 200,
+  "https://www.tipnavylety.cz/products/zeleninove-leco-z-trouby/": 200,
+  "https://www.tipnavylety.cz/products/smazeny-syr/": 200,
+  "https://www.tipnavylety.cz/products/cuketove-halusky-s-cibulkou-a-uzenym-masem/": 200,
+  "https://www.tipnavylety.cz/products/mlete-koule-v-houbove-omacce/": 200,
+  "https://www.tipnavylety.cz/products/salamovo-syrovy-spiz-s-bramborovou-kasi/": 200,
+  "https://www.tipnavylety.cz/products/masove-kulicky-s-koprem-na-mrkvi-a-rapikatem-celeru/": 200,
+  "https://www.tipnavylety.cz/products/ondras-peceny-v-troube/": 200,
+  "https://www.tipnavylety.cz/products/tvaruzkove-placicky1/": 200,
+  "https://www.tipnavylety.cz/products/dvoji-houbovka/": 200,
+  "https://www.tipnavylety.cz/products/zelenina-v-omacce-s-jogurtem/": 200,
+  "https://www.tipnavylety.cz/products/smazak-smazeny-syr/": 200,
+  "https://www.tipnavylety.cz/products/syrovy-kolac-a-la-pizza/": 200,
+  "https://www.tipnavylety.cz/products/plnene-kloboucky-mletym-masem-s-bramborovou-kasi/": 200,
+  "https://www.tipnavylety.cz/products/omacka-z-klouzku-s-hrnkovymi-knedliky/": 200,
+  "https://www.tipnavylety.cz/products/lehce-pikantni-gulas-z-bedel/": 200,
+  "https://www.tipnavylety.cz/products/mrkvova-omacka-s-kousky-uzeneho-kurete/": 200,
+  "https://www.tipnavylety.cz/products/zeleninove-leco-s-vajickem-a-klobaskou1/": 200,
+  "https://www.tipnavylety.cz/products/tvaruzkovi-rarasci/": 200,
+  "https://www.tipnavylety.cz/products/rychle-rizecky-ze-syru-a-rohliku/": 200,
+  "https://www.tipnavylety.cz/products/jezci-z-mleteho-masa-a-letni-bramborovy-salat-s-okurkou/": 200,
+  "https://www.tipnavylety.cz/products/hovezi-s-rajskou-omackou-a-testovinami/": 200,
+  "https://www.tipnavylety.cz/products/slaninove-valecky-pecene-na-porkovych-bramborach/": 200,
+  "https://www.tipnavylety.cz/products/smetanove-kysane-zeli/": 200,
+  "https://www.tipnavylety.cz/products/srnci-hrbet-4slim/": 200,
+  "https://www.tipnavylety.cz/products/kvetakove-placicky/": 200,
+  "https://www.tipnavylety.cz/products/kvetakove-placicky-s-cervenou-cockou-cibulkou-mrkvi-zahustene-cizrnovou-moukou/": 200,
+  "https://www.tipnavylety.cz/products/zeleninove-karbanatky-se-stouchanym-bramborem-pecene-na-ceskem-ghicku/": 200,
+  "https://www.tipnavylety.cz/products/cuketove-krokety-s-bramborovou-kasi/": 200,
+  "https://www.tipnavylety.cz/products/zeleninove-placky-mickey/": 200,
+  "https://www.tipnavylety.cz/products/zeleninove-karbanatky-se-stouchanym-bramborem-a-zelny-salat-s-cervenou-repou/": 200,
+  "https://www.tipnavylety.cz/products/placky-z-cervene-quinoy-dyne-cukety-a-porku/": 200,
+  "https://www.tipnavylety.cz/products/brokolice-cuketa-porek-v-pare-se-spenatem-na-cibulce-cesnekem-a-amarantem/": 200,
+  "https://www.tipnavylety.cz/products/jahlove-babovicky-se-zeleninou/": 200,
+  "https://www.tipnavylety.cz/products/zelne-placky-s-cuketou-hraskou-a-pohankovou-moukou/": 200,
+  "https://www.tipnavylety.cz/products/zapecena-brokolice-s-quinoou-cibulkou-bramborem-porkem-s-maha-a-grilovacim-korenim/": 200,
+  "https://www.tipnavylety.cz/products/jasminova-ryze-lilek-zampiony-porek-bambusove-vyhonky/": 200,
+  "https://www.tipnavylety.cz/products/zapeceny-celozrnny-kuskus-s-cuketou-rajcaty-a-uzenym-tofu/": 200,
+  "https://www.tipnavylety.cz/products/peceny-gulas-ze-seitanu-a-hlivy-s-noky-z-ovesnych-vlocek/": 200,
+  "https://www.tipnavylety.cz/products/seitan-na-chilli-kari-a-zazvoru/": 200,
+  "https://www.tipnavylety.cz/products/zampionova-omacka-s-bramborovym-knedlikem/": 200,
+  "https://www.tipnavylety.cz/products/cuketove-livance-plnene-smetanovou-nadivkou/": 200,
+  "https://www.tipnavylety.cz/products/mixit-vegansky-eintopf/": 200,
+  "https://www.tipnavylety.cz/products/zapecene-brambory-s-ruzickovou-kapustou-a-rajcaty/": 200,
+  "https://www.tipnavylety.cz/products/ryzove-nudle-s-klicky/": 200,
+  "https://www.tipnavylety.cz/products/livance-s-boruvkami-s-roztopenou-jahodovou-dreni-a-agave-sirupem/": 200,
+  "https://www.tipnavylety.cz/products/pohanka-s-kysanym-zelim-susenymi-houbami-a-uzenym-tempehem/": 200,
+  "https://www.tipnavylety.cz/products/arasidova-ryze-s-grilovanou-zeleninou-a-tempehovou-slaninkou/": 200,
+  "https://www.tipnavylety.cz/products/tempeh-s-cibulovou-omackou/": 200,
+  "https://www.tipnavylety.cz/products/pecene-sojove-platky-s-cervenym-zelim-a-bramborovou-kasi/": 200,
+  "https://www.tipnavylety.cz/products/brokolice-a-zampiony-v-kokosovem-mleku-se-spagetami/": 200,
+  "https://www.tipnavylety.cz/products/uzeny-tempeh-a-cizrna-na-cibuli-bramborova-kase/": 200,
+  "https://www.tipnavylety.cz/products/sojove-platky-na-s-testovinami/": 200,
+  "https://www.tipnavylety.cz/products/ryzove-nudle-na-kari-s-arasidy/": 200,
+  "https://www.tipnavylety.cz/products/salat-z-quinoi-a-avokada/": 200,
+  "https://www.tipnavylety.cz/products/cizrna-na-paprice/": 200,
+  "https://www.tipnavylety.cz/products/spagety-s-cizrnou-a-spenatem/": 200,
+  "https://www.tipnavylety.cz/products/polevka-s-medvedim-cesnekem/": 200,
+  "https://www.tipnavylety.cz/products/cervene-zeli-s-repou/": 200,
+  "https://www.tipnavylety.cz/products/cervena-repa-se-slanym-syrem-a-orechami/": 200,
+  "https://www.tipnavylety.cz/products/cuketovy-nakyp-/": 200,
+  "https://www.tipnavylety.cz/products/brokolice-se-syrovou-omackou/": 200
+ }
+}
