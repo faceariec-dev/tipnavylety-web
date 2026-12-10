@@ -583,7 +583,7 @@ def export_wp(path="wordpress/plugins/tipnavylety-import/data/content.json"):
     with open("data/redirects.csv", encoding="utf-8") as fi, open("wordpress/themes/tipnavylety/inc/redirects.csv", "w", encoding="utf-8") as fo:
         for line in fi:
             src, _, tgt = line.rstrip("\n").partition(",")
-            if tgt.startswith("/"):
+            if tgt.startswith("/") and tgt.strip("/"):
                 tgt = "/" + "/".join(wps(x) for x in tgt.strip("/").split("/")) + "/"
             fo.write(f"{src},{tgt}\n")
     for f in ("style.css", "app.js"):

@@ -61,6 +61,9 @@ function tnvi_setup( $with_images = true ) {
 	tnvi_page( 'kontakt', 'Kontakt a reklama', tnvi_contact_html() );
 	foreach ( $d['legal'] as $l ) {
 		$id = tnvi_page( $l['slug'], $l['title'], $l['html'] );
+		if ( 'ochrana-osobnich-udaju' === $l['slug'] ) {
+			update_option( 'wp_page_for_privacy_policy', $id );
+		}
 		update_post_meta( $id, 'tnv_ucinnost', wp_date( 'j. n. Y' ) );
 	}
 	$h  = $d['holiday'];
@@ -74,6 +77,10 @@ function tnvi_setup( $with_images = true ) {
 		}
 	}
 
+	// ukázkový obsah čisté instalace (Ahoj světe!, Ukázková stránka) pryč – do koše
+	foreach ( get_posts( array( 'post_type' => array( 'post', 'page' ), 'post_status' => 'any', 'posts_per_page' => 5, 'post_name__in' => array( 'ahoj-svete', 'hello-world', 'ukazkova-stranka', 'sample-page' ) ) ) as $demo ) {
+		wp_trash_post( $demo->ID );
+	}
 	update_option( 'tnv_featured', $d['featured'] );
 	flush_rewrite_rules();
 }
@@ -109,7 +116,8 @@ function tnvi_page( $slug, $title, $content, $excerpt = '' ) {
 	);
 	if ( $p ) {
 		// obsah, který už někdo upravil v administraci, nepřepisujeme
-		if ( get_post_meta( $p->ID, '_tnvi_hash', true ) !== md5( $p->post_content ) ) {
+		$hash = get_post_meta( $p->ID, '_tnvi_hash', true );
+		if ( 'publish' === $p->post_status && $hash && md5( $p->post_content ) !== $hash ) {
 			return $p->ID;
 		}
 		$data['ID'] = $p->ID;
