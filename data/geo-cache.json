@@ -1,0 +1,323 @@
+{
+ "Třeboň": {
+  "lat": 49.0040317,
+  "lng": 14.7714476,
+  "name": "Třeboň, okres Jindřichův Hradec, Jihočeský kraj, Česko"
+ },
+ "Jindřichův Hradec": {
+  "lat": 49.1443265,
+  "lng": 15.003354,
+  "name": "Jindřichův Hradec, okres Jindřichův Hradec, Jihočeský kraj, Česko"
+ },
+ "Dačice": {
+  "lat": 49.0818108,
+  "lng": 15.437216,
+  "name": "Dačice, okres Jindřichův Hradec, Jihočeský kraj, 380 01, Česko"
+ },
+ "Telč": {
+  "lat": 49.1847652,
+  "lng": 15.4524773,
+  "name": "Telč, okres Jihlava, Kraj Vysočina, 588 56, Česko"
+ },
+ "Adamov": {
+  "lat": 49.300901,
+  "lng": 16.6544811,
+  "name": "Adamov, okres Blansko, Jihomoravský kraj, 679 04, Česko"
+ },
+ "Šumperk": {
+  "lat": 49.9655521,
+  "lng": 16.9705651,
+  "name": "Šumperk, okres Šumperk, Olomoucký kraj, Česko"
+ },
+ "Bohumín": {
+  "lat": 49.9041537,
+  "lng": 18.3574288,
+  "name": "Bohumín, okres Karviná, Moravskoslezský kraj, Česko"
+ },
+ "ŠTERNBERK": {
+  "lat": 49.730712,
+  "lng": 17.2988474,
+  "name": "Šternberk, okres Olomouc, Olomoucký kraj, 785 01, Česko"
+ },
+ "Plzeň": {
+  "lat": 49.7477415,
+  "lng": 13.3775249,
+  "name": "Plzeň, okres Plzeň-město, Plzeňský kraj, Česko"
+ },
+ "Tachov": {
+  "lat": 49.7955336,
+  "lng": 12.6330909,
+  "name": "Tachov, okres Tachov, Plzeňský kraj, 347 01, Česko"
+ },
+ "Klimkovice": {
+  "lat": 49.7884424,
+  "lng": 18.1254099,
+  "name": "Klimkovice, okres Ostrava-město, Moravskoslezský kraj, Česko"
+ },
+ "Veselí nad Moravou": {
+  "lat": 48.9540796,
+  "lng": 17.379034,
+  "name": "Veselí nad Moravou, okres Hodonín, Jihomoravský kraj, 698 01, Česko"
+ },
+ "Havířov": {
+  "lat": 49.7801136,
+  "lng": 18.4368451,
+  "name": "Havířov, okres Karviná, Moravskoslezský kraj, Česko"
+ },
+ "Valchov u Boskovic": null,
+ "Spešov": {
+  "lat": 49.3947699,
+  "lng": 16.6289031,
+  "name": "Spešov, okres Blansko, Jihomoravský kraj, Česko"
+ },
+ "Hrad Zubštejn": {
+  "lat": 49.5290313,
+  "lng": 16.3221518,
+  "name": "Hrad Zubštejn, 01846, Pivonice, Bystřice nad Pernštejnem, okres Žďár nad Sázavou, Kraj Vysočina, 592 66, Česko"
+ },
+ "Chrám v Panenském Týnci": {
+  "lat": 50.2961091,
+  "lng": 13.9166654,
+  "name": "nedostavěný chrám Panny Marie, 23735, Panenský Týnec, okres Louny, Ústecký kraj, 439 05, Česko"
+ },
+ "Rakovník": {
+  "lat": 50.1041136,
+  "lng": 13.7310462,
+  "name": "Rakovník, okres Rakovník, Středočeský kraj, Česko"
+ },
+ "Vrchlabí": {
+  "lat": 50.6271452,
+  "lng": 15.6095779,
+  "name": "Vrchlabí, okres Trutnov, Královéhradecký kraj, Česko"
+ },
+ "Beroun": {
+  "lat": 49.9640292,
+  "lng": 14.0733907,
+  "name": "Beroun, okres Beroun, Středočeský kraj, 266 01, Česko"
+ },
+ "Smečno": {
+  "lat": 50.1884375,
+  "lng": 14.0403651,
+  "name": "Smečno, okres Kladno, Středočeský kraj, 273 05, Česko"
+ },
+ "Svitavy": {
+  "lat": 49.7562053,
+  "lng": 16.4688995,
+  "name": "Svitavy, okres Svitavy, Pardubický kraj, Česko"
+ },
+ "Františkovy Lázně": {
+  "lat": 50.1223741,
+  "lng": 12.3488519,
+  "name": "Františkovy Lázně, okres Cheb, Karlovarský kraj, 351 01, Česko"
+ },
+ "Kroměříž": {
+  "lat": 49.2984191,
+  "lng": 17.3929804,
+  "name": "Kroměříž, okres Kroměříž, Zlínský kraj, 767 01, Česko"
+ },
+ "Jihlava": {
+  "lat": 49.396064,
+  "lng": 15.5903065,
+  "name": "Jihlava, okres Jihlava, Kraj Vysočina, Česko"
+ },
+ "Teplice": {
+  "lat": 50.6406644,
+  "lng": 13.8244461,
+  "name": "Teplice, okres Teplice, Ústecký kraj, Česko"
+ },
+ "Liberec": {
+  "lat": 50.7702648,
+  "lng": 15.0583947,
+  "name": "Liberec, okres Liberec, Liberecký kraj, Česko"
+ },
+ "Frenštát pod Radhoštěm": {
+  "lat": 49.5474224,
+  "lng": 18.2117067,
+  "name": "Frenštát pod Radhoštěm, okres Nový Jičín, Moravskoslezský kraj, 744 01, Česko"
+ },
+ "Ostrava": {
+  "lat": 49.8354045,
+  "lng": 18.292978,
+  "name": "Ostrava, okres Ostrava-město, Moravskoslezský kraj, Česko"
+ },
+ "Most": {
+  "lat": 50.5032737,
+  "lng": 13.636112,
+  "name": "Most, okres Most, Ústecký kraj, Česko"
+ },
+ "Kladno": {
+  "lat": 50.1466053,
+  "lng": 14.1026398,
+  "name": "Kladno, okres Kladno, Středočeský kraj, Česko"
+ },
+ "Zámek Nelahozeves": {
+  "lat": 50.260824,
+  "lng": 14.3016556,
+  "name": "Zámek Nelahozeves, 1, Nelahozeves, okres Mělník, Středočeský kraj, 277 51, Česko"
+ },
+ "Hoštka": {
+  "lat": 50.4885904,
+  "lng": 14.3349996,
+  "name": "Hoštka, okres Litoměřice, Ústecký kraj, 411 72, Česko"
+ },
+ "Frymburk": {
+  "lat": 49.2495528,
+  "lng": 13.7072713,
+  "name": "Frymburk, okres Klatovy, Plzeňský kraj, Česko"
+ },
+ "Kadaň": {
+  "lat": 50.3761991,
+  "lng": 13.2710364,
+  "name": "Kadaň, okres Chomutov, Ústecký kraj, 432 01, Česko"
+ },
+ "Valašské Meziříčí": {
+  "lat": 49.4716056,
+  "lng": 17.971593,
+  "name": "Valašské Meziříčí, okres Vsetín, Zlínský kraj, Česko"
+ },
+ "Ústí nad Labem": {
+  "lat": 50.6603327,
+  "lng": 14.0381357,
+  "name": "Ústí nad Labem, okres Ústí nad Labem, Ústecký kraj, Česko"
+ },
+ "Špindlerův Mlýn": {
+  "lat": 50.7256448,
+  "lng": 15.6067567,
+  "name": "Špindlerův Mlýn, okres Trutnov, Královéhradecký kraj, 543 51, Česko"
+ },
+ "Mikulov": {
+  "lat": 48.8068577,
+  "lng": 16.6383914,
+  "name": "Mikulov, okres Břeclav, Jihomoravský kraj, 692 01, Česko"
+ },
+ "Hřensko": {
+  "lat": 50.8739272,
+  "lng": 14.2402549,
+  "name": "Hřensko, okres Děčín, Ústecký kraj, 407 17, Česko"
+ },
+ "Bad Schandau": {
+  "lat": 50.9247388,
+  "lng": 14.2153046,
+  "name": "Žandov, Bad Schandau, Sächsische Schweiz-Osterzgebirge, Sasko, Německo"
+ },
+ "Klášterec nad Ohří": {
+  "lat": 50.3843054,
+  "lng": 13.1710191,
+  "name": "Klášterec nad Ohří, okres Chomutov, Ústecký kraj, 431 51, Česko"
+ },
+ "Velké Bílovice": {
+  "lat": 48.8493878,
+  "lng": 16.892052,
+  "name": "Velké Bílovice, okres Břeclav, Jihomoravský kraj, 691 02, Česko"
+ },
+ "Jiřetín pod Jedlovou": {
+  "lat": 50.8770981,
+  "lng": 14.5762837,
+  "name": "Jiřetín pod Jedlovou, okres Děčín, Ústecký kraj, 407 56, Česko"
+ },
+ "Jetřichovice": {
+  "lat": 50.8523892,
+  "lng": 14.3939089,
+  "name": "Jetřichovice, okres Děčín, Ústecký kraj, 407 16, Česko"
+ },
+ "Děčínský Sněžník": {
+  "lat": 50.7912328,
+  "lng": 14.1042583,
+  "name": "Děčínský Sněžník, Jílové, okres Děčín, Ústecký kraj, 407 01, Česko"
+ },
+ "Litoměřice": {
+  "lat": 50.5340795,
+  "lng": 14.1317985,
+  "name": "Litoměřice, okres Litoměřice, Ústecký kraj, Česko"
+ },
+ "Mikulčice": {
+  "lat": 48.8164595,
+  "lng": 17.0510244,
+  "name": "Mikulčice, okres Hodonín, Jihomoravský kraj, 696 19, Česko"
+ },
+ "Lanžhot": {
+  "lat": 48.7245476,
+  "lng": 16.9667035,
+  "name": "Lanžhot, okres Břeclav, Jihomoravský kraj, 691 51, Česko"
+ },
+ "Pasohlávky": {
+  "lat": 48.902475,
+  "lng": 16.5558874,
+  "name": "Pasohlávky, okres Brno-venkov, Jihomoravský kraj, 691 22, Česko"
+ },
+ "Ledeč nad Sázavou": {
+  "lat": 49.6950166,
+  "lng": 15.2777763,
+  "name": "Ledeč nad Sázavou, okres Havlíčkův Brod, Kraj Vysočina, 584 01, Česko"
+ },
+ "Čelákovice": {
+  "lat": 50.1607829,
+  "lng": 14.7500022,
+  "name": "Čelákovice, okres Praha-východ, Středočeský kraj, 250 88, Česko"
+ },
+ "Adršpach": {
+  "lat": 50.6189263,
+  "lng": 16.108519,
+  "name": "Adršpach, okres Náchod, Královéhradecký kraj, 549 52, Česko"
+ },
+ "Velký Javorník": {
+  "lat": 49.5272038,
+  "lng": 18.1608471,
+  "name": "Velký Javorník, Trojanovice, okres Nový Jičín, Moravskoslezský kraj, 742 95, Česko"
+ },
+ "Česká Lípa": {
+  "lat": 50.6865452,
+  "lng": 14.5372974,
+  "name": "Česká Lípa, okres Česká Lípa, Liberecký kraj, Česko"
+ },
+ "Zoo Zlín Lešná": {
+  "lat": 49.276145,
+  "lng": 17.7180853,
+  "name": "ZOO Zlín - Lešná, 4915, Štípa, Kostelec, Zlín, okres Zlín, Zlínský kraj, 763 14, Česko"
+ },
+ "Kokořín": {
+  "lat": 50.4297789,
+  "lng": 14.5667899,
+  "name": "Kokořín, okres Mělník, Středočeský kraj, 277 23, Česko"
+ },
+ "Brandýs nad Orlicí": {
+  "lat": 50.0019438,
+  "lng": 16.285279,
+  "name": "Brandýs nad Orlicí, okres Ústí nad Orlicí, Pardubický kraj, 561 12, Česko"
+ },
+ "Terčino údolí": {
+  "lat": 48.7806306,
+  "lng": 14.7571776,
+  "name": "Terčino údolí, Údolí u Nových Hradů, Nové Hrady, okres České Budějovice, Jihočeský kraj, 373 33, Česko"
+ },
+ "Žumberk": {
+  "lat": 49.8727158,
+  "lng": 15.8580806,
+  "name": "Žumberk, okres Chrudim, Pardubický kraj, 538 36, Česko"
+ },
+ "Borovany": {
+  "lat": 48.8998724,
+  "lng": 14.6419628,
+  "name": "Borovany, okres České Budějovice, Jihočeský kraj, 373 12, Česko"
+ },
+ "Libochovice": {
+  "lat": 50.4060716,
+  "lng": 14.0422063,
+  "name": "Libochovice, okres Litoměřice, Ústecký kraj, 411 17, Česko"
+ },
+ "Zámek Tachov": {
+  "lat": 49.7098933,
+  "lng": 12.7770412,
+  "name": "Zámek Bor, Plzeňská, Vysočany, Bor, okres Tachov, Plzeňský kraj, 348 02, Česko"
+ },
+ "Kunštát": {
+  "lat": 49.5072078,
+  "lng": 16.5184624,
+  "name": "Kunštát, okres Blansko, Jihomoravský kraj, 679 72, Česko"
+ },
+ "Valtice": {
+  "lat": 48.7412949,
+  "lng": 16.755758,
+  "name": "Valtice, okres Břeclav, Jihomoravský kraj, 691 42, Česko"
+ }
+}
