@@ -319,5 +319,16 @@
   "lat": 48.7412949,
   "lng": 16.755758,
   "name": "Valtice, okres Břeclav, Jihomoravský kraj, 691 42, Česko"
- }
+ },
+ "Valchov": {
+  "lat": 49.4702817,
+  "lng": 16.719709,
+  "name": "Valchov, okres Blansko, Jihomoravský kraj, Česko"
+ },
+ "Frymburk, okres Český Krumlov": {
+  "lat": 48.660786,
+  "lng": 14.1660091,
+  "name": "Frymburk, okres Český Krumlov, Jihočeský kraj, 382 79, Česko"
+ },
+ "Žumberk, Trhové Sviny": null
 }
