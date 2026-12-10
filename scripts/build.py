@@ -460,6 +460,11 @@ def redirects():
             rows.append((f"/kam-na-vylet/{r_old}/{c}/", f"/kam-na-vylet/{r_new}/"))
     rows += [("/ubytovani-po-cr/", "/ubytovani/"), ("/ubytovani-po-cr-penziony-hotely-residence-a-apartmany/", "/ubytovani/"),
              ("/dovolena-chorvatsko/", "/dovolena/"), ("/napiste-nam/", "/kontakt/"), ("/home/", "/")]
+    # Extra zprávy: na novém webu nebudou, adresy mají vracet 410 Gone (zmizí z vyhledávačů)
+    if os.path.exists("data/smazat-extra-zpravy.csv"):
+        with open("data/smazat-extra-zpravy.csv", encoding="utf-8") as f:
+            rows += [(r["adresa"].replace("https://www.tipnavylety.cz", ""), "410") for r in csv.DictReader(f, delimiter=";")]
+        rows.append(("/extra-zpravy/", "410"))
     with open("data/redirects.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow(["source", "target"]); w.writerows(rows)
 
