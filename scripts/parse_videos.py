@@ -20,7 +20,7 @@ REG = {"jizni cechy": "Jižní Čechy", "jižní čechy": "Jižní Čechy", "zá
 MANUAL = {
     "cyklotrasa-hostka-polepy-kresice": ("cyklo", "Severní Čechy", "Hoštka", None),
     "cyklotrasa-ceskokamenicko": ("cyklo", "Severní Čechy", "Česká Kamenice", "Cyklotrasa Českokamenicko"),
-    "cyklostezka-lipno-frymburk": ("cyklo", "Jižní Čechy", "Frymburk", None),
+    "cyklostezka-lipno-frymburk": ("cyklo", "Jižní Čechy", "Frymburk, okres Český Krumlov", None),
     "cyklostezka-varhany": ("cyklo", "Severní Čechy", "Kadaň", None),
     "cyklostezka-becva": ("cyklo", "Severní Morava", "Valašské Meziříčí", None),
     "ustecky-kraj-cyklostezky": ("cyklo", "Severní Čechy", "Ústí nad Labem", "Cyklostezky Ústeckého kraje"),
@@ -55,7 +55,7 @@ MANUAL = {
     "tip-na-vylet-prirodni-labyrint-v-brandyse-nad-orlici": ("atrakce", "Východní Čechy", "Brandýs nad Orlicí", "Přírodní labyrint v Brandýse nad Orlicí"),
     "tip-na-vylet-krizova-cesta": ("skip", None, None, None),
     "tip-na-vylet-tercino-udoli": ("atrakce", "Jižní Čechy", "Terčino údolí", "Terčino údolí"),
-    "tip-na-vylet-zumberk": ("hrady", "Jižní Čechy", "Žumberk", "Tvrz Žumberk"),
+    "tip-na-vylet-zumberk": ("hrady", "Jižní Čechy", "Žumberk, Trhové Sviny", "Tvrz Žumberk"),
     "tip-na-vylet-borovansko": ("mesta", "Jižní Čechy", "Borovany", "Borovansko"),
     "hrad-loket": ("hrady", "Západní Čechy", "Hrad Loket", "Hrad Loket"),
     "hrad-castle-pernstejn-1080p-cz": ("hrady", "Jižní Morava", "Hrad Pernštejn", "Hrad Pernštejn"),
@@ -66,7 +66,7 @@ MANUAL = {
     "cyklotrasa-libochovice-budyne-nad-ohri-steakgrill": ("cyklo", "Severní Čechy", "Libochovice", "Cyklotrasa Libochovice – Budyně nad Ohří"),
     "5-nejrychlejsich-vlaku-sveta": ("skip", None, None, None),
     "nejkrasnejsi-mista-sveta-recke-ostrovy": ("abroad", None, None, "Řecké ostrovy"),
-    "na-spaciru-tachovsky-zamek": ("hrady", "Západní Čechy", "Zámek Tachov", "Zámek Tachov"),
+    "na-spaciru-tachovsky-zamek": ("hrady", "Západní Čechy", "Tachov", "Zámek Tachov"),
     "kam-jedes-z-olesnice-do-kunstatu": ("cyklo", "Jižní Morava", "Kunštát", "Na kole z Olešnice do Kunštátu"),
     "na-spaciru-eiffelova-vez": ("abroad", None, None, "Eiffelova věž, Paříž"),
     "na-spaciru-benatky-venice": ("abroad", None, None, "Benátky"),
@@ -146,7 +146,7 @@ def main():
             region = next((REG[p.lower()] for p in parts[1:] if p.lower() in REG), None)
             cat = MESTA_CAT.get(slug, "mesta")
             title = parts[0][:1].upper() + parts[0][1:].lower() if parts[0].isupper() else parts[0]
-            query = name if cat == "mesta" else parts[0]
+            query = re.sub(r"\s+u\s+\w+$", "", name) if cat == "mesta" else parts[0]
         else:
             print("bez pravidla:", slug, d["title"]); continue
         if cat == "skip": continue
