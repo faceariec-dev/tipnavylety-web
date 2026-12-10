@@ -70,7 +70,7 @@
     var pts=JSON.parse(el.dataset.map||'[]'); if(!pts.length){ el.style.display='none'; return; }
     var map=L.map(el,{scrollWheelZoom:false});
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap'}).addTo(map);
-    var colors={a:'#1F5C3F',h:'#C8431F',m:'#2F5468',u:'#7A4E9A'};
+    var colors={a:'#1F5C3F',h:'#C8431F',m:'#2F5468',u:'#7A4E9A',o:'#B8860B',c:'#2E8B9A'};
     var markers={};
     pts.forEach(function(p){
       var m=L.circleMarker([p.lat,p.lng],{radius:8,color:'#fff',weight:2,fillColor:colors[p.c]||'#C8431F',fillOpacity:1});

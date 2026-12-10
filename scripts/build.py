@@ -10,8 +10,9 @@ REGIONS = OrderedDict([("praha", "Praha"), ("stredni-cechy", "Střední Čechy")
     ("zapadni-cechy", "Západní Čechy"), ("severni-cechy", "Severní Čechy"), ("vychodni-cechy", "Východní Čechy"),
     ("jizni-morava", "Jižní Morava"), ("severni-morava", "Severní Morava")])
 CATS = OrderedDict([("atrakce", "Atrakce pro děti, zoo a lázně"), ("hrady", "Hrady, zámky a rozhledny"),
-    ("muzea", "Jeskyně, muzea a výstavy")])
-CAT_SHORT = {"atrakce": "Atrakce a zoo", "hrady": "Hrady a zámky", "muzea": "Jeskyně a muzea"}
+    ("muzea", "Jeskyně, muzea a výstavy"), ("mesta", "Města a obce"), ("cyklo", "Cyklovýlety")])
+CAT_SHORT = {"atrakce": "Atrakce a zoo", "hrady": "Hrady a zámky", "muzea": "Jeskyně a muzea",
+             "mesta": "Města a obce", "cyklo": "Cyklovýlety"}
 # Témata pro „Co chcete dělat?“ (podle slov v názvu a štítcích)
 TOPICS = OrderedDict([
     ("hrady-a-zamky", ("Hrady a zámky", "H", r"\b(hrad|zámek|zámk|zřícenin|tvrz|letohrádek|klášter)")),
@@ -22,6 +23,7 @@ TOPICS = OrderedDict([
     ("jeskyne", ("Jeskyně a podzemí", "J", r"jeskyn|propast|podzem|důl|štol")),
     ("muzea-a-vystavy", ("Muzea a výstavy", "M", r"muze|výstav|expozic|galeri|planetári|hvězdárn|science|svět miniatur")),
     ("cyklo", ("Cyklovýlety a stezky", "C", r"cyklo|stezk|koloběž|kolo\b")),
+    ("mesta-a-obce", ("Města a obce", "O", r"^(lázeňské )?(město|obec|obce)\b|českolipsko|borovansko")),
 ])
 INDOOR = r"muze|výstav|jeskyn|aquapark|akvapark|bazén|lázn|herna|expozic|planetári|galeri|aqua|wellness|science"
 
@@ -45,7 +47,8 @@ def topics_of(t):
     hay = (t["title"] + " " + " ".join(t.get("tags", []))).lower()
     out = [k for k, (_, _, pat) in TOPICS.items() if re.search(pat, hay)]
     if not out:
-        out = {"hrady": ["hrady-a-zamky"], "muzea": ["muzea-a-vystavy"], "atrakce": ["atrakce-pro-deti"]}[t["cat"]]
+        out = {"hrady": ["hrady-a-zamky"], "muzea": ["muzea-a-vystavy"], "atrakce": ["atrakce-pro-deti"],
+               "mesta": ["mesta-a-obce"], "cyklo": ["cyklo"]}[t["cat"]]
     return out
 
 # ---------- příprava dat ----------
@@ -56,6 +59,21 @@ for _t in C["trips"] + C.get("stays", []):
     fix_links(_t, SRC.get(_t["slug"]))
     _t["html_orig"] = _t["html"]
     _t["html"], _t["season"] = strip_info(_t["html"])
+# články s videi ze starého webu (města, cyklovýlety, cestopisy) – viz scripts/parse_videos.py
+VIDEOS = json.load(open("data/videos.json", encoding="utf-8")) if os.path.exists("data/videos.json") else []
+GEO = json.load(open("data/geo-cache.json", encoding="utf-8")) if os.path.exists("data/geo-cache.json") else {}
+REGION_SLUG = {v: k for k, v in REGIONS.items()}
+ABROAD = [v for v in VIDEOS if v.get("cat") == "abroad"]
+_by_old = {t["old_url"]: t for t in C["trips"]}
+for v in VIDEOS:
+    if v.get("merge_into"):
+        t = _by_old.get(v["merge_into"])
+        if t: t["videos"] += [x for x in v["videos"] if x not in t["videos"]]
+    elif v.get("cat") not in (None, "abroad") and v.get("region") in REGION_SLUG:
+        g = GEO.get(v.get("geo_query") or "")
+        C["trips"].append(dict(v, region_slug=REGION_SLUG[v["region"]], category=CATS[v["cat"]],
+                               geo={"lat": g["lat"], "lng": g["lng"]} if g else None,
+                               html_orig=v["html"], season="", video_tip=True))
 trips = C["trips"]
 seen = set()
 for t in trips:
@@ -68,7 +86,7 @@ for t in trips:
     pics = ([t["lead"]] if t.get("lead") else []) + [g for g in t["gallery"] if g != t.get("lead")] + \
            [i for i in t["images"] if i not in t["gallery"] and i != t.get("lead")]
     t["pics"] = pics
-    t["img"] = thumb(pics[0]) if pics else ""
+    t["img"] = thumb(pics[0]) if pics else (f"https://i.ytimg.com/vi/{t['videos'][0]}/hqdefault.jpg" if t.get("videos") else "")
     t["topics"] = topics_of(t)
     low = (t["title"] + " " + t["html_orig"]).lower()
     flags = []
@@ -171,7 +189,7 @@ def item(t, depth):
 def pins(ts, depth):
     return esc(json.dumps([{"id": t["slug"], "lat": round(t["geo"]["lat"], 5), "lng": round(t["geo"]["lng"], 5),
         "t": t["short"], "u": rel(depth, t["path"]), "r": t.get("region", ""),
-        "c": {"atrakce": "a", "hrady": "h", "muzea": "m"}.get(t.get("cat"), "u")} for t in ts if t.get("geo")], ensure_ascii=False))
+        "c": {"atrakce": "a", "hrady": "h", "muzea": "m", "mesta": "o", "cyklo": "c"}.get(t.get("cat"), "u")} for t in ts if t.get("geo")], ensure_ascii=False))
 
 def listing(ts, depth, tabs=True):
     counts = {k: sum(1 for t in ts if t["cat"] == k) for k in CATS}
@@ -308,7 +326,7 @@ def detail(t, d, crumbs, kind="trip"):
     facts = f"""<dl class="facts">
 <div><dt>Kraj</dt><dd>{esc(t.get('region','Česká republika'))}</dd></div>
 <div><dt>Kategorie</dt><dd>{esc(CAT_SHORT.get(t.get('cat'),'Ubytování'))}</dd></div>
-<div><dt>Otevírací doba a vstupné</dt><dd><a href="#cenik" style="color:var(--green)">{(esc(t["season"].capitalize()) + ", ceny u provozovatele") if t.get("season") else "Aktuálně u provozovatele"} ↓</a></dd></div>
+{'<div><dt>Video</dt><dd><a href="#video" style="color:var(--green)">Přehrát ↓</a></dd></div>' if t.get("video_tip") else f'<div><dt>Otevírací doba a vstupné</dt><dd><a href="#cenik" style="color:var(--green)">{(esc(t["season"].capitalize()) + ", ceny u provozovatele") if t.get("season") else "Aktuálně u provozovatele"} ↓</a></dd></div>'}
 <div><dt>Vhodné pro</dt><dd>{'děti, rodiny' if 'deti' in t.get('flags',[]) else 'všechny'}{' · za každého počasí' if 'pocasi' in t.get('flags',[]) else ''}</dd></div></dl>""" if kind == "trip" else ""
     vids = "".join(f'<div class="video"><button data-yt="{v}" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/{v}/hqdefault.jpg)">▶ Přehrát video</button></div>' for v in t.get("videos", [])[:3])
     dl = ""
@@ -329,6 +347,7 @@ def detail(t, d, crumbs, kind="trip"):
     else:
         ib_act = ""
     infobox = f'<div class="infobox" id="cenik"><h2>{ib_h}</h2><p>{ib_p}</p>{ib_act}</div>'
+    if t.get("cat") in ("mesta", "cyklo"): infobox = ""
     closed = '<p style="background:#FBE3DF;color:#8A2A1B;padding:12px 16px;border-radius:6px;font-weight:600">Toto místo je podle našich informací trvale uzavřené.</p>' if t.get("closed") else ""
     near = ""
     if kind == "trip" and t.get("geo"):
@@ -344,7 +363,7 @@ def detail(t, d, crumbs, kind="trip"):
 <span class="muted">{esc(c.get('address') or t.get('region',''))}</span></div>
 <div style="display:flex;gap:10px">{f'<a class="btn" href="{esc(web)}" rel="noopener" target="_blank">Oficiální web</a>' if web else ''}{f'<a class="btn primary" href="{nav}" rel="noopener" target="_blank">Navigovat</a>' if nav else ''}</div></div>
 {facts}
-<div class="dbody"><article class="article" id="info">{closed}{t['html']}{infobox}{vids}</article>
+<div class="dbody"><article class="article" id="info">{closed}{(f'<div id="video">{vids}</div>' + t['html'] + infobox) if t.get("video_tip") else (t['html'] + infobox + vids)}</article>
 <aside class="aside">{aside_map}<dl class="dl">{dl}</dl>
 </aside></div></div>{near}"""
     return body
@@ -369,14 +388,23 @@ def page_stays():
         crumbs = f'<a href="{rel(d,"")}">Úvod</a> › <a href="{rel(d,"ubytovani/")}">Ubytování</a> › {esc(s["short"])}'
         write(s["path"], head(d, f'{s["title"]} | Tipnavylety.cz', s.get("perex", ""), map=True, active="ubytovani") + detail(s, d, crumbs, kind="stay") + foot(d))
 
+def perex_p(a):
+    return f'<p class="muted">{esc(a["perex"])}</p>' if a.get("perex") else ""
+
 def page_holiday():
     h = C["holiday"]; d = 1
     img = h["images"][0] if h["images"] else ""
     vids = "".join(f'<div class="video"><button data-yt="{v}" aria-label="Přehrát video" style="background-image:url(https://i.ytimg.com/vi/{v}/hqdefault.jpg)">▶ Přehrát video</button></div>' for v in h["videos"])
+    av = [a for a in ABROAD if a["videos"] and a["videos"][0] not in h["videos"]]
+    abroad = ("""<section class="sec"><div class="sec-head"><h2>Videa z cest</h2></div><div class="grid vgrid">""" + "".join(
+        f'<div class="vcard"><div class="video"><button data-yt="{a["videos"][0]}" aria-label="Přehrát video: {esc(a["title"])}" '
+        f'style="background-image:url(https://i.ytimg.com/vi/{a["videos"][0]}/hqdefault.jpg)">▶ Přehrát video</button></div>'
+        f'<h3>{esc(a["title"])}</h3>{perex_p(a)}</div>'
+        for a in av) + "</div></section>") if av else ""
     body = f"""<div class="wrap"><nav class="crumbs"><a href="{rel(d,'')}">Úvod</a> › Dovolená › Chorvatsko</nav>
 <div class="photo hero">{img_tag(img, 'Baška Voda')}<span class="cap"><span class="tag">Chorvatsko</span><h1>Baška Voda</h1><p>{esc(h['perex'])}</p></span></div>
 <div class="dbody"><article class="article">{h['html']}{vids}</article>
-<aside class="aside"><h2 style="font-size:20px">Další destinace</h2><p class="muted">Sekce je připravená na další země a letoviska.</p></aside></div></div>"""
+<aside class="aside"><h2 style="font-size:20px">Další destinace</h2><p class="muted">Sekce je připravená na další země a letoviska.</p></aside></div>{abroad}</div>"""
     write("dovolena/", head(d, "Dovolená v Chorvatsku: Baška Voda | Tipnavylety.cz", h["perex"], active="dovolena") + body + foot(d))
 
 def page_contact():

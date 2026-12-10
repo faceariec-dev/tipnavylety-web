@@ -190,3 +190,4 @@ h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
 .infobox{margin:28px 0;padding:20px 22px;background:#EEF4F0;border-left:4px solid var(--green);border-radius:6px}
 .infobox h2{margin:0 0 6px;font-size:20px}.infobox p{margin:0 0 14px}.infobox .btn{display:inline-block}
 .article .infobox a.btn{text-decoration:none;color:#fff}
+.vgrid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}.vcard h3{font-size:18px;margin:10px 0 4px}.vcard .video{margin:0}
