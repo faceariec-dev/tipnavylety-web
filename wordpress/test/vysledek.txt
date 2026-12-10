@@ -14,6 +14,8 @@ OK   200 /cookies/
 OK   200 /ochrana-osobnich-udaju/ 
 OK   200 /podminky-uziti/ 
 OK   200 /?s=hrad 
+OK   200 /wp-content/themes/tipnavylety/assets/style.css 
+OK   200 /wp-content/themes/tipnavylety/assets/app.js 
 OK   301 /products/aquacentrum-sutka-aquapark/ /kam-na-vylet/praha/aquacentrum-sutka-aquapark/
 OK   301 /products/botanicka-zahrada-hl-m-prahy-troja-fata-morgana-/ /kam-na-vylet/praha/botanicka-zahrada-hl-m-prahy-troja-fata-morgana/
 OK   301 /news/mesto-telc-jizni-morava/ /kam-na-vylet/jizni-morava/mesto-telc-jizni-morava/
