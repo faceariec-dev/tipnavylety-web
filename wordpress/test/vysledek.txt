@@ -1,0 +1,23 @@
+OK   200 / 
+OK   200 /kam-na-vylet/ 
+OK   200 /kam-na-vylet/praha/ 
+OK   200 /kam-na-vylet/praha/aquacentrum-sutka-aquapark/ 
+OK   200 /kam-na-vylet/stredni-cechy/hrad-karlstejn-narodni-kulturni-pamatka-nkp/ 
+OK   200 /kategorie/hrady/ 
+OK   200 /co-delat/ 
+OK   200 /co-delat/mesta-a-obce/ 
+OK   200 /ubytovani/ 
+OK   200 /dovolena/ 
+OK   200 /mapa/ 
+OK   200 /kontakt/ 
+OK   200 /cookies/ 
+OK   200 /ochrana-osobnich-udaju/ 
+OK   200 /podminky-uziti/ 
+OK   200 /?s=hrad 
+OK   301 /products/aquacentrum-sutka-aquapark/ /kam-na-vylet/praha/aquacentrum-sutka-aquapark/
+OK   301 /products/botanicka-zahrada-hl-m-prahy-troja-fata-morgana-/ /kam-na-vylet/praha/botanicka-zahrada-hl-m-prahy-troja-fata-morgana/
+OK   301 /news/mesto-telc-jizni-morava/ /kam-na-vylet/jizni-morava/mesto-telc-jizni-morava/
+OK   410 /news/prvni-mlade-vombata-v-cesku-seznamte-se-s-mersey/ 
+OK   410 /extra-zpravy/ 
+OK   404 /tahle-stranka-neexistuje/ 
+Cíle přesměrování: 516 z 516 funguje
