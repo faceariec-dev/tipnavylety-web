@@ -83,4 +83,24 @@
     if(el.hasAttribute('data-filterable')) window.tnvMap={filter:function(ids){
       Object.keys(markers).forEach(function(k){ if(ids.indexOf(k)>=0) markers[k].addTo(map); else map.removeLayer(markers[k]); }); fit(); }};
   });
+
+  // Souhlas s cookies (uloženo v localStorage „tnv-consent“ na 12 měsíců)
+  (function(){
+    var bar=document.querySelector('.cookiebar'); if(!bar) return;
+    var KEY='tnv-consent', YEAR=365*24*3600*1000, saved=null;
+    try{ saved=JSON.parse(localStorage.getItem(KEY)||'null'); }catch(e){}
+    if(saved && Date.now()-saved.t>YEAR) saved=null;
+    window.tnvConsent=saved||{analytics:false,marketing:false};
+    var opts=bar.querySelector('.cb-opts'), save=bar.querySelector('[data-cb=save]'), setBtn=bar.querySelector('[data-cb=settings]');
+    function store(a,m){ var v={analytics:a,marketing:m,t:Date.now()}; window.tnvConsent=v;
+      try{ localStorage.setItem(KEY,JSON.stringify(v)); }catch(e){} bar.hidden=true; }
+    function open(full){ bar.hidden=false; opts.hidden=!full; save.hidden=!full; setBtn.hidden=!!full;
+      bar.querySelector('[data-cat=analytics]').checked=!!window.tnvConsent.analytics;
+      bar.querySelector('[data-cat=marketing]').checked=!!window.tnvConsent.marketing; }
+    bar.addEventListener('click',function(e){ var b=e.target.closest('[data-cb]'); if(!b) return; var k=b.dataset.cb;
+      if(k==='all') store(true,true); else if(k==='necessary') store(false,false); else if(k==='settings') open(true);
+      else if(k==='save') store(bar.querySelector('[data-cat=analytics]').checked, bar.querySelector('[data-cat=marketing]').checked); });
+    document.querySelectorAll('[data-cookie-settings]').forEach(function(b){ b.addEventListener('click',function(e){ e.preventDefault(); open(true); }); });
+    if(!saved) open(false);
+  })();
 })();

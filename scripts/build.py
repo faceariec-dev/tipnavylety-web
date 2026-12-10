@@ -29,6 +29,21 @@ INDOOR = r"muze|výstav|jeskyn|aquapark|akvapark|bazén|lázn|herna|expozic|plan
 
 def esc(s): return html.escape(s or "", quote=True)
 
+# Údaje o provozovateli (doplní provozovatel; prázdné položky se na webu zvýrazní jako „doplnit“)
+OPERATOR = {
+    "name": "",        # jméno a příjmení, nebo název firmy
+    "ico": "",         # IČO
+    "address": "",     # sídlo / adresa
+    "email": "",       # kontaktní e-mail
+    "phone": "",       # telefon (nepovinné)
+}
+UPDATED = "10. 12. 2026"  # datum účinnosti právních textů
+
+def op(key, label):
+    v = OPERATOR.get(key)
+    return esc(v) if v else f'<mark class="fill">doplnit: {label}</mark>'
+
+
 def clean_title(t):
     t = re.sub(r"\s+", " ", t).strip()
     return t
@@ -163,11 +178,23 @@ def head(depth, title, desc="", map=False, active=""):
 
 def foot(depth):
     R = lambda p: rel(depth, p)
+    phone = f"<br>Tel.: {esc(OPERATOR['phone'])}" if OPERATOR.get("phone") else ""
     return f"""</main>
-<footer class="foot"><div class="wrap">
- <a class="logo" href="{R('')}" style="color:#fff">tipnavýlety.cz</a>
- <nav aria-label="Patička"><a href="{R('kam-na-vylet/')}">Kam na výlet</a><a href="{R('ubytovani/')}">Ubytování po ČR</a><a href="{R('dovolena/')}">Dovolená</a><a href="{R('kontakt/')}">Kontakt a reklama</a><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></nav>
-</div></footer>
+<footer class="foot"><div class="wrap fcols">
+ <div class="fabout"><a class="logo" href="{R('')}" style="color:#fff">tipnavýlety.cz</a>
+  <p>Tipy na výlety po České republice: hrady a zámky, zoo, aquaparky, města, cyklotrasy a ubytování.</p>
+  <p><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></p></div>
+ <nav aria-label="Výlety"><h2>Výlety</h2><a href="{R('kam-na-vylet/')}">Kam na výlet</a><a href="{R('co-delat/')}">Co chcete dělat?</a><a href="{R('mapa/')}">Mapa výletů</a><a href="{R('ubytovani/')}">Ubytování po ČR</a><a href="{R('dovolena/')}">Dovolená</a></nav>
+ <nav aria-label="O webu"><h2>O webu</h2><a href="{R('kontakt/')}">Kontakt a reklama</a><a href="{R('podminky-uziti/')}">Podmínky užití</a><a href="{R('ochrana-osobnich-udaju/')}">Ochrana osobních údajů</a><a href="{R('cookies/')}">Zásady cookies</a><button type="button" class="linkbtn" data-cookie-settings>Nastavení cookies</button></nav>
+ <div><h2>Provozovatel</h2><p>{op('name','jméno nebo firma')}<br>IČO: {op('ico','IČO')}<br>{op('address','sídlo')}<br>E-mail: {op('email','e-mail')}{phone}</p></div>
+</div>
+<div class="wrap fbottom"><span>© 2014–2026 Tipnavylety.cz. Všechna práva vyhrazena.</span><span>Ceny a otevírací doby vždy ověřte u provozovatele místa.</span></div>
+<div class="cookiebar" role="dialog" aria-label="Souhlas s cookies" hidden>
+ <div class="cb-text"><b>Cookies na tomto webu</b><p>Nezbytné cookies potřebujeme, aby web fungoval. Analytické a marketingové použijeme jen s vaším souhlasem. <a href="{R('cookies/')}">Více o cookies</a></p>
+  <div class="cb-opts" hidden><label><input type="checkbox" checked disabled> Nezbytné (vždy aktivní)</label><label><input type="checkbox" data-cat="analytics"> Analytické – měření návštěvnosti</label><label><input type="checkbox" data-cat="marketing"> Marketingové a obsah třetích stran (videa YouTube)</label></div></div>
+ <div class="cb-btns"><button type="button" class="btn" data-cb="settings">Nastavení</button><button type="button" class="btn" data-cb="necessary">Jen nezbytné</button><button type="button" class="btn primary" data-cb="all">Přijmout vše</button><button type="button" class="btn primary" data-cb="save" hidden>Uložit volbu</button></div>
+</div>
+</footer>
 </body></html>
 """
 
@@ -420,9 +447,43 @@ def page_contact():
 <label>Jméno<br><input required style="width:100%;padding:12px;border:1px solid var(--line2);border-radius:6px;font:inherit"></label>
 <label>E-mail<br><input type="email" required style="width:100%;padding:12px;border:1px solid var(--line2);border-radius:6px;font:inherit"></label>
 <label>Zpráva<br><textarea rows="6" required style="width:100%;padding:12px;border:1px solid var(--line2);border-radius:6px;font:inherit"></textarea></label>
-<label class="small"><input type="checkbox" required> Souhlasím se zpracováním osobních údajů pro vyřízení dotazu.</label>
+<label class="small"><input type="checkbox" required> Beru na vědomí <a href="{rel(d,'ochrana-osobnich-udaju/')}" style="text-decoration:underline">zpracování osobních údajů</a> pro vyřízení dotazu.</label>
 <button class="btn primary" style="justify-self:start;cursor:pointer">Odeslat</button></form></div>"""
     write("kontakt/", head(d, "Kontakt a reklama | Tipnavylety.cz", "Kontakt a ceník reklamy na Tipnavylety.cz.") + body + foot(d))
+
+def legal_page(path, title, desc, body_html):
+    d = 1
+    body = f"""<div class="wrap legal"><nav class="crumbs"><a href="{rel(d,'')}">Úvod</a> › {esc(title)}</nav>
+<h1>{esc(title)}</h1><p class="muted">Účinné od {UPDATED}</p>{body_html}</div>"""
+    write(path, head(d, f"{title} | Tipnavylety.cz", desc) + body + foot(d))
+
+def page_legal():
+    prov = f"{op('name','jméno nebo firma')}, IČO {op('ico','IČO')}, se sídlem {op('address','sídlo')}, e-mail {op('email','e-mail')}"
+    legal_page("podminky-uziti/", "Podmínky užití", "Podmínky užití webu Tipnavylety.cz.", f"""
+<h2>1. Provozovatel</h2><p>Web Tipnavylety.cz (dále „web“) provozuje {prov} (dále „provozovatel“).</p>
+<h2>2. Charakter obsahu</h2><p>Web přináší tipy na výlety, ubytování a dovolenou. Informace mají pouze informativní povahu. Otevírací doby, ceny vstupného, provoz atrakcí i dostupnost ubytování se mění a určuje je provozovatel daného místa. Před cestou si je proto vždy ověřte na jeho oficiálních stránkách. Provozovatel webu neodpovídá za škodu vzniklou použitím neaktuálních nebo nepřesných údajů.</p>
+<h2>3. Odkazy na jiné weby</h2><p>Web obsahuje odkazy na stránky třetích stran a vložená videa z YouTube. Za jejich obsah a zpracování osobních údajů na nich odpovídají jejich provozovatelé.</p>
+<h2>4. Autorská práva</h2><p>Texty, fotografie a další obsah webu jsou chráněny autorským zákonem. Bez písemného souhlasu provozovatele je nelze kopírovat ani dále šířit, s výjimkou užití pro osobní potřebu. Část fotografií a videí poskytli provozovatelé míst nebo jiní autoři, jejichž práva zůstávají zachována.</p>
+<h2>5. Ochrana obsahu</h2><p>Pokud se domníváte, že některý obsah na webu porušuje vaše práva, napište nám na {op('email','e-mail')}. Obsah prověříme a v oprávněných případech jej bez zbytečného odkladu upravíme nebo odstraníme.</p>
+<h2>6. Placené zápisy a reklama</h2><p>Placené články (PR) a zápisy ubytování jsou označeny. Podmínky a ceny jsou uvedeny na stránce <a href="{rel(1,'kontakt/')}">Kontakt a reklama</a>.</p>
+<h2>7. Závěrečná ustanovení</h2><p>Tyto podmínky se řídí právem České republiky. Provozovatel je může přiměřeně měnit; aktuální znění je vždy zveřejněno na této stránce.</p>""")
+
+    legal_page("ochrana-osobnich-udaju/", "Ochrana osobních údajů", "Jak Tipnavylety.cz zpracovává osobní údaje.", f"""
+<h2>1. Správce osobních údajů</h2><p>Správcem osobních údajů je {prov} (dále „správce“). Se všemi dotazy k ochraně osobních údajů se můžete obrátit na uvedený e-mail.</p>
+<h2>2. Jaké údaje zpracováváme a proč</h2>
+<ul><li><b>Kontaktní formulář a e-mail:</b> jméno, e-mailová adresa a obsah zprávy. Účel: vyřízení dotazu, zveřejnění tipu nebo objednávky reklamy. Právní základ: oprávněný zájem správce, u objednávky plnění smlouvy. Doba uložení: po dobu vyřizování a nejdéle 3 roky, u objednávek po dobu stanovenou účetními předpisy.</li>
+<li><b>Technické údaje:</b> IP adresa, typ prohlížeče a čas návštěvy, které zaznamenává server hostingu. Účel: bezpečnost a provoz webu. Právní základ: oprávněný zájem. Doba uložení: zpravidla nejvýše 90 dní.</li>
+<li><b>Cookies:</b> podrobnosti najdete v <a href="{rel(1,'cookies/')}">zásadách cookies</a>. Analytické a marketingové cookies používáme jen na základě souhlasu.</li></ul>
+<h2>3. Příjemci údajů</h2><p>Údaje mohou zpracovávat poskytovatel webhostingu a e-mailu jako zpracovatelé správce. Při přehrání videa se data předávají společnosti Google (YouTube). Mapy načítají podklady ze služby OpenStreetMap. Údaje neprodáváme ani nepředáváme dalším osobám, pokud to nevyžaduje zákon.</p>
+<h2>4. Vaše práva</h2><p>Máte právo na přístup ke svým údajům, jejich opravu nebo výmaz, omezení zpracování, přenositelnost a právo vznést námitku proti zpracování založenému na oprávněném zájmu. Souhlas s cookies můžete kdykoli odvolat v <a href="#" data-cookie-settings>nastavení cookies</a>. Máte také právo podat stížnost u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz" rel="noopener">uoou.gov.cz</a>).</p>""")
+
+    legal_page("cookies/", "Zásady cookies", "Jaké cookies Tipnavylety.cz používá.", f"""
+<p>Cookies jsou malé soubory, které web ukládá do vašeho prohlížeče. Podobně fungují i úložiště prohlížeče (localStorage). Volbu můžete kdykoli změnit v <a href="#" data-cookie-settings>nastavení cookies</a>.</p>
+<h2>Nezbytné</h2><p>Bez nich web nefunguje správně. Patří sem uložení vaší volby souhlasu s cookies (položka <code>tnv-consent</code> v prohlížeči, uchovávaná 12 měsíců). Souhlas k nim nepotřebujeme.</p>
+<h2>Analytické</h2><p>Slouží k anonymnímu měření návštěvnosti, abychom věděli, které tipy vás zajímají. Použijeme je jen s vaším souhlasem. Měřicí nástroj zatím nasazen není; tato část se doplní při jeho zavedení.</p>
+<h2>Marketingové a obsah třetích stran</h2><p>Videa vkládáme z YouTube v režimu se zvýšenou ochranou soukromí a načítají se až po kliknutí na tlačítko přehrát. YouTube (Google) pak může ukládat vlastní cookies podle svých <a href="https://policies.google.com/privacy?hl=cs" rel="noopener">zásad ochrany soukromí</a>.</p>
+<h2>Další služby</h2><p>Mapy používají podklady OpenStreetMap a písma se načítají z Google Fonts. Tyto služby při načtení vidí vaši IP adresu, cookies však neukládají.</p>
+<h2>Jak cookies spravovat</h2><p>Cookies můžete také smazat nebo zablokovat v nastavení svého prohlížeče. Zablokování nezbytných cookies může omezit funkce webu.</p>""")
 
 def page_map():
     d = 1
@@ -473,6 +534,6 @@ if __name__ == "__main__":
     shutil.copytree("src/assets", f"{OUT}/assets")
     page_home(); page_regions()
     for k in REGIONS: page_region(k)
-    page_topics(); page_trips(); page_stays(); page_holiday(); page_contact(); page_map(); page_search(); redirects()
+    page_topics(); page_trips(); page_stays(); page_holiday(); page_contact(); page_legal(); page_map(); page_search(); redirects()
     n = sum(len(f) for _, _, f in os.walk(OUT))
     print("souborů:", n)
