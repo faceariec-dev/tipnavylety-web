@@ -1,0 +1,150 @@
+<?php
+/**
+ * Typy obsahu, taxonomie, adresy a načítání skriptů.
+ */
+defined( 'ABSPATH' ) || exit;
+
+add_action( 'after_setup_theme', function () {
+	add_theme_support( 'title-tag' );
+	add_theme_support( 'post-thumbnails' );
+	add_theme_support( 'html5', array( 'search-form', 'gallery', 'caption', 'style', 'script' ) );
+	add_image_size( 'tnv-card', 640, 420, true );
+	add_image_size( 'tnv-hero', 1600, 900, true );
+} );
+
+add_action( 'init', function () {
+	register_post_type( 'vylet', array(
+		'labels'       => array(
+			'name' => 'Výlety', 'singular_name' => 'Výlet', 'add_new' => 'Přidat výlet', 'add_new_item' => 'Přidat výlet',
+			'edit_item' => 'Upravit výlet', 'new_item' => 'Nový výlet', 'view_item' => 'Zobrazit výlet',
+			'search_items' => 'Hledat výlety', 'not_found' => 'Žádné výlety', 'all_items' => 'Všechny výlety', 'menu_name' => 'Výlety',
+		),
+		'public'       => true,
+		'has_archive'  => 'kam-na-vylet',
+		'rewrite'      => array( 'slug' => 'kam-na-vylet/%kraj%', 'with_front' => false ),
+		'menu_icon'    => 'dashicons-location-alt',
+		'menu_position'=> 5,
+		'supports'     => array( 'title', 'editor', 'excerpt', 'thumbnail', 'revisions' ),
+		'show_in_rest' => true,
+	) );
+	register_post_type( 'ubytovani', array(
+		'labels'       => array(
+			'name' => 'Ubytování', 'singular_name' => 'Ubytování', 'add_new' => 'Přidat ubytování', 'add_new_item' => 'Přidat ubytování',
+			'edit_item' => 'Upravit ubytování', 'view_item' => 'Zobrazit ubytování', 'all_items' => 'Všechna ubytování', 'menu_name' => 'Ubytování',
+		),
+		'public'       => true,
+		'has_archive'  => 'ubytovani',
+		'rewrite'      => array( 'slug' => 'ubytovani', 'with_front' => false ),
+		'menu_icon'    => 'dashicons-building',
+		'menu_position'=> 6,
+		'supports'     => array( 'title', 'editor', 'excerpt', 'thumbnail', 'revisions' ),
+		'show_in_rest' => true,
+	) );
+	register_taxonomy( 'kraj', array( 'vylet' ), array(
+		'labels'            => array( 'name' => 'Kraje', 'singular_name' => 'Kraj', 'menu_name' => 'Kraje', 'all_items' => 'Všechny kraje', 'edit_item' => 'Upravit kraj', 'add_new_item' => 'Přidat kraj' ),
+		'hierarchical'      => true,
+		'show_admin_column' => true,
+		'show_in_rest'      => true,
+		'rewrite'           => array( 'slug' => 'kam-na-vylet', 'with_front' => false ),
+	) );
+	register_taxonomy( 'kategorie', array( 'vylet' ), array(
+		'labels'            => array( 'name' => 'Kategorie', 'singular_name' => 'Kategorie', 'menu_name' => 'Kategorie' ),
+		'hierarchical'      => true,
+		'show_admin_column' => true,
+		'show_in_rest'      => true,
+		'rewrite'           => array( 'slug' => 'kategorie', 'with_front' => false ),
+	) );
+	register_taxonomy( 'tema', array( 'vylet' ), array(
+		'labels'            => array( 'name' => 'Témata', 'singular_name' => 'Téma', 'menu_name' => 'Témata (Co chcete dělat?)' ),
+		'hierarchical'      => true,
+		'show_admin_column' => false,
+		'show_in_rest'      => true,
+		'rewrite'           => array( 'slug' => 'co-delat', 'with_front' => false ),
+	) );
+	// Detail výletu: /kam-na-vylet/{kraj}/{výlet}/ (před pravidlem taxonomie kraje)
+	add_rewrite_rule( '^kam-na-vylet/([^/]+)/([^/]+)/?$', 'index.php?vylet=$matches[2]', 'top' );
+	add_rewrite_rule( '^kam-na-vylet/?$', 'index.php?post_type=vylet', 'top' );
+} );
+
+// %kraj% v adrese výletu
+add_filter( 'post_type_link', function ( $link, $post ) {
+	if ( 'vylet' !== $post->post_type || false === strpos( $link, '%kraj%' ) ) {
+		return $link;
+	}
+	$terms = get_the_terms( $post, 'kraj' );
+	$slug  = ( $terms && ! is_wp_error( $terms ) ) ? $terms[0]->slug : 'cr';
+	return str_replace( '%kraj%', $slug, $link );
+}, 10, 2 );
+
+add_action( 'after_switch_theme', function () {
+	if ( '' === get_option( 'permalink_structure' ) ) {
+		update_option( 'permalink_structure', '/%postname%/' );
+	}
+	flush_rewrite_rules();
+} );
+
+// Výpisy zobrazují všechna místa najednou (filtruje se na stránce), řazení podle názvu.
+add_action( 'pre_get_posts', function ( $q ) {
+	if ( is_admin() || ! $q->is_main_query() ) {
+		return;
+	}
+	if ( $q->is_post_type_archive( array( 'vylet', 'ubytovani' ) ) || $q->is_tax( array( 'kraj', 'kategorie', 'tema' ) ) ) {
+		$q->set( 'posts_per_page', -1 );
+		$q->set( 'orderby', 'title' );
+		$q->set( 'order', 'ASC' );
+		$q->set( 'no_found_rows', true );
+	}
+	if ( $q->is_search() ) {
+		$q->set( 'post_type', array( 'vylet', 'ubytovani', 'page' ) );
+		$q->set( 'posts_per_page', 60 );
+	}
+} );
+
+add_action( 'wp_enqueue_scripts', function () {
+	$uri = get_template_directory_uri();
+	wp_enqueue_style( 'tnv-fonts', 'https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap', array(), null );
+	wp_enqueue_style( 'leaflet', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css', array(), '1.9.4' );
+	wp_enqueue_style( 'tnv', $uri . '/assets/style.css', array(), TNV_VER );
+	wp_enqueue_style( 'tnv-wp', $uri . '/assets/wp.css', array( 'tnv' ), TNV_VER );
+	wp_enqueue_script( 'leaflet', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js', array(), '1.9.4', array( 'strategy' => 'defer', 'in_footer' => true ) );
+	wp_enqueue_script( 'tnv', $uri . '/assets/app.js', array( 'leaflet' ), TNV_VER, array( 'strategy' => 'defer', 'in_footer' => true ) );
+} );
+
+add_action( 'wp_head', function () {
+	echo '<link rel="preconnect" href="https://fonts.googleapis.com">' . "\n";
+	if ( is_singular( array( 'vylet', 'ubytovani' ) ) ) {
+		$desc = get_the_excerpt();
+		if ( $desc ) {
+			printf( '<meta name="description" content="%s">' . "\n", esc_attr( wp_trim_words( $desc, 40, '…' ) ) );
+			printf( '<meta property="og:description" content="%s">' . "\n", esc_attr( wp_trim_words( $desc, 40, '…' ) ) );
+		}
+		$img = tnv_img( get_post(), 'tnv-hero' );
+		if ( $img ) {
+			printf( '<meta property="og:image" content="%s">' . "\n", esc_url( $img ) );
+		}
+	} elseif ( is_tax( 'kraj' ) ) {
+		printf( '<meta name="description" content="%s">' . "\n", esc_attr( 'Tipy na výlety – ' . single_term_title( '', false ) . ': ' . term_description() ) );
+	}
+}, 1 );
+
+// Titulky stránek ve stylu „… | Tipnavylety.cz“
+add_filter( 'document_title_separator', fn() => '|' );
+add_filter( 'document_title_parts', function ( $parts ) {
+	if ( is_post_type_archive( 'vylet' ) ) {
+		$parts['title'] = 'Kam na výlet: všechny kraje';
+	} elseif ( is_tax( 'kraj' ) ) {
+		$parts['title'] = 'Kam na výlet – ' . single_term_title( '', false );
+	} elseif ( is_tax( 'tema' ) ) {
+		$parts['title'] = single_term_title( '', false ) . ' – tipy na výlet';
+	} elseif ( is_post_type_archive( 'ubytovani' ) ) {
+		$parts['title'] = 'Ubytování po ČR: penziony a apartmány';
+	}
+	unset( $parts['tagline'] );
+	return $parts;
+} );
+
+// Jednodušší administrace: výlety bez komentářů
+add_action( 'init', function () {
+	remove_post_type_support( 'vylet', 'comments' );
+	remove_post_type_support( 'ubytovani', 'comments' );
+}, 20 );

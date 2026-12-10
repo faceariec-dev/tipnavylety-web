@@ -1,0 +1,77 @@
+<?php
+/**
+ * Úvodní stránka.
+ * Výběr míst: Nástroje → Import Tipnavylety je nastaví; lze změnit v option „tnv_featured“.
+ */
+get_header();
+$feat_opt = get_option( 'tnv_featured', array() );
+$by_slug  = function ( $slugs ) {
+	$out = array();
+	foreach ( (array) $slugs as $s ) {
+		$p = get_page_by_path( $s, OBJECT, 'vylet' );
+		if ( $p && 'publish' === $p->post_status ) {
+			$out[] = $p;
+		}
+	}
+	return $out;
+};
+$all  = tnv_all_trips();
+$feat = $by_slug( $feat_opt['hero'] ?? array() );
+if ( count( $feat ) < 5 ) {
+	foreach ( $all as $p ) {
+		if ( count( $feat ) >= 5 ) {
+			break;
+		}
+		if ( tnv_pics( $p ) && ! in_array( $p, $feat, true ) ) {
+			$feat[] = $p;
+		}
+	}
+}
+$pop = $by_slug( $feat_opt['popular'] ?? array() );
+if ( ! $pop ) {
+	$pop = array_slice( $all, 0, 8 );
+}
+$hero   = $feat ? $feat[0] : null;
+$stays  = get_posts( array( 'post_type' => 'ubytovani', 'posts_per_page' => 5, 'orderby' => 'title', 'order' => 'ASC' ) );
+$hol    = get_page_by_path( 'dovolena' );
+$hol_img = $hol ? get_the_post_thumbnail_url( $hol, 'tnv-hero' ) : '';
+$total  = wp_count_posts( 'vylet' )->publish;
+?>
+<?php if ( $hero ) : ?>
+<div class="wrap">
+ <a class="photo hero" href="<?php echo esc_url( get_permalink( $hero ) ); ?>"><?php echo tnv_img_tag( tnv_img( $hero, 'tnv-hero' ), tnv_short( $hero ) ); ?>
+  <span class="cap"><span class="tag">Tip na výlet</span><h1>Kam na výlet s dětmi i bez nich</h1>
+  <p><?php echo (int) $total; ?> tipů po celé republice: <?php echo esc_html( tnv_short( $hero ) ); ?> a další hrady, zoo, aquaparky, jeskyně a muzea.</p></span></a>
+</div>
+<?php endif; ?>
+<section class="sec"><div class="wrap">
+ <div class="sec-head"><h2>Co chcete dělat?</h2></div>
+ <ul class="cats"><?php foreach ( tnv_topics() as $t ) : ?><li><a href="<?php echo esc_url( get_term_link( $t ) ); ?>"><i><?php echo esc_html( tnv_topic_icon( $t ) ); ?></i><?php echo esc_html( $t->name ); ?></a></li><?php endforeach; ?></ul>
+</div></section>
+<?php if ( count( $feat ) > 1 ) : $big = $feat[0]; $big_pics = tnv_pics( $big ); ?>
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="sec-head"><h2>Tipy na víkend</h2><a class="more" href="<?php echo esc_url( get_post_type_archive_link( 'vylet' ) ); ?>">Všechny tipy →</a></div>
+ <div class="mosaic">
+  <a class="photo big" href="<?php echo esc_url( get_permalink( $big ) ); ?>"><?php echo tnv_img_tag( count( $big_pics ) > 1 ? $big_pics[1]['hero'] : tnv_img( $big, 'tnv-hero' ), tnv_short( $big ) ); ?><span class="cap"><small><?php echo esc_html( tnv_region_name( $big ) . ' · ' . tnv_cat_short( $big ) ); ?></small><h3><?php echo esc_html( tnv_short( $big ) ); ?></h3></span></a>
+  <?php foreach ( array_slice( $feat, 1, 4 ) as $f ) : ?>
+  <a class="photo" href="<?php echo esc_url( get_permalink( $f ) ); ?>"><?php echo tnv_img_tag( tnv_img( $f ), tnv_short( $f ) ); ?><span class="cap"><small><?php echo esc_html( tnv_region_name( $f ) ); ?></small><h3><?php echo esc_html( tnv_short( $f ) ); ?></h3></span></a>
+  <?php endforeach; ?>
+ </div>
+</div></section>
+<?php endif; ?>
+<section class="sec band"><div class="wrap">
+ <div class="sec-head"><h2>Kam pojedete?</h2><a class="more" href="<?php echo esc_url( tnv_page_url( 'mapa' ) ); ?>">Celá mapa →</a></div>
+ <div class="regions"><div style="flex:1 1 520px;min-width:0;height:380px;border-radius:6px;overflow:hidden" data-map="<?php echo tnv_pins( $all ); ?>"></div>
+ <ul class="reglist"><?php foreach ( tnv_regions() as $r ) : ?><li><a href="<?php echo esc_url( get_term_link( $r ) ); ?>"><?php echo esc_html( $r->name ); ?><span><?php echo (int) $r->count; ?></span></a></li><?php endforeach; ?></ul></div>
+</div></section>
+<section class="sec"><div class="wrap">
+ <div class="sec-head"><h2>Nejoblíbenější místa</h2><a class="more" href="<?php echo esc_url( get_post_type_archive_link( 'vylet' ) ); ?>">Zobrazit další →</a></div>
+ <div class="grid"><?php foreach ( $pop as $p ) { echo tnv_item( $p ); } ?></div>
+</div></section>
+<section class="sec" style="padding-top:0"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px">
+ <div style="flex:1 1 520px;min-width:0"><div class="sec-head"><h2>Ubytování po ČR</h2><a class="more" href="<?php echo esc_url( get_post_type_archive_link( 'ubytovani' ) ); ?>">Všechna ubytování →</a></div>
+ <ul style="list-style:none;margin:0;padding:0"><?php foreach ( $stays as $s ) : ?><li style="border-top:1px solid var(--line)"><a href="<?php echo esc_url( get_permalink( $s ) ); ?>" style="display:flex;gap:16px;align-items:center;padding:12px 0"><span style="width:88px;height:64px;flex:none;border-radius:4px;overflow:hidden;background:#9AA894"><?php echo tnv_img_tag( tnv_img( $s, 'thumbnail' ), tnv_short( $s ) ); ?></span><span><b><?php echo esc_html( tnv_short( $s ) ); ?></b></span></a></li><?php endforeach; ?></ul></div>
+ <?php if ( $hol ) : ?><a class="photo" href="<?php echo esc_url( get_permalink( $hol ) ); ?>" style="flex:1 1 380px;min-height:340px"><?php echo tnv_img_tag( $hol_img, 'Baška Voda' ); ?><span class="cap"><small style="color:#F6D9A8;font-weight:600">Dovolená · Chorvatsko</small><h3 style="font-size:30px;margin:6px 0">Baška Voda</h3><small>Pláže pod Biokovem a vodní sporty →</small></span></a><?php endif; ?>
+</div></section>
+<?php
+get_footer();

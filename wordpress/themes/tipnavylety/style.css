@@ -1,0 +1,11 @@
+/*
+Theme Name: Tipnavylety
+Theme URI: https://www.tipnavylety.cz/
+Description: Šablona pro Tipnavylety.cz – tipy na výlety po ČR s mapou, ubytování a dovolená.
+Version: 1.0.0
+Requires at least: 6.4
+Requires PHP: 8.1
+Text Domain: tipnavylety
+License: Proprietary
+*/
+/* Vlastní styly jsou v assets/style.css (generuje se ze src/assets/style.css). */

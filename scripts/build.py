@@ -457,33 +457,40 @@ def legal_page(path, title, desc, body_html):
 <h1>{esc(title)}</h1><p class="muted">Účinné od {UPDATED}</p>{body_html}</div>"""
     write(path, head(d, f"{title} | Tipnavylety.cz", desc) + body + foot(d))
 
-def page_legal():
-    prov = f"{op('name','jméno nebo firma')}, IČO {op('ico','IČO')}, se sídlem {op('address','sídlo')}, e-mail {op('email','e-mail')}"
-    legal_page("podminky-uziti/", "Podmínky užití", "Podmínky užití webu Tipnavylety.cz.", f"""
+def legal_texts(opf, link):
+    """Právní texty; opf(key,label) vrací údaj provozovatele, link(path) odkaz."""
+    out = {}
+    prov = f"{opf('name','jméno nebo firma')}, IČO {opf('ico','IČO')}, se sídlem {opf('address','sídlo')}, e-mail {opf('email','e-mail')}"
+    out["podminky-uziti/"] = ( "Podmínky užití", "Podmínky užití webu Tipnavylety.cz.", f"""
 <h2>1. Provozovatel</h2><p>Web Tipnavylety.cz (dále „web“) provozuje {prov} (dále „provozovatel“).</p>
 <h2>2. Charakter obsahu</h2><p>Web přináší tipy na výlety, ubytování a dovolenou. Informace mají pouze informativní povahu. Otevírací doby, ceny vstupného, provoz atrakcí i dostupnost ubytování se mění a určuje je provozovatel daného místa. Před cestou si je proto vždy ověřte na jeho oficiálních stránkách. Provozovatel webu neodpovídá za škodu vzniklou použitím neaktuálních nebo nepřesných údajů.</p>
 <h2>3. Odkazy na jiné weby</h2><p>Web obsahuje odkazy na stránky třetích stran a vložená videa z YouTube. Za jejich obsah a zpracování osobních údajů na nich odpovídají jejich provozovatelé.</p>
 <h2>4. Autorská práva</h2><p>Texty, fotografie a další obsah webu jsou chráněny autorským zákonem. Bez písemného souhlasu provozovatele je nelze kopírovat ani dále šířit, s výjimkou užití pro osobní potřebu. Část fotografií a videí poskytli provozovatelé míst nebo jiní autoři, jejichž práva zůstávají zachována.</p>
-<h2>5. Ochrana obsahu</h2><p>Pokud se domníváte, že některý obsah na webu porušuje vaše práva, napište nám na {op('email','e-mail')}. Obsah prověříme a v oprávněných případech jej bez zbytečného odkladu upravíme nebo odstraníme.</p>
-<h2>6. Placené zápisy a reklama</h2><p>Placené články (PR) a zápisy ubytování jsou označeny. Podmínky a ceny jsou uvedeny na stránce <a href="{rel(1,'kontakt/')}">Kontakt a reklama</a>.</p>
+<h2>5. Ochrana obsahu</h2><p>Pokud se domníváte, že některý obsah na webu porušuje vaše práva, napište nám na {opf('email','e-mail')}. Obsah prověříme a v oprávněných případech jej bez zbytečného odkladu upravíme nebo odstraníme.</p>
+<h2>6. Placené zápisy a reklama</h2><p>Placené články (PR) a zápisy ubytování jsou označeny. Podmínky a ceny jsou uvedeny na stránce <a href="{link('kontakt/')}">Kontakt a reklama</a>.</p>
 <h2>7. Závěrečná ustanovení</h2><p>Tyto podmínky se řídí právem České republiky. Provozovatel je může přiměřeně měnit; aktuální znění je vždy zveřejněno na této stránce.</p>""")
 
-    legal_page("ochrana-osobnich-udaju/", "Ochrana osobních údajů", "Jak Tipnavylety.cz zpracovává osobní údaje.", f"""
+    out["ochrana-osobnich-udaju/"] = ( "Ochrana osobních údajů", "Jak Tipnavylety.cz zpracovává osobní údaje.", f"""
 <h2>1. Správce osobních údajů</h2><p>Správcem osobních údajů je {prov} (dále „správce“). Se všemi dotazy k ochraně osobních údajů se můžete obrátit na uvedený e-mail.</p>
 <h2>2. Jaké údaje zpracováváme a proč</h2>
 <ul><li><b>Kontaktní formulář a e-mail:</b> jméno, e-mailová adresa a obsah zprávy. Účel: vyřízení dotazu, zveřejnění tipu nebo objednávky reklamy. Právní základ: oprávněný zájem správce, u objednávky plnění smlouvy. Doba uložení: po dobu vyřizování a nejdéle 3 roky, u objednávek po dobu stanovenou účetními předpisy.</li>
 <li><b>Technické údaje:</b> IP adresa, typ prohlížeče a čas návštěvy, které zaznamenává server hostingu. Účel: bezpečnost a provoz webu. Právní základ: oprávněný zájem. Doba uložení: zpravidla nejvýše 90 dní.</li>
-<li><b>Cookies:</b> podrobnosti najdete v <a href="{rel(1,'cookies/')}">zásadách cookies</a>. Analytické a marketingové cookies používáme jen na základě souhlasu.</li></ul>
+<li><b>Cookies:</b> podrobnosti najdete v <a href="{link('cookies/')}">zásadách cookies</a>. Analytické a marketingové cookies používáme jen na základě souhlasu.</li></ul>
 <h2>3. Příjemci údajů</h2><p>Údaje mohou zpracovávat poskytovatel webhostingu a e-mailu jako zpracovatelé správce. Při přehrání videa se data předávají společnosti Google (YouTube). Mapy načítají podklady ze služby OpenStreetMap. Údaje neprodáváme ani nepředáváme dalším osobám, pokud to nevyžaduje zákon.</p>
 <h2>4. Vaše práva</h2><p>Máte právo na přístup ke svým údajům, jejich opravu nebo výmaz, omezení zpracování, přenositelnost a právo vznést námitku proti zpracování založenému na oprávněném zájmu. Souhlas s cookies můžete kdykoli odvolat v <a href="#" data-cookie-settings>nastavení cookies</a>. Máte také právo podat stížnost u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz" rel="noopener">uoou.gov.cz</a>).</p>""")
 
-    legal_page("cookies/", "Zásady cookies", "Jaké cookies Tipnavylety.cz používá.", f"""
+    out["cookies/"] = ( "Zásady cookies", "Jaké cookies Tipnavylety.cz používá.", f"""
 <p>Cookies jsou malé soubory, které web ukládá do vašeho prohlížeče. Podobně fungují i úložiště prohlížeče (localStorage). Volbu můžete kdykoli změnit v <a href="#" data-cookie-settings>nastavení cookies</a>.</p>
 <h2>Nezbytné</h2><p>Bez nich web nefunguje správně. Patří sem uložení vaší volby souhlasu s cookies (položka <code>tnv-consent</code> v prohlížeči, uchovávaná 12 měsíců). Souhlas k nim nepotřebujeme.</p>
 <h2>Analytické</h2><p>Slouží k anonymnímu měření návštěvnosti, abychom věděli, které tipy vás zajímají. Použijeme je jen s vaším souhlasem. Měřicí nástroj zatím nasazen není; tato část se doplní při jeho zavedení.</p>
 <h2>Marketingové a obsah třetích stran</h2><p>Videa vkládáme z YouTube v režimu se zvýšenou ochranou soukromí a načítají se až po kliknutí na tlačítko přehrát. YouTube (Google) pak může ukládat vlastní cookies podle svých <a href="https://policies.google.com/privacy?hl=cs" rel="noopener">zásad ochrany soukromí</a>.</p>
 <h2>Další služby</h2><p>Mapy používají podklady OpenStreetMap a písma se načítají z Google Fonts. Tyto služby při načtení vidí vaši IP adresu, cookies však neukládají.</p>
 <h2>Jak cookies spravovat</h2><p>Cookies můžete také smazat nebo zablokovat v nastavení svého prohlížeče. Zablokování nezbytných cookies může omezit funkce webu.</p>""")
+    return out
+
+def page_legal():
+    for path, (title, desc, html_) in legal_texts(op, lambda x: rel(1, x)).items():
+        legal_page(path, title, desc, html_)
 
 def page_map():
     d = 1
@@ -529,11 +536,66 @@ def redirects():
     with open("data/redirects.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow(["source", "target"]); w.writerows(rows)
 
+def export_wp(path="wordpress/plugins/tipnavylety-import/data/content.json"):
+    """Data pro import do WordPressu (plugin tipnavylety-import)."""
+    def item_of(t, kind):
+        return {"kind": kind, "title": t["title"], "slug": t["slug"], "old_url": t.get("old_url", ""),
+                "kraj": t.get("region_slug", ""), "kategorie": t.get("cat", "") if kind == "vylet" else "",
+                "temata": t.get("topics", []) if kind == "vylet" else [], "flags": t.get("flags", []),
+                "perex": t.get("perex", ""), "html": t["html"], "contacts": t.get("contacts", {}),
+                "geo": t.get("geo"), "videos": t.get("videos", []), "season": t.get("season", ""),
+                "closed": bool(t.get("closed")), "pics": norm_pics(t.get("pics", [])), "video_tip": bool(t.get("video_tip"))}
+    def norm_pics(pics):
+        # Webnode má stejné fotky jako náhled (small_…) i v plné velikosti: ponechat jen plnou, bez duplicit
+        from urllib.parse import unquote
+        out, seen = [], set()
+        for u in pics:
+            u = u.replace("/small_", "/")
+            k = unquote(u)
+            if k not in seen:
+                seen.add(k); out.append(u)
+        return out
+    sc = lambda key, label: f'[tnv_provozovatel pole="{key}"]'
+    legal = [{"slug": k.strip("/"), "title": v[0], "desc": v[1], "html": v[2]}
+             for k, v in legal_texts(sc, lambda x: "/" + x).items()]
+    hol = C["holiday"]
+    data = {
+        "regions": [{"slug": k, "name": v, "intro": REGION_INTRO[k]} for k, v in REGIONS.items()],
+        "categories": [{"slug": k, "name": v, "short": CAT_SHORT[k]} for k, v in CATS.items()],
+        "topics": [{"slug": k, "name": v[0], "icon": v[1]} for k, v in TOPICS.items()],
+        "trips": [item_of(t, "vylet") for t in trips],
+        "stays": [item_of(x, "ubytovani") for x in stays],
+        "holiday": {"title": "Baška Voda", "perex": hol["perex"], "html": hol["html"], "images": hol["images"],
+                    "videos": hol["videos"],
+                    "abroad": [{"title": a["title"], "perex": a.get("perex", ""), "video": a["videos"][0]}
+                               for a in ABROAD if a["videos"] and a["videos"][0] not in hol["videos"]]},
+        "legal": legal,
+        "featured": {"hero": [x["slug"] for x in [find(s_) for s_ in ["hrad-karlstejn", "petrinska-rozhledna", "chynovska-jeskyne", "aquapark-tabor", "cd-muzeum-luzna"]] if x],
+                     "popular": [x["slug"] for x in [find(s_) for s_ in ["hrad-krivoklat", "bobova-draha-lipno", "jeskyne-konepruske", "botanicka-zahrada-hl-m-prahy", "zoo-", "hrad-kokorin", "dinopark", "aquapalace"]] if x]},
+    }
+    # WordPress ořezává pomlčky na koncích slugů – sjednotit, ať sedí odkazy i přesměrování
+    wps = lambda x: re.sub(r"-{2,}", "-", x).strip("-")
+    for it in data["trips"] + data["stays"]:
+        it["slug"] = wps(it["slug"])
+    data["featured"] = {k: [wps(x) for x in v] for k, v in data["featured"].items()}
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False)
+    with open("data/redirects.csv", encoding="utf-8") as fi, open("wordpress/themes/tipnavylety/inc/redirects.csv", "w", encoding="utf-8") as fo:
+        for line in fi:
+            src, _, tgt = line.rstrip("\n").partition(",")
+            if tgt.startswith("/"):
+                tgt = "/" + "/".join(wps(x) for x in tgt.strip("/").split("/")) + "/"
+            fo.write(f"{src},{tgt}\n")
+    for f in ("style.css", "app.js"):
+        shutil.copy(f"src/assets/{f}", f"wordpress/themes/tipnavylety/assets/{f}")
+    print("export pro WordPress:", len(data["trips"]), "výletů,", len(data["stays"]), "ubytování")
+
 if __name__ == "__main__":
     if os.path.exists(OUT): shutil.rmtree(OUT)
     shutil.copytree("src/assets", f"{OUT}/assets")
     page_home(); page_regions()
     for k in REGIONS: page_region(k)
     page_topics(); page_trips(); page_stays(); page_holiday(); page_contact(); page_legal(); page_map(); page_search(); redirects()
+    if os.path.isdir("wordpress/themes/tipnavylety"): export_wp()
     n = sum(len(f) for _, _, f in os.walk(OUT))
     print("souborů:", n)

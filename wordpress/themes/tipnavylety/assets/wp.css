@@ -1,0 +1,9 @@
+/* Doplňky stylů pro WordPress (formulář, obsah z editoru, administrátorská lišta) */
+.cform{display:grid;gap:14px;margin:32px 0 64px}
+.cform input:not([type=checkbox]),.cform textarea{width:100%;padding:12px;border:1px solid var(--line2);border-radius:6px;font:inherit}
+.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.article .wp-block-image img,.article img{height:auto}
+.article figure{margin:20px 0}
+.admin-bar .site-head{top:32px}
+@media (max-width:782px){.admin-bar .site-head{top:46px}}
+.screen-reader-text{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(1px,1px,1px,1px)}

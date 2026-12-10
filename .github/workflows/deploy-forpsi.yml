@@ -1,0 +1,49 @@
+name: Nasazení šablony na Forpsi
+# Po každé změně šablony nebo importního pluginu je nahraje přes FTPS na hosting Forpsi.
+# Potřebné tajné údaje (GitHub → Settings → Secrets and variables → Actions):
+#   FORPSI_FTP_SERVER    adresa FTP serveru z administrace Forpsi (záložka FTP)
+#   FORPSI_FTP_USER      FTP login (např. www.tipnavylety.cz)
+#   FORPSI_FTP_PASSWORD  FTP heslo
+#   FORPSI_WP_DIR        cesta k WordPressu na FTP, např. /tipnavylety.cz/www/  (nepovinné, toto je výchozí)
+on:
+  push:
+    branches: [main]
+    paths: ['wordpress/themes/**', 'wordpress/plugins/**']
+  workflow_dispatch:
+concurrency:
+  group: deploy-forpsi
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      HAS_SECRETS: ${{ secrets.FORPSI_FTP_PASSWORD != '' }}
+      WP_DIR: ${{ secrets.FORPSI_WP_DIR || '/tipnavylety.cz/www/' }}
+    steps:
+      - name: Kontrola nastavení
+        if: env.HAS_SECRETS != 'true'
+        run: echo "::notice::Chybí FTP údaje pro Forpsi (secrets), nasazení se přeskakuje."
+      - uses: actions/checkout@v4
+        if: env.HAS_SECRETS == 'true'
+      - name: Šablona tipnavylety
+        if: env.HAS_SECRETS == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FORPSI_FTP_SERVER }}
+          username: ${{ secrets.FORPSI_FTP_USER }}
+          password: ${{ secrets.FORPSI_FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: wordpress/themes/tipnavylety/
+          server-dir: ${{ env.WP_DIR }}wp-content/themes/tipnavylety/
+          state-name: .ftp-deploy-sync-state.json
+      - name: Plugin pro import obsahu
+        if: env.HAS_SECRETS == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FORPSI_FTP_SERVER }}
+          username: ${{ secrets.FORPSI_FTP_USER }}
+          password: ${{ secrets.FORPSI_FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: wordpress/plugins/tipnavylety-import/
+          server-dir: ${{ env.WP_DIR }}wp-content/plugins/tipnavylety-import/
+          state-name: .ftp-deploy-sync-state.json
