@@ -24,6 +24,8 @@ chk /cookies/ 200
 chk /ochrana-osobnich-udaju/ 200
 chk /podminky-uziti/ 200
 chk "/?s=hrad" 200
+chk /wp-content/themes/tipnavylety/assets/style.css 200
+chk /wp-content/themes/tipnavylety/assets/app.js 200
 chk /products/aquacentrum-sutka-aquapark/ 301 /kam-na-vylet/praha/aquacentrum-sutka-aquapark/
 chk /products/botanicka-zahrada-hl-m-prahy-troja-fata-morgana-/ 301 /kam-na-vylet/praha/botanicka-zahrada-hl-m-prahy-troja-fata-morgana/
 chk /news/mesto-telc-jizni-morava/ 301 /kam-na-vylet/jizni-morava/mesto-telc-jizni-morava/
