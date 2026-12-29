@@ -1,10 +1,12 @@
 name: První instalace WordPressu na Forpsi
-# Spouští se ručně (Actions → První instalace WordPressu na Forpsi → Run workflow).
-# Nahraje přes FTPS čistý český WordPress z wordpress.org spolu se šablonou Tipnavylety
-# a všemi pluginy ze složky wordpress/plugins. Nikdy nepřepíše existující instalaci: když ve složce už je
-# wp-config.php nebo wp-includes, skončí bez nahrání. wp-config.php nevytváří,
-# údaje k databázi se zadají v prohlížeči při dokončení instalace.
-# Používá stejné tajné údaje jako „Nasazení šablony na Forpsi“.
+# Spouští se ručně (Actions → První instalace WordPressu na Forpsi → Run workflow), dokud doména
+# ještě vede na Webnode – návštěvníci tak nic nepoznají.
+# Nahraje přes FTPS čistý český WordPress z wordpress.org se šablonou Tipnavylety, všemi pluginy
+# ze složky wordpress/plugins a dočasným pomocníkem pro dokončení instalace. wp-config.php vytvoří
+# z údajů k databázi v GitHub Secrets a s novými bezpečnostními klíči.
+# Nikdy nepřepíše existující instalaci: když ve složce už je wp-config.php, wp-admin nebo
+# wp-includes, skončí bez nahrání. Instalaci po přepnutí domény dokončí akce
+# „Dokončení instalace na Forpsi“.
 on:
   workflow_dispatch:
     inputs:
@@ -27,37 +29,41 @@ jobs:
       FTP_SERVER: ${{ secrets.FORPSI_FTP_SERVER }}
       FTP_USER: ${{ secrets.FORPSI_FTP_USER }}
       FTP_PASSWORD: ${{ secrets.FORPSI_FTP_PASSWORD }}
-      WP_DIR: ${{ secrets.FORPSI_WP_DIR || '/tipnavylety.cz/www/' }}
+      WP_DIR_RAW: ${{ secrets.FORPSI_WP_DIR || '/tipnavylety.cz/www/' }}
       DB_SERVER: ${{ secrets.FORPSI_DB_SERVER }}
       DB_NAME: ${{ secrets.FORPSI_DB_NAME }}
       DB_USER: ${{ secrets.FORPSI_DB_USER }}
       DB_PASSWORD: ${{ secrets.FORPSI_DB_PASSWORD }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo   # repozitář zvlášť, ať se nesmíchá se staženým WordPressem
       - name: Kontrola údajů
-        if: env.ZKOUSKA != 'true'
         run: |
-          if [ -z "$FTP_SERVER" ] || [ -z "$FTP_USER" ] || [ -z "$FTP_PASSWORD" ]; then
-            echo "::error::Chybí FTP údaje v GitHub Secrets (FORPSI_FTP_SERVER, FORPSI_FTP_USER, FORPSI_FTP_PASSWORD)."; exit 1
-          fi
+          # složka: doplní lomítka na začátek a konec (tipnavylety.cz/www → /tipnavylety.cz/www/)
+          d="/${WP_DIR_RAW#/}"; d="${d%/}/"; echo "WP_DIR=$d" >> "$GITHUB_ENV"; echo "Složka na FTP: $d"
+          [ "$ZKOUSKA" = true ] && exit 0
           MISS=""
-          for v in FORPSI_DB_SERVER:DB_SERVER FORPSI_DB_NAME:DB_NAME FORPSI_DB_USER:DB_USER FORPSI_DB_PASSWORD:DB_PASSWORD; do
-            [ -n "${!v#*:}" ] || MISS="$MISS ${v%%:*}"
-          done
-          if [ -n "$MISS" ]; then echo "::error::Chybí údaje k databázi v GitHub Secrets:$MISS. Nic se nenahrálo."; exit 1; fi
-          case "$WP_DIR" in /*/) ;; *) echo "::error::FORPSI_WP_DIR musí začínat i končit lomítkem, např. /subdoms/novy/"; exit 1;; esac
-          umask 077; printf 'machine %s login %s password %s\n' "$FTP_SERVER" "$FTP_USER" "$FTP_PASSWORD" > "$HOME/.netrc"
-      - name: Pojistka – je složka prázdná?
+          [ -n "$FTP_SERVER" ] || MISS="$MISS FORPSI_FTP_SERVER"
+          [ -n "$FTP_USER" ] || MISS="$MISS FORPSI_FTP_USER"
+          [ -n "$FTP_PASSWORD" ] || MISS="$MISS FORPSI_FTP_PASSWORD"
+          [ -n "$DB_SERVER" ] || MISS="$MISS FORPSI_DB_SERVER"
+          [ -n "$DB_NAME" ] || MISS="$MISS FORPSI_DB_NAME"
+          [ -n "$DB_USER" ] || MISS="$MISS FORPSI_DB_USER"
+          [ -n "$DB_PASSWORD" ] || MISS="$MISS FORPSI_DB_PASSWORD"
+          if [ -n "$MISS" ]; then echo "::error::V GitHub Secrets chybí:$MISS. Nic se nenahrálo."; exit 1; fi
+          php "$GITHUB_WORKSPACE/repo/wordpress/install/ftp-config.php" > "$HOME/.ftp.curlrc"
+      - name: Pojistka – je ve složce už WordPress?
         if: env.ZKOUSKA != 'true'
         run: |
-          LIST=$(curl -sS --ssl-reqd --netrc --list-only "ftp://$FTP_SERVER$WP_DIR") || { echo "::error::Na FTP se nepodařilo připojit nebo složka $WP_DIR neexistuje."; exit 1; }
+          LIST=$(curl -sS --ssl-reqd -K "$HOME/.ftp.curlrc" --list-only "ftp://$FTP_SERVER$WP_DIR") || { echo "::error::Na FTP se nepodařilo připojit nebo složka $WP_DIR neexistuje. Zkontrolujte FORPSI_FTP_* a FORPSI_WP_DIR."; exit 1; }
           echo "Obsah složky $WP_DIR:"; echo "$LIST" | sed 's/^/  /'
           if echo "$LIST" | grep -qxE 'wp-config\.php|wp-includes|wp-admin'; then
             echo "::error::Ve složce $WP_DIR už WordPress je. Nic nenahrávám, aby se nepřepsal."; exit 1
           fi
-          echo "$LIST" | grep -qx 'index.html' && echo "INDEX_HTML=1" >> "$GITHUB_ENV" || true
-      - uses: actions/checkout@v4
-        with:
-          path: repo   # repozitář zvlášť, ať se nesmíchá se staženým WordPressem
+          for f in index.html index.htm default.html; do
+            echo "$LIST" | grep -qx "$f" && echo "$f" >> "$HOME/placeholders.txt" || true
+          done
       - name: Stažení českého WordPressu
         run: |
           curl -sSfL -o wp.zip https://cs.wordpress.org/latest-cs_CZ.zip
@@ -74,14 +80,15 @@ jobs:
         run: printf 'DB_SERVER=sql.example.test\nDB_NAME=zkouska\nDB_USER=zkouska\nDB_PASSWORD=zk$1\x27"\\x\n' >> "$GITHUB_ENV"
       - name: Vytvoření wp-config.php (údaje z Secrets, nové bezpečnostní klíče)
         run: php "$GITHUB_WORKSPACE/repo/wordpress/install/make-config.php" wordpress && php -l wordpress/wp-config.php >/dev/null && echo "wp-config.php je v pořádku"
-      - name: Přidání šablony a importu
+      - name: Přidání šablony, pluginů a pomocníka pro dokončení
         run: |
-          # šablona a všechny pluginy z repozitáře (wordpress/plugins/*)
-          mkdir -p wordpress/wp-content/themes/tipnavylety
+          mkdir -p wordpress/wp-content/themes/tipnavylety wordpress/wp-content/mu-plugins
           cp -r "$GITHUB_WORKSPACE/repo/wordpress/themes/tipnavylety/." wordpress/wp-content/themes/tipnavylety/
           for d in "$GITHUB_WORKSPACE"/repo/wordpress/plugins/*/; do
             echo "Plugin: $(basename "$d")"; cp -r "$d" wordpress/wp-content/plugins/
           done
+          cp "$GITHUB_WORKSPACE/repo/wordpress/install/tnv-bootstrap.php" wordpress/wp-content/mu-plugins/
+          echo "tipnavylety-wp" > wordpress/tnv-ready.txt   # podle něj akce pozná, že doména už vede sem
           echo "Souborů k nahrání: $(find wordpress -type f | wc -l)"
       - name: Nahrání na Forpsi (trvá 10–20 minut)
         if: env.ZKOUSKA != 'true'
@@ -94,11 +101,14 @@ jobs:
           local-dir: ./wordpress/
           server-dir: ${{ env.WP_DIR }}
           state-name: .ftp-install-state.json
-      - name: Úvodní stránka hostingu stranou
-        if: env.INDEX_HTML == '1' && env.ZKOUSKA != 'true'
+      - name: Výchozí stránka hostingu stranou
+        if: env.ZKOUSKA != 'true'
         run: |
           # index.html od hostingu by se zobrazoval místo WordPressu; jen se přejmenuje, nic se nemaže
-          curl -sS --ssl-reqd --netrc "ftp://$FTP_SERVER$WP_DIR" -Q "RNFR index.html" -Q "RNTO index.html.puvodni" -o /dev/null && echo "index.html přejmenován na index.html.puvodni"
+          [ -f "$HOME/placeholders.txt" ] || { echo "Žádná výchozí stránka hostingu."; exit 0; }
+          while read -r f; do
+            curl -sS --ssl-reqd -K "$HOME/.ftp.curlrc" "ftp://$FTP_SERVER$WP_DIR" -Q "RNFR $f" -Q "RNTO $f.puvodni" -o /dev/null && echo "$f přejmenován na $f.puvodni"
+          done < "$HOME/placeholders.txt"
       - name: Co dál
         if: env.ZKOUSKA != 'true'
-        run: echo "::notice::WordPress je nahraný. Otevřete adresu webu v prohlížeči, zadejte název webu, přihlašovací jméno a heslo správce."
+        run: echo "::notice::WordPress je nahraný. Teď přepněte doménu na hosting Forpsi a spusťte akci „Dokončení instalace na Forpsi“."

@@ -47,6 +47,22 @@ foreach ( $values as $k => $v ) {
 }
 // úpravy kódu šablony a pluginů v administraci vypnuté (bezpečnější, změny jdou přes GitHub)
 $s = preg_replace_callback( "/define\\(\\s*'WP_DEBUG'\\s*,\\s*false\\s*\\);/", fn( $m ) => $m[0] . "\ndefine( 'DISALLOW_FILE_EDIT', true );", $s, 1 );
+// Pojistka: instalační stránku smí otevřít jen akce z GitHubu (klíč odvozený z hesla k databázi).
+// Do té doby návštěvníci vidí „Web se právě spouští“ (kód 503, vyhledávače počkají).
+$key   = hash_hmac( 'sha256', 'tnv-setup', (string) getenv( 'DB_PASSWORD' ) );
+$guard = "define( 'TNV_SETUP_KEY', " . var_export( $key, true ) . " );\n"
+	. "if ( ( in_array( basename( (string) ( \$_SERVER['SCRIPT_FILENAME'] ?? '' ) ), array( 'install.php', 'setup-config.php' ), true )\n"
+	. "\t|| preg_match( '~/wp-admin/(install|setup-config)\\.php~', (string) ( \$_SERVER['REQUEST_URI'] ?? '' ) ) )\n"
+	. "\t&& ! hash_equals( TNV_SETUP_KEY, (string) ( \$_SERVER['HTTP_X_TNV_KEY'] ?? '' ) ) ) {\n"
+	. "\theader( 'Retry-After: 3600', true, 503 );\n"
+	. "\theader( 'Content-Type: text/html; charset=utf-8' );\n"
+	. "\texit( '<!DOCTYPE html><meta charset=\"utf-8\"><title>Tipnavylety.cz</title><p style=\"font:18px sans-serif;margin:3em auto;max-width:30em\">Web Tipnavylety.cz se právě spouští v nové podobě. Zkuste to prosím za chvíli.</p>' );\n"
+	. "}\n\n";
+$s = preg_replace_callback( "~^require_once ABSPATH \\. 'wp-settings\\.php';~m", fn( $m ) => $guard . $m[0], $s, 1, $n );
+if ( 1 !== $n ) {
+	fwrite( STDERR, "V wp-config-sample.php chybí require wp-settings.php\n" );
+	exit( 1 );
+}
 file_put_contents( "$dir/wp-config.php", $s );
 chmod( "$dir/wp-config.php", 0600 );
 echo "wp-config.php vytvořen.\n";

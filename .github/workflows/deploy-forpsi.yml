@@ -18,11 +18,15 @@ jobs:
     runs-on: ubuntu-latest
     env:
       HAS_SECRETS: ${{ secrets.FORPSI_FTP_PASSWORD != '' }}
-      WP_DIR: ${{ secrets.FORPSI_WP_DIR || '/tipnavylety.cz/www/' }}
+      WP_DIR_RAW: ${{ secrets.FORPSI_WP_DIR || '/tipnavylety.cz/www/' }}
     steps:
       - name: Kontrola nastavení
         if: env.HAS_SECRETS != 'true'
         run: echo "::notice::Chybí FTP údaje pro Forpsi (secrets), nasazení se přeskakuje."
+      - name: Složka na FTP
+        if: env.HAS_SECRETS == 'true'
+        run: |
+          d="/${WP_DIR_RAW#/}"; d="${d%/}/"; echo "WP_DIR=$d" >> "$GITHUB_ENV"; echo "Složka: $d"
       - uses: actions/checkout@v4
         if: env.HAS_SECRETS == 'true'
       - name: Šablona tipnavylety

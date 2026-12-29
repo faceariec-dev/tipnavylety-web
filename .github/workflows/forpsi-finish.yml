@@ -1,0 +1,76 @@
+name: Dokončení instalace na Forpsi
+# Spusťte hned po přepnutí domény na hosting Forpsi (Actions → Dokončení instalace na Forpsi → Run workflow).
+# Počká, až doména povede na nový hosting, nainstaluje WordPress (správce z FORPSI_WP_ADMIN_USER
+# a FORPSI_WP_ADMIN_PASSWORD), aktivuje šablonu a pluginy, zapne indexování a naimportuje obsah.
+# Web je naplněný během pár minut (fotky se zatím načítají z úložiště Webnode); pak se fotky
+# stahují do WordPressu. Když to nestihne za jeden běh, spustí se sama znovu a naváže.
+on:
+  workflow_dispatch:
+    inputs:
+      adresa:
+        description: 'Adresa webu'
+        default: 'https://www.tipnavylety.cz'
+      cekat:
+        description: 'Kolik minut nejvýš čekat na přepnutí domény'
+        default: '180'
+      fotky:
+        description: 'Stáhnout i fotky do WordPressu'
+        type: boolean
+        default: true
+permissions:
+  contents: read
+  actions: write   # aby se mohla sama znovu spustit, když fotky nestihne
+concurrency:
+  group: forpsi-finish
+  cancel-in-progress: false
+jobs:
+  finish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      DB_PASSWORD: ${{ secrets.FORPSI_DB_PASSWORD }}
+      ADMIN_USER: ${{ secrets.FORPSI_WP_ADMIN_USER }}
+      ADMIN_PASSWORD: ${{ secrets.FORPSI_WP_ADMIN_PASSWORD }}
+      ADMIN_EMAIL: info@tipnavylety.cz
+      FTP_SERVER: ${{ secrets.FORPSI_FTP_SERVER }}
+      FTP_USER: ${{ secrets.FORPSI_FTP_USER }}
+      FTP_PASSWORD: ${{ secrets.FORPSI_FTP_PASSWORD }}
+      WP_DIR_RAW: ${{ secrets.FORPSI_WP_DIR || '/tipnavylety.cz/www/' }}
+      WAIT_MINUTES: ${{ inputs.cekat }}
+      FOTKY: ${{ inputs.fotky && '1' || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kontrola údajů
+        run: |
+          MISS=""
+          [ -n "$DB_PASSWORD" ] || MISS="$MISS FORPSI_DB_PASSWORD"
+          [ -n "$ADMIN_USER" ] || MISS="$MISS FORPSI_WP_ADMIN_USER"
+          [ -n "$ADMIN_PASSWORD" ] || MISS="$MISS FORPSI_WP_ADMIN_PASSWORD"
+          if [ -n "$MISS" ]; then echo "::error::V GitHub Secrets chybí:$MISS."; exit 1; fi
+          [ ${#ADMIN_PASSWORD} -ge 12 ] || { echo "::error::FORPSI_WP_ADMIN_PASSWORD musí mít aspoň 12 znaků."; exit 1; }
+          echo "DEADLINE=$(( $(date +%s) + 320*60 ))" >> "$GITHUB_ENV"
+      - name: Instalace a import
+        id: run
+        run: |
+          rc=0; bash wordpress/install/finish.sh "${{ inputs.adresa }}" || rc=$?
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          [ $rc = 0 ] || [ $rc = 3 ] || exit $rc
+      - name: Pokračovat v dalším běhu (fotky)
+        if: steps.run.outputs.rc == '3'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/forpsi-finish.yml/dispatches" \
+            -f ref="${{ github.ref_name }}" -f "inputs[adresa]=${{ inputs.adresa }}" -f "inputs[cekat]=10" -F "inputs[fotky]=true"
+          echo "::notice::Fotky se stahují dál v novém běhu této akce."
+      - name: Úklid (smazání dočasného pomocníka)
+        if: steps.run.outputs.rc == '0' && env.FOTKY == '1'
+        run: |
+          [ -n "$FTP_PASSWORD" ] || { echo "::warning::Chybí FTP údaje, dočasný pomocník zůstal na serveru (je chráněný klíčem)."; exit 0; }
+          d="/${WP_DIR_RAW#/}"; d="${d%/}/"
+          php wordpress/install/ftp-config.php > "$HOME/.ftp.curlrc"
+          curl -sS --ssl-reqd -K "$HOME/.ftp.curlrc" "ftp://$FTP_SERVER$d" -Q "DELE wp-content/mu-plugins/tnv-bootstrap.php" -Q "DELE tnv-ready.txt" -o /dev/null \
+            && echo "Dočasný pomocník smazán." || echo "::warning::Dočasného pomocníka se nepodařilo smazat (je chráněný klíčem, nevadí)."
+      - name: Hotovo
+        if: steps.run.outputs.rc == '0'
+        run: echo "::notice::Hotovo. Web běží na ${{ inputs.adresa }}, přihlášení na ${{ inputs.adresa }}/wp-admin/"

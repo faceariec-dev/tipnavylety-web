@@ -1,0 +1,74 @@
+name: Test instalace na čistém serveru
+# Vyzkouší celý postup z akcí „První instalace“ a „Dokončení instalace“ na čistém serveru s MySQL:
+# wp-config.php ze Secrets, pojistku instalační stránky, automatickou instalaci, aktivaci a import.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['wordpress/install/**', 'wordpress/plugins/tipnavylety-import/**', '.github/workflows/forpsi-*.yml']
+concurrency:
+  group: forpsi-flow-test
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: root
+          MYSQL_DATABASE: wp
+        ports: ['3306:3306']
+        options: --health-cmd="mysqladmin ping -proot" --health-interval=5s --health-retries=20
+    env:
+      DB_SERVER: 127.0.0.1
+      DB_NAME: wp
+      DB_USER: root
+      DB_PASSWORD: root
+      ADMIN_USER: spravce
+      ADMIN_EMAIL: info@example.test
+      B: http://127.0.0.1:8080
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: mysqli, gd, intl, zip
+      - name: Příprava jako v „První instalaci“
+        run: |
+          curl -sSfL -o wp.zip https://cs.wordpress.org/latest-cs_CZ.zip && unzip -q wp.zip
+          php repo/wordpress/install/make-config.php wordpress
+          mkdir -p wordpress/wp-content/themes/tipnavylety wordpress/wp-content/mu-plugins
+          cp -r repo/wordpress/themes/tipnavylety/. wordpress/wp-content/themes/tipnavylety/
+          for d in repo/wordpress/plugins/*/; do cp -r "$d" wordpress/wp-content/plugins/; done
+          cp repo/wordpress/install/tnv-bootstrap.php wordpress/wp-content/mu-plugins/
+          echo "tipnavylety-wp" > wordpress/tnv-ready.txt
+          printf '<?php $p = parse_url($_SERVER["REQUEST_URI"], PHP_URL_PATH); if ($p !== "/" && file_exists(__DIR__ . $p)) return false; $_SERVER["SCRIPT_FILENAME"] = __DIR__ . "/index.php"; require "index.php";' > wordpress/router.php
+          (cd wordpress && PHP_CLI_SERVER_WORKERS=4 php -S 127.0.0.1:8080 router.php > /tmp/server.log 2>&1 &) ; sleep 2
+      - name: Pojistka – instalační stránka je bez klíče zavřená
+        run: |
+          c=$(curl -s -o /dev/null -w '%{http_code}' -L "$B/"); echo "úvod před instalací: $c"; [ "$c" = 503 ]
+          c=$(curl -s -o /dev/null -w '%{http_code}' "$B/wp-admin/install.php?step=1"); echo "install.php bez klíče: $c"; [ "$c" = 503 ]
+      - name: Dokončení instalace (fotky jen u 3 míst)
+        run: ADMIN_PASSWORD="$(openssl rand -base64 18)\"'\$1" FOTKY=1 MAX_ITEMS=3 WAIT_MINUTES=2 bash repo/wordpress/install/finish.sh "$B"
+      - name: Kontrola výsledku
+        run: |
+          q() { mysql -h127.0.0.1 -uroot -proot wp -N -e "$1" 2>/dev/null; }
+          echo "šablona: $(q "select option_value from wp_options where option_name='stylesheet'")"; [ "$(q "select option_value from wp_options where option_name='stylesheet'")" = tipnavylety ]
+          echo "indexování: $(q "select option_value from wp_options where option_name='blog_public'")"; [ "$(q "select option_value from wp_options where option_name='blog_public'")" = 1 ]
+          echo "výlety: $(q "select count(*) from wp_posts where post_type='vylet' and post_status='publish'")"
+          echo "fotky: $(q "select count(*) from wp_posts where post_type='attachment'")"
+          [ "$(q "select count(*) from wp_posts where post_type='vylet' and post_status='publish'")" -ge 400 ]
+          [ "$(q "select count(*) from wp_posts where post_type='attachment'")" -ge 5 ]
+          for u in / /kam-na-vylet/ /kam-na-vylet/praha/aquacentrum-sutka-aquapark/ /kontakt/ /dovolena/; do
+            c=$(curl -s -o /dev/null -w '%{http_code}' "$B$u"); echo "$c $u"; [ "$c" = 200 ]
+          done
+          # pomocník bez klíče nic nedělá
+          curl -s -X POST "$B/?tnv_bootstrap=activate" | grep -q '"success"' && { echo "pomocník reaguje bez klíče!"; exit 1; } || echo "pomocník bez klíče: zavřený"
+          # podruhé spuštěná akce nic nerozbije
+          ADMIN_PASSWORD=x FOTKY=0 WAIT_MINUTES=1 bash repo/wordpress/install/finish.sh "$B" | tail -3
+      - name: Log serveru
+        if: always()
+        run: grep -iE "fatal|warning|error" /tmp/server.log | sort | uniq -c | head -30 || true

@@ -186,23 +186,6 @@ function tnvi_import_item( $it, $with_images = true ) {
 	update_post_meta( $id, 'tnv_zavreno', (bool) $it['closed'] );
 	update_post_meta( $id, 'tnv_remote_pics', wp_json_encode( $it['pics'], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) );
 
-	if ( $with_images ) {
-		$ids = array();
-		foreach ( $it['pics'] as $u ) {
-			$a = tnvi_sideload( $u, $id, $it['title'] );
-			if ( $a ) {
-				$ids[] = $a;
-			}
-		}
-		if ( $ids ) {
-			set_post_thumbnail( $id, $ids[0] );
-			update_post_meta( $id, 'tnv_galerie', implode( ',', $ids ) );
-		}
-		$html = tnvi_rewrite_images( $it['html'], $id, true );
-		if ( $html !== $it['html'] ) {
-			wp_update_post( array( 'ID' => $id, 'post_content' => $html ) );
-		}
-	}
 	return $id;
 }
 
@@ -232,11 +215,14 @@ function tnvi_encode_url( $url ) {
 }
 
 /** Stáhne obrázek do knihovny médií (každý jen jednou). Vrací ID přílohy, nebo 0. */
-function tnvi_sideload( $url, $post_id, $desc ) {
+function tnvi_sideload( $url, $post_id, $desc, $only_existing = false ) {
 	$key   = md5( rawurldecode( $url ) );
 	$found = get_posts( array( 'post_type' => 'attachment', 'post_status' => 'any', 'meta_key' => '_tnv_src', 'meta_value' => $key, 'fields' => 'ids', 'posts_per_page' => 1 ) );
 	if ( $found ) {
 		return (int) $found[0];
+	}
+	if ( $only_existing ) {
+		return 0;
 	}
 	require_once ABSPATH . 'wp-admin/includes/file.php';
 	require_once ABSPATH . 'wp-admin/includes/media.php';
@@ -249,7 +235,7 @@ function tnvi_sideload( $url, $post_id, $desc ) {
 	}
 	$tmp = null;
 	foreach ( $tries as $u ) {
-		$tmp = download_url( $u, 60 );
+		$tmp = download_url( $u, 20 );
 		if ( ! is_wp_error( $tmp ) ) {
 			break;
 		}
@@ -275,20 +261,90 @@ function tnvi_limit_sizes( $sizes ) {
 	return array_intersect_key( $sizes, array_flip( array( 'thumbnail', 'medium', 'large', 'tnv-card', 'tnv-hero' ) ) );
 }
 
-function tnvi_run_batch( $offset, $count, $with_images ) {
+/** Všechny adresy fotek jednoho místa: galerie a obrázky v textu. */
+function tnvi_item_images( $it ) {
+	$list = $it['pics'];
+	if ( preg_match_all( '~<img[^>]+src="([^"]+)"~', $it['html'], $m ) ) {
+		foreach ( $m[1] as $src ) {
+			$list[] = html_entity_decode( $src );
+		}
+	}
+	return array_values( array_unique( $list ) );
+}
+
+/** Po stažení fotek: galerie, náhledový obrázek a adresy obrázků v textu. */
+function tnvi_finish_item_images( $it, $id ) {
+	$ids = array();
+	foreach ( $it['pics'] as $u ) {
+		$a = tnvi_sideload( $u, $id, $it['title'], true );
+		if ( $a ) {
+			$ids[] = $a;
+		}
+	}
+	if ( $ids ) {
+		set_post_thumbnail( $id, $ids[0] );
+		update_post_meta( $id, 'tnv_galerie', implode( ',', $ids ) );
+	}
+	$html = $it['html'];
+	if ( preg_match_all( '~<img[^>]+src="([^"]+)"~', $html, $m ) ) {
+		foreach ( array_unique( $m[1] ) as $src ) {
+			$aid = tnvi_sideload( html_entity_decode( $src ), $id, '', true );
+			if ( $aid ) {
+				$html = str_replace( 'src="' . $src . '"', 'src="' . esc_url( wp_get_attachment_image_url( $aid, 'large' ) ) . '"', $html );
+			}
+		}
+	}
+	if ( $html !== $it['html'] ) {
+		wp_update_post( array( 'ID' => $id, 'post_content' => $html ) );
+	}
+}
+
+/**
+ * Import po malých krocích s časovým limitem, aby žádný požadavek nenarazil na limit hostingu.
+ * $state = array( 'i' => místo, 'j' => fotka, 'phase' => 'data'|'photos' ). Stav se ukládá,
+ * takže přerušený import pokračuje tam, kde skončil.
+ */
+function tnvi_run( $state, $with_images, $seconds = 20 ) {
 	add_filter( 'intermediate_image_sizes_advanced', 'tnvi_limit_sizes' );
 	add_filter( 'big_image_size_threshold', fn() => 2000 );
 	wp_defer_term_counting( true );
 	$items = tnvi_items();
+	$total = count( $items );
+	$st    = wp_parse_args( (array) $state, array( 'i' => 0, 'j' => 0, 'phase' => 'data' ) );
+	$st    = array( 'i' => (int) $st['i'], 'j' => (int) $st['j'], 'phase' => 'photos' === $st['phase'] ? 'photos' : 'data' );
+	$end   = microtime( true ) + $seconds;
 	$log   = array();
-	$end   = min( count( $items ), $offset + $count );
-	for ( $i = $offset; $i < $end; $i++ ) {
-		$r     = tnvi_import_item( $items[ $i ], $with_images );
-		$log[] = is_wp_error( $r ) ? 'Chyba: ' . $items[ $i ]['title'] . ' – ' . $r->get_error_message() : $items[ $i ]['title'];
+	while ( $st['i'] < $total && microtime( true ) < $end ) {
+		$it = $items[ $st['i'] ];
+		if ( 'data' === $st['phase'] ) {
+			$r = tnvi_import_item( $it, false );
+			if ( is_wp_error( $r ) ) {
+				$log[] = 'Chyba: ' . $it['title'] . ' – ' . $r->get_error_message();
+				$st    = array( 'i' => $st['i'] + 1, 'j' => 0, 'phase' => 'data' );
+				continue;
+			}
+			$log[] = $it['title'];
+			$st    = $with_images ? array( 'i' => $st['i'], 'j' => 0, 'phase' => 'photos' ) : array( 'i' => $st['i'] + 1, 'j' => 0, 'phase' => 'data' );
+			continue;
+		}
+		$id   = (int) get_page_by_path( $it['slug'], OBJECT, $it['kind'] )?->ID;
+		$imgs = tnvi_item_images( $it );
+		while ( $st['j'] < count( $imgs ) && microtime( true ) < $end ) {
+			tnvi_sideload( $imgs[ $st['j'] ], $id, $it['title'] );
+			++$st['j'];
+		}
+		if ( $st['j'] >= count( $imgs ) ) {
+			if ( $id ) {
+				tnvi_finish_item_images( $it, $id );
+			}
+			$log[] = '  fotky: ' . count( $imgs ) . ' – ' . $it['title'];
+			$st    = array( 'i' => $st['i'] + 1, 'j' => 0, 'phase' => 'data' );
+		}
 	}
 	wp_defer_term_counting( false );
-	update_option( 'tnvi_progress', $end, false );
-	return array( 'next' => $end, 'total' => count( $items ), 'log' => $log, 'done' => $end >= count( $items ) );
+	update_option( 'tnvi_state', $st, false );
+	update_option( 'tnvi_progress', $st['i'], false );
+	return array( 'state' => $st, 'next' => $st['i'], 'total' => $total, 'log' => $log, 'done' => $st['i'] >= $total );
 }
 
 /* ---------- administrace: Nástroje → Import Tipnavylety ---------- */
@@ -308,8 +364,8 @@ function tnvi_admin_page() {
 		<div class="notice notice-error"><p>Nejdřív aktivujte šablonu <b>Tipnavylety</b> (Vzhled → Šablony).</p></div>
 	<?php endif; ?>
 	<p>Nahraje do WordPressu <b><?php echo count( tnvi_data()['trips'] ); ?> výletů</b>, <b><?php echo count( tnvi_data()['stays'] ); ?> ubytování</b>, kraje, kategorie, témata a stránky (Dovolená, Kontakt, Mapa, právní texty). Fotky se stáhnou ze starého webu do knihovny médií, proto import spusťte <b>dřív, než zrušíte Webnode</b>.</p>
-	<p>Import běží po malých dávkách a trvá zhruba 1–2 hodiny. Okno nechte otevřené. Když se přeruší, stačí ho spustit znovu a naváže tam, kde skončil. Opakovaný import nic nezdvojí.</p>
-	<p><label><input type="checkbox" id="tnvi-noimg"> Bez stahování fotek (rychlý test; fotky se zobrazují ze starého webu)</label></p>
+	<p>Import běží po malých krocích; bez fotek trvá pár minut, s fotkami několik hodin. Okno nechte otevřené. Když se přeruší, stačí ho spustit znovu a naváže tam, kde skončil. Opakovaný import nic nezdvojí.</p>
+	<p><label><input type="checkbox" id="tnvi-noimg"> Bez stahování fotek (rychlé; fotky se zatím zobrazují z úložiště Webnode a stáhnout se dají později dalším během)</label></p>
 	<p>Hotovo: <b id="tnvi-done"><?php echo (int) $prog; ?></b> z <?php echo count( $items ); ?></p>
 	<progress id="tnvi-bar" max="<?php echo count( $items ); ?>" value="<?php echo (int) $prog; ?>" style="width:100%;max-width:600px;height:20px"></progress>
 	<p><button class="button button-primary" id="tnvi-start"><?php echo $prog ? 'Pokračovat v importu' : 'Spustit import'; ?></button>
@@ -319,15 +375,15 @@ function tnvi_admin_page() {
 	<script>
 	(function(){
 	  var nonce=<?php echo wp_json_encode( wp_create_nonce( 'tnvi' ) ); ?>, log=document.getElementById('tnvi-log'), bar=document.getElementById('tnvi-bar'), done=document.getElementById('tnvi-done');
-	  var offset=<?php echo (int) $prog; ?>, running=false;
+	  var state=<?php echo wp_json_encode( get_option( 'tnvi_state', array( 'i' => 0, 'j' => 0, 'phase' => 'data' ) ) ); ?>, running=false;
 	  function say(t){ log.textContent+=t+'\n'; log.scrollTop=log.scrollHeight; }
 	  function post(data){ data.append('_ajax_nonce',nonce); return fetch(ajaxurl,{method:'POST',body:data,credentials:'same-origin'}).then(function(r){return r.json();}); }
 	  function step(){
 	    var noimg=document.getElementById('tnvi-noimg').checked, fd=new FormData();
-	    fd.append('action','tnvi_batch'); fd.append('offset',offset); fd.append('noimg',noimg?1:0);
+	    fd.append('action','tnvi_batch'); fd.append('state',JSON.stringify(state)); fd.append('noimg',noimg?1:0);
 	    post(fd).then(function(r){
 	      if(!r.success){ say('Chyba: '+(r.data||'neznámá')+' – zkouším znovu za 10 s'); setTimeout(step,10000); return; }
-	      r.data.log.forEach(say); offset=r.data.next; bar.value=offset; done.textContent=offset;
+	      r.data.log.forEach(say); state=r.data.state; bar.value=r.data.next; done.textContent=r.data.next;
 	      if(r.data.done){ say('Hotovo. Import je dokončený.'); running=false; return; }
 	      step();
 	    }).catch(function(e){ say('Spojení přerušeno ('+e+') – zkouším znovu za 10 s'); setTimeout(step,10000); });
@@ -338,7 +394,7 @@ function tnvi_admin_page() {
 	    say('Připravuji kraje, kategorie a stránky…');
 	    post(fd).then(function(r){ if(!r.success){ say('Chyba přípravy: '+r.data); running=false; return; } say('Hotovo, importuji místa…'); step(); });
 	  };
-	  var rs=document.getElementById('tnvi-restart'); if(rs) rs.onclick=function(){ offset=0; bar.value=0; done.textContent=0; document.getElementById('tnvi-start').click(); };
+	  var rs=document.getElementById('tnvi-restart'); if(rs) rs.onclick=function(){ state={i:0,j:0,phase:'data'}; bar.value=0; done.textContent=0; document.getElementById('tnvi-start').click(); };
 	})();
 	</script>
 	<?php
@@ -359,9 +415,9 @@ add_action( 'wp_ajax_tnvi_batch', function () {
 	if ( ! current_user_can( 'manage_options' ) ) {
 		wp_send_json_error( 'Nedostatečná oprávnění.' );
 	}
-	@set_time_limit( 300 ); // phpcs:ignore
-	$noimg = ! empty( $_POST['noimg'] );
-	wp_send_json_success( tnvi_run_batch( absint( $_POST['offset'] ?? 0 ), $noimg ? 25 : 2, ! $noimg ) );
+	@set_time_limit( 120 ); // phpcs:ignore
+	$state = json_decode( wp_unslash( $_POST['state'] ?? '{}' ), true );
+	wp_send_json_success( tnvi_run( $state, empty( $_POST['noimg'] ) ) );
 } );
 
 /* ---------- WP-CLI: wp tipnavylety import [--bez-fotek] [--od=<n>] [--limit=<n>] ---------- */
@@ -369,19 +425,19 @@ add_action( 'wp_ajax_tnvi_batch', function () {
 if ( defined( 'WP_CLI' ) && WP_CLI ) {
 	WP_CLI::add_command( 'tipnavylety import', function ( $args, $assoc ) {
 		$with  = empty( $assoc['bez-fotek'] );
-		$from  = (int) ( $assoc['od'] ?? 0 );
 		$total = count( tnvi_items() );
 		$limit = isset( $assoc['limit'] ) ? (int) $assoc['limit'] : $total;
 		WP_CLI::log( 'Příprava (kraje, kategorie, stránky)…' );
 		tnvi_setup( $with );
-		$end = min( $total, $from + $limit );
-		for ( $i = $from; $i < $end; $i += 10 ) {
-			$r = tnvi_run_batch( $i, min( 10, $end - $i ), $with );
+		$st = array( 'i' => (int) ( $assoc['od'] ?? 0 ), 'j' => 0, 'phase' => 'data' );
+		do {
+			$r = tnvi_run( $st, $with, 30 );
 			foreach ( $r['log'] as $l ) {
 				WP_CLI::log( $l );
 			}
-		}
+			$st = $r['state'];
+		} while ( ! $r['done'] && $st['i'] < $limit );
 		flush_rewrite_rules();
-		WP_CLI::success( "Importováno {$end} z {$total}." );
+		WP_CLI::success( 'Importováno ' . min( $st['i'], $total ) . " z {$total}." );
 	} );
 }
