@@ -33,7 +33,7 @@ Další změny šablony a pluginů nahrává GitHub sám (akce **Nasazení šabl
 
 ## 4. WordPress: aktivace a import
 1. **Vzhled → Šablony** → aktivovat **Tipnavylety**.
-2. **Pluginy** → aktivovat **Tipnavylety – import obsahu**.
+2. **Pluginy** → aktivovat **Tipnavylety – import obsahu** a **Tipnavylety – návštěvnost**. Přehled návštěvnosti pak najdete v menu **Návštěvnost**.
 3. **Nástroje → Import Tipnavylety → Spustit import.** Nahraje 468 výletů, 11 ubytování, kraje, kategorie, stránky a stáhne fotky ze starého webu. Trvá 1–2 hodiny, okno nechte otevřené. Když se přeruší, spusťte znovu, naváže. **Udělejte to dřív, než zrušíte Webnode**, jinak se fotky nestáhnou.
 4. **Vzhled → Přizpůsobit → Provozovatel webu**: doplňte jméno, IČO, adresu, e-mail (zobrazí se v patičce a právních textech).
 
