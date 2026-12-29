@@ -113,7 +113,7 @@ jobs:
           # výchozí soubory hostingu se jen přejmenují na .puvodni, nic se nemaže
           [ -f "$HOME/placeholders.txt" ] || { echo "Žádná výchozí stránka hostingu."; exit 0; }
           while read -r f; do
-            curl -sS --ssl-reqd -K "$HOME/.ftp.curlrc" "ftp://$FTP_SERVER$WP_DIR" -Q "RNFR $f" -Q "RNTO $f.puvodni" -o /dev/null && echo "$f přejmenován na $f.puvodni"
+            curl -sS --ssl-reqd -K "$HOME/.ftp.curlrc" "ftp://$FTP_SERVER$WP_DIR" -Q "RNFR $WP_DIR$f" -Q "RNTO $WP_DIR$f.puvodni" -o /dev/null && echo "$f přejmenován na $f.puvodni"
           done < "$HOME/placeholders.txt"
       - name: Co dál
         if: env.ZKOUSKA != 'true'
