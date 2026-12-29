@@ -23,5 +23,7 @@ jobs:
           echo "Spojení: $sch, HTTP $c"
           n() { curl -s -k "${R[@]}" -D - -o /dev/null --max-time 60 "$sch://$H/?rest_route=/wp/v2/$1&per_page=1" | tr -d '\r' | awk -F': ' 'tolower($1)=="x-wp-total"{print $2}'; }
           echo "Výlety: $(n vylet)"; echo "Ubytování: $(n ubytovani)"; echo "Fotky v knihovně médií: $(n media)"
-          for u in / /kam-na-vylet/ /wp-json/; do echo "$(curl -s -k "${R[@]}" -o /dev/null -w '%{http_code}' --max-time 30 "$sch://$H$u") $u"; done
+          for u in / /kam-na-vylet/ /kam-na-vylet/praha/ /kam-na-vylet/stredni-cechy/hrad-karlstejn-narodni-kulturni-pamatka-nkp/ /co-delat/mesta-a-obce/ /ubytovani/ /dovolena/ /mapa/ /kontakt/ /cookies/ /wp-sitemap.xml /robots.txt /products/aquacentrum-sutka-aquapark/ /news/prvni-mlade-vombata-v-cesku-seznamte-se-s-mersey/ /wp-json/; do echo "$(curl -s -k "${R[@]}" -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 "$sch://$H$u") $u"; done
+          echo "robots.txt:"; curl -s -k "${R[@]}" "$sch://$H/robots.txt" | head -8
+          echo "fotky v detailu Karlštejna:"; curl -s -k "${R[@]}" "$sch://$H/kam-na-vylet/stredni-cechy/hrad-karlstejn-narodni-kulturni-pamatka-nkp/" | grep -oE 'src="[^"]+\.(jpe?g|png|webp)' | sed 's/src="//; s#^https\?://\([^/]*\)/.*#\1#' | sort | uniq -c
           echo "::notice::Výlety $(n vylet), ubytování $(n ubytovani), fotky $(n media)"

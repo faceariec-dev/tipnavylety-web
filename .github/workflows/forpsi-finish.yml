@@ -73,7 +73,7 @@ jobs:
           [ -n "$FTP_PASSWORD" ] || { echo "::warning::Chybí FTP údaje, dočasný pomocník zůstal na serveru (je chráněný klíčem)."; exit 0; }
           d="/${WP_DIR_RAW#/}"; d="${d%/}/"
           php wordpress/install/ftp-config.php > "$HOME/.ftp.curlrc"
-          curl -sS --ssl-reqd -K "$HOME/.ftp.curlrc" "ftp://$FTP_SERVER$d" -Q "DELE wp-content/mu-plugins/tnv-bootstrap.php" -Q "DELE tnv-ready.txt" -o /dev/null \
+          curl -sS --ssl-reqd -K "$HOME/.ftp.curlrc" "ftp://$FTP_SERVER$d" -Q "DELE ${d}wp-content/mu-plugins/tnv-bootstrap.php" -Q "DELE ${d}tnv-ready.txt" -o /dev/null \
             && echo "Dočasný pomocník smazán." || echo "::warning::Dočasného pomocníka se nepodařilo smazat (je chráněný klíčem, nevadí)."
       - name: Hotovo
         if: steps.run.outputs.rc == '0'
