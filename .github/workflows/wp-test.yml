@@ -43,7 +43,8 @@ jobs:
           cp -r "$GITHUB_WORKSPACE/wordpress/themes/tipnavylety" wp-content/themes/
           cp -r "$GITHUB_WORKSPACE/wordpress/plugins/tipnavylety-import" wp-content/plugins/
           wp theme activate tipnavylety
-          wp plugin activate tipnavylety-import
+          cp -r "$GITHUB_WORKSPACE/wordpress/plugins/tipnavylety-statistiky" wp-content/plugins/
+          wp plugin activate tipnavylety-import tipnavylety-statistiky
       - name: Import (bez fotek, pak pár míst s fotkami)
         run: |
           cd /tmp/wp
@@ -61,6 +62,10 @@ jobs:
         run: |
           cd wordpress/test && npm init -y >/dev/null && npm i playwright@1 >/dev/null && npx playwright install --with-deps chromium >/dev/null
           node shots.js http://127.0.0.1:8080
+      - name: Statistika návštěvnosti
+        run: |
+          wp --path=/tmp/wp db query "DELETE FROM wp_tvs_dny; DELETE FROM wp_tvs_lide;"
+          bash wordpress/test/statistiky.sh http://127.0.0.1:8080 /tmp/wp
       - name: PHP chyby a varování
         if: always()
         run: |
