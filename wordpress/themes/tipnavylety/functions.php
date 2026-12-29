@@ -4,7 +4,8 @@
  */
 defined( 'ABSPATH' ) || exit;
 
-define( 'TNV_VER', '1.0.0' );
+// Verze souborů podle času nahrání, aby prohlížeč po každé úpravě šablony stáhl nové styly a skripty.
+define( 'TNV_VER', '1.0.0.' . max( (int) @filemtime( __DIR__ . '/assets/style.css' ), (int) @filemtime( __DIR__ . '/assets/wp.css' ), (int) @filemtime( __DIR__ . '/assets/app.js' ) ) );
 define( 'TNV_DIR', __DIR__ );
 
 require TNV_DIR . '/inc/setup.php';
