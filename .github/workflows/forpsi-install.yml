@@ -1,0 +1,77 @@
+name: První instalace WordPressu na Forpsi
+# Spouští se ručně (Actions → První instalace WordPressu na Forpsi → Run workflow).
+# Nahraje přes FTPS čistý český WordPress z wordpress.org spolu se šablonou Tipnavylety
+# a importním pluginem. Nikdy nepřepíše existující instalaci: když ve složce už je
+# wp-config.php nebo wp-includes, skončí bez nahrání. wp-config.php nevytváří,
+# údaje k databázi se zadají v prohlížeči při dokončení instalace.
+# Používá stejné tajné údaje jako „Nasazení šablony na Forpsi“.
+on:
+  workflow_dispatch:
+    inputs:
+      potvrzeni:
+        description: 'Napište ANO pro nahrání WordPressu do složky z FORPSI_WP_DIR'
+        required: true
+concurrency:
+  group: deploy-forpsi
+  cancel-in-progress: false
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    if: github.event.inputs.potvrzeni == 'ANO'
+    env:
+      FTP_SERVER: ${{ secrets.FORPSI_FTP_SERVER }}
+      FTP_USER: ${{ secrets.FORPSI_FTP_USER }}
+      FTP_PASSWORD: ${{ secrets.FORPSI_FTP_PASSWORD }}
+      WP_DIR: ${{ secrets.FORPSI_WP_DIR || '/tipnavylety.cz/www/' }}
+    steps:
+      - name: Kontrola údajů
+        run: |
+          if [ -z "$FTP_SERVER" ] || [ -z "$FTP_USER" ] || [ -z "$FTP_PASSWORD" ]; then
+            echo "::error::Chybí FTP údaje v GitHub Secrets (FORPSI_FTP_SERVER, FORPSI_FTP_USER, FORPSI_FTP_PASSWORD)."; exit 1
+          fi
+          case "$WP_DIR" in /*/) ;; *) echo "::error::FORPSI_WP_DIR musí začínat i končit lomítkem, např. /subdoms/novy/"; exit 1;; esac
+          umask 077; printf 'machine %s login %s password %s\n' "$FTP_SERVER" "$FTP_USER" "$FTP_PASSWORD" > "$HOME/.netrc"
+      - name: Pojistka – je složka prázdná?
+        run: |
+          LIST=$(curl -sS --ssl-reqd --netrc --list-only "ftp://$FTP_SERVER$WP_DIR") || { echo "::error::Na FTP se nepodařilo připojit nebo složka $WP_DIR neexistuje."; exit 1; }
+          echo "Obsah složky $WP_DIR:"; echo "$LIST" | sed 's/^/  /'
+          if echo "$LIST" | grep -qxE 'wp-config\.php|wp-includes|wp-admin'; then
+            echo "::error::Ve složce $WP_DIR už WordPress je. Nic nenahrávám, aby se nepřepsal."; exit 1
+          fi
+          echo "$LIST" | grep -qx 'index.html' && echo "INDEX_HTML=1" >> "$GITHUB_ENV" || true
+      - uses: actions/checkout@v4
+      - name: Stažení českého WordPressu
+        run: |
+          curl -sSfL -o wp.zip https://cs.wordpress.org/latest-cs_CZ.zip
+          if curl -sSfL https://cs.wordpress.org/latest-cs_CZ.zip.sha1 -o wp.sha1; then
+            echo "$(head -c 40 wp.sha1)  wp.zip" | sha1sum -c -
+          else
+            echo "::warning::Kontrolní součet balíčku není k dispozici, pokračuji bez něj."
+          fi
+          unzip -q wp.zip
+          test -f wordpress/wp-includes/version.php || { echo "::error::Stažený balíček není WordPress."; exit 1; }
+          grep "wp_version =" wordpress/wp-includes/version.php
+          rm -f wordpress/wp-config.php
+      - name: Přidání šablony a importu
+        run: |
+          mkdir -p wordpress/wp-content/themes/tipnavylety wordpress/wp-content/plugins/tipnavylety-import
+          cp -r "$GITHUB_WORKSPACE/wordpress/themes/tipnavylety/." wordpress/wp-content/themes/tipnavylety/
+          cp -r "$GITHUB_WORKSPACE/wordpress/plugins/tipnavylety-import/." wordpress/wp-content/plugins/tipnavylety-import/
+          echo "Souborů k nahrání: $(find wordpress -type f | wc -l)"
+      - name: Nahrání na Forpsi (trvá 10–20 minut)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FORPSI_FTP_SERVER }}
+          username: ${{ secrets.FORPSI_FTP_USER }}
+          password: ${{ secrets.FORPSI_FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: wordpress/
+          server-dir: ${{ env.WP_DIR }}
+          state-name: .ftp-install-state.json
+      - name: Úvodní stránka hostingu stranou
+        if: env.INDEX_HTML == '1'
+        run: |
+          # index.html od hostingu by se zobrazoval místo WordPressu; jen se přejmenuje, nic se nemaže
+          curl -sS --ssl-reqd --netrc "ftp://$FTP_SERVER$WP_DIR" -Q "RNFR index.html" -Q "RNTO index.html.puvodni" -o /dev/null && echo "index.html přejmenován na index.html.puvodni"
+      - name: Co dál
+        run: echo "::notice::WordPress je nahraný. Otevřete adresu webu v prohlížeči a dokončete instalaci (údaje k databázi z administrace Forpsi)."
