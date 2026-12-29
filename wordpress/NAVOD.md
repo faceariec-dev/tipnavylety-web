@@ -5,7 +5,7 @@ Starý web na Webnode běží dál, dokud vše nezkontrolujete. Nový web vyzkou
 ## 1. Forpsi: hosting, subdoména a databáze
 1. V administraci Forpsi objednejte **webhosting pro doménu tipnavylety.cz**. Nastavení domény (DNS) neměňte, ta zůstane na Webnode.
 2. V administraci hostingu založte **subdoménu `novy`** (vznikne novy.tipnavylety.cz).
-3. V administraci hostingu založte **databázi MySQL**. Poznamenejte si její název, uživatele, heslo a adresu databázového serveru. Budete je potřebovat v kroku 3.
+3. V administraci hostingu založte **databázi MySQL**. Poznamenejte si její název, uživatele, heslo a adresu databázového serveru. Zadáte je do GitHubu v kroku 2.
 
 Instalátor aplikací ve Forpsi nepotřebujete, WordPress tam nahraje GitHub.
 
@@ -18,13 +18,17 @@ V repozitáři **tipnavylety-web → Settings → Secrets and variables → Acti
 | `FORPSI_FTP_USER` | FTP login |
 | `FORPSI_FTP_PASSWORD` | FTP heslo |
 | `FORPSI_WP_DIR` | složka subdomény na FTP, obvykle `/subdoms/novy/` (začíná i končí lomítkem) |
+| `FORPSI_DB_SERVER` | adresa databázového serveru (Forpsi, záložka Databáze) |
+| `FORPSI_DB_NAME` | název databáze |
+| `FORPSI_DB_USER` | uživatel databáze |
+| `FORPSI_DB_PASSWORD` | heslo k databázi |
 
-Pak **Actions → První instalace WordPressu na Forpsi → Run workflow**, do políčka napište `ANO`. Za 10–20 minut je na FTP čistý český WordPress se šablonou a importem. Když ve složce už nějaký WordPress je, akce nic nenahraje a skončí, aby nic nepřepsala.
+Pak **Actions → První instalace WordPressu na Forpsi → Run workflow**, do políčka napište `ANO`. Za 10–20 minut je na FTP čistý český WordPress se šablonou a importem, napojený na databázi (soubor wp-config.php s novými bezpečnostními klíči vytvoří akce sama). Když nějaký údaj chybí, akce skončí ještě před nahráváním a napíše který. Když ve složce už nějaký WordPress je, akce nic nenahraje, aby nic nepřepsala.
 
 Další změny šablony nahrává GitHub sám (akce **Nasazení šablony na Forpsi**).
 
 ## 3. Dokončení instalace v prohlížeči
-1. Otevřete **novy.tipnavylety.cz**. WordPress se zeptá na údaje k databázi z kroku 1.3 a pak na název webu, přihlašovací jméno a heslo.
+1. Otevřete **novy.tipnavylety.cz**. WordPress se zeptá jen na název webu, přihlašovací jméno a heslo správce.
 2. Zaškrtněte **„Požádat vyhledávače, aby neindexovaly tento web“**. Testovací subdoména se tak nedostane do Googlu. Před přepnutím na hlavní doménu to vypnete v Nastavení → Čtení.
 
 ## 4. WordPress: aktivace a import

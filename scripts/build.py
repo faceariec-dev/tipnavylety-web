@@ -190,8 +190,8 @@ def foot(depth):
 </div>
 <div class="wrap fbottom"><span>© 2014–2026 Tipnavylety.cz. Všechna práva vyhrazena.</span><span>Ceny a otevírací doby vždy ověřte u provozovatele místa.</span></div>
 <div class="cookiebar" role="dialog" aria-label="Souhlas s cookies" hidden>
- <div class="cb-text"><b>Cookies na tomto webu</b><p>Nezbytné cookies potřebujeme, aby web fungoval. Analytické a marketingové použijeme jen s vaším souhlasem. <a href="{R('cookies/')}">Více o cookies</a></p>
-  <div class="cb-opts" hidden><label><input type="checkbox" checked disabled> Nezbytné (vždy aktivní)</label><label><input type="checkbox" data-cat="analytics"> Analytické – měření návštěvnosti</label><label><input type="checkbox" data-cat="marketing"> Marketingové a obsah třetích stran (videa YouTube)</label></div></div>
+ <div class="cb-text"><b>Cookies na tomto webu</b><p>Nezbytné cookies potřebujeme, aby web fungoval. Marketingové cookies a obsah třetích stran použijeme jen s vaším souhlasem. <a href="{R('cookies/')}">Více o cookies</a></p>
+  <div class="cb-opts" hidden><label><input type="checkbox" checked disabled> Nezbytné (vždy aktivní)</label><label><input type="checkbox" data-cat="marketing"> Marketingové a obsah třetích stran (videa YouTube)</label></div></div>
  <div class="cb-btns"><button type="button" class="btn" data-cb="settings">Nastavení</button><button type="button" class="btn" data-cb="necessary">Jen nezbytné</button><button type="button" class="btn primary" data-cb="all">Přijmout vše</button><button type="button" class="btn primary" data-cb="save" hidden>Uložit volbu</button></div>
 </div>
 </footer>
@@ -475,14 +475,13 @@ def legal_texts(opf, link):
 <h2>2. Jaké údaje zpracováváme a proč</h2>
 <ul><li><b>Kontaktní formulář a e-mail:</b> jméno, e-mailová adresa a obsah zprávy. Účel: vyřízení dotazu, zveřejnění tipu nebo objednávky reklamy. Právní základ: oprávněný zájem správce, u objednávky plnění smlouvy. Doba uložení: po dobu vyřizování a nejdéle 3 roky, u objednávek po dobu stanovenou účetními předpisy.</li>
 <li><b>Technické údaje:</b> IP adresa, typ prohlížeče a čas návštěvy, které zaznamenává server hostingu. Účel: bezpečnost a provoz webu. Právní základ: oprávněný zájem. Doba uložení: zpravidla nejvýše 90 dní.</li>
-<li><b>Cookies:</b> podrobnosti najdete v <a href="{link('cookies/')}">zásadách cookies</a>. Analytické a marketingové cookies používáme jen na základě souhlasu.</li></ul>
+<li><b>Cookies:</b> podrobnosti najdete v <a href="{link('cookies/')}">zásadách cookies</a>. Marketingové cookies používáme jen na základě souhlasu.</li></ul>
 <h2>3. Příjemci údajů</h2><p>Údaje mohou zpracovávat poskytovatel webhostingu a e-mailu jako zpracovatelé správce. Při přehrání videa se data předávají společnosti Google (YouTube). Mapy načítají podklady ze služby OpenStreetMap. Údaje neprodáváme ani nepředáváme dalším osobám, pokud to nevyžaduje zákon.</p>
 <h2>4. Vaše práva</h2><p>Máte právo na přístup ke svým údajům, jejich opravu nebo výmaz, omezení zpracování, přenositelnost a právo vznést námitku proti zpracování založenému na oprávněném zájmu. Souhlas s cookies můžete kdykoli odvolat v <a href="#" data-cookie-settings>nastavení cookies</a>. Máte také právo podat stížnost u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz" rel="noopener">uoou.gov.cz</a>).</p>""")
 
     out["cookies/"] = ( "Zásady cookies", "Jaké cookies Tipnavylety.cz používá.", f"""
 <p>Cookies jsou malé soubory, které web ukládá do vašeho prohlížeče. Podobně fungují i úložiště prohlížeče (localStorage). Volbu můžete kdykoli změnit v <a href="#" data-cookie-settings>nastavení cookies</a>.</p>
 <h2>Nezbytné</h2><p>Bez nich web nefunguje správně. Patří sem uložení vaší volby souhlasu s cookies (položka <code>tnv-consent</code> v prohlížeči, uchovávaná 12 měsíců). Souhlas k nim nepotřebujeme.</p>
-<h2>Analytické</h2><p>Slouží k anonymnímu měření návštěvnosti, abychom věděli, které tipy vás zajímají. Použijeme je jen s vaším souhlasem. Měřicí nástroj zatím nasazen není; tato část se doplní při jeho zavedení.</p>
 <h2>Marketingové a obsah třetích stran</h2><p>Videa vkládáme z YouTube v režimu se zvýšenou ochranou soukromí a načítají se až po kliknutí na tlačítko přehrát. YouTube (Google) pak může ukládat vlastní cookies podle svých <a href="https://policies.google.com/privacy?hl=cs" rel="noopener">zásad ochrany soukromí</a>.</p>
 <h2>Další služby</h2><p>Mapy používají podklady OpenStreetMap a písma se načítají z Google Fonts. Tyto služby při načtení vidí vaši IP adresu, cookies však neukládají.</p>
 <h2>Jak cookies spravovat</h2><p>Cookies můžete také smazat nebo zablokovat v nastavení svého prohlížeče. Zablokování nezbytných cookies může omezit funkce webu.</p>""")
