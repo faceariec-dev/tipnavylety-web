@@ -8,7 +8,7 @@ name: Nasazení šablony na Forpsi
 on:
   push:
     branches: [main]
-    paths: ['wordpress/themes/**', 'wordpress/plugins/**', 'wordpress/root/**']
+    paths: ['wordpress/themes/**', 'wordpress/plugins/**', 'wordpress/root/**', 'wordpress/htaccess-cache.conf']
   workflow_dispatch:
 concurrency:
   group: deploy-forpsi
@@ -62,3 +62,15 @@ jobs:
           local-dir: wordpress/root/
           server-dir: ${{ env.WP_DIR }}
           state-name: .ftp-deploy-root-state.json
+      - name: Pravidla cache v .htaccess (zbytek souboru zůstane)
+        if: env.HAS_SECRETS == 'true'
+        env:
+          FTP_SERVER: ${{ secrets.FORPSI_FTP_SERVER }}
+          FTP_USER: ${{ secrets.FORPSI_FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FORPSI_FTP_PASSWORD }}
+        run: |
+          sudo apt-get install -y -qq lftp >/dev/null
+          bash wordpress/install/htaccess-cache.sh "$WP_DIR"
+          sleep 5
+          echo "Kontrola hlaviček:"; curl -sI "https://www.tipnavylety.cz/wp-content/themes/tipnavylety/assets/favicon.svg" | grep -iE '^(HTTP|expires|cache-control)' || true
+          echo "Úvodní stránka:"; curl -s -o /dev/null -w '%{http_code}\n' "https://www.tipnavylety.cz/"
