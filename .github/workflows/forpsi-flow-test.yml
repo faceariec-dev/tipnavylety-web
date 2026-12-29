@@ -74,7 +74,8 @@ jobs:
           # přihlášení heslem ze Secrets (po síti šel jen otisk)
           printf %s "$ADMIN_PASSWORD" > /tmp/pw
           curl -s -o /dev/null -D /tmp/hdr --resolve "$R" -b "wordpress_test_cookie=WP%20Cookie%20check" --data-urlencode "log=$ADMIN_USER" --data-urlencode "pwd@/tmp/pw" --data-urlencode "testcookie=1" "$B/wp-login.php"
-          grep -qi "set-cookie: wordpress_logged_in" /tmp/hdr && echo "přihlášení správce: OK" || { echo "přihlášení správce selhalo"; exit 1; }
+          echo "otisk v databázi: $(q "select left(user_pass,7) from wp_users where user_login='$ADMIN_USER'")"
+          grep -qi "set-cookie: wordpress_logged_in" /tmp/hdr && echo "přihlášení správce: OK" || { echo "přihlášení správce selhalo"; head -20 /tmp/hdr; curl -s --resolve "$R" -b "wordpress_test_cookie=WP%20Cookie%20check" --data-urlencode "log=$ADMIN_USER" --data-urlencode "pwd@/tmp/pw" --data-urlencode "testcookie=1" "$B/wp-login.php" | grep -A3 'id="login_error"' | sed 's/<[^>]*>//g'; exit 1; }
           curl -s --resolve "$R" -X POST "$B/?tnv_bootstrap=activate" | grep -q '"success"' && { echo "pomocník reaguje bez klíče!"; exit 1; } || echo "pomocník bez klíče: zavřený"
           # podruhé spuštěná akce nic nerozbije
           IP=127.0.0.1 FOTKY=0 WAIT_MINUTES=1 bash repo/wordpress/install/finish.sh "$B" | tail -3
