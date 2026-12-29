@@ -47,7 +47,7 @@ $total  = wp_count_posts( 'vylet' )->publish;
 <div class="wrap">
  <a class="photo hero" href="<?php echo esc_url( get_permalink( $hero ) ); ?>"><?php echo tnv_img_tag( $hero_img, tnv_short( $hero ) ); ?>
   <span class="cap"><span class="tag">Tip na výlet</span><h1>Kam na výlet s dětmi i bez nich</h1>
-  <p><?php echo (int) $total; ?> tipů po celé republice: <?php echo esc_html( tnv_short( $hero ) ); ?> a další hrady, zoo, aquaparky, jeskyně a muzea.</p></span></a>
+  <p><?php echo (int) $total; ?> tipů po celé republice: hrady a zámky, zoo, aquaparky, jeskyně, muzea i města.</p></span></a>
 </div>
 <?php endif; ?>
 <section class="sec"><div class="wrap">

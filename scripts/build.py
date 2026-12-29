@@ -262,7 +262,7 @@ def page_home():
 <div class="wrap">
  <a class="photo hero" href="{rel(d, hero['path'])}">{img_tag(hero['pics'][0], hero['short'])}
   <span class="cap"><span class="tag">Tip na výlet</span><h1>Kam na výlet s dětmi i bez nich</h1>
-  <p>402 tipů po celé republice: {esc(hero['short'])} a další hrady, zoo, aquaparky, jeskyně a muzea.</p></span></a>
+  <p>{len(trips)} tipů po celé republice: hrady a zámky, zoo, aquaparky, jeskyně, muzea i města.</p></span></a>
 </div>
 <section class="sec"><div class="wrap">
  <div class="sec-head"><h2>Co chcete dělat?</h2></div>
