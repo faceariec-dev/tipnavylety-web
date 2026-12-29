@@ -250,7 +250,7 @@ function tvs_styles() {
 .tvs .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .tvs details{margin:16px 0}
 .tvs summary{cursor:pointer;font-weight:600;margin-bottom:8px}
-.tvs-chart.box{padding-bottom:40px}
+.tvs .tvs-chart.box{padding-bottom:40px}
 .tvs-chart .plot{position:relative;height:200px;margin:18px 0 0 40px}
 .tvs-chart .grid{position:absolute;left:0;right:0;border-top:1px solid #e4e4e7}
 .tvs-chart .grid span{position:absolute;right:100%;margin-right:8px;transform:translateY(-50%);font-size:12px;color:#646970}
