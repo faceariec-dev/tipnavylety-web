@@ -1,0 +1,21 @@
+name: Kontrola velikosti obrázků (jen čtení)
+on:
+  workflow_dispatch:
+    inputs:
+      stranka:
+        description: 'Cesta ke stránce s fotkami'
+        default: '/kam-na-vylet/stredni-cechy/hrad-karlstejn-narodni-kulturni-pamatka-nkp/'
+jobs:
+  obrazky:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Úvodní obrázek a fotky stránky
+        env:
+          STRANKA: ${{ inputs.stranka }}
+        run: |
+          H=https://www.tipnavylety.cz
+          rozmer() { curl -s "$1" -o /tmp/o; echo "$(identify -format '%wx%h' /tmp/o 2>/dev/null) $(stat -c%s /tmp/o)B  $1"; }
+          echo "== Úvod (hero) =="
+          curl -s "$H/" | grep -o '<a class="photo hero"[^>]*><img src="[^"]*"' | grep -o 'src="[^"]*"' | cut -d'"' -f2 | while read u; do rozmer "$u"; done
+          echo "== $STRANKA =="
+          curl -s "$H$STRANKA" | grep -oE 'https://[^"]*/wp-content/uploads/[^" ]*\.(jpe?g|png|webp)' | sed -E 's/-[0-9]+x[0-9]+(\.[a-z]+)$/\1/' | sort -u | head -40 | while read u; do rozmer "$u"; done
