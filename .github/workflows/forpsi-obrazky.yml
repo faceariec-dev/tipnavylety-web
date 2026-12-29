@@ -9,6 +9,7 @@ jobs:
   obrazky:
     runs-on: ubuntu-latest
     steps:
+      - run: sudo apt-get install -y -qq imagemagick >/dev/null 2>&1 || true
       - name: Úvodní obrázek a fotky stránky
         env:
           STRANKA: ${{ inputs.stranka }}
@@ -16,6 +17,6 @@ jobs:
           H=https://www.tipnavylety.cz
           rozmer() { curl -s "$1" -o /tmp/o; echo "$(identify -format '%wx%h' /tmp/o 2>/dev/null) $(stat -c%s /tmp/o)B  $1"; }
           echo "== Úvod (hero) =="
-          curl -s "$H/" | grep -o '<a class="photo hero"[^>]*><img src="[^"]*"' | grep -o 'src="[^"]*"' | cut -d'"' -f2 | while read u; do rozmer "$u"; done
+          curl -s "$H/?bez-cache=$RANDOM" | grep -oE '<a class="photo hero" href="[^"]*"><img src="[^"]*"' | tee /dev/stderr | grep -o 'src="[^"]*"' | cut -d'"' -f2 | while read u; do rozmer "$u"; done
           echo "== $STRANKA =="
           curl -s "$H$STRANKA" | grep -oE 'https://[^"]*/wp-content/uploads/[^" ]*\.(jpe?g|png|webp)' | sed -E 's/-[0-9]+x[0-9]+(\.[a-z]+)$/\1/' | sort -u | head -40 | while read u; do rozmer "$u"; done

@@ -71,6 +71,7 @@ jobs:
         run: |
           sudo apt-get install -y -qq lftp >/dev/null
           bash wordpress/install/htaccess-cache.sh "$WP_DIR"
+          bash wordpress/install/smaz-cache.sh "$WP_DIR"
           sleep 5
           echo "Kontrola hlaviček:"; curl -sI "https://www.tipnavylety.cz/wp-content/themes/tipnavylety/assets/favicon.svg" | grep -iE '^(HTTP|expires|cache-control)' || true
           echo "Úvodní stránka:"; curl -s -o /dev/null -w '%{http_code}\n' "https://www.tipnavylety.cz/"

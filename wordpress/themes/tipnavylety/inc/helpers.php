@@ -61,6 +61,49 @@ function tnv_gallery_ids( $post ) {
 }
 
 /**
+ * Nejostřejší fotka místa na šířku: ID přílohy s největší šířkou (poměr stran aspoň 4:3), nebo 0.
+ */
+function tnv_widest_pic( $post ) {
+	$best = 0;
+	$bw   = 0;
+	foreach ( tnv_gallery_ids( $post ) as $id ) {
+		$m = wp_get_attachment_metadata( $id );
+		$w = (int) ( $m['width'] ?? 0 );
+		$h = (int) ( $m['height'] ?? 0 );
+		if ( $w > $bw && $h && $w / $h >= 1.3 ) {
+			$best = $id;
+			$bw   = $w;
+		}
+	}
+	return array( $best, $bw );
+}
+
+/**
+ * Úvodní fotka titulní stránky: z doporučených výletů vybere ten s největší fotkou na šířku,
+ * aby úvod nebyl rozmazaný. Výsledek se pamatuje 12 hodin.
+ */
+function tnv_hero_pick( $candidates ) {
+	$cache = get_transient( 'tnv_hero_pick' );
+	if ( is_array( $cache ) && get_post( $cache[0] ) && 'publish' === get_post_status( $cache[0] ) ) {
+		return $cache;
+	}
+	$pick = array( 0, 0, 0 );
+	foreach ( $candidates as $p ) {
+		list( $id, $w ) = tnv_widest_pic( $p );
+		if ( $w > $pick[2] ) {
+			$pick = array( $p->ID, $id, $w );
+		}
+		if ( $w >= 1600 ) {
+			break;
+		}
+	}
+	if ( $pick[0] ) {
+		set_transient( 'tnv_hero_pick', $pick, 12 * HOUR_IN_SECONDS );
+	}
+	return $pick;
+}
+
+/**
  * Fotky místa: z knihovny médií, nebo (dokud nejsou staženy) původní adresy ze starého webu.
  * Vrací pole [ ['full' => url, 'card' => url, 'hero' => url], … ].
  */
