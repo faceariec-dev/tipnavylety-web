@@ -99,6 +99,7 @@ jobs:
             echo "Plugin: $(basename "$d")"; cp -r "$d" wordpress/wp-content/plugins/
           done
           cp "$GITHUB_WORKSPACE/repo/wordpress/install/tnv-bootstrap.php" wordpress/wp-content/mu-plugins/
+          cp "$GITHUB_WORKSPACE/repo/wordpress/install/htaccess" wordpress/.htaccess   # hezké adresy (Apache)
           echo "tipnavylety-wp" > wordpress/tnv-ready.txt   # podle něj akce pozná, že doména už vede sem
           echo "Souborů k nahrání: $(find wordpress -type f | wc -l)"
       - name: Nahrání na Forpsi (paralelně, při přerušení naváže)

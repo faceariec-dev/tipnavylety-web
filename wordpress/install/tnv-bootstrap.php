@@ -61,7 +61,8 @@ add_action( 'init', function () {
 
 	if ( 'prepare' === $step ) {
 		tnvi_setup( $fotky );
-		flush_rewrite_rules();
+		require_once ABSPATH . 'wp-admin/includes/misc.php';
+		flush_rewrite_rules( true ); // zapíše i .htaccess pro hezké adresy
 		wp_send_json_success( array( 'blog_public' => get_option( 'blog_public' ), 'theme' => get_stylesheet() ) );
 	}
 
