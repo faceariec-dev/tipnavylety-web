@@ -31,10 +31,10 @@ def esc(s): return html.escape(s or "", quote=True)
 
 # Údaje o provozovateli (doplní provozovatel; prázdné položky se na webu zvýrazní jako „doplnit“)
 OPERATOR = {
-    "name": "",        # jméno a příjmení, nebo název firmy
-    "ico": "",         # IČO
-    "address": "",     # sídlo / adresa
-    "email": "",       # kontaktní e-mail
+    "name": "Martin Kalous",   # jméno a příjmení, nebo název firmy
+    "ico": "76528511",         # IČO
+    "address": "Jablonecká 364/13, 190 00 Praha 9 – Střížkov",  # sídlo (ARES)
+    "email": "info@tipnavylety.cz",  # kontaktní e-mail
     "phone": "",       # telefon (nepovinné)
 }
 UPDATED = "10. 12. 2026"  # datum účinnosti právních textů
@@ -439,6 +439,7 @@ def page_contact():
     body = f"""<div class="wrap" style="max-width:820px"><nav class="crumbs"><a href="{rel(d,'')}">Úvod</a> › Kontakt</nav>
 <h1 style="font-size:44px;margin:16px 0">Kontakt a reklama</h1>
 <p>Máte tip na výlet, akci nebo ubytování? Napište nám a rádi ho zveřejníme.</p>
+<p>E-mail: <a href="mailto:{esc(OPERATOR['email'])}" style="text-decoration:underline">{esc(OPERATOR['email'])}</a></p>
 <table class="article" style="width:100%;border-collapse:collapse;font-size:16px"><tbody>
 <tr><td style="padding:12px 0;border-bottom:1px solid var(--line)">PR článek – výlet nebo akce</td><td style="text-align:right;border-bottom:1px solid var(--line);font-weight:600">1 200 Kč</td></tr>
 <tr><td style="padding:12px 0;border-bottom:1px solid var(--line)">Zápis ubytování</td><td style="text-align:right;border-bottom:1px solid var(--line);font-weight:600">800 Kč</td></tr>
