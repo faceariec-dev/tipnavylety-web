@@ -11,7 +11,8 @@ HOST=$(sed -E 's~^https?://([^/:]+).*~\1~' <<<"$ADRESA")
 PORT=$(sed -nE 's~^https?://[^/:]+:([0-9]+).*~\1~p' <<<"$ADRESA")
 T=$(mktemp -d); trap 'rm -rf "$T"' EXIT; umask 077
 php -r 'echo "X-TNV-Key: ", hash_hmac("sha256", "tnv-setup", (string) getenv("DB_PASSWORD")), "\n";' > "$T/h"
-php -r 'echo password_hash((string) getenv("ADMIN_PASSWORD"), PASSWORD_BCRYPT, ["cost" => 11]);' > "$T/otisk"
+# WordPress porovnává heslo z přihlašovacího formuláře s přidanými zpětnými lomítky (addslashes), proto stejně i otisk
+php -r 'echo password_hash(addslashes((string) getenv("ADMIN_PASSWORD")), PASSWORD_BCRYPT, ["cost" => 11]);' > "$T/otisk"
 openssl rand -base64 24 | tr -d '\n' > "$T/p"   # jednorázové heslo jen pro instalaci, hned se přepíše
 C=(curl -sS --max-time 180 -H "@$T/h" -A "Tipnavylety-instalace")
 
