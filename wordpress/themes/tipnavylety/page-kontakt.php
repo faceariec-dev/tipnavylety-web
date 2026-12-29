@@ -10,7 +10,9 @@ while ( have_posts() ) :
 <div class="wrap" style="max-width:820px"><?php echo tnv_crumbs( array( 'Kontakt' => '' ) ); ?>
 <h1 style="font-size:44px;margin:16px 0"><?php the_title(); ?></h1>
 <div class="article"><?php the_content(); ?>
-<?php $tnv_mail = tnv_op( 'email' ); if ( is_email( $tnv_mail ) ) : ?><p>E-mail: <a href="mailto:<?php echo esc_attr( antispambot( $tnv_mail ) ); ?>" style="text-decoration:underline"><?php echo esc_html( antispambot( $tnv_mail ) ); ?></a></p><?php endif; ?></div>
+<?php $tnv_mail = tnv_op( 'email' ); if ( is_email( $tnv_mail ) ) : ?><p>E-mail: <a href="mailto:<?php echo esc_attr( antispambot( $tnv_mail ) ); ?>" style="text-decoration:underline"><?php echo esc_html( antispambot( $tnv_mail ) ); ?></a></p><?php endif; ?>
+<h2 id="provozovatel">Provozovatel webu</h2>
+<p><?php echo tnv_operator( 'name', 'jméno nebo firma' ); ?><br>IČO: <?php echo tnv_operator( 'ico', 'IČO' ); ?><br><?php echo tnv_operator( 'address', 'sídlo' ); ?><?php $tnv_tel = tnv_op( 'phone' ); echo $tnv_tel ? '<br>Tel.: ' . esc_html( $tnv_tel ) : ''; ?></p></div>
 <div id="formular"></div>
 <?php if ( isset( $_GET['odeslano'] ) ) : ?><p class="infobox">Děkujeme, zprávu jsme přijali a brzy se ozveme.</p><?php endif; ?>
 <?php if ( isset( $_GET['chyba'] ) ) : ?><p class="infobox" style="background:#FBE3DF;border-color:#C8431F">Zprávu se nepodařilo odeslat. Zkontrolujte prosím vyplněné údaje, nebo nám napište e-mail.</p><?php endif; ?>

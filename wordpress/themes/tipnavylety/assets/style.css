@@ -193,7 +193,7 @@ h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
 .vgrid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}.vcard h3{font-size:18px;margin:10px 0 4px}.vcard .video{margin:0}
 
 /* patička, právní stránky, cookie lišta */
-.foot .fcols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px;align-items:start}
+.foot .fcols{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr));gap:32px;align-items:start}
 .foot h2{font:700 15px var(--head);color:#fff;margin:4px 0 12px}
 .foot nav{flex-direction:column;gap:8px}
 .foot p{margin:8px 0;line-height:1.6}

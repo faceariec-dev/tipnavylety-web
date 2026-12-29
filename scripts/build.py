@@ -182,11 +182,10 @@ def foot(depth):
     return f"""</main>
 <footer class="foot"><div class="wrap fcols">
  <div class="fabout"><a class="logo" href="{R('')}" style="color:#fff"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1F5C3F"/><rect x="29.5" y="12" width="5" height="42" rx="1.5" fill="#fff"/><path d="M14 16h26l6 6-6 6H14z" fill="#fff"/><path d="M50 31H24l-6 6 6 6h26z" fill="#fff"/><rect x="19" y="20.5" width="16" height="3" fill="#C8431F"/><rect x="29" y="35.5" width="16" height="3" fill="#C8431F"/></svg>tipnavylety.cz</a>
-  <p>Tipy na výlety po České republice: hrady a zámky, zoo, aquaparky, města, cyklotrasy a ubytování.</p>
+  <p>Tipy na výlety po České republice: hrady a zámky, zoo, aquaparky, města, cyklotrasy a ubytování.</p><p>Kontakt: <a href="mailto:{esc(OPERATOR['email'])}">{esc(OPERATOR['email'])}</a></p>
   <p><a href="https://www.facebook.com/vylety.zabava.atrakce/" rel="noopener">Facebook</a></p></div>
  <nav aria-label="Výlety"><h2>Výlety</h2><a href="{R('kam-na-vylet/')}">Kam na výlet</a><a href="{R('co-delat/')}">Co chcete dělat?</a><a href="{R('mapa/')}">Mapa výletů</a><a href="{R('ubytovani/')}">Ubytování po ČR</a><a href="{R('dovolena/')}">Dovolená</a></nav>
- <nav aria-label="O webu"><h2>O webu</h2><a href="{R('kontakt/')}">Kontakt a reklama</a><a href="{R('podminky-uziti/')}">Podmínky užití</a><a href="{R('ochrana-osobnich-udaju/')}">Ochrana osobních údajů</a><a href="{R('cookies/')}">Zásady cookies</a><button type="button" class="linkbtn" data-cookie-settings>Nastavení cookies</button></nav>
- <div><h2>Provozovatel</h2><p>{op('name','jméno nebo firma')}<br>IČO: {op('ico','IČO')}<br>{op('address','sídlo')}<br>E-mail: {op('email','e-mail')}{phone}</p></div>
+ <nav aria-label="O webu"><h2>O webu</h2><a href="{R('kontakt/')}">Kontakt a reklama</a><a href="{R('kontakt/')}#provozovatel">Provozovatel webu</a><a href="{R('podminky-uziti/')}">Podmínky užití</a><a href="{R('ochrana-osobnich-udaju/')}">Ochrana osobních údajů</a><a href="{R('cookies/')}">Zásady cookies</a><button type="button" class="linkbtn" data-cookie-settings>Nastavení cookies</button></nav>
 </div>
 <div class="wrap fbottom"><span>© 2014–2026 Tipnavylety.cz. Všechna práva vyhrazena.</span><span>Ceny a otevírací doby vždy ověřte u provozovatele místa.</span></div>
 <div class="cookiebar" role="dialog" aria-label="Souhlas s cookies" hidden>
@@ -444,6 +443,7 @@ def page_contact():
 <tr><td style="padding:12px 0;border-bottom:1px solid var(--line)">PR článek – výlet nebo akce</td><td style="text-align:right;border-bottom:1px solid var(--line);font-weight:600">1 200 Kč</td></tr>
 <tr><td style="padding:12px 0;border-bottom:1px solid var(--line)">Zápis ubytování</td><td style="text-align:right;border-bottom:1px solid var(--line);font-weight:600">800 Kč</td></tr>
 <tr><td style="padding:12px 0;border-bottom:1px solid var(--line)">Bannerová reklama</td><td style="text-align:right;border-bottom:1px solid var(--line);font-weight:600">dle dohody</td></tr></tbody></table>
+<h2 id="provozovatel">Provozovatel webu</h2><p>{esc(OPERATOR['name'])}<br>IČO: {esc(OPERATOR['ico'])}<br>{esc(OPERATOR['address'])}</p>
 <form style="display:grid;gap:14px;margin:32px 0 64px" onsubmit="alert('Formulář zatím neodesílá – v WordPressu ho napojíme.');return false">
 <label>Jméno<br><input required style="width:100%;padding:12px;border:1px solid var(--line2);border-radius:6px;font:inherit"></label>
 <label>E-mail<br><input type="email" required style="width:100%;padding:12px;border:1px solid var(--line2);border-radius:6px;font:inherit"></label>
