@@ -26,7 +26,8 @@ function tnv_handle_contact() {
 		wp_safe_redirect( add_query_arg( 'chyba', 1, $back ) . '#formular' );
 		exit;
 	}
-	$to = get_theme_mod( 'tnv_op_email' ) ? get_theme_mod( 'tnv_op_email' ) : get_option( 'admin_email' );
+	// zprávy jdou na e-mail provozovatele (Přizpůsobit → Provozovatel webu, výchozí info@tipnavylety.cz)
+	$to = is_email( tnv_op( 'email' ) ) ? tnv_op( 'email' ) : get_option( 'admin_email' );
 	$ok = wp_mail(
 		$to,
 		'Zpráva z webu Tipnavylety.cz od ' . $name,

@@ -253,8 +253,25 @@ function tnv_nearby( $post, $n = 4 ) {
 }
 
 /** Údaj provozovatele webu z Přizpůsobení, nebo žlutá značka „doplnit“. */
+/** Výchozí údaje provozovatele (lze změnit ve Vzhled → Přizpůsobit → Provozovatel webu). */
+function tnv_op_defaults() {
+	return array(
+		'name'     => 'Martin Kalous',
+		'ico'      => '76528511',
+		'address'  => 'Jablonecká 364/13, 190 00 Praha 9 – Střížkov',
+		'email'    => 'info@tipnavylety.cz',
+		'phone'    => '',
+		'facebook' => 'https://www.facebook.com/vylety.zabava.atrakce/',
+	);
+}
+
+/** Údaj provozovatele: hodnota z Přizpůsobit, jinak výchozí. */
+function tnv_op( $key ) {
+	return (string) get_theme_mod( 'tnv_op_' . $key, tnv_op_defaults()[ $key ] ?? '' );
+}
+
 function tnv_operator( $key, $label = '' ) {
-	$v = get_theme_mod( 'tnv_op_' . $key, '' );
+	$v = tnv_op( $key );
 	if ( '' !== $v ) {
 		return esc_html( $v );
 	}
@@ -264,6 +281,6 @@ function tnv_operator( $key, $label = '' ) {
 add_shortcode( 'tnv_provozovatel', function ( $atts ) {
 	$a      = shortcode_atts( array( 'pole' => 'name' ), $atts );
 	$labels = array( 'name' => 'jméno nebo firma', 'ico' => 'IČO', 'address' => 'sídlo', 'email' => 'e-mail', 'phone' => 'telefon' );
-	$v      = get_theme_mod( 'tnv_op_' . $a['pole'], '' );
+	$v      = tnv_op( $a['pole'] );
 	return '' !== $v ? esc_html( $v ) : '<mark class="fill">doplnit: ' . esc_html( $labels[ $a['pole'] ] ?? $a['pole'] ) . '</mark>';
 } );

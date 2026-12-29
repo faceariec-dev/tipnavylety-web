@@ -20,7 +20,7 @@ add_action( 'customize_register', function ( $wp ) {
 	);
 	foreach ( $fields as $k => $label ) {
 		$wp->add_setting( 'tnv_op_' . $k, array(
-			'default'           => 'facebook' === $k ? 'https://www.facebook.com/vylety.zabava.atrakce/' : '',
+			'default'           => tnv_op_defaults()[ $k ],
 			'sanitize_callback' => 'facebook' === $k ? 'esc_url_raw' : ( 'email' === $k ? 'sanitize_email' : 'sanitize_text_field' ),
 		) );
 		$wp->add_control( 'tnv_op_' . $k, array( 'label' => $label, 'section' => 'tnv_operator', 'type' => 'email' === $k ? 'email' : ( 'facebook' === $k ? 'url' : 'text' ) ) );

@@ -3,8 +3,8 @@
  * Patička webu s provozovatelem a lištou souhlasu s cookies.
  */
 defined( 'ABSPATH' ) || exit;
-$fb    = get_theme_mod( 'tnv_op_facebook', 'https://www.facebook.com/vylety.zabava.atrakce/' );
-$phone = get_theme_mod( 'tnv_op_phone', '' );
+$fb    = tnv_op( 'facebook' );
+$phone = tnv_op( 'phone' );
 ?>
 </main>
 <footer class="foot"><div class="wrap fcols">
