@@ -14,6 +14,9 @@ jobs:
     steps:
       - name: Stav
         run: |
+          for n in tipnavylety.cz www.tipnavylety.cz; do for ns in 8.8.8.8 1.1.1.1; do echo "DNS $n @$ns: $(dig +short A $n @$ns | tr '\n' ' ')"; done; done
+          echo "Autoritativní DNS: $(dig +short NS tipnavylety.cz | tr '\n' ' ')"; NS1=$(dig +short NS tipnavylety.cz | head -1)
+          [ -n "$NS1" ] && echo "Přímo u $NS1: tipnavylety.cz $(dig +short A tipnavylety.cz @$NS1 | tr '\n' ' '), www $(dig +short A www.tipnavylety.cz @$NS1 | tr '\n' ' ')"
           H=www.tipnavylety.cz; IP="${{ inputs.ip }}"
           R=(); [ -n "$IP" ] && R=(--resolve "$H:80:$IP" --resolve "$H:443:$IP")
           for sch in https http; do
