@@ -18,6 +18,15 @@ add_action( 'customize_register', function ( $wp ) {
 		'phone'    => 'Telefon (nepovinné)',
 		'facebook' => 'Odkaz na Facebook',
 	);
+	$wp->add_section( 'tnv_ads', array(
+		'title'       => 'Reklama (AdSense)',
+		'description' => 'Kód AdSense se vkládá do hlavičky všech stránek. Souhlas s reklamními cookies v EU řeší Google (v AdSense: Ochrana soukromí a zprávy → Předpisy EU).',
+		'priority'    => 31,
+	) );
+	$wp->add_setting( 'tnv_adsense_client', array( 'default' => TNV_ADSENSE_DEFAULT, 'sanitize_callback' => fn( $v ) => preg_match( '/^ca-pub-\d{10,20}$/', trim( $v ) ) ? trim( $v ) : '' ) );
+	$wp->add_control( 'tnv_adsense_client', array( 'label' => 'ID vydavatele (ca-pub-…), prázdné = bez reklam', 'section' => 'tnv_ads', 'type' => 'text' ) );
+	$wp->add_setting( 'tnv_google_cmp', array( 'default' => true, 'sanitize_callback' => fn( $v ) => (bool) $v ) );
+	$wp->add_control( 'tnv_google_cmp', array( 'label' => 'Souhlas s cookies řeší lišta Googlu (vlastní lišta webu se nezobrazí)', 'section' => 'tnv_ads', 'type' => 'checkbox' ) );
 	foreach ( $fields as $k => $label ) {
 		$wp->add_setting( 'tnv_op_' . $k, array(
 			'default'           => tnv_op_defaults()[ $k ],

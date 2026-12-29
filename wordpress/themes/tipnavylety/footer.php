@@ -26,11 +26,13 @@ $phone = tnv_op( 'phone' );
  <div><h2>Provozovatel</h2><p><?php echo tnv_operator( 'name', 'jméno nebo firma' ); ?><br>IČO: <?php echo tnv_operator( 'ico', 'IČO' ); ?><br><?php echo tnv_operator( 'address', 'sídlo' ); ?><br>E-mail: <?php echo tnv_operator( 'email', 'e-mail' ); ?><?php echo $phone ? '<br>Tel.: ' . esc_html( $phone ) : ''; ?></p></div>
 </div>
 <div class="wrap fbottom"><span>© 2014–<?php echo esc_html( wp_date( 'Y' ) ); ?> Tipnavylety.cz. Všechna práva vyhrazena.</span><span>Ceny a otevírací doby vždy ověřte u provozovatele místa.</span></div>
+<?php if ( ! tnv_google_cmp() ) : // lištu souhlasu jinak zobrazuje Google (AdSense → Ochrana soukromí a zprávy) ?>
 <div class="cookiebar" role="dialog" aria-label="Souhlas s cookies" hidden>
  <div class="cb-text"><b>Cookies na tomto webu</b><p>Nezbytné cookies potřebujeme, aby web fungoval. Marketingové cookies a obsah třetích stran použijeme jen s vaším souhlasem. <a href="<?php echo esc_url( tnv_page_url( 'cookies' ) ); ?>">Více o cookies</a></p>
   <div class="cb-opts" hidden><label><input type="checkbox" checked disabled> Nezbytné (vždy aktivní)</label><label><input type="checkbox" data-cat="marketing"> Marketingové a obsah třetích stran (videa YouTube)</label></div></div>
  <div class="cb-btns"><button type="button" class="btn" data-cb="settings">Nastavení</button><button type="button" class="btn" data-cb="necessary">Jen nezbytné</button><button type="button" class="btn primary" data-cb="all">Přijmout vše</button><button type="button" class="btn primary" data-cb="save" hidden>Uložit volbu</button></div>
 </div>
+<?php endif; ?>
 </footer>
 <?php wp_footer(); ?>
 </body></html>

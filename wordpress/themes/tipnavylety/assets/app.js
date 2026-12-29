@@ -86,7 +86,12 @@
 
   // Souhlas s cookies (uloženo v localStorage „tnv-consent“ na 12 měsíců)
   (function(){
-    var bar=document.querySelector('.cookiebar'); if(!bar) return;
+    var bar=document.querySelector('.cookiebar');
+    if(!bar){ // souhlas řeší lišta Googlu: „Nastavení cookies“ otevře její volby
+      document.querySelectorAll('[data-cookie-settings]').forEach(function(b){ b.addEventListener('click',function(e){ e.preventDefault();
+        window.googlefc=window.googlefc||{}; googlefc.callbackQueue=googlefc.callbackQueue||[]; googlefc.callbackQueue.push(function(){ googlefc.showRevocationMessage(); }); }); });
+      return;
+    }
     var KEY='tnv-consent', YEAR=365*24*3600*1000, saved=null;
     try{ saved=JSON.parse(localStorage.getItem(KEY)||'null'); }catch(e){}
     if(saved && Date.now()-saved.t>YEAR) saved=null;

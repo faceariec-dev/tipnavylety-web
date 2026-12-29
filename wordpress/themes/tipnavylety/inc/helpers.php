@@ -253,6 +253,28 @@ function tnv_nearby( $post, $n = 4 ) {
 }
 
 /** Údaj provozovatele webu z Přizpůsobení, nebo žlutá značka „doplnit“. */
+define( 'TNV_ADSENSE_DEFAULT', 'ca-pub-6296379779614885' );
+
+/** ID vydavatele AdSense, nebo prázdné. */
+function tnv_adsense_client() {
+	return (string) get_theme_mod( 'tnv_adsense_client', TNV_ADSENSE_DEFAULT );
+}
+
+/** Souhlas řeší certifikovaná lišta Googlu (jen když běží AdSense). */
+function tnv_google_cmp() {
+	return '' !== tnv_adsense_client() && (bool) get_theme_mod( 'tnv_google_cmp', true );
+}
+
+// Kód AdSense v hlavičce. Lišta souhlasu Googlu (TCF) se načítá s ním a podle volby návštěvníka
+// Google zobrazí personalizované, nebo omezené reklamy.
+add_action( 'wp_head', function () {
+	$c = tnv_adsense_client();
+	if ( '' === $c || is_admin() ) {
+		return;
+	}
+	printf( '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" crossorigin="anonymous"></script>' . "\n", esc_attr( $c ) );
+}, 1 );
+
 /** Výchozí údaje provozovatele (lze změnit ve Vzhled → Přizpůsobit → Provozovatel webu). */
 function tnv_op_defaults() {
 	return array(
