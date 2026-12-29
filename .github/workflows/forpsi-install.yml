@@ -1,7 +1,7 @@
 name: První instalace WordPressu na Forpsi
 # Spouští se ručně (Actions → První instalace WordPressu na Forpsi → Run workflow).
 # Nahraje přes FTPS čistý český WordPress z wordpress.org spolu se šablonou Tipnavylety
-# a importním pluginem. Nikdy nepřepíše existující instalaci: když ve složce už je
+# a všemi pluginy ze složky wordpress/plugins. Nikdy nepřepíše existující instalaci: když ve složce už je
 # wp-config.php nebo wp-includes, skončí bez nahrání. wp-config.php nevytváří,
 # údaje k databázi se zadají v prohlížeči při dokončení instalace.
 # Používá stejné tajné údaje jako „Nasazení šablony na Forpsi“.
@@ -76,9 +76,12 @@ jobs:
         run: php "$GITHUB_WORKSPACE/repo/wordpress/install/make-config.php" wordpress && php -l wordpress/wp-config.php >/dev/null && echo "wp-config.php je v pořádku"
       - name: Přidání šablony a importu
         run: |
-          mkdir -p wordpress/wp-content/themes/tipnavylety wordpress/wp-content/plugins/tipnavylety-import
+          # šablona a všechny pluginy z repozitáře (wordpress/plugins/*)
+          mkdir -p wordpress/wp-content/themes/tipnavylety
           cp -r "$GITHUB_WORKSPACE/repo/wordpress/themes/tipnavylety/." wordpress/wp-content/themes/tipnavylety/
-          cp -r "$GITHUB_WORKSPACE/repo/wordpress/plugins/tipnavylety-import/." wordpress/wp-content/plugins/tipnavylety-import/
+          for d in "$GITHUB_WORKSPACE"/repo/wordpress/plugins/*/; do
+            echo "Plugin: $(basename "$d")"; cp -r "$d" wordpress/wp-content/plugins/
+          done
           echo "Souborů k nahrání: $(find wordpress -type f | wc -l)"
       - name: Nahrání na Forpsi (trvá 10–20 minut)
         if: env.ZKOUSKA != 'true'

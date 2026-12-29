@@ -23,9 +23,9 @@ V repozitáři **tipnavylety-web → Settings → Secrets and variables → Acti
 | `FORPSI_DB_USER` | uživatel databáze |
 | `FORPSI_DB_PASSWORD` | heslo k databázi |
 
-Pak **Actions → První instalace WordPressu na Forpsi → Run workflow**, do políčka napište `ANO`. Za 10–20 minut je na FTP čistý český WordPress se šablonou a importem, napojený na databázi (soubor wp-config.php s novými bezpečnostními klíči vytvoří akce sama). Když nějaký údaj chybí, akce skončí ještě před nahráváním a napíše který. Když ve složce už nějaký WordPress je, akce nic nenahraje, aby nic nepřepsala.
+Pak **Actions → První instalace WordPressu na Forpsi → Run workflow**, do políčka napište `ANO`. Za 10–20 minut je na FTP čistý český WordPress se šablonou a pluginy z repozitáře, napojený na databázi (soubor wp-config.php s novými bezpečnostními klíči vytvoří akce sama). Když nějaký údaj chybí, akce skončí ještě před nahráváním a napíše který. Když ve složce už nějaký WordPress je, akce nic nenahraje, aby nic nepřepsala.
 
-Další změny šablony nahrává GitHub sám (akce **Nasazení šablony na Forpsi**).
+Další změny šablony a pluginů nahrává GitHub sám (akce **Nasazení šablony na Forpsi**).
 
 ## 3. Dokončení instalace v prohlížeči
 1. Otevřete **novy.tipnavylety.cz**. WordPress se zeptá jen na název webu, přihlašovací jméno a heslo správce.
@@ -33,7 +33,7 @@ Další změny šablony nahrává GitHub sám (akce **Nasazení šablony na Forp
 
 ## 4. WordPress: aktivace a import
 1. **Vzhled → Šablony** → aktivovat **Tipnavylety**.
-2. **Pluginy** → aktivovat **Tipnavylety – import obsahu**.
+2. **Pluginy** → aktivovat **Tipnavylety – import obsahu** a **Tipnavylety – návštěvnost**. Přehled návštěvnosti pak najdete v menu **Návštěvnost**.
 3. **Nástroje → Import Tipnavylety → Spustit import.** Nahraje 468 výletů, 11 ubytování, kraje, kategorie, stránky a stáhne fotky ze starého webu. Trvá 1–2 hodiny, okno nechte otevřené. Když se přeruší, spusťte znovu, naváže. **Udělejte to dřív, než zrušíte Webnode**, jinak se fotky nestáhnou.
 4. **Vzhled → Přizpůsobit → Provozovatel webu**: doplňte jméno, IČO, adresu, e-mail (zobrazí se v patičce a právních textech).
 

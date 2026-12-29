@@ -1,5 +1,5 @@
 name: Nasazení šablony na Forpsi
-# Po každé změně šablony nebo importního pluginu je nahraje přes FTPS na hosting Forpsi.
+# Po každé změně šablony nebo pluginů (wordpress/plugins/*); pluginy nainstalované jinak na serveru nemaže. je nahraje přes FTPS na hosting Forpsi.
 # Potřebné tajné údaje (GitHub → Settings → Secrets and variables → Actions):
 #   FORPSI_FTP_SERVER    adresa FTP serveru z administrace Forpsi (záložka FTP)
 #   FORPSI_FTP_USER      FTP login (např. www.tipnavylety.cz)
@@ -36,7 +36,7 @@ jobs:
           local-dir: wordpress/themes/tipnavylety/
           server-dir: ${{ env.WP_DIR }}wp-content/themes/tipnavylety/
           state-name: .ftp-deploy-sync-state.json
-      - name: Plugin pro import obsahu
+      - name: Pluginy (všechny složky z wordpress/plugins)
         if: env.HAS_SECRETS == 'true'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
@@ -44,6 +44,6 @@ jobs:
           username: ${{ secrets.FORPSI_FTP_USER }}
           password: ${{ secrets.FORPSI_FTP_PASSWORD }}
           protocol: ftps
-          local-dir: wordpress/plugins/tipnavylety-import/
-          server-dir: ${{ env.WP_DIR }}wp-content/plugins/tipnavylety-import/
-          state-name: .ftp-deploy-sync-state.json
+          local-dir: wordpress/plugins/
+          server-dir: ${{ env.WP_DIR }}wp-content/plugins/
+          state-name: .ftp-deploy-tnv-state.json
