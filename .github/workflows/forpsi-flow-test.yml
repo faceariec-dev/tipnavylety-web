@@ -48,6 +48,29 @@ jobs:
           cp repo/wordpress/install/tnv-bootstrap.php wordpress/wp-content/mu-plugins/
           echo "tipnavylety-wp" > wordpress/tnv-ready.txt
           (cd wordpress && PHP_CLI_SERVER_WORKERS=4 wp server --host=127.0.0.1 --port=8080 > /tmp/server.log 2>&1 &) ; sleep 3
+      - name: Nahrávání přes FTPS (lftp) na zkušební FTP server
+        run: |
+          sudo apt-get install -y -qq lftp >/dev/null
+          pip install -q pyftpdlib pyopenssl
+          openssl req -x509 -newkey rsa:2048 -nodes -keyout /tmp/k.pem -out /tmp/c.pem -days 1 -subj /CN=localhost 2>/dev/null
+          cat /tmp/k.pem /tmp/c.pem > /tmp/ftp.pem; mkdir -p /tmp/ftproot/www
+          cat > /tmp/ftpd.py <<'PY'
+          from pyftpdlib.authorizers import DummyAuthorizer
+          from pyftpdlib.handlers import TLS_FTPHandler
+          from pyftpdlib.servers import FTPServer
+          a = DummyAuthorizer(); a.add_user("tnv", 'pa ss"w\\d$1', "/tmp/ftproot", perm="elradfmwMT")
+          h = TLS_FTPHandler; h.certfile = "/tmp/ftp.pem"; h.authorizer = a; h.tls_control_required = True; h.tls_data_required = True
+          h.passive_ports = range(60000, 60100)
+          FTPServer(("127.0.0.1", 2121), h).serve_forever()
+          PY
+          (python3 /tmp/ftpd.py > /tmp/ftpd.log 2>&1 &); sleep 2
+          FTP_SERVER=127.0.0.1:2121 FTP_USER=tnv FTP_PASSWORD='pa ss"w\d$1' FTP_VERIFY=no bash repo/wordpress/install/upload.sh wordpress /www/
+          a=$(cd wordpress && find . -type f | wc -l); b=$(cd /tmp/ftproot/www && find . -type f | wc -l); echo "místně $a, na FTP $b"; [ "$a" = "$b" ]
+          # navázání: smazat část a nahrát znovu
+          rm -rf /tmp/ftproot/www/wp-includes/js; head -c 100 wordpress/wp-includes/version.php > /tmp/ftproot/www/wp-includes/version.php
+          FTP_SERVER=127.0.0.1:2121 FTP_USER=tnv FTP_PASSWORD='pa ss"w\d$1' FTP_VERIFY=no bash repo/wordpress/install/upload.sh wordpress /www/ | tail -2
+          cmp wordpress/wp-includes/version.php /tmp/ftproot/www/wp-includes/version.php && echo "navázání: OK"
+          b=$(cd /tmp/ftproot/www && find . -type f | wc -l); [ "$a" = "$b" ]
       - name: Pojistka – instalační stránka je bez klíče zavřená
         run: |
           c=$(curl -s -o /dev/null -w '%{http_code}' --resolve "$R" -L "$B/"); echo "úvod před instalací: $c"; [ "$c" = 503 ]
