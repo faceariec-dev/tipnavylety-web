@@ -25,7 +25,7 @@ $on = fn( $k ) => $active === $k ? ' class="on"' : '';
 <?php wp_body_open(); ?>
 <header class="site-head">
  <div class="wrap">
-  <a class="logo" href="<?php echo esc_url( home_url( '/' ) ); ?>">tipnavýlety<span>.cz</span></a>
+  <a class="logo" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="Tipnavylety.cz – úvod"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1F5C3F"/><path d="M25 12h9v10h10v8H34v14c0 3 1.5 4 4 4h6v8h-8c-7.5 0-11-4-11-11V30h-6v-8h6z" fill="#fff"/><circle cx="51" cy="51" r="6" fill="#C8431F"/></svg>tipnavylety<span>.cz</span></a>
   <ul class="nav">
    <li<?php echo $on( 'kraje' ); ?>><a href="<?php echo esc_url( get_post_type_archive_link( 'vylet' ) ); ?>">Kam pojedete? ▾</a><div class="drop">
 	<?php foreach ( tnv_regions() as $r ) : ?><a href="<?php echo esc_url( get_term_link( $r ) ); ?>"><?php echo esc_html( $r->name ); ?></a><?php endforeach; ?>

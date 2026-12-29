@@ -275,6 +275,17 @@ add_action( 'wp_head', function () {
 	printf( '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" crossorigin="anonymous"></script>' . "\n", esc_attr( $c ) );
 }, 1 );
 
+// Ikona webu (favicon). Když se nahraje vlastní ve Vzhled → Přizpůsobit → Identita webu, použije se ta.
+add_action( 'wp_head', function () {
+	if ( has_site_icon() ) {
+		return;
+	}
+	$u = get_template_directory_uri() . '/assets/';
+	echo '<link rel="icon" href="' . esc_url( $u . 'favicon.svg' ) . '" type="image/svg+xml">' . "\n";
+	echo '<link rel="icon" href="' . esc_url( $u . 'favicon-32.png' ) . '" sizes="32x32" type="image/png">' . "\n";
+	echo '<link rel="apple-touch-icon" href="' . esc_url( $u . 'apple-touch-icon.png' ) . '">' . "\n";
+}, 2 );
+
 /** Výchozí údaje provozovatele (lze změnit ve Vzhled → Přizpůsobit → Provozovatel webu). */
 function tnv_op_defaults() {
 	return array(

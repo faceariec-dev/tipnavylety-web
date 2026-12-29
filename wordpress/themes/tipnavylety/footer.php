@@ -8,7 +8,7 @@ $phone = tnv_op( 'phone' );
 ?>
 </main>
 <footer class="foot"><div class="wrap fcols">
- <div class="fabout"><a class="logo" href="<?php echo esc_url( home_url( '/' ) ); ?>" style="color:#fff">tipnavýlety.cz</a>
+ <div class="fabout"><a class="logo" href="<?php echo esc_url( home_url( '/' ) ); ?>" style="color:#fff"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1F5C3F"/><path d="M25 12h9v10h10v8H34v14c0 3 1.5 4 4 4h6v8h-8c-7.5 0-11-4-11-11V30h-6v-8h6z" fill="#fff"/><circle cx="51" cy="51" r="6" fill="#C8431F"/></svg>tipnavylety.cz</a>
   <p>Tipy na výlety po České republice: hrady a zámky, zoo, aquaparky, města, cyklotrasy a ubytování.</p>
   <?php if ( $fb ) : ?><p><a href="<?php echo esc_url( $fb ); ?>" rel="noopener">Facebook</a></p><?php endif; ?></div>
  <nav aria-label="Výlety"><h2>Výlety</h2>

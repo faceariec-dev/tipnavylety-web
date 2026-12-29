@@ -22,7 +22,7 @@ h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
 /* Hlavička */
 .site-head{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:50}
 .site-head .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding-top:10px;padding-bottom:10px}
-.logo{font:800 24px var(--head);color:var(--green)} .logo span{color:var(--red)}
+.logo{font:800 24px var(--head);color:var(--green);display:inline-flex;align-items:center;gap:9px;white-space:nowrap} .logo-mark{width:32px;height:32px;flex:none} .logo span{color:var(--red)}
 .nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-weight:600;font-size:15px}
 .nav>li{list-style:none;position:relative}
 .nav{margin:0;padding:0}
