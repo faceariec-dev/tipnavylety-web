@@ -27,7 +27,8 @@ jobs:
       DB_PASSWORD: root
       ADMIN_USER: spravce
       ADMIN_EMAIL: info@example.test
-      B: http://127.0.0.1:8080
+      B: http://www.tipnavylety.test:8080
+      R: www.tipnavylety.test:8080:127.0.0.1
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,6 +37,7 @@ jobs:
         with:
           php-version: '8.2'
           extensions: mysqli, gd, intl, zip
+          tools: wp-cli
       - name: Příprava jako v „První instalaci“
         run: |
           curl -sSfL -o wp.zip https://cs.wordpress.org/latest-cs_CZ.zip && unzip -q wp.zip
@@ -45,14 +47,16 @@ jobs:
           for d in repo/wordpress/plugins/*/; do cp -r "$d" wordpress/wp-content/plugins/; done
           cp repo/wordpress/install/tnv-bootstrap.php wordpress/wp-content/mu-plugins/
           echo "tipnavylety-wp" > wordpress/tnv-ready.txt
-          printf '<?php $p = parse_url($_SERVER["REQUEST_URI"], PHP_URL_PATH); if ($p !== "/" && file_exists(__DIR__ . $p)) return false; $_SERVER["SCRIPT_FILENAME"] = __DIR__ . "/index.php"; require "index.php";' > wordpress/router.php
-          (cd wordpress && PHP_CLI_SERVER_WORKERS=4 php -S 127.0.0.1:8080 router.php > /tmp/server.log 2>&1 &) ; sleep 2
+          (cd wordpress && PHP_CLI_SERVER_WORKERS=4 wp server --host=127.0.0.1 --port=8080 > /tmp/server.log 2>&1 &) ; sleep 3
       - name: Pojistka – instalační stránka je bez klíče zavřená
         run: |
-          c=$(curl -s -o /dev/null -w '%{http_code}' -L "$B/"); echo "úvod před instalací: $c"; [ "$c" = 503 ]
-          c=$(curl -s -o /dev/null -w '%{http_code}' "$B/wp-admin/install.php?step=1"); echo "install.php bez klíče: $c"; [ "$c" = 503 ]
-      - name: Dokončení instalace (fotky jen u 3 míst)
-        run: ADMIN_PASSWORD="$(openssl rand -base64 18)\"'\$1" FOTKY=1 MAX_ITEMS=3 WAIT_MINUTES=2 bash repo/wordpress/install/finish.sh "$B"
+          c=$(curl -s -o /dev/null -w '%{http_code}' --resolve "$R" -L "$B/"); echo "úvod před instalací: $c"; [ "$c" = 503 ]
+          c=$(curl -s -o /dev/null -w '%{http_code}' --resolve "$R" "$B/wp-admin/install.php?step=1"); echo "install.php bez klíče: $c"; [ "$c" = 503 ]
+      - name: Dokončení instalace přes IP, jako před přepnutím domény (fotky jen u 3 míst)
+        run: |
+          echo "ADMIN_PASSWORD=$(openssl rand -base64 18)x\"'\$1" >> "$GITHUB_ENV"
+      - name: Spuštění dokončení
+        run: IP=127.0.0.1 FOTKY=1 MAX_ITEMS=3 WAIT_MINUTES=1 bash repo/wordpress/install/finish.sh "$B"
       - name: Kontrola výsledku
         run: |
           q() { mysql -h127.0.0.1 -uroot -proot wp -N -e "$1" 2>/dev/null; }
@@ -63,12 +67,17 @@ jobs:
           [ "$(q "select count(*) from wp_posts where post_type='vylet' and post_status='publish'")" -ge 400 ]
           [ "$(q "select count(*) from wp_posts where post_type='attachment'")" -ge 5 ]
           for u in / /kam-na-vylet/ /kam-na-vylet/praha/aquacentrum-sutka-aquapark/ /kontakt/ /dovolena/; do
-            c=$(curl -s -o /dev/null -w '%{http_code}' "$B$u"); echo "$c $u"; [ "$c" = 200 ]
+            c=$(curl -s -o /dev/null -w '%{http_code}' --resolve "$R" "$B$u"); echo "$c $u"; [ "$c" = 200 ]
           done
           # pomocník bez klíče nic nedělá
-          curl -s -X POST "$B/?tnv_bootstrap=activate" | grep -q '"success"' && { echo "pomocník reaguje bez klíče!"; exit 1; } || echo "pomocník bez klíče: zavřený"
+          echo "adresa webu: $(q "select option_value from wp_options where option_name='home'")"; [ "$(q "select option_value from wp_options where option_name='home'")" = "$B" ]
+          # přihlášení heslem ze Secrets (po síti šel jen otisk)
+          printf %s "$ADMIN_PASSWORD" > /tmp/pw
+          curl -s -o /dev/null -D /tmp/hdr --resolve "$R" -b "wordpress_test_cookie=WP%20Cookie%20check" --data-urlencode "log=$ADMIN_USER" --data-urlencode "pwd@/tmp/pw" --data-urlencode "testcookie=1" "$B/wp-login.php"
+          grep -qi "set-cookie: wordpress_logged_in" /tmp/hdr && echo "přihlášení správce: OK" || { echo "přihlášení správce selhalo"; exit 1; }
+          curl -s --resolve "$R" -X POST "$B/?tnv_bootstrap=activate" | grep -q '"success"' && { echo "pomocník reaguje bez klíče!"; exit 1; } || echo "pomocník bez klíče: zavřený"
           # podruhé spuštěná akce nic nerozbije
-          ADMIN_PASSWORD=x FOTKY=0 WAIT_MINUTES=1 bash repo/wordpress/install/finish.sh "$B" | tail -3
+          IP=127.0.0.1 FOTKY=0 WAIT_MINUTES=1 bash repo/wordpress/install/finish.sh "$B" | tail -3
       - name: Log serveru
         if: always()
         run: grep -iE "fatal|warning|error" /tmp/server.log | sort | uniq -c | head -30 || true

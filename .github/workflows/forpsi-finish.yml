@@ -1,18 +1,21 @@
 name: Dokončení instalace na Forpsi
-# Spusťte hned po přepnutí domény na hosting Forpsi (Actions → Dokončení instalace na Forpsi → Run workflow).
-# Počká, až doména povede na nový hosting, nainstaluje WordPress (správce z FORPSI_WP_ADMIN_USER
-# a FORPSI_WP_ADMIN_PASSWORD), aktivuje šablonu a pluginy, zapne indexování a naimportuje obsah.
-# Web je naplněný během pár minut (fotky se zatím načítají z úložiště Webnode); pak se fotky
-# stahují do WordPressu. Když to nestihne za jeden běh, spustí se sama znovu a naváže.
+# Spusťte po „První instalaci“, doména může dál vést na Webnode (Actions → Dokončení instalace na Forpsi → Run workflow).
+# Připojí se přímo na IP adresu hostingu (zjistí ji z FTP serveru, nebo ji zadejte), nainstaluje WordPress
+# (správce z FORPSI_WP_ADMIN_USER, heslo FORPSI_WP_ADMIN_PASSWORD – po síti jde jen jeho otisk),
+# aktivuje šablonu a pluginy, nastaví adresu webu, zapne indexování a naimportuje obsah i fotky.
+# Když to nestihne za jeden běh, spustí se sama znovu a naváže. Doménu pak stačí přepnout.
 on:
   workflow_dispatch:
     inputs:
       adresa:
         description: 'Adresa webu'
         default: 'https://www.tipnavylety.cz'
+      ip:
+        description: 'IP adresa hostingu Forpsi (nepovinné, jinak se zjistí z FTP serveru)'
+        default: ''
       cekat:
-        description: 'Kolik minut nejvýš čekat na přepnutí domény'
-        default: '180'
+        description: 'Když se web nenajde přes IP: kolik minut čekat na přepnutí domény'
+        default: '5'
       fotky:
         description: 'Stáhnout i fotky do WordPressu'
         type: boolean
@@ -37,6 +40,7 @@ jobs:
       FTP_PASSWORD: ${{ secrets.FORPSI_FTP_PASSWORD }}
       WP_DIR_RAW: ${{ secrets.FORPSI_WP_DIR || '/tipnavylety.cz/www/' }}
       WAIT_MINUTES: ${{ inputs.cekat }}
+      IP: ${{ inputs.ip }}
       FOTKY: ${{ inputs.fotky && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
@@ -61,7 +65,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api -X POST "repos/${{ github.repository }}/actions/workflows/forpsi-finish.yml/dispatches" \
-            -f ref="${{ github.ref_name }}" -f "inputs[adresa]=${{ inputs.adresa }}" -f "inputs[cekat]=10" -F "inputs[fotky]=true"
+            -f ref="${{ github.ref_name }}" -f "inputs[adresa]=${{ inputs.adresa }}" -f "inputs[ip]=${{ inputs.ip }}" -f "inputs[cekat]=5" -F "inputs[fotky]=true"
           echo "::notice::Fotky se stahují dál v novém běhu této akce."
       - name: Úklid (smazání dočasného pomocníka)
         if: steps.run.outputs.rc == '0' && env.FOTKY == '1'
@@ -73,4 +77,4 @@ jobs:
             && echo "Dočasný pomocník smazán." || echo "::warning::Dočasného pomocníka se nepodařilo smazat (je chráněný klíčem, nevadí)."
       - name: Hotovo
         if: steps.run.outputs.rc == '0'
-        run: echo "::notice::Hotovo. Web běží na ${{ inputs.adresa }}, přihlášení na ${{ inputs.adresa }}/wp-admin/"
+        run: echo "::notice::Hotovo. Web je připravený na hostingu Forpsi. Po přepnutí domény poběží na ${{ inputs.adresa }}, přihlášení na ${{ inputs.adresa }}/wp-admin/"

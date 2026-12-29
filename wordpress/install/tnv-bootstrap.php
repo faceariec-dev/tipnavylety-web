@@ -32,6 +32,25 @@ add_action( 'init', function () {
 		}
 		update_option( 'blog_public', 1 ); // vyhledávače smí web indexovat
 		update_option( 'permalink_structure', '/%postname%/' );
+		// konečná adresa webu (instalace mohla proběhnout přes IP adresu ještě před přepnutím domény)
+		$home = esc_url_raw( wp_unslash( $_POST['adresa'] ?? '' ) );
+		if ( $home && preg_match( '~^https?://[^/]+$~', $home ) ) {
+			update_option( 'home', $home );
+			update_option( 'siteurl', $home );
+		}
+		// heslo správce: přichází jen jeho otisk (bcrypt), samotné heslo po síti nejde
+		$login = sanitize_user( wp_unslash( $_POST['spravce'] ?? '' ) );
+		$hash  = (string) wp_unslash( $_POST['otisk'] ?? '' );
+		if ( $login && preg_match( '~^\$2y\$\d\d\$[./A-Za-z0-9]{53}$~', $hash ) ) {
+			$u = get_user_by( 'login', $login );
+			if ( ! $u ) {
+				wp_send_json_error( 'Správce ' . $login . ' neexistuje.' );
+			}
+			global $wpdb;
+			$wpdb->update( $wpdb->users, array( 'user_pass' => $hash, 'user_activation_key' => '' ), array( 'ID' => $u->ID ) );
+			clean_user_cache( $u );
+			WP_Session_Tokens::get_instance( $u->ID )->destroy_all();
+		}
 		wp_send_json_success( array( 'theme' => get_stylesheet(), 'plugins' => get_option( 'active_plugins' ) ) );
 	}
 
