@@ -23,9 +23,9 @@ V repozitáři **tipnavylety-web → Settings → Secrets and variables → Acti
 | `FORPSI_DB_USER` | uživatel databáze |
 | `FORPSI_DB_PASSWORD` | heslo k databázi |
 
-Pak **Actions → První instalace WordPressu na Forpsi → Run workflow**, do políčka napište `ANO`. Za 10–20 minut je na FTP čistý český WordPress se šablonou a importem, napojený na databázi (soubor wp-config.php s novými bezpečnostními klíči vytvoří akce sama). Když nějaký údaj chybí, akce skončí ještě před nahráváním a napíše který. Když ve složce už nějaký WordPress je, akce nic nenahraje, aby nic nepřepsala.
+Pak **Actions → První instalace WordPressu na Forpsi → Run workflow**, do políčka napište `ANO`. Za 10–20 minut je na FTP čistý český WordPress se šablonou a pluginy z repozitáře, napojený na databázi (soubor wp-config.php s novými bezpečnostními klíči vytvoří akce sama). Když nějaký údaj chybí, akce skončí ještě před nahráváním a napíše který. Když ve složce už nějaký WordPress je, akce nic nenahraje, aby nic nepřepsala.
 
-Další změny šablony nahrává GitHub sám (akce **Nasazení šablony na Forpsi**).
+Další změny šablony a pluginů nahrává GitHub sám (akce **Nasazení šablony na Forpsi**).
 
 ## 3. Dokončení instalace v prohlížeči
 1. Otevřete **novy.tipnavylety.cz**. WordPress se zeptá jen na název webu, přihlašovací jméno a heslo správce.
