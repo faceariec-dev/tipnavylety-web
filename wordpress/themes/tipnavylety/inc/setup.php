@@ -295,3 +295,26 @@ add_action( 'init', function () {
 	}
 	update_option( 'tnv_known_webs_ver', $ver, false );
 }, 31 );
+
+// Odkazy na stránky s otevírací dobou a ceníkem nalezené na webech míst (inc/oteviraci-doba.json: adresa výletu => URL).
+// Zapíše se jednou při změně souboru, a jen tam, kde pole v administraci ještě není vyplněné.
+add_action( 'init', function () {
+	$file = TNV_DIR . '/inc/oteviraci-doba.json';
+	if ( ! is_readable( $file ) ) {
+		return;
+	}
+	$raw = (string) file_get_contents( $file );
+	$ver = md5( $raw );
+	if ( get_option( 'tnv_web_info_ver' ) === $ver ) {
+		return;
+	}
+	foreach ( (array) json_decode( $raw, true ) as $slug => $url ) {
+		foreach ( array( 'vylet', 'ubytovani' ) as $pt ) {
+			$p = get_page_by_path( $slug, OBJECT, $pt );
+			if ( $p && ! get_post_meta( $p->ID, 'tnv_web_info', true ) ) {
+				update_post_meta( $p->ID, 'tnv_web_info', esc_url_raw( $url ) );
+			}
+		}
+	}
+	update_option( 'tnv_web_info_ver', $ver, false );
+}, 32 );

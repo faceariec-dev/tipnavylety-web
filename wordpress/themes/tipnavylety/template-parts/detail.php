@@ -59,7 +59,9 @@ if ( ! in_array( $cat, array( 'mesta', 'cyklo' ), true ) ) {
 		$ib_p   = 'Ceny se liší podle sezóny a délky pobytu. Aktuální ceník a volné termíny najdete u ubytovatele.';
 	}
 	$phone = get_post_meta( $post->ID, 'tnv_telefon', true );
-	$act   = $web ? '<a class="btn primary" href="' . esc_url( $web ) . '" rel="noopener" target="_blank">' . esc_html( $ib_btn ) . ' ↗</a>' : ( $phone ? '<p><b>Telefon:</b> ' . esc_html( $phone ) . '</p>' : '' );
+	$info  = get_post_meta( $post->ID, 'tnv_web_info', true );
+	$info  = $info ? $info : $web;
+	$act   = $info ? '<a class="btn primary" href="' . esc_url( $info ) . '" rel="noopener" target="_blank">' . esc_html( $ib_btn ) . ' ↗</a>' : ( $phone ? '<p><b>Telefon:</b> ' . esc_html( $phone ) . '</p>' : '' );
 	$infobox = '<div class="infobox" id="cenik"><h2>' . esc_html( $ib_h ) . '</h2><p>' . $ib_p . '</p>' . $act . '</div>';
 }
 $is_closed = tnv_is_closed( $post );
