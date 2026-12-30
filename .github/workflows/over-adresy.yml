@@ -1,0 +1,19 @@
+name: Ověření adres (jen čtení)
+on:
+  workflow_dispatch:
+    inputs:
+      adresy:
+        description: 'Adresy oddělené mezerou'
+        required: true
+jobs:
+  over:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          A: ${{ inputs.adresy }}
+        run: |
+          for u in $A; do
+            r=$(curl -s -L -o /tmp/b -w '%{http_code} %{url_effective}' --max-time 20 -A 'Mozilla/5.0' "$u" || echo "000 -")
+            t=$(grep -o '<title>[^<]*' /tmp/b 2>/dev/null | head -1 | cut -c8-90)
+            echo "VYSLEDEK $u -> $r | $t"
+          done
