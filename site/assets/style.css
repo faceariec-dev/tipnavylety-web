@@ -140,7 +140,7 @@ h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
 .video{position:relative;aspect-ratio:16/9;background:#1A1F1C;border-radius:var(--radius);overflow:hidden;margin:24px 0}
 .video button{position:absolute;inset:0;width:100%;border:0;background:#1A1F1C center/cover;color:#fff;font:600 17px var(--body);cursor:pointer}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.aside{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:16px;position:sticky;top:90px}
+.aside{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:16px;position:sticky;top:104px}
 .minimap{height:240px;border-radius:var(--radius);overflow:hidden;background:#E3E9E2}
 .dl{margin:0;font-size:15px}
 .dl div{padding:12px 0;border-bottom:1px solid var(--line)}
@@ -210,7 +210,8 @@ mark.fill{background:#F5D76E;color:#1A1F1C;padding:0 4px;border-radius:3px;font-
 .cookiebar [hidden]{display:none!important}
 
 /* Pevná reklamní místa: prostor je vyhrazený předem, aby se obsah při načtení reklamy neposouval */
-.ad{margin:32px 0;text-align:center}
+.ad{margin:32px 0;text-align:center;width:100%;max-width:100%;overflow:hidden;contain:layout paint}
+.ad ins.adsbygoogle,.ad iframe{max-width:100%!important}
 .ad-label{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#6b6b6b);margin-bottom:6px}
 .ad ins.adsbygoogle{min-height:280px;background:#F4F3EF;border-radius:6px}
 .ad-sirka ins.adsbygoogle{min-height:250px}
