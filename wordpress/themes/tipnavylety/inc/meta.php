@@ -16,7 +16,8 @@ function tnv_fields() {
 		'tnv_sezona'  => array( 'Sezóna', 'text', 'Např. „duben až říjen“. Nechte prázdné, pokud nevíte.' ),
 		'tnv_videa'   => array( 'Videa z YouTube', 'text', 'Kódy videí oddělené čárkou (část adresy za watch?v=).' ),
 		'tnv_flags'   => array( 'Vhodné pro', 'flags', '' ),
-		'tnv_zavreno' => array( 'Místo je trvale zavřené', 'checkbox', '' ),
+		'tnv_zavreno' => array( 'Místo je trvale zavřené', 'checkbox', 'Zmizí z výpisů, mapy, úvodu i z Googlu; stránka zůstane jako archiv se štítkem.' ),
+		'tnv_zavreno_od' => array( 'Zavřeno od roku', 'text', 'Např. 2020. Zobrazí se ve štítku „Ukončeno 2020“.' ),
 		'tnv_galerie' => array( 'Galerie fotek', 'gallery', 'Fotky v pořadí, ve kterém se zobrazí. První je hlavní, pokud není nastaven Náhledový obrázek.' ),
 	);
 }

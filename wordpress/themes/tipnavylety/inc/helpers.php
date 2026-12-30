@@ -180,12 +180,23 @@ function tnv_all_trips() {
 }
 
 function tnv_is_closed( $post ) {
-	return (bool) get_post_meta( $post->ID, 'tnv_zavreno', true );
+	return (bool) get_post_meta( is_object( $post ) ? $post->ID : $post, 'tnv_zavreno', true );
+}
+
+/** Text štítku zavřeného místa: „Ukončeno 2020“, jinak „Ukončeno“. */
+function tnv_closed_label( $post ) {
+	$y = trim( (string) get_post_meta( is_object( $post ) ? $post->ID : $post, 'tnv_zavreno_od', true ) );
+	return $y ? 'Ukončeno ' . $y : 'Ukončeno';
+}
+
+/** Jen otevřená místa. */
+function tnv_open_only( $posts ) {
+	return array_values( array_filter( $posts, fn( $p ) => ! tnv_is_closed( $p ) ) );
 }
 
 /** Karta místa (mřížka). */
 function tnv_item( $post, $extra = '' ) {
-	$closed = tnv_is_closed( $post ) ? ' <span class="closed">Zrušeno</span>' : '';
+	$closed = tnv_is_closed( $post ) ? ' <span class="closed">' . esc_html( tnv_closed_label( $post ) ) . '</span>' : '';
 	return '<a class="item" href="' . esc_url( get_permalink( $post ) ) . '"><span class="img">' . tnv_img_tag( tnv_img( $post ), tnv_short( $post ) ) . '</span>'
 		. '<span class="label">' . esc_html( tnv_cat_short( $post ) ) . '</span><b>' . esc_html( tnv_short( $post ) ) . '</b>'
 		. '<span class="small muted">' . esc_html( tnv_region_name( $post ) ) . $closed . '</span>' . $extra . '</a>';
@@ -215,7 +226,7 @@ function tnv_listing( $posts, $tabs = true ) {
 	foreach ( tnv_flag_labels() as $k => $l ) {
 		$html .= '<button class="chip" data-flag="' . esc_attr( $k ) . '" aria-pressed="false">' . esc_html( $l ) . '</button>';
 	}
-	$html .= '<button class="chip" data-flag="closed" aria-pressed="false">Zobrazit i zrušená místa</button>'
+	$html .= '<button class="chip" data-flag="closed" aria-pressed="false">Zobrazit i místa, která už skončila</button>'
 		. '<span class="small muted" style="margin-left:auto">Zobrazeno <b data-count>' . count( $posts ) . '</b> míst</span></div>';
 	$html .= '<div class="split"><ul class="list" data-list>';
 	foreach ( $posts as $p ) {
@@ -223,7 +234,7 @@ function tnv_listing( $posts, $tabs = true ) {
 		$adr    = get_post_meta( $p->ID, 'tnv_adresa', true );
 		$html  .= '<li data-id="' . esc_attr( $p->post_name ) . '" data-cat="' . esc_attr( tnv_cat_slug( $p ) ) . '" data-flags="' . esc_attr( get_post_meta( $p->ID, 'tnv_flags', true ) ) . '" data-closed="' . ( $closed ? 1 : 0 ) . '">'
 			. '<a href="' . esc_url( get_permalink( $p ) ) . '"><span class="img">' . tnv_img_tag( tnv_img( $p ), tnv_short( $p ) ) . '</span>'
-			. '<span class="t"><span class="label">' . esc_html( tnv_cat_short( $p ) ) . '</span><b>' . esc_html( tnv_short( $p ) ) . ( $closed ? ' <span class="closed">Zrušeno</span>' : '' ) . '</b>'
+			. '<span class="t"><span class="label">' . esc_html( tnv_cat_short( $p ) ) . '</span><b>' . esc_html( tnv_short( $p ) ) . ( $closed ? ' <span class="closed">' . esc_html( tnv_closed_label( $p ) ) . '</span>' : '' ) . '</b>'
 			. '<p>' . esc_html( get_the_excerpt( $p ) ) . '</p><span class="small muted">' . esc_html( tnv_region_name( $p ) ) . ( $adr ? ' · ' . esc_html( $adr ) : '' ) . '</span></span></a></li>';
 	}
 	$html .= '</ul><div class="sidemap" data-map="' . tnv_pins( $posts ) . '" data-filterable></div></div>';

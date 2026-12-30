@@ -15,8 +15,8 @@ $by_slug  = function ( $slugs ) {
 	}
 	return $out;
 };
-$all  = tnv_all_trips();
-$feat = $by_slug( $feat_opt['hero'] ?? array() );
+$all  = tnv_open_only( tnv_all_trips() );
+$feat = tnv_open_only( $by_slug( $feat_opt['hero'] ?? array() ) );
 if ( count( $feat ) < 5 ) {
 	foreach ( $all as $p ) {
 		if ( count( $feat ) >= 5 ) {
@@ -27,7 +27,7 @@ if ( count( $feat ) < 5 ) {
 		}
 	}
 }
-$pop = $by_slug( $feat_opt['popular'] ?? array() );
+$pop = tnv_open_only( $by_slug( $feat_opt['popular'] ?? array() ) );
 if ( ! $pop ) {
 	$pop = array_slice( $all, 0, 8 );
 }
@@ -60,7 +60,7 @@ if ( $hero_img ) {
 $stays  = get_posts( array( 'post_type' => 'ubytovani', 'posts_per_page' => 5, 'orderby' => 'title', 'order' => 'ASC' ) );
 $hol    = tnv_page_live( 'dovolena' );
 $hol_img = $hol ? get_the_post_thumbnail_url( $hol, 'tnv-hero' ) : '';
-$total  = wp_count_posts( 'vylet' )->publish;
+$total  = count( $all );
 ?>
 <?php if ( $hero ) : ?>
 <div class="wrap">

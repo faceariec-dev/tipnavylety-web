@@ -62,7 +62,15 @@ if ( ! in_array( $cat, array( 'mesta', 'cyklo' ), true ) ) {
 	$act   = $web ? '<a class="btn primary" href="' . esc_url( $web ) . '" rel="noopener" target="_blank">' . esc_html( $ib_btn ) . ' ↗</a>' : ( $phone ? '<p><b>Telefon:</b> ' . esc_html( $phone ) . '</p>' : '' );
 	$infobox = '<div class="infobox" id="cenik"><h2>' . esc_html( $ib_h ) . '</h2><p>' . $ib_p . '</p>' . $act . '</div>';
 }
-$closed = tnv_is_closed( $post ) ? '<p style="background:#FBE3DF;color:#8A2A1B;padding:12px 16px;border-radius:6px;font-weight:600">Toto místo je podle našich informací trvale uzavřené.</p>' : '';
+$is_closed = tnv_is_closed( $post );
+$closed    = '';
+if ( $is_closed ) {
+	$y       = trim( (string) get_post_meta( $post->ID, 'tnv_zavreno_od', true ) );
+	$closed  = '<div class="closedbox"><b>' . esc_html( tnv_closed_label( $post ) ) . '</b> Toto místo podle našich informací ' . ( $y ? 'v roce ' . esc_html( $y ) . ' ' : '' ) . 'ukončilo provoz. Stránku necháváme jako archiv, aktuální tipy najdete níže v sekci podobných míst nebo v <a href="' . esc_url( get_post_type_archive_link( 'vylet' ) ) . '">přehledu výletů</a>.</div>';
+	$web     = '';
+	$nav     = '';
+	$infobox = '';
+}
 
 ob_start();
 the_content();
@@ -70,7 +78,7 @@ $content = ob_get_clean();
 list( $content, $tnv_ads_in ) = tnv_ads_in_content( $content );
 ?>
 <div class="wrap"><?php echo $crumbs; ?><?php echo $gal; ?>
-<div class="dhead"><div><span class="label"><?php echo esc_html( tnv_cat_short( $post ) ); ?></span><h1><?php the_title(); ?></h1>
+<div class="dhead"><div><span class="label"><?php echo esc_html( tnv_cat_short( $post ) ); ?></span><?php if ( $is_closed ) : ?> <span class="closed"><?php echo esc_html( tnv_closed_label( $post ) ); ?></span><?php endif; ?><h1><?php the_title(); ?></h1>
 <span class="muted"><?php echo esc_html( get_post_meta( $post->ID, 'tnv_adresa', true ) ? get_post_meta( $post->ID, 'tnv_adresa', true ) : ( $region ? $region->name : '' ) ); ?></span></div>
 <div style="display:flex;gap:10px"><?php if ( $web ) : ?><a class="btn" href="<?php echo esc_url( $web ); ?>" rel="noopener" target="_blank">Oficiální web</a><?php endif; ?><?php if ( $nav ) : ?><a class="btn primary" href="<?php echo esc_url( $nav ); ?>" rel="noopener" target="_blank">Navigovat</a><?php endif; ?></div></div>
 <?php if ( 'vylet' === $kind ) : ?>

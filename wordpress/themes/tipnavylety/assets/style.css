@@ -221,3 +221,7 @@ mark.fill{background:#F5D76E;color:#1A1F1C;padding:0 4px;border-radius:3px;font-
 .ad-own img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:6px}
 .ad-own p{margin:0}
 @media (max-width:860px){.ad-sirka ins.adsbygoogle{min-height:280px}.ad-panel{display:none}}
+
+.closedbox{margin:0 0 24px;padding:16px 18px;background:#FBE3DF;color:#6E2416;border-left:4px solid var(--red);border-radius:6px;font-size:16px}
+.closedbox b{display:inline-block;background:var(--red);color:#fff;font-size:13px;padding:2px 8px;border-radius:4px;margin-right:8px}
+.closedbox a{color:#6E2416;text-decoration:underline}

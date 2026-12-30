@@ -181,3 +181,51 @@ add_action( 'init', function () {
 	remove_post_type_support( 'vylet', 'comments' );
 	remove_post_type_support( 'ubytovani', 'comments' );
 }, 20 );
+
+// Zavřená místa: stránka zůstává jako archiv, ale Google ji nemá zobrazovat (noindex) a není v mapě webu ani ve vyhledávání.
+add_filter( 'wp_robots', function ( $r ) {
+	if ( is_singular( array( 'vylet', 'ubytovani' ) ) && tnv_is_closed( get_queried_object_id() ) ) {
+		$r['noindex'] = true;
+		$r['follow']  = true;
+	}
+	return $r;
+} );
+add_filter( 'wp_sitemaps_posts_query_args', function ( $args, $type ) {
+	if ( in_array( $type, array( 'vylet', 'ubytovani' ), true ) ) {
+		$args['meta_query'] = array( 'relation' => 'OR', array( 'key' => 'tnv_zavreno', 'compare' => 'NOT EXISTS' ), array( 'key' => 'tnv_zavreno', 'value' => array( '', '0' ), 'compare' => 'IN' ) );
+	}
+	return $args;
+}, 10, 2 );
+add_action( 'pre_get_posts', function ( $q ) {
+	if ( ! is_admin() && $q->is_main_query() && $q->is_search() ) {
+		$q->set( 'meta_query', array( 'relation' => 'OR', array( 'key' => 'tnv_zavreno', 'compare' => 'NOT EXISTS' ), array( 'key' => 'tnv_zavreno', 'value' => array( '', '0' ), 'compare' => 'IN' ) ) );
+	}
+}, 20 );
+
+// Seznam ověřeně ukončených míst (adresa výletu => rok). Při změně seznamu se jednou zapíše do databáze;
+// v administraci lze místo kdykoli znovu otevřít odškrtnutím „Místo je trvale zavřené“.
+function tnv_known_closed() {
+	return array(
+		'apple-museum-unikatni-soukroma-sbirka' => '2020',
+	);
+}
+add_action( 'init', function () {
+	$list = tnv_known_closed();
+	$ver  = md5( wp_json_encode( $list ) );
+	if ( get_option( 'tnv_known_closed_ver' ) === $ver ) {
+		return;
+	}
+	foreach ( $list as $slug => $year ) {
+		foreach ( array( 'vylet', 'ubytovani' ) as $pt ) {
+			$p = get_page_by_path( $slug, OBJECT, $pt );
+			if ( $p ) {
+				update_post_meta( $p->ID, 'tnv_zavreno', 1 );
+				if ( $year && ! get_post_meta( $p->ID, 'tnv_zavreno_od', true ) ) {
+					update_post_meta( $p->ID, 'tnv_zavreno_od', $year );
+				}
+			}
+		}
+	}
+	update_option( 'tnv_known_closed_ver', $ver, false );
+	delete_transient( 'tnv_hero_pick' );
+}, 30 );
