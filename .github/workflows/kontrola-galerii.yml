@@ -4,7 +4,7 @@ on:
 jobs:
   kontrola:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/kontrola-galerii.py https://www.tipnavylety.cz

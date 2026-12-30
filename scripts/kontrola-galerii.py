@@ -8,13 +8,18 @@ CTX = ssl.create_default_context()
 def get(u, t=25, lim=600000):
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=t, context=CTX) as r:
         return r.status, r.read(lim).decode("utf-8", "replace")
-def stav(u):
+import time
+def stav(u, pokus=0):
+    u = urllib.parse.quote(u, safe=":/?&=%#~+")
     try:
         req = urllib.request.Request(u, headers=UA, method="HEAD")
         with urllib.request.urlopen(req, timeout=20, context=CTX) as r:
             ct = r.headers.get("Content-Type", "")
             return r.status if ct.startswith("image") else "neni-obrazek:" + ct[:20]
-    except urllib.error.HTTPError as e: return e.code
+    except urllib.error.HTTPError as e:
+        if e.code in (429, 503) and pokus < 6:
+            time.sleep(4 * (pokus + 1)); return stav(u, pokus + 1)
+        return e.code
     except Exception as e: return "chyba:" + type(e).__name__
 def sitemap():
     out = []; _, idx = get(WEB + "/wp-sitemap.xml")
@@ -34,14 +39,14 @@ def page(u):
     odkazy = re.findall(r'href="([^"]*(?:fotogaleri|album|photogallery|galerie)[^"]*)"', body, re.I)
     return u, {"lb": lb, "gimgs": gimgs, "imgs": imgs, "odkazy": odkazy, "lbjs": "app.js" in h}, ""
 urls = sitemap(); print("stránek:", len(urls), flush=True)
-res = list(cf.ThreadPoolExecutor(12).map(page, urls))
+res = list(cf.ThreadPoolExecutor(4).map(page, urls))
 vsechny = collections.defaultdict(set)
 for u, d, e in res:
     if not d: continue
     for k in ("lb", "gimgs", "imgs"):
         for x in d[k]: vsechny[urllib.parse.urljoin(u, x)].add(u)
 print("obrázků k ověření:", len(vsechny), flush=True)
-st = dict(zip(vsechny, cf.ThreadPoolExecutor(24).map(stav, list(vsechny))))
+st = dict(zip(vsechny, cf.ThreadPoolExecutor(4).map(stav, list(vsechny))))
 hosts = collections.Counter(urllib.parse.urlsplit(x).netloc for x in vsechny)
 print("hostitelé obrázků:", hosts.most_common(8))
 print("stavy:", collections.Counter(str(v) for v in st.values()).most_common(10))
