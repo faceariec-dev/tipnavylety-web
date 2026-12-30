@@ -17,6 +17,7 @@ jobs:
           H=https://www.tipnavylety.cz
           rozmer() { curl -s "$1" -o /tmp/o; echo "$(identify -format '%wx%h' /tmp/o 2>/dev/null) $(stat -c%s /tmp/o)B  $1"; }
           echo "== Počet na úvodu =="; curl -s "$H/?bez-cache=$RANDOM" | grep -oE "[0-9]+ tipů po celé republice: [^<]*"
+          echo "== Dovolená =="; echo "odkazů na úvodu: $(curl -s "$H/?bez-cache=$RANDOM" | grep -c "Dovolená")"; curl -s -o /dev/null -w "/dovolena/ -> %{http_code} %{redirect_url}\n" "$H/dovolena/"
           echo "== Úvod (hero) =="
           curl -s "$H/?bez-cache=$RANDOM" | grep -oE '<a class="photo hero" href="[^"]*"><img src="[^"]*"' | tee /dev/stderr | grep -o 'src="[^"]*"' | cut -d'"' -f2 | while read u; do rozmer "$u"; done
           echo "== $STRANKA =="
