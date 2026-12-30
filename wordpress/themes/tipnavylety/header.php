@@ -10,6 +10,8 @@ if ( is_post_type_archive( 'vylet' ) || is_tax( 'kraj' ) || is_singular( 'vylet'
 	$active = 'co';
 } elseif ( is_post_type_archive( 'ubytovani' ) || is_singular( 'ubytovani' ) ) {
 	$active = 'ubytovani';
+} elseif ( is_post_type_archive( 'clanek' ) || is_singular( 'clanek' ) ) {
+	$active = 'magazin';
 } elseif ( is_page( 'dovolena' ) ) {
 	$active = 'dovolena';
 }
@@ -34,6 +36,7 @@ $on = fn( $k ) => $active === $k ? ' class="on"' : '';
 	<?php foreach ( tnv_topics() as $t ) : ?><a href="<?php echo esc_url( get_term_link( $t ) ); ?>"><?php echo esc_html( $t->name ); ?></a><?php endforeach; ?>
    </div></li>
    <li<?php echo $on( 'ubytovani' ); ?>><a href="<?php echo esc_url( get_post_type_archive_link( 'ubytovani' ) ); ?>">Ubytování</a></li>
+   <?php if ( tnv_magazin_live() ) : ?><li<?php echo $on( 'magazin' ); ?>><a href="<?php echo esc_url( get_post_type_archive_link( 'clanek' ) ); ?>">Magazín</a></li><?php endif; ?>
    <?php if ( tnv_page_live( 'dovolena' ) ) : ?><li<?php echo $on( 'dovolena' ); ?>><a href="<?php echo esc_url( tnv_page_url( 'dovolena' ) ); ?>">Dovolená</a></li><?php endif; ?>
   </ul>
   <form class="search" action="<?php echo esc_url( home_url( '/' ) ); ?>" method="get" role="search">

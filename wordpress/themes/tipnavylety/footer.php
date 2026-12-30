@@ -16,6 +16,7 @@ $fb    = tnv_op( 'facebook' );
   <a href="<?php echo esc_url( tnv_page_url( 'co-delat' ) ); ?>">Co chcete dělat?</a>
   <a href="<?php echo esc_url( tnv_page_url( 'mapa' ) ); ?>">Mapa výletů</a>
   <a href="<?php echo esc_url( get_post_type_archive_link( 'ubytovani' ) ); ?>">Ubytování po ČR</a>
+  <?php if ( tnv_magazin_live() ) : ?><a href="<?php echo esc_url( get_post_type_archive_link( 'clanek' ) ); ?>">Magazín</a><?php endif; ?>
   <?php if ( tnv_page_live( 'dovolena' ) ) : ?><a href="<?php echo esc_url( tnv_page_url( 'dovolena' ) ); ?>">Dovolená</a><?php endif; ?></nav>
  <nav aria-label="O webu"><h2>O webu</h2>
   <a href="<?php echo esc_url( tnv_page_url( 'kontakt' ) ); ?>">Kontakt a reklama</a>

@@ -40,6 +40,22 @@ add_action( 'init', function () {
 		'supports'     => array( 'title', 'editor', 'excerpt', 'thumbnail', 'revisions' ),
 		'show_in_rest' => true,
 	) );
+	register_post_type( 'clanek', array(
+		'labels'       => array(
+			'name' => 'Magazín', 'singular_name' => 'Článek', 'add_new' => 'Přidat článek', 'add_new_item' => 'Přidat článek',
+			'edit_item' => 'Upravit článek', 'view_item' => 'Zobrazit článek', 'all_items' => 'Všechny články', 'menu_name' => 'Magazín',
+			'not_found' => 'Zatím žádné články',
+		),
+		'public'       => true,
+		'has_archive'  => 'magazin',
+		'rewrite'      => array( 'slug' => 'magazin', 'with_front' => false ),
+		'menu_icon'    => 'dashicons-format-aside',
+		'menu_position'=> 7,
+		'supports'     => array( 'title', 'editor', 'excerpt', 'thumbnail', 'revisions', 'author' ),
+		'show_in_rest' => true,
+	) );
+	register_post_meta( 'clanek', 'tnv_pr', array( 'type' => 'boolean', 'single' => true, 'show_in_rest' => true, 'default' => false, 'auth_callback' => fn() => current_user_can( 'edit_posts' ) ) );
+	register_post_meta( 'clanek', 'tnv_partner', array( 'type' => 'string', 'single' => true, 'show_in_rest' => true, 'default' => '', 'auth_callback' => fn() => current_user_can( 'edit_posts' ) ) );
 	register_taxonomy( 'kraj', array( 'vylet' ), array(
 		'labels'            => array( 'name' => 'Kraje', 'singular_name' => 'Kraj', 'menu_name' => 'Kraje', 'all_items' => 'Všechny kraje', 'edit_item' => 'Upravit kraj', 'add_new_item' => 'Přidat kraj' ),
 		'hierarchical'      => true,

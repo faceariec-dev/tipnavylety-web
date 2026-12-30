@@ -14,6 +14,7 @@ require TNV_DIR . '/inc/helpers.php';
 require TNV_DIR . '/inc/customizer.php';
 require TNV_DIR . '/inc/redirects.php';
 require TNV_DIR . '/inc/contact.php';
+require TNV_DIR . '/inc/magazin.php';
 
 // Jednorázově: stránka Dovolená (zatím jen Baška Voda) se přepne do konceptu, dokud nebude naplněná.
 // Znovu ji zobrazíte ve Stránky → Dovolená → Publikovat; odkazy v menu a na úvodu se pak vrátí samy.
