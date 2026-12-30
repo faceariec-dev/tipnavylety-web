@@ -4,6 +4,10 @@ on:
     inputs:
       adresa:
         default: 'https://www.tipnavylety.cz/'
+      bez_reklam:
+        description: 'Změřit i bez AdSense (pro srovnání)'
+        type: boolean
+        default: false
 jobs:
   lh:
     runs-on: ubuntu-latest
@@ -16,8 +20,10 @@ jobs:
         run: |
           npm i -g lighthouse@12 >/dev/null 2>&1
           CH=$(which google-chrome || which chromium || which chromium-browser)
-          for f in mobile desktop; do
-            extra=""; [ $f = desktop ] && extra="--preset=desktop"
+          SADY="mobile desktop"; [ "${{ inputs.bez_reklam }}" = true ] && SADY="mobile desktop mobile-bez desktop-bez"
+          for f in $SADY; do
+            extra=""; [[ $f == desktop* ]] && extra="--preset=desktop"
+            [[ $f == *-bez ]] && extra="$extra --blocked-url-patterns=*googlesyndication.com* --blocked-url-patterns=*doubleclick.net* --blocked-url-patterns=*fundingchoicesmessages.google.com* --blocked-url-patterns=*adtrafficquality.google*"
             CHROME_PATH=$CH lighthouse "$URL" $extra --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=/tmp/$f.json || true
             node -e '
               const r=require("/tmp/'$f'.json"); const a=r.audits;
@@ -25,6 +31,7 @@ jobs:
               for (const [k,c] of Object.entries(r.categories)) console.log(c.title+": "+Math.round(c.score*100));
               for (const k of ["first-contentful-paint","largest-contentful-paint","total-blocking-time","cumulative-layout-shift","speed-index"]) console.log("  "+a[k].title+": "+a[k].displayValue);
               const lcp=a["largest-contentful-paint-element"]; if(lcp&&lcp.details) console.log("  LCP prvek: "+JSON.stringify(lcp.details.items?.[0]?.items?.[0]?.node?.snippet||"").slice(0,200));
+              const ls=a["layout-shifts"]; if(ls&&ls.details) ls.details.items.slice(0,5).forEach(i=>console.log("  posun "+(i.score||0).toFixed(3)+": "+String(i.node&&i.node.snippet||"").slice(0,160)));
               console.log("  -- příležitosti a problémy --");
               Object.values(a).filter(x=>x.score!==null&&x.score<0.9&&x.scoreDisplayMode!=="informative"&&x.scoreDisplayMode!=="notApplicable").sort((x,y)=>x.score-y.score).slice(0,30).forEach(x=>{
                 console.log("  ["+Math.round(x.score*100)+"] "+x.id+": "+x.title+(x.displayValue?" ("+x.displayValue+")":""));
