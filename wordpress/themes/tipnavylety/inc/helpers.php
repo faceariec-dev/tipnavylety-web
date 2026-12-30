@@ -386,7 +386,7 @@ function tnv_ad( $id ) {
 	}
 	$fmt = $inart ? ' data-ad-layout="in-article" data-ad-format="fluid"' : ' data-ad-format="auto" data-full-width-responsive="true"';
 	return $open . '<ins class="adsbygoogle" style="display:block" data-ad-client="' . esc_attr( $client ) . '" data-ad-slot="' . esc_attr( $slot ) . '"' . $fmt . '></ins>'
-		. '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>';
+		. '<script>if(document.currentScript.parentNode.offsetWidth)(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>';
 }
 
 /** Výchozí údaje provozovatele (lze změnit ve Vzhled → Přizpůsobit → Provozovatel webu). */
