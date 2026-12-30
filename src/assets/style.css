@@ -20,8 +20,8 @@ h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
 .more{font-weight:600;color:var(--green)}
 
 /* Hlavička */
-.site-head{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:50}
-.site-head .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding-top:10px;padding-bottom:10px}
+.site-head{position:sticky;top:0;z-index:50;padding:12px 12px 0;background:linear-gradient(to bottom,var(--bg) 12px,transparent 12px);pointer-events:none}
+.site-head .wrap{pointer-events:auto;display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding:10px 22px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 6px 24px rgba(20,40,30,.10);box-sizing:border-box}
 .logo{font:800 24px var(--head);color:var(--green);display:inline-flex;align-items:center;gap:9px;white-space:nowrap} .logo-mark{width:32px;height:32px;flex:none} .logo span{color:var(--red)} .logo .logo-text{color:inherit}
 .nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-weight:600;font-size:15px}
 .nav>li{list-style:none;position:relative}
@@ -167,6 +167,7 @@ h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
   .burger{display:flex;align-items:center;justify-content:center}
   .nav,.maplink{display:none}
   .site-head.open .nav{display:flex;flex-direction:column;width:100%}
+  .site-head.open .wrap{max-height:calc(100vh - 24px);overflow-y:auto}
   .site-head.open .drop{display:block;position:static;border:0;box-shadow:none;padding:0 0 8px 12px}
   .search{order:5;flex-basis:100%}
   .hero{height:380px}.hero .cap{padding:18px}.hero h1{font-size:32px}
