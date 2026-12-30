@@ -20,5 +20,5 @@ jobs:
             r=$(curl -s -L -o /tmp/b -w '%{http_code} %{url_effective}' --max-time 20 -A 'Mozilla/5.0' "$u" || echo "000 -")
             t=$(grep -o '<title>[^<]*' /tmp/b 2>/dev/null | head -1 | cut -c8-90)
             echo "VYSLEDEK $u -> $r | $t"
-            if [ -n "$Q" ]; then IFS='|' read -ra W <<< "$Q"; for w in "${W[@]}"; do echo "   '$w': $(grep -o "$w" /tmp/b | wc -l)×"; done; fi
+            if [ -n "$Q" ]; then IFS='|' read -ra W <<< "$Q"; for w in "${W[@]}"; do echo "   '$w': $(grep -o "$w" /tmp/b | wc -l)×"; grep -o "$w" /tmp/b | head -25 | sed 's/^/      > /'; done; fi
           done
