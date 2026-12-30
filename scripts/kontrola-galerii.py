@@ -5,7 +5,14 @@ import concurrent.futures as cf, re, ssl, sys, urllib.request, html, collections
 WEB = sys.argv[1] if len(sys.argv) > 1 else "https://www.tipnavylety.cz"
 UA = {"User-Agent": "Mozilla/5.0 (kontrola galerii tipnavylety.cz)"}
 CTX = ssl.create_default_context()
-def get(u, t=25, lim=600000):
+def get(u, t=25, lim=600000, pokus=0):
+    try:
+        return _get(u, t, lim)
+    except urllib.error.HTTPError as e:
+        if e.code in (429, 503) and pokus < 6:
+            import time; time.sleep(5 * (pokus + 1)); return get(u, t, lim, pokus + 1)
+        raise
+def _get(u, t, lim):
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=t, context=CTX) as r:
         return r.status, r.read(lim).decode("utf-8", "replace")
 import time
@@ -39,7 +46,7 @@ def page(u):
     odkazy = re.findall(r'href="([^"]*(?:fotogaleri|album|photogallery|galerie)[^"]*)"', body, re.I)
     return u, {"lb": lb, "gimgs": gimgs, "imgs": imgs, "odkazy": odkazy, "lbjs": "app.js" in h}, ""
 urls = sitemap(); print("stránek:", len(urls), flush=True)
-res = list(cf.ThreadPoolExecutor(4).map(page, urls))
+res = list(cf.ThreadPoolExecutor(2).map(page, urls))
 vsechny = collections.defaultdict(set)
 for u, d, e in res:
     if not d: continue
