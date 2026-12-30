@@ -1,0 +1,14 @@
+name: Kontrola odkazů na weby výletů a ubytování (jen čtení)
+on:
+  workflow_dispatch:
+jobs:
+  kontrola:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/kontrola-odkazu.py https://www.tipnavylety.cz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kontrola-odkazu
+          path: kontrola-odkazu.csv
