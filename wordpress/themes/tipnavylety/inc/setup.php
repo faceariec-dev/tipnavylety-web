@@ -257,3 +257,41 @@ add_action( 'init', function () {
 	}
 	update_option( 'tnv_kontakt_cenik', '2', false );
 }, 40 );
+
+// Opravy odkazů na oficiální weby podle kontroly odkazů (adresa výletu => nový web, prázdné = odkaz odstranit,
+// protože doména už neexistuje). Zapíše se jednou při změně seznamu; v administraci lze web kdykoli upravit.
+function tnv_known_webs() {
+	return array(
+		'zoo-dvur-kralove-nad-labem'                      => 'https://safaripark.cz/',
+		'lokal-blok-lezecke-steny-smichov'                => 'https://www.lokalblok.cz/',
+		'muzeum-papirovych-betlemu-v-zabrdi-u-husince'    => 'http://www.papirove-betlemy.cz/',
+		'strasidelny-zamek-draxmoor'                      => 'https://www.sikland.cz/',
+		'adventure-golf-ricky-v-orlickych-horach'         => 'https://skiricky.cz/',
+		'haidl-a-syn-repliky-historickeho-skla-lesni-sklo' => 'https://www.sklarnasvojkov.cz/',
+		'expozice-centrum-textilniho-tisku-ceska-lipa'    => 'https://www.cl-kultura.cz/',
+		'areal-malesicky-park'                            => '',
+		'expozice-zeleznicniho-modelarstvi-zamek-trmice'  => '',
+		'junior-park-nabidne-v-praze-novy-rozmer-rodinne-zabavy' => '',
+		'jump-jump-jump-retail-park-sterboholy'           => '',
+		'pohadkova-zeme-brcalnik-hojsova-straz'           => '',
+		'zamek-bezdruzice-muzeum-sklarske-umelecke-tvorby' => '',
+		'ekovlackem-z-benesova-do-konopiste'              => '',
+		'flyprague-prohlidka-historickeho-centra-prahy-z-vysky' => '',
+	);
+}
+add_action( 'init', function () {
+	$list = tnv_known_webs();
+	$ver  = md5( wp_json_encode( $list ) );
+	if ( get_option( 'tnv_known_webs_ver' ) === $ver ) {
+		return;
+	}
+	foreach ( $list as $slug => $url ) {
+		foreach ( array( 'vylet', 'ubytovani' ) as $pt ) {
+			$p = get_page_by_path( $slug, OBJECT, $pt );
+			if ( $p ) {
+				update_post_meta( $p->ID, 'tnv_web', esc_url_raw( $url ) );
+			}
+		}
+	}
+	update_option( 'tnv_known_webs_ver', $ver, false );
+}, 31 );
