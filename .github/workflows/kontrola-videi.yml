@@ -1,0 +1,10 @@
+name: Kontrola videí z YouTube (jen čtení)
+on:
+  workflow_dispatch:
+jobs:
+  kontrola:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/kontrola-videi.py
