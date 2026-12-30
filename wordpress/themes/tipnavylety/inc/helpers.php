@@ -336,6 +336,10 @@ add_action( 'wp_head', function () {
 }, 2 );
 
 /** Reklamní místa: v každém může být vlastní reklama (widget), jinak se použije AdSense. */
+// Reklamní jednotky AdSense (TNV-1 obsahová, v článku). Lze přepsat ve Vzhled → Přizpůsobit → Reklama.
+define( 'TNV_AD_SLOT_DEFAULT', '1821273421' );
+define( 'TNV_AD_SLOT_CLANEK_DEFAULT', '9278816417' );
+
 function tnv_ad_places() {
 	return array(
 		'uvod-1' => array( 'sirka', 'Reklama – úvod pod „Tipy na víkend“' ),
@@ -376,10 +380,10 @@ function tnv_ad( $id ) {
 		return $open . ob_get_clean() . '</aside>';
 	}
 	$client = tnv_adsense_client();
-	$slot   = (string) get_theme_mod( 'tnv_ad_slot', '' );
-	$inart  = 'clanek' === $misto && get_theme_mod( 'tnv_ad_slot_clanek', '' );
+	$slot   = (string) get_theme_mod( 'tnv_ad_slot', TNV_AD_SLOT_DEFAULT );
+	$inart  = 'clanek' === $misto && get_theme_mod( 'tnv_ad_slot_clanek', TNV_AD_SLOT_CLANEK_DEFAULT );
 	if ( $inart ) {
-		$slot = (string) get_theme_mod( 'tnv_ad_slot_clanek', '' );
+		$slot = (string) get_theme_mod( 'tnv_ad_slot_clanek', TNV_AD_SLOT_CLANEK_DEFAULT );
 	}
 	if ( ! $client || ! $slot ) {
 		return '';
