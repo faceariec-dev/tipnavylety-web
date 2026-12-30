@@ -226,3 +226,11 @@ mark.fill{background:#F5D76E;color:#1A1F1C;padding:0 4px;border-radius:3px;font-
 .closedbox b{display:inline-block;background:var(--red);color:#fff;font-size:13px;padding:2px 8px;border-radius:4px;margin-right:8px}
 .closedbox a{color:#6E2416;text-decoration:underline}
 .prbadge{display:inline-block;align-self:flex-start;font-size:12px;font-weight:600;background:#FFF1D6;color:#7A4B00;padding:2px 8px;border-radius:4px}
+/* Reklamy mezi kartami (In-feed): desktop a mobil mají vlastní jednotku */
+.feedad{list-style:none;min-width:0;overflow:hidden;contain:layout paint}
+.feedad .ad-label{text-align:left;margin:0 0 4px}
+.feedad-m{display:none}
+.feedad-uvod ins.adsbygoogle{min-height:260px}
+.list .feedad{padding:18px 0;border-bottom:1px solid var(--line)}
+.list .feedad ins.adsbygoogle{min-height:134px}
+@media (max-width:860px){.feedad-d{display:none}.feedad-m{display:block}.feedad-uvod{grid-column:1/-1}.feedad-uvod ins.adsbygoogle{min-height:120px}.list .feedad ins.adsbygoogle{min-height:100px}}

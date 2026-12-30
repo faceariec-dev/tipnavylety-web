@@ -229,7 +229,12 @@ function tnv_listing( $posts, $tabs = true ) {
 	$html .= '<button class="chip" data-flag="closed" aria-pressed="false">Zobrazit i místa, která už skončila</button>'
 		. '<span class="small muted" style="margin-left:auto">Zobrazeno <b data-count>' . count( $posts ) . '</b> míst</span></div>';
 	$html .= '<div class="split"><ul class="list" data-list>';
+	$tnv_i = 0;
 	foreach ( $posts as $p ) {
+		$tnv_i++;
+		if ( ( 6 === $tnv_i || 21 === $tnv_i ) && count( $posts ) > $tnv_i + 2 ) {
+			$html .= tnv_feed_ad( 'vypis', 'li' );
+		}
 		$closed = tnv_is_closed( $p );
 		$adr    = get_post_meta( $p->ID, 'tnv_adresa', true );
 		$html  .= '<li data-id="' . esc_attr( $p->post_name ) . '" data-cat="' . esc_attr( tnv_cat_slug( $p ) ) . '" data-flags="' . esc_attr( get_post_meta( $p->ID, 'tnv_flags', true ) ) . '" data-closed="' . ( $closed ? 1 : 0 ) . '">'
@@ -440,6 +445,32 @@ function tnv_ads_in_content( $html ) {
 		}
 	}
 	return array( $out, $put );
+}
+
+/** Reklamy ve výpisu (In-feed AdSense): [slot, layout-key] pro úvod a výpisy rubrik, zvlášť desktop a mobil. */
+function tnv_feed_units() {
+	return array(
+		'uvod-d'  => array( '8358139492', '-79+cz-1n+6+ga' ),
+		'vypis-d' => array( '8145698149', '-ft-4m+ca-6a-bs' ),
+		'uvod-m'  => array( '2157149496', '-7s+eu-z-1k+6t' ),
+		'vypis-m' => array( '1409587764', '-e0-24+6-6f+hh' ),
+	);
+}
+
+/** Reklama mezi kartami: $kde = 'uvod' (mřížka na úvodu) nebo 'vypis' (seznam v rubrice). $tag = obalový prvek. */
+function tnv_feed_ad( $kde, $tag = 'div' ) {
+	$client = tnv_adsense_client();
+	$u      = tnv_feed_units();
+	if ( ! $client || empty( $u[ $kde . '-d' ] ) ) {
+		return '';
+	}
+	$out = '<' . $tag . ' class="feedad feedad-' . esc_attr( $kde ) . '" aria-label="Reklama"><span class="ad-label">Reklama</span>';
+	foreach ( array( 'd', 'm' ) as $dev ) {
+		list( $slot, $key ) = $u[ $kde . '-' . $dev ];
+		$out .= '<div class="feedad-' . $dev . '"><ins class="adsbygoogle" style="display:block" data-ad-format="fluid" data-ad-layout-key="' . esc_attr( $key ) . '" data-ad-client="' . esc_attr( $client ) . '" data-ad-slot="' . esc_attr( $slot ) . '"></ins>'
+			. '<script>if(document.currentScript.parentNode.offsetWidth)(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>';
+	}
+	return $out . '</' . $tag . '>';
 }
 
 /** Výchozí údaje provozovatele (lze změnit ve Vzhled → Přizpůsobit → Provozovatel webu). */
