@@ -344,7 +344,9 @@ function tnv_ad_places() {
 	return array(
 		'uvod-1' => array( 'sirka', 'Reklama – úvod pod „Tipy na víkend“' ),
 		'uvod-2' => array( 'sirka', 'Reklama – úvod pod „Nejoblíbenější místa“' ),
-		'clanek' => array( 'clanek', 'Reklama – pod textem výletu a ubytování' ),
+		'clanek-3' => array( 'clanek', 'Reklama – v textu za 3. odstavcem' ),
+		'clanek-9' => array( 'clanek', 'Reklama – v textu za 9. odstavcem (jen delší články)' ),
+		'clanek' => array( 'clanek', 'Reklama – pod textem výletu a ubytování (jen krátké články)' ),
 		'panel'  => array( 'panel', 'Reklama – postranní panel u výletu a ubytování' ),
 	);
 }
@@ -391,6 +393,42 @@ function tnv_ad( $id ) {
 	$fmt = $inart ? ' data-ad-layout="in-article" data-ad-format="fluid"' : ' data-ad-format="auto" data-full-width-responsive="true"';
 	return $open . '<ins class="adsbygoogle" style="display:block" data-ad-client="' . esc_attr( $client ) . '" data-ad-slot="' . esc_attr( $slot ) . '"' . $fmt . '></ins>'
 		. '<script>if(document.currentScript.parentNode.offsetWidth)(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>';
+}
+
+/**
+ * Vloží reklamy do textu článku: za 3. odstavec (článek má aspoň 5 odstavců)
+ * a za 9. odstavec (aspoň 12 odstavců). Vrací [html, kolik reklam vloženo].
+ */
+function tnv_ads_in_content( $html ) {
+	$parts = preg_split( '~(</p>)~i', $html, -1, PREG_SPLIT_DELIM_CAPTURE );
+	$count = intdiv( count( $parts ) - 1, 2 );
+	$at    = array();
+	if ( $count >= 5 ) {
+		$at[3] = 'clanek-3';
+	}
+	if ( $count >= 12 ) {
+		$at[9] = 'clanek-9';
+	}
+	if ( ! $at ) {
+		return array( $html, 0 );
+	}
+	$out = '';
+	$n   = 0;
+	$put = 0;
+	foreach ( $parts as $i => $part ) {
+		$out .= $part;
+		if ( 1 === $i % 2 ) {
+			$n++;
+			if ( isset( $at[ $n ] ) ) {
+				$ad = tnv_ad( $at[ $n ] );
+				if ( $ad ) {
+					$out .= $ad;
+					$put++;
+				}
+			}
+		}
+	}
+	return array( $out, $put );
 }
 
 /** Výchozí údaje provozovatele (lze změnit ve Vzhled → Přizpůsobit → Provozovatel webu). */

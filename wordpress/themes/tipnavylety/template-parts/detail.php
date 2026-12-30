@@ -67,6 +67,7 @@ $closed = tnv_is_closed( $post ) ? '<p style="background:#FBE3DF;color:#8A2A1B;p
 ob_start();
 the_content();
 $content = ob_get_clean();
+list( $content, $tnv_ads_in ) = tnv_ads_in_content( $content );
 ?>
 <div class="wrap"><?php echo $crumbs; ?><?php echo $gal; ?>
 <div class="dhead"><div><span class="label"><?php echo esc_html( tnv_cat_short( $post ) ); ?></span><h1><?php the_title(); ?></h1>
@@ -86,7 +87,7 @@ $content = ob_get_clean();
 <div class="dbody"><article class="article" id="info"><?php echo $closed; ?>
 <?php if ( $video_tip && $vids ) : ?><div id="video"><?php echo $vids; ?></div><?php echo $content . $infobox; ?>
 <?php else : ?><?php echo $content . $infobox . $vids; ?><?php endif; ?>
-<?php echo tnv_ad( 'clanek' ); ?>
+<?php echo $tnv_ads_in ? '' : tnv_ad( 'clanek' ); ?>
 </article>
 <aside class="aside"><?php if ( $geo ) : ?><div class="minimap" data-map="<?php echo tnv_pins( array( $post ) ); ?>"></div><?php endif; ?>
 <dl class="dl">
