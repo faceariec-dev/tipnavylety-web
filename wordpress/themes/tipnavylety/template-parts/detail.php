@@ -100,7 +100,7 @@ list( $content, $tnv_ads_in ) = tnv_ads_in_content( $content );
 <aside class="aside"><?php if ( $geo ) : ?><div class="minimap" data-map="<?php echo tnv_pins( array( $post ) ); ?>"></div><?php endif; ?>
 <dl class="dl">
 <?php
-foreach ( array( 'Adresa' => 'tnv_adresa', 'Telefon' => 'tnv_telefon', 'E-mail' => 'tnv_email' ) as $lab => $key ) {
+foreach ( ( $is_closed ? array( 'Adresa' => 'tnv_adresa' ) : array( 'Adresa' => 'tnv_adresa', 'Telefon' => 'tnv_telefon', 'E-mail' => 'tnv_email' ) ) as $lab => $key ) {
 	$v = get_post_meta( $post->ID, $key, true );
 	if ( $v ) {
 		echo '<div><dt>' . esc_html( $lab ) . '</dt><dd>' . esc_html( $v ) . '</dd></div>';
