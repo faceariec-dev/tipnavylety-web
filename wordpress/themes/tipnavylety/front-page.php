@@ -94,6 +94,7 @@ $total  = count( $all );
  <div class="sec-head"><h2>Nejoblíbenější místa</h2><a class="more" href="<?php echo esc_url( get_post_type_archive_link( 'vylet' ) ); ?>">Zobrazit další →</a></div>
  <div class="grid"><?php foreach ( $pop as $i => $p ) { echo tnv_item( $p ); if ( 3 === $i && count( $pop ) > 4 ) { echo tnv_feed_ad( 'uvod' ); } } ?></div>
 </div></section>
+<?php foreach ( tnv_ankety_uvod() as $tnv_ank ) { echo '<section class="sec" style="padding-top:0"><div class="wrap" style="max-width:760px">' . tnv_anketa_html( $tnv_ank ) . '</div></section>'; } ?>
 <?php $tnv_ad = tnv_ad( 'uvod-2' ); if ( $tnv_ad ) : ?><div class="wrap"><?php echo $tnv_ad; ?></div><?php endif; ?>
 <section class="sec" style="padding-top:0"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px">
  <div style="flex:1 1 520px;min-width:0"><div class="sec-head"><h2>Ubytování po ČR</h2><a class="more" href="<?php echo esc_url( get_post_type_archive_link( 'ubytovani' ) ); ?>">Všechna ubytování →</a></div>

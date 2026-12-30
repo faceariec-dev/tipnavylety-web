@@ -97,6 +97,7 @@ list( $content, $tnv_ads_in ) = tnv_ads_in_content( $content );
 <div class="dbody"><article class="article" id="info"><?php echo $closed; ?>
 <?php if ( $video_tip && $vids ) : ?><div id="video"><?php echo $vids; ?></div><?php echo $content . $infobox; ?>
 <?php else : ?><?php echo $content . $infobox . $vids; ?><?php endif; ?>
+<?php foreach ( tnv_ankety_pro( $post ) as $tnv_ank ) { echo tnv_anketa_html( $tnv_ank ); } ?>
 <?php echo $tnv_ads_in ? '' : tnv_ad( 'clanek' ); ?>
 </article>
 <aside class="aside"><?php if ( $geo ) : ?><div class="minimap" data-map="<?php echo tnv_pins( array( $post ) ); ?>"></div><?php endif; ?>

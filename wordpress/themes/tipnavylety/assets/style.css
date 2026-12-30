@@ -238,3 +238,12 @@ mark.fill{background:#F5D76E;color:#1A1F1C;padding:0 4px;border-radius:3px;font-
 .cenik{width:100%;border-collapse:collapse;font-size:16px;margin:8px 0 16px}
 .cenik td{padding:12px 0;border-bottom:1px solid var(--line);vertical-align:top}
 .cenik td:last-child{text-align:right;font-weight:600;white-space:nowrap;padding-left:16px}
+.anketa{margin:32px 0;padding:22px 24px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.anketa h2{margin:4px 0 14px;font-size:22px}
+.ank-form label{display:flex;align-items:center;gap:10px;padding:10px 12px;margin:0 0 8px;border:1px solid var(--line);border-radius:8px;cursor:pointer;font-weight:600}
+.ank-form label:hover{border-color:var(--green)}.ank-form input{accent-color:var(--green);width:18px;height:18px;margin:0}
+.ank-form label:has(input:checked){border-color:var(--green);background:var(--green-soft)}
+.ank-form .btn{margin-top:6px}.ank-jen,.ank-zpet{background:none;border:0;padding:0;color:var(--green);font:inherit;font-weight:600;cursor:pointer;margin-left:12px}.ank-zpet{margin:0}
+.ank-r{margin:0 0 12px}.ank-t{display:flex;justify-content:space-between;gap:12px;font-weight:600;margin-bottom:4px}
+.ank-b{height:10px;background:#EEF0EC;border-radius:5px;overflow:hidden}.ank-b i{display:block;height:100%;background:var(--green);border-radius:5px;transition:width .6s}
+.ank-r.moje .ank-b i{background:var(--red)}.ank-r.moje .ank-t span:after{content:" · váš hlas";color:var(--red);font-weight:500}
