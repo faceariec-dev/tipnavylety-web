@@ -52,6 +52,13 @@ for u, d, e in res:
     if not d: continue
     for k in ("lb", "gimgs", "imgs"):
         for x in d[k]: vsechny[urllib.parse.urljoin(u, x)].add(u)
+bez0 = [u for u, d, e in res if d is not None and not d["lb"]]
+print("=== BEZ GALERIE ===")
+for u in bez0:
+    d = dict((x[0], x[1]) for x in res)[u]
+    print("BEZ\t" + u.replace(WEB, "") + "\tfotek_v_textu=%d" % len(d["imgs"]))
+import os
+if os.environ.get("JEN_BEZ"): sys.exit(0)
 print("obrázků k ověření:", len(vsechny), flush=True)
 st = dict(zip(vsechny, cf.ThreadPoolExecutor(4).map(stav, list(vsechny))))
 hosts = collections.Counter(urllib.parse.urlsplit(x).netloc for x in vsechny)

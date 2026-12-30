@@ -1,10 +1,16 @@
 name: Kontrola galerií a fotek (jen čtení)
 on:
   workflow_dispatch:
+    inputs:
+      jen_bez:
+        description: Jen vypsat stránky bez galerie
+        default: ''
 jobs:
   kontrola:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/kontrola-galerii.py https://www.tipnavylety.cz
+      - env:
+          JEN_BEZ: ${{ inputs.jen_bez }}
+        run: python3 scripts/kontrola-galerii.py https://www.tipnavylety.cz
