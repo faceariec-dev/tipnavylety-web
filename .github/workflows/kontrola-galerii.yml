@@ -1,0 +1,10 @@
+name: Kontrola galerií a fotek (jen čtení)
+on:
+  workflow_dispatch:
+jobs:
+  kontrola:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/kontrola-galerii.py https://www.tipnavylety.cz
