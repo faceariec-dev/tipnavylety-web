@@ -322,6 +322,13 @@ define( 'TNV_ADSENSE_DEFAULT', 'ca-pub-6296379779614885' );
 
 /** ID vydavatele AdSense, nebo prázdné. */
 function tnv_adsense_client() {
+	// Reklamy jen na skutečné doméně. Testovací kopie (127.0.0.1, .test, náhledy) je nesmí načítat,
+	// jinak AdSense počítá falešná zobrazení a hrozí omezení účtu.
+	$h = strtolower( (string) ( isset( $_SERVER['HTTP_HOST'] ) ? $_SERVER['HTTP_HOST'] : wp_parse_url( home_url(), PHP_URL_HOST ) ) );
+	$h = preg_replace( '/:\d+$/', '', $h );
+	if ( 'tipnavylety.cz' !== $h && 'www.tipnavylety.cz' !== $h ) {
+		return '';
+	}
 	return (string) get_theme_mod( 'tnv_adsense_client', TNV_ADSENSE_DEFAULT );
 }
 
