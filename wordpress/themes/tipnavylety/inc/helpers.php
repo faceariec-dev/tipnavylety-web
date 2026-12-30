@@ -335,22 +335,57 @@ add_action( 'wp_head', function () {
 	echo '<link rel="apple-touch-icon" href="' . esc_url( $u . 'apple-touch-icon.png' ) . '">' . "\n";
 }, 2 );
 
+/** Reklamní místa: v každém může být vlastní reklama (widget), jinak se použije AdSense. */
+function tnv_ad_places() {
+	return array(
+		'uvod-1' => array( 'sirka', 'Reklama – úvod pod „Tipy na víkend“' ),
+		'uvod-2' => array( 'sirka', 'Reklama – úvod pod „Nejoblíbenější místa“' ),
+		'clanek' => array( 'clanek', 'Reklama – pod textem výletu a ubytování' ),
+		'panel'  => array( 'panel', 'Reklama – postranní panel u výletu a ubytování' ),
+	);
+}
+
+add_action( 'widgets_init', function () {
+	foreach ( tnv_ad_places() as $id => $p ) {
+		register_sidebar( array(
+			'id'            => 'tnv-ad-' . $id,
+			'name'          => $p[1],
+			'description'   => 'Vlastní reklama (obrázek s odkazem, text nebo kód). Když je prázdné, zobrazí se reklama AdSense, pokud je nastavená jednotka ve Vzhled → Přizpůsobit → Reklama.',
+			'before_widget' => '<div class="ad-own">',
+			'after_widget'  => '</div>',
+			'before_title'  => '<span hidden>',
+			'after_title'   => '</span>',
+		) );
+	}
+} );
+
 /**
- * Pevné reklamní místo AdSense s rezervovaným prostorem (stránka se při načtení reklamy neposouvá).
- * $misto: 'sirka' (mezi sekcemi), 'clanek' (pod textem), 'panel' (postranní panel).
+ * Pevné reklamní místo s rezervovaným prostorem (stránka se při načtení reklamy neposouvá).
+ * $id: uvod-1, uvod-2, clanek, panel. Vlastní reklama ve widgetu má přednost před AdSense.
  */
-function tnv_ad( $misto = 'sirka' ) {
+function tnv_ad( $id ) {
+	$places = tnv_ad_places();
+	if ( ! isset( $places[ $id ] ) ) {
+		return '';
+	}
+	$misto = $places[ $id ][0];
+	$open  = '<aside class="ad ad-' . esc_attr( $misto ) . '" aria-label="Reklama"><span class="ad-label">Reklama</span>';
+	if ( is_active_sidebar( 'tnv-ad-' . $id ) ) {
+		ob_start();
+		dynamic_sidebar( 'tnv-ad-' . $id );
+		return $open . ob_get_clean() . '</aside>';
+	}
 	$client = tnv_adsense_client();
 	$slot   = (string) get_theme_mod( 'tnv_ad_slot', '' );
-	if ( 'clanek' === $misto && get_theme_mod( 'tnv_ad_slot_clanek', '' ) ) {
+	$inart  = 'clanek' === $misto && get_theme_mod( 'tnv_ad_slot_clanek', '' );
+	if ( $inart ) {
 		$slot = (string) get_theme_mod( 'tnv_ad_slot_clanek', '' );
 	}
 	if ( ! $client || ! $slot ) {
 		return '';
 	}
-	$fmt = 'clanek' === $misto && get_theme_mod( 'tnv_ad_slot_clanek', '' ) ? ' data-ad-layout="in-article" data-ad-format="fluid"' : ' data-ad-format="auto" data-full-width-responsive="true"';
-	return '<aside class="ad ad-' . esc_attr( $misto ) . '" aria-label="Reklama"><span class="ad-label">Reklama</span>'
-		. '<ins class="adsbygoogle" style="display:block" data-ad-client="' . esc_attr( $client ) . '" data-ad-slot="' . esc_attr( $slot ) . '"' . $fmt . '></ins>'
+	$fmt = $inart ? ' data-ad-layout="in-article" data-ad-format="fluid"' : ' data-ad-format="auto" data-full-width-responsive="true"';
+	return $open . '<ins class="adsbygoogle" style="display:block" data-ad-client="' . esc_attr( $client ) . '" data-ad-slot="' . esc_attr( $slot ) . '"' . $fmt . '></ins>'
 		. '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>';
 }
 

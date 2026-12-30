@@ -216,4 +216,6 @@ mark.fill{background:#F5D76E;color:#1A1F1C;padding:0 4px;border-radius:3px;font-
 .ad-panel{margin:24px 0 0}
 .ad-panel ins.adsbygoogle{min-height:280px}
 .ad ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important}
+.ad-own img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:6px}
+.ad-own p{margin:0}
 @media (max-width:860px){.ad-sirka ins.adsbygoogle{min-height:280px}.ad-panel ins.adsbygoogle{min-height:280px}}
