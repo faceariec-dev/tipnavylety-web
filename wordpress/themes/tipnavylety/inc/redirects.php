@@ -41,6 +41,7 @@ add_action( 'template_redirect', function () {
 		$path = '/' . substr( $path, strlen( $base ) );
 	}
 	$map = tnv_redirect_map();
+	tnv_recipe_redirect( $path );
 	if ( ! isset( $map[ $path ] ) ) {
 		// stránkování starých výpisů (…/newscbm_123/10/, …/productscbm_123/10/) → bez něj
 		$base_path = preg_replace( '~(news|products)cbm_\d+/\d+/$~', '', $path );
@@ -59,3 +60,39 @@ add_action( 'template_redirect', function () {
 	wp_safe_redirect( home_url( $target ), 301, 'Tipnavylety' );
 	exit;
 }, 1 );
+
+/**
+ * Recepty se přesunuly na atlaschuti.cz. Staré adresy receptů (/products/<recept>/) a výpisů (/recepty/…)
+ * vedou tam. Dokud nejsou recepty na Atlasu chutí naimportované, vede se dočasně (302) na výpis receptů;
+ * po importu se stejnými adresami přepněte TNV_RECEPTY_PRIMO na true → trvale (301) přímo na recept.
+ */
+if ( ! defined( 'TNV_RECEPTY_PRIMO' ) ) {
+	define( 'TNV_RECEPTY_PRIMO', false );
+}
+define( 'TNV_RECEPTY_WEB', 'https://atlaschuti.cz/recepty/' );
+
+function tnv_recipe_slugs() {
+	static $set = null;
+	if ( null === $set ) {
+		$set  = array();
+		$file = TNV_DIR . '/inc/recepty.txt';
+		if ( is_readable( $file ) ) {
+			foreach ( file( $file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES ) as $l ) {
+				$set[ trim( $l ) ] = true;
+			}
+		}
+	}
+	return $set;
+}
+
+function tnv_recipe_redirect( $path ) {
+	if ( preg_match( '~^/products/([^/]+)/$~', $path, $m ) && isset( tnv_recipe_slugs()[ $m[1] ] ) ) {
+		$to = TNV_RECEPTY_PRIMO ? TNV_RECEPTY_WEB . rawurlencode( $m[1] ) . '/' : TNV_RECEPTY_WEB;
+	} elseif ( 0 === strpos( $path, '/recepty/' ) ) {
+		$to = TNV_RECEPTY_WEB;
+	} else {
+		return;
+	}
+	wp_redirect( $to, TNV_RECEPTY_PRIMO ? 301 : 302, 'Tipnavylety' );
+	exit;
+}
