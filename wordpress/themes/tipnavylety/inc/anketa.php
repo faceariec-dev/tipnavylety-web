@@ -199,3 +199,16 @@ add_action( 'init', function () {
 	update_post_meta( $id, 'tnv_ank_vylety', "muzeum-a-pivovar-broumov-olivetin\nmuzeum-motocyklu-s-expozici-ceske-hracky-a-pivovarnictvi\nzamek-detenice\nmesto-plzen-zapadni-cechy\nmesto-trebon-jizni-cechy" );
 	update_option( 'tnv_anketa_pivo', $id, false );
 }, 40 );
+
+// Anketu o pivu zobrazit i na úvodní stránce (jednou; v administraci se dá zase vypnout).
+add_action( 'init', function () {
+	$id = (int) get_option( 'tnv_anketa_pivo' );
+	if ( ! $id || get_option( 'tnv_anketa_pivo_uvod' ) ) {
+		return;
+	}
+	update_post_meta( $id, 'tnv_ank_uvod', '1' );
+	update_option( 'tnv_anketa_pivo_uvod', 1, false );
+	if ( function_exists( 'wp_cache_clear_cache' ) ) {
+		wp_cache_clear_cache();
+	}
+}, 41 );
