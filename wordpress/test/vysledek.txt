@@ -22,14 +22,3 @@ OK   301 /news/mesto-telc-jizni-morava/ /kam-na-vylet/jizni-morava/mesto-telc-ji
 OK   410 /news/prvni-mlade-vombata-v-cesku-seznamte-se-s-mersey/ 
 OK   410 /extra-zpravy/ 
 OK   404 /tahle-stranka-neexistuje/ 
-Cíle přesměrování: 516 z 516 funguje
-OK   statistika: dva lidé, dvě návštěvy, čtyři zobrazení (bez robota a správce)
-OK   statistika: zdroj Google
-OK   statistika: zdroj Facebook
-OK   statistika: mobil a počítač
-OK   statistika: hledání se počítá zvlášť a bez hledaných slov
-OK   statistika: stránka 404 se nepočítá
-OK   statistika: neplatný podpis se odmítne
-OK   statistika: návrat po 31 minutách je nová návštěva, ne nový člověk
-OK   statistika: včerejší otisky se smazaly
-OK   statistika: smazání pluginu uklidí tabulky
