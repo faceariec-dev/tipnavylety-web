@@ -86,12 +86,16 @@ function tnvi_setup( $with_images = true ) {
 }
 
 function tnvi_contact_html() {
-	return '<p>Máte tip na výlet, akci nebo ubytování? Napište nám a rádi ho zveřejníme.</p>'
+	return '<p>Máte tip na výlet, akci nebo ubytování? Napište nám a rádi ho zveřejníme. Provozovatelům atrakcí, ubytování a pořadatelům akcí nabízíme i placenou prezentaci.</p>'
+		. '<h2>Možnosti prezentace</h2>'
 		. '<table class="cenik"><tbody>'
-		. '<tr><td>PR článek – výlet nebo akce</td><td>1 200 Kč</td></tr>'
-		. '<tr><td>Zápis ubytování</td><td>800 Kč</td></tr>'
-		. '<tr><td>Bannerová reklama</td><td>dle dohody</td></tr>'
-		. '</tbody></table>';
+		. '<tr><td>Zápis výletu, atrakce nebo akce do katalogu</td><td>od 800 Kč</td></tr>'
+		. '<tr><td>Zápis ubytování</td><td>od 800 Kč</td></tr>'
+		. '<tr><td>PR článek v Magazínu – s fotkami a odkazem na váš web, označený jako komerční sdělení</td><td>od 1 500 Kč</td></tr>'
+		. '<tr><td>Zařazení do tematického článku (např. „Tipy na jarní prázdniny“)</td><td>od 500 Kč</td></tr>'
+		. '<tr><td>Banner nebo zvýraznění na úvodní stránce</td><td>dle dohody</td></tr>'
+		. '</tbody></table>'
+		. '<p>Ceny jsou orientační. Přesnou nabídku a statistiky návštěvnosti vám rádi pošleme.</p>';
 }
 
 function tnvi_term( $slug, $name, $tax, $desc = '' ) {

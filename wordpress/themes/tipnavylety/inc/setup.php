@@ -245,3 +245,15 @@ add_action( 'init', function () {
 	update_option( 'tnv_known_closed_ver', $ver, false );
 	delete_transient( 'tnv_hero_pick' );
 }, 30 );
+
+// Jednorázově: nový text a ceník na stránce Kontakt a reklama, jen pokud stránka má ještě původní text z převodu.
+add_action( 'init', function () {
+	if ( get_option( 'tnv_kontakt_cenik' ) === '2' || ! function_exists( 'tnvi_contact_html' ) ) {
+		return;
+	}
+	$p = get_page_by_path( 'kontakt' );
+	if ( $p && false !== strpos( $p->post_content, 'PR článek – výlet nebo akce</td><td>1 200 Kč' ) ) {
+		wp_update_post( array( 'ID' => $p->ID, 'post_content' => tnvi_contact_html() ) );
+	}
+	update_option( 'tnv_kontakt_cenik', '2', false );
+}, 40 );

@@ -234,3 +234,6 @@ mark.fill{background:#F5D76E;color:#1A1F1C;padding:0 4px;border-radius:3px;font-
 .list .feedad{padding:18px 0;border-bottom:1px solid var(--line)}
 .list .feedad ins.adsbygoogle{min-height:134px}
 @media (max-width:860px){.feedad-d{display:none}.feedad-m{display:block}.feedad-uvod{grid-column:1/-1}.feedad-uvod ins.adsbygoogle{min-height:120px}.list .feedad ins.adsbygoogle{min-height:100px}}
+.cenik{width:100%;border-collapse:collapse;font-size:16px;margin:8px 0 16px}
+.cenik td{padding:12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.cenik td:last-child{text-align:right;font-weight:600;white-space:nowrap;padding-left:16px}
