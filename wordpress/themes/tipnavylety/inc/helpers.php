@@ -335,6 +335,25 @@ add_action( 'wp_head', function () {
 	echo '<link rel="apple-touch-icon" href="' . esc_url( $u . 'apple-touch-icon.png' ) . '">' . "\n";
 }, 2 );
 
+/**
+ * Pevné reklamní místo AdSense s rezervovaným prostorem (stránka se při načtení reklamy neposouvá).
+ * $misto: 'sirka' (mezi sekcemi), 'clanek' (pod textem), 'panel' (postranní panel).
+ */
+function tnv_ad( $misto = 'sirka' ) {
+	$client = tnv_adsense_client();
+	$slot   = (string) get_theme_mod( 'tnv_ad_slot', '' );
+	if ( 'clanek' === $misto && get_theme_mod( 'tnv_ad_slot_clanek', '' ) ) {
+		$slot = (string) get_theme_mod( 'tnv_ad_slot_clanek', '' );
+	}
+	if ( ! $client || ! $slot ) {
+		return '';
+	}
+	$fmt = 'clanek' === $misto && get_theme_mod( 'tnv_ad_slot_clanek', '' ) ? ' data-ad-layout="in-article" data-ad-format="fluid"' : ' data-ad-format="auto" data-full-width-responsive="true"';
+	return '<aside class="ad ad-' . esc_attr( $misto ) . '" aria-label="Reklama"><span class="ad-label">Reklama</span>'
+		. '<ins class="adsbygoogle" style="display:block" data-ad-client="' . esc_attr( $client ) . '" data-ad-slot="' . esc_attr( $slot ) . '"' . $fmt . '></ins>'
+		. '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></aside>';
+}
+
 /** Výchozí údaje provozovatele (lze změnit ve Vzhled → Přizpůsobit → Provozovatel webu). */
 function tnv_op_defaults() {
 	return array(

@@ -207,3 +207,13 @@ mark.fill{background:#F5D76E;color:#1A1F1C;padding:0 4px;border-radius:3px;font-
 @media (max-width:860px){.foot .fcols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.foot .fabout{grid-column:1/-1}}
 @media (max-width:520px){.foot .fcols{grid-template-columns:minmax(0,1fr)}.cb-btns{width:100%}.cb-btns .btn{flex:1 1 auto;text-align:center}}
 .cookiebar [hidden]{display:none!important}
+
+/* Pevná reklamní místa: prostor je vyhrazený předem, aby se obsah při načtení reklamy neposouval */
+.ad{margin:32px 0;text-align:center}
+.ad-label{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#6b6b6b);margin-bottom:6px}
+.ad ins.adsbygoogle{min-height:280px;background:#F4F3EF;border-radius:6px}
+.ad-sirka ins.adsbygoogle{min-height:250px}
+.ad-panel{margin:24px 0 0}
+.ad-panel ins.adsbygoogle{min-height:280px}
+.ad ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important}
+@media (max-width:860px){.ad-sirka ins.adsbygoogle{min-height:280px}.ad-panel ins.adsbygoogle{min-height:280px}}

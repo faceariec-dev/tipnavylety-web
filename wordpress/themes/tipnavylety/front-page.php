@@ -84,6 +84,7 @@ $total  = wp_count_posts( 'vylet' )->publish;
  </div>
 </div></section>
 <?php endif; ?>
+<?php $tnv_ad = tnv_ad( 'sirka' ); if ( $tnv_ad ) : ?><div class="wrap"><?php echo $tnv_ad; ?></div><?php endif; ?>
 <section class="sec band"><div class="wrap">
  <div class="sec-head"><h2>Kam pojedete?</h2><a class="more" href="<?php echo esc_url( tnv_page_url( 'mapa' ) ); ?>">Celá mapa →</a></div>
  <div class="regions"><div style="flex:1 1 520px;min-width:0;height:380px;border-radius:6px;overflow:hidden" data-map="<?php echo tnv_pins( $all ); ?>"></div>
@@ -93,6 +94,7 @@ $total  = wp_count_posts( 'vylet' )->publish;
  <div class="sec-head"><h2>Nejoblíbenější místa</h2><a class="more" href="<?php echo esc_url( get_post_type_archive_link( 'vylet' ) ); ?>">Zobrazit další →</a></div>
  <div class="grid"><?php foreach ( $pop as $p ) { echo tnv_item( $p ); } ?></div>
 </div></section>
+<?php if ( $tnv_ad ) : ?><div class="wrap"><?php echo tnv_ad( 'sirka' ); ?></div><?php endif; ?>
 <section class="sec" style="padding-top:0"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px">
  <div style="flex:1 1 520px;min-width:0"><div class="sec-head"><h2>Ubytování po ČR</h2><a class="more" href="<?php echo esc_url( get_post_type_archive_link( 'ubytovani' ) ); ?>">Všechna ubytování →</a></div>
  <ul style="list-style:none;margin:0;padding:0"><?php foreach ( $stays as $s ) : ?><li style="border-top:1px solid var(--line)"><a href="<?php echo esc_url( get_permalink( $s ) ); ?>" style="display:flex;gap:16px;align-items:center;padding:12px 0"><span style="width:88px;height:64px;flex:none;border-radius:4px;overflow:hidden;background:#9AA894"><?php echo tnv_img_tag( tnv_img( $s, 'thumbnail' ), tnv_short( $s ) ); ?></span><span><b><?php echo esc_html( tnv_short( $s ) ); ?></b></span></a></li><?php endforeach; ?></ul></div>

@@ -27,6 +27,11 @@ add_action( 'customize_register', function ( $wp ) {
 	$wp->add_control( 'tnv_adsense_client', array( 'label' => 'ID vydavatele (ca-pub-…), prázdné = bez reklam', 'section' => 'tnv_ads', 'type' => 'text' ) );
 	$wp->add_setting( 'tnv_google_cmp', array( 'default' => true, 'sanitize_callback' => fn( $v ) => (bool) $v ) );
 	$wp->add_control( 'tnv_google_cmp', array( 'label' => 'Souhlas s cookies řeší lišta Googlu (vlastní lišta webu se nezobrazí)', 'section' => 'tnv_ads', 'type' => 'checkbox' ) );
+	$slot = fn( $v ) => preg_match( '/^\d{6,20}$/', trim( $v ) ) ? trim( $v ) : '';
+	$wp->add_setting( 'tnv_ad_slot', array( 'default' => '', 'sanitize_callback' => $slot ) );
+	$wp->add_control( 'tnv_ad_slot', array( 'label' => 'Reklamní jednotka – obsahová (data-ad-slot, jen číslo)', 'description' => 'Úvodní stránka a postranní panel u výletů. Prázdné = místo se nezobrazí.', 'section' => 'tnv_ads', 'type' => 'text' ) );
+	$wp->add_setting( 'tnv_ad_slot_clanek', array( 'default' => '', 'sanitize_callback' => $slot ) );
+	$wp->add_control( 'tnv_ad_slot_clanek', array( 'label' => 'Reklamní jednotka – v článku (nepovinné)', 'description' => 'Pod textem výletu a ubytování. Prázdné = použije se obsahová jednotka.', 'section' => 'tnv_ads', 'type' => 'text' ) );
 	foreach ( $fields as $k => $label ) {
 		$wp->add_setting( 'tnv_op_' . $k, array(
 			'default'           => tnv_op_defaults()[ $k ],
