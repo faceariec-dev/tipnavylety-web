@@ -46,8 +46,14 @@ function tnv_short( $post ) {
 	return ( mb_strlen( $parts[0] ) >= 8 ) ? $parts[0] : $title;
 }
 
+/** Videa, která autor na YouTube smazal nebo zakázal vložit (ověřeno 30. 12. 2026). Na webu se nezobrazí. */
+function tnv_dead_videos() {
+	return array( '8x5KVRICZ_s', 'CgOeIDcgp44', 'GpGBWe_EqUE', 'PxZSw5Cev6g', 'X7sG1BYhe94', 'fCgBBtfJ2pw', 'S5pMCBtl7M4', 'VAr3IusgTQ4', 'X3WcSyTnFwM', 'b9XblwZzDsw' );
+}
+
 function tnv_videos( $post ) {
-	return array_values( array_filter( array_map( 'trim', explode( ',', (string) get_post_meta( is_object( $post ) ? $post->ID : $post, 'tnv_videa', true ) ) ) ) );
+	$v = array_filter( array_map( 'trim', explode( ',', (string) get_post_meta( is_object( $post ) ? $post->ID : $post, 'tnv_videa', true ) ) ) );
+	return array_values( array_diff( $v, tnv_dead_videos() ) );
 }
 
 function tnv_gallery_ids( $post ) {
