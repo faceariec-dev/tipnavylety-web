@@ -88,5 +88,9 @@ def main():
     from collections import Counter
     for k, v in Counter(r.get("stav", "") for r in rows).most_common():
         print(f"{v:5}  {k}")
+    print("=== PROBLÉMY ===")
+    for r in rows:
+        if r.get("stav") not in ("OK", "bez webu"):
+            print(" | ".join(str(r.get(k, "")) for k in ("stav", "nazev", "stranka", "web", "cil", "pozn")))
 
 main()
