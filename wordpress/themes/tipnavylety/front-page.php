@@ -39,7 +39,7 @@ if ( $tnv_hp[0] && $tnv_hp[2] >= 1000 ) {
 	$hero_img = wp_get_attachment_image_url( $tnv_hp[1], $tnv_hp[2] >= 1600 ? 'tnv-hero' : 'full' );
 }
 $stays  = get_posts( array( 'post_type' => 'ubytovani', 'posts_per_page' => 5, 'orderby' => 'title', 'order' => 'ASC' ) );
-$hol    = get_page_by_path( 'dovolena' );
+$hol    = tnv_page_live( 'dovolena' );
 $hol_img = $hol ? get_the_post_thumbnail_url( $hol, 'tnv-hero' ) : '';
 $total  = wp_count_posts( 'vylet' )->publish;
 ?>

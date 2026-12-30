@@ -34,7 +34,7 @@ $on = fn( $k ) => $active === $k ? ' class="on"' : '';
 	<?php foreach ( tnv_topics() as $t ) : ?><a href="<?php echo esc_url( get_term_link( $t ) ); ?>"><?php echo esc_html( $t->name ); ?></a><?php endforeach; ?>
    </div></li>
    <li<?php echo $on( 'ubytovani' ); ?>><a href="<?php echo esc_url( get_post_type_archive_link( 'ubytovani' ) ); ?>">Ubytování</a></li>
-   <li<?php echo $on( 'dovolena' ); ?>><a href="<?php echo esc_url( tnv_page_url( 'dovolena' ) ); ?>">Dovolená</a></li>
+   <?php if ( tnv_page_live( 'dovolena' ) ) : ?><li<?php echo $on( 'dovolena' ); ?>><a href="<?php echo esc_url( tnv_page_url( 'dovolena' ) ); ?>">Dovolená</a></li><?php endif; ?>
   </ul>
   <form class="search" action="<?php echo esc_url( home_url( '/' ) ); ?>" method="get" role="search">
    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4A524D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>

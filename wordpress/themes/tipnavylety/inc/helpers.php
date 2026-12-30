@@ -247,6 +247,12 @@ function tnv_crumbs( $items ) {
 }
 
 /** Zkrácený název stránky podle slugu (pro odkazy v menu a patičce). */
+/** Zveřejněná stránka podle adresy, jinak null (koncept nebo smazaná se nikde neodkazuje). */
+function tnv_page_live( $slug ) {
+	$p = get_page_by_path( $slug );
+	return ( $p && 'publish' === $p->post_status ) ? $p : null;
+}
+
 function tnv_page_url( $slug ) {
 	$p = get_page_by_path( $slug );
 	return $p ? get_permalink( $p ) : home_url( '/' . $slug . '/' );
