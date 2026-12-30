@@ -110,8 +110,25 @@ add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_script( 'tnv', $uri . '/assets/app.js', array( 'leaflet' ), TNV_VER, array( 'strategy' => 'defer', 'in_footer' => true ) );
 } );
 
+// Písma a styly mapy se načítají bez blokování vykreslení stránky.
+add_filter( 'style_loader_tag', function ( $tag, $handle ) {
+	if ( in_array( $handle, array( 'tnv-fonts', 'leaflet' ), true ) && false === strpos( $tag, 'onload=' ) ) {
+		$async = str_replace( " media='all'", " media='print' onload=\"this.media='all'\"", $tag );
+		return $async . '<noscript>' . $tag . '</noscript>';
+	}
+	return $tag;
+}, 10, 2 );
+
 add_action( 'wp_head', function () {
 	echo '<link rel="preconnect" href="https://fonts.googleapis.com">' . "\n";
+	echo '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' . "\n";
+	echo '<link rel="preconnect" href="https://unpkg.com" crossorigin>' . "\n";
+	echo '<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>' . "\n";
+	if ( is_front_page() ) {
+		$d = 'Tipy na výlety po celé České republice: hrady a zámky, zoo, aquaparky, jeskyně, rozhledny, muzea, města a cyklotrasy. Výlety s dětmi i bez nich, s mapou a ubytováním.';
+		printf( '<meta name="description" content="%s">' . "\n", esc_attr( $d ) );
+		printf( '<meta property="og:description" content="%s">' . "\n", esc_attr( $d ) );
+	}
 	if ( is_singular( array( 'vylet', 'ubytovani' ) ) ) {
 		$desc = get_the_excerpt();
 		if ( $desc ) {

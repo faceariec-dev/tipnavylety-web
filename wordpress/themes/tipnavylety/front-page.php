@@ -38,6 +38,25 @@ if ( $tnv_hp[0] && $tnv_hp[2] >= 1000 ) {
 	$hero     = get_post( $tnv_hp[0] );
 	$hero_img = wp_get_attachment_image_url( $tnv_hp[1], $tnv_hp[2] >= 1600 ? 'tnv-hero' : 'full' );
 }
+// Úvodní fotka se načítá hned a přednostně, menší displeje dostanou menší soubor.
+$hero_tag = '';
+if ( $hero_img ) {
+	$set = array();
+	if ( ! empty( $tnv_hp[1] ) ) {
+		foreach ( array( 'medium_large', 'large', 'tnv-hero' ) as $sz ) {
+			$i = wp_get_attachment_image_src( $tnv_hp[1], $sz );
+			if ( $i && ( $i[3] || 'tnv-hero' === $sz ) ) {
+				$set[ (int) $i[1] ] = $i[0];
+			}
+		}
+	}
+	$srcset = '';
+	if ( count( $set ) > 1 ) {
+		ksort( $set );
+		$srcset = ' srcset="' . esc_attr( implode( ', ', array_map( fn( $w, $u ) => esc_url( $u ) . ' ' . $w . 'w', array_keys( $set ), $set ) ) ) . '" sizes="(max-width: 1240px) 100vw, 1200px"';
+	}
+	$hero_tag = '<img src="' . esc_url( $hero_img ) . '"' . $srcset . ' alt="' . esc_attr( tnv_short( $hero ) ) . '" fetchpriority="high" decoding="async">';
+}
 $stays  = get_posts( array( 'post_type' => 'ubytovani', 'posts_per_page' => 5, 'orderby' => 'title', 'order' => 'ASC' ) );
 $hol    = tnv_page_live( 'dovolena' );
 $hol_img = $hol ? get_the_post_thumbnail_url( $hol, 'tnv-hero' ) : '';
@@ -45,7 +64,7 @@ $total  = wp_count_posts( 'vylet' )->publish;
 ?>
 <?php if ( $hero ) : ?>
 <div class="wrap">
- <a class="photo hero" href="<?php echo esc_url( get_permalink( $hero ) ); ?>"><?php echo tnv_img_tag( $hero_img, tnv_short( $hero ) ); ?>
+ <a class="photo hero" href="<?php echo esc_url( get_permalink( $hero ) ); ?>"><?php echo $hero_tag; ?>
   <span class="cap"><span class="tag">Tip na výlet</span><h1>Kam na výlet s dětmi i bez nich</h1>
   <p><?php echo (int) $total; ?> tipů po celé republice: hrady a zámky, zoo, aquaparky, jeskyně, muzea i města.</p></span></a>
 </div>
