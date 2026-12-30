@@ -67,6 +67,9 @@ function tnv_anketa_html( $id ) {
 	foreach ( $m as $i => $t ) {
 		$o .= '<label><input type="radio" name="v" value="' . (int) $i . '" required> <span>' . esc_html( $t ) . '</span></label>';
 	}
+	if ( tnv_anketa_jine( $id ) ) {
+		$o .= '<label class="ank-jine"><input type="radio" name="v" value="' . count( $m ) . '" data-jine required> <span>Jiné:</span> <input type="text" name="jine" maxlength="40" placeholder="napište jaké" aria-label="Jiná odpověď"></label>';
+	}
 	$o .= '<button class="btn primary" type="submit">Hlasovat</button> <button class="ank-jen" type="button">Zobrazit výsledky</button></form>';
 	$o .= '<div class="ank-vysl" hidden aria-live="polite"></div></section>';
 	static $js = false;
@@ -80,7 +83,7 @@ function tnv_anketa_html( $id ) {
 function tnv_anketa_js() {
 	return <<<'JS'
 (function(){function run(){document.querySelectorAll('.anketa[data-anketa]').forEach(function(s){
-var id=s.dataset.anketa,api=s.dataset.api,f=s.querySelector('.ank-form'),r=s.querySelector('.ank-vysl'),k='tnv_ank_'+id;
+var id=s.dataset.anketa,api=s.dataset.api,f=s.querySelector('.ank-form'),r=s.querySelector('.ank-vysl'),k='tnv_ank_'+id;var jt=f.querySelector('input[name=jine]');if(jt)jt.addEventListener('focus',function(){f.querySelector('[data-jine]').checked=true;});
 function show(d){var tot=d.celkem||0,h='';d.moznosti.forEach(function(m,i){var n=d.hlasy[i]||0,p=tot?Math.round(n*100/tot):0;
 h+='<div class="ank-r'+(d.moje===i?' moje':'')+'"><div class="ank-t"><span>'+m.replace(/[<>&]/g,'')+'</span><b>'+p+' %</b></div><div class="ank-b"><i style="width:'+p+'%"></i></div></div>';});
 h+='<p class="muted small">Hlasovalo '+tot+' '+(tot==1?'čtenář':(tot>1&&tot<5?'čtenáři':'čtenářů'))+(d.moje==null&&!s.dataset.zavreno?' · <button type="button" class="ank-zpet">Hlasovat</button>':'')+'</p>';
@@ -89,16 +92,27 @@ function load(moje){fetch(api).then(function(x){return x.json()}).then(function(
 var ulozeno=null;try{ulozeno=localStorage.getItem(k)}catch(e){}
 if(ulozeno!==null||s.dataset.zavreno)load(ulozeno!==null?+ulozeno:null);
 s.querySelector('.ank-jen').onclick=function(){load(null)};
-f.addEventListener('submit',function(e){e.preventDefault();var v=f.querySelector('input:checked');if(!v)return;var b=f.querySelector('[type=submit]');b.disabled=true;
-fetch(api,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({volba:+v.value})}).then(function(x){return x.json()}).then(function(d){
+f.addEventListener('submit',function(e){e.preventDefault();var v=f.querySelector('input[name=v]:checked');if(!v)return;var t=f.querySelector('input[name=jine]'),body={volba:+v.value};
+if(v.hasAttribute('data-jine')){var tx=(t.value||'').trim();if(!tx){t.focus();t.placeholder='napište, jaké pivo';return;}body.jine=tx;}
+var b=f.querySelector('[type=submit]');b.disabled=true;
+fetch(api,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(x){return x.json()}).then(function(d){
 try{localStorage.setItem(k,v.value)}catch(e){}if(d&&d.moznosti){d.moje=+v.value;show(d)}else load(+v.value);}).catch(function(){b.disabled=false;});});
 });}if(document.readyState!='loading')run();else document.addEventListener('DOMContentLoaded',run);})();
 JS;
 }
 
+function tnv_anketa_jine( $id ) {
+	return (bool) get_post_meta( $id, 'tnv_ank_jine_on', true );
+}
+
 function tnv_anketa_data( $id ) {
+	$m = tnv_anketa_moznosti( $id );
 	$h = tnv_anketa_hlasy( $id );
-	return array( 'moznosti' => tnv_anketa_moznosti( $id ), 'hlasy' => $h, 'celkem' => array_sum( $h ) );
+	if ( tnv_anketa_jine( $id ) ) {
+		$m[] = 'Jiné';
+		$h[] = (int) get_post_meta( $id, 'tnv_ank_jine_n', true );
+	}
+	return array( 'moznosti' => $m, 'hlasy' => $h, 'celkem' => array_sum( $h ) );
 }
 
 add_action( 'rest_api_init', function () {
@@ -124,9 +138,14 @@ add_action( 'rest_api_init', function () {
 				if ( 'anketa' !== get_post_type( $id ) || 'publish' !== get_post_status( $id ) || get_post_meta( $id, 'tnv_ank_uzavrena', true ) ) {
 					return new WP_Error( 'zavreno', 'Anketa není otevřená', array( 'status' => 403 ) );
 				}
-				$v = (int) $r->get_param( 'volba' );
-				$m = tnv_anketa_moznosti( $id );
-				if ( $v < 0 || $v >= count( $m ) ) {
+				$v    = (int) $r->get_param( 'volba' );
+				$m    = tnv_anketa_moznosti( $id );
+				$jine = tnv_anketa_jine( $id ) && count( $m ) === $v;
+				$text = $jine ? trim( mb_substr( sanitize_text_field( (string) $r->get_param( 'jine' ) ), 0, 40 ) ) : '';
+				if ( $jine && '' === $text ) {
+					return new WP_Error( 'spatne', 'Napište odpověď', array( 'status' => 400 ) );
+				}
+				if ( ! $jine && ( $v < 0 || $v >= count( $m ) ) ) {
 					return new WP_Error( 'spatne', 'Neplatná volba', array( 'status' => 400 ) );
 				}
 				// Jedna adresa může hlasovat v jedné anketě jednou za den (adresa se neukládá, jen otisk).
@@ -134,6 +153,17 @@ add_action( 'rest_api_init', function () {
 				$key = 'tnv_ank_' . substr( md5( $id . '|' . $ip . '|' . wp_salt( 'nonce' ) ), 0, 20 );
 				if ( ! get_transient( $key ) ) {
 					set_transient( $key, 1, DAY_IN_SECONDS );
+					if ( $jine ) {
+						update_post_meta( $id, 'tnv_ank_jine_n', (int) get_post_meta( $id, 'tnv_ank_jine_n', true ) + 1 );
+						$j  = get_post_meta( $id, 'tnv_ank_jine_txt', true );
+						$j  = is_array( $j ) ? $j : array();
+						$kl = mb_strtolower( $text );
+						if ( isset( $j[ $kl ] ) || count( $j ) < 500 ) {
+							$j[ $kl ] = array( isset( $j[ $kl ] ) ? $j[ $kl ][0] : $text, ( isset( $j[ $kl ] ) ? $j[ $kl ][1] : 0 ) + 1 );
+							update_post_meta( $id, 'tnv_ank_jine_txt', $j );
+						}
+						return rest_ensure_response( tnv_anketa_data( $id ) );
+					}
 					$h       = tnv_anketa_hlasy( $id );
 					$h[ $v ] = ( $h[ $v ] ?? 0 ) + 1;
 					update_post_meta( $id, 'tnv_ank_hlasy', $h );
@@ -153,15 +183,29 @@ add_action( 'add_meta_boxes', function () {
 		echo '<p><label><b>Možnosti</b> (každá na nový řádek)<br><textarea name="tnv_ank_moznosti" rows="9" style="width:100%">' . esc_textarea( $m ) . '</textarea></label></p>';
 		echo '<p><label><b>Zobrazit u výletů</b> (adresy výletů nebo jejich konec, každá na nový řádek)<br><textarea name="tnv_ank_vylety" rows="5" style="width:100%">' . esc_textarea( $s ) . '</textarea></label></p>';
 		echo '<p><label><input type="checkbox" name="tnv_ank_uvod" value="1"' . checked( get_post_meta( $p->ID, 'tnv_ank_uvod', true ), '1', false ) . '> Zobrazit i na úvodní stránce</label></p>';
+		echo '<p><label><input type="checkbox" name="tnv_ank_jine_on" value="1"' . checked( get_post_meta( $p->ID, 'tnv_ank_jine_on', true ), '1', false ) . '> Přidat možnost „Jiné“ s vlastní odpovědí (odpovědi vidíte jen vy, tady níže)</label></p>';
 		echo '<p><label><input type="checkbox" name="tnv_ank_uzavrena" value="1"' . checked( get_post_meta( $p->ID, 'tnv_ank_uzavrena', true ), '1', false ) . '> Hlasování ukončeno (zobrazí se jen výsledky)</label></p>';
 		echo '<p class="description">Do článku nebo Magazínu ji vložíte zkratkou <code>[anketa id="' . (int) $p->ID . '"]</code>.</p>';
 		$h = tnv_anketa_hlasy( $p->ID );
-		if ( array_sum( $h ) ) {
+		if ( array_sum( $h ) || get_post_meta( $p->ID, 'tnv_ank_jine_n', true ) ) {
 			echo '<h4>Výsledky (' . (int) array_sum( $h ) . ' hlasů)</h4><table class="widefat striped">';
 			foreach ( tnv_anketa_moznosti( $p->ID ) as $i => $t ) {
 				echo '<tr><td>' . esc_html( $t ) . '</td><td style="text-align:right">' . (int) $h[ $i ] . '</td></tr>';
 			}
-			echo '</table><p class="description">Když změníte pořadí možností, hlasy zůstanou u původních pozic.</p>';
+			if ( tnv_anketa_jine( $p->ID ) ) {
+				echo '<tr><td><b>Jiné</b></td><td style="text-align:right">' . (int) get_post_meta( $p->ID, 'tnv_ank_jine_n', true ) . '</td></tr>';
+			}
+			echo '</table>';
+			$j = get_post_meta( $p->ID, 'tnv_ank_jine_txt', true );
+			if ( is_array( $j ) && $j ) {
+				uasort( $j, fn( $a, $b ) => $b[1] <=> $a[1] );
+				echo '<h4>Odpovědi „Jiné“</h4><table class="widefat striped">';
+				foreach ( array_slice( $j, 0, 100 ) as $x ) {
+					echo '<tr><td>' . esc_html( $x[0] ) . '</td><td style="text-align:right">' . (int) $x[1] . '</td></tr>';
+				}
+				echo '</table>';
+			}
+			echo '<p class="description">Když změníte pořadí možností, hlasy zůstanou u původních pozic.</p>';
 		}
 	}, 'anketa', 'normal', 'high' );
 } );
@@ -173,6 +217,7 @@ add_action( 'save_post_anketa', function ( $id ) {
 	update_post_meta( $id, 'tnv_ank_moznosti', sanitize_textarea_field( wp_unslash( $_POST['tnv_ank_moznosti'] ?? '' ) ) );
 	update_post_meta( $id, 'tnv_ank_vylety', sanitize_textarea_field( wp_unslash( $_POST['tnv_ank_vylety'] ?? '' ) ) );
 	update_post_meta( $id, 'tnv_ank_uvod', empty( $_POST['tnv_ank_uvod'] ) ? '' : '1' );
+	update_post_meta( $id, 'tnv_ank_jine_on', empty( $_POST['tnv_ank_jine_on'] ) ? '' : '1' );
 	update_post_meta( $id, 'tnv_ank_uzavrena', empty( $_POST['tnv_ank_uzavrena'] ) ? '' : '1' );
 	if ( function_exists( 'wp_cache_clear_cache' ) ) {
 		wp_cache_clear_cache();
@@ -182,7 +227,7 @@ add_action( 'save_post_anketa', function ( $id ) {
 add_filter( 'manage_anketa_posts_columns', fn( $c ) => array_merge( $c, array( 'hlasy' => 'Hlasů' ) ) );
 add_action( 'manage_anketa_posts_custom_column', function ( $c, $id ) {
 	if ( 'hlasy' === $c ) {
-		echo (int) array_sum( tnv_anketa_hlasy( $id ) );
+		echo (int) array_sum( tnv_anketa_hlasy( $id ) ) + (int) get_post_meta( $id, 'tnv_ank_jine_n', true );
 	}
 }, 10, 2 );
 
@@ -208,6 +253,16 @@ add_action( 'init', function () {
 	}
 	update_post_meta( $id, 'tnv_ank_uvod', '1' );
 	update_option( 'tnv_anketa_pivo_uvod', 1, false );
+}, 41 );
+
+// Anketa o pivu dostane možnost „Jiné“ (jednou).
+add_action( 'init', function () {
+	$id = (int) get_option( 'tnv_anketa_pivo' );
+	if ( ! $id || get_option( 'tnv_anketa_pivo_jine' ) ) {
+		return;
+	}
+	update_post_meta( $id, 'tnv_ank_jine_on', '1' );
+	update_option( 'tnv_anketa_pivo_jine', 1, false );
 	if ( function_exists( 'wp_cache_clear_cache' ) ) {
 		wp_cache_clear_cache();
 	}
