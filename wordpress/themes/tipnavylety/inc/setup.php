@@ -104,8 +104,24 @@ add_action( 'wp_enqueue_scripts', function () {
 	$uri = get_template_directory_uri();
 	wp_enqueue_style( 'tnv-fonts', 'https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap', array(), null );
 	wp_enqueue_style( 'leaflet', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css', array(), '1.9.4' );
-	wp_enqueue_style( 'tnv', $uri . '/assets/style.css', array(), TNV_VER );
-	wp_enqueue_style( 'tnv-wp', $uri . '/assets/wp.css', array( 'tnv' ), TNV_VER );
+	// Vlastní styly (asi 15 kB) se vkládají přímo do stránky, aby se nemuselo čekat na další soubor.
+	$css = '';
+	foreach ( array( 'style.css', 'wp.css' ) as $f ) {
+		$c = @file_get_contents( get_template_directory() . '/assets/' . $f );
+		if ( false === $c ) {
+			$css = false;
+			break;
+		}
+		$css .= $c . "\n";
+	}
+	if ( false === $css ) {
+		wp_enqueue_style( 'tnv', $uri . '/assets/style.css', array(), TNV_VER );
+		wp_enqueue_style( 'tnv-wp', $uri . '/assets/wp.css', array( 'tnv' ), TNV_VER );
+	} else {
+		wp_register_style( 'tnv', false, array(), TNV_VER );
+		wp_enqueue_style( 'tnv' );
+		wp_add_inline_style( 'tnv', str_replace( array( "url(../", 'url("../', "url('../" ), array( 'url(' . $uri . '/', 'url("' . $uri . '/', "url('" . $uri . '/' ), $css ) );
+	}
 	wp_enqueue_script( 'leaflet', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js', array(), '1.9.4', array( 'strategy' => 'defer', 'in_footer' => true ) );
 	wp_enqueue_script( 'tnv', $uri . '/assets/app.js', array( 'leaflet' ), TNV_VER, array( 'strategy' => 'defer', 'in_footer' => true ) );
 } );
